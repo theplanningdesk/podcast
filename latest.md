@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-11-28 10:50 UTC
-70 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2026-11-29 04:59 UTC
+72 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 132, freight 36, management 15, companies 9
+Items per lane: planning 121, freight 36, management 18, companies 9
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -44,8 +44,6 @@ Items per lane: planning 132, freight 36, management 15, companies 9
   Warehouses that insist on sticking with aging equipment are especially vulnerable to the techniques of modern-day cyber attackers...
 - 2026-11-21 07:39 | EU's Hansen Says U.S. Trade Uncertainty Is Drawing Mexico, Europe Closer | https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16542364/eus-hansen-says-us-trade-uncertainty-is-drawing-mexico-europe-closer
   On-and-off tariff threats under U.S. President Donald Trump's second term in office have thrown long-established supply chains...
-- 2026-11-20 17:10 | Bristol Community College Grant Removes Costs for Skilled-Trades Students | https://www.supplychainbrain.com/general-scm/education-professional-development/article/16542326/bristol-community-college-grant-removes-costs-for-skilledtrades-students
-  Students will prepare for the Massachusetts 1B Hoisting License and forklift certification.
 
 ## SCMR
 - 2026-11-25 13:56 | First Shift: Tariff escalation and cobalt controls | https://www.scmr.com/article/first-shift-tariff-escalation-and-cobalt-controls [planning terms]
@@ -54,8 +52,6 @@ Items per lane: planning 132, freight 36, management 15, companies 9
   Elevated trans-Pacific pricing leads a briefing on port bottlenecks, tariff exposure, electric trucks, pharmacy fulfillment, supplier data, cargo theft, physical AI and warehouse robotics.
 - 2026-11-23 14:25 | First Shift: Garment unrest, port labor relief and AI capacity | https://www.scmr.com/article/first-shift-garment-unrest-port-labor-relief-and-ai-capacity [planning terms]
   Bangladesh factory shutdowns lead a briefing on West Coast labor, semiconductor capacity, parcel consolidation, Mexican cargo security, avian influenza, delivery costs, rail growth and AI decision authority.
-- 2026-11-20 15:08 | Give your procurement AI a credit limit | https://www.scmr.com/article/procurement-ai-decision-authority-limits [planning terms]
-  A four-factor authority matrix can help procurement leaders decide when an AI agent may act, when it must seek approval and when a person should lead.
 - 2026-11-27 13:47 | When a genuine component carries a false history | https://www.scmr.com/article/remarked-chip-electronic-component-traceability
   Alexander Litvin traces how a genuine integrated circuit with a false date code reached final test after a plant relied on a box sticker and a stockroom clerk’s memory to enforce incoming inspection.
 - 2026-11-25 15:03 | AI can see what’s wrong. Can recycling facility leaders understand why? | https://www.scmr.com/article/ai-recycling-facilities-operational-judgment
@@ -64,8 +60,6 @@ Items per lane: planning 132, freight 36, management 15, companies 9
   A method for identifying constraints across multi-tier supply chain networks can narrow the search for hidden bottlenecks, but it cannot reveal every source of supply risk. Brian Kawabata concludes his four-part series by examining measurement errors, supplier incentives, allocation decisions and the limits of simulation-based validation.
 - 2026-11-23 15:19 | Task by task: How physical AI will reshape supply chain jobs | https://www.scmr.com/article/physical-ai-supply-chain-jobs-task-by-task
   Physical AI is changing the tasks within supply chain jobs, making task-level workforce planning, technical training and clear human oversight more useful than broad predictions about headcount.
-- 2026-11-20 14:48 | First Shift: Contractor rules, tighter freight capacity and network investment | https://www.scmr.com/article/first-shift-contractor-rules-tighter-freight-capacity-and-network-investment
-  A federal worker-classification reset leads a briefing on logistics M&A, truckload pricing, import growth, last-mile policy, congestion, organizational maturity, 2027 planning and space logistics.
 
 ## Supply Chain Dive
 - 2026-11-25 18:41 | Molson Coors, Primo Brands use fuel hedging to tackle logistics costs | https://www.supplychaindive.com/news/molson-coors-primo-brands-use-fuel-hedging-to-tackle-logistics-costs/875552/
@@ -90,6 +84,8 @@ Items per lane: planning 132, freight 36, management 15, companies 9
   The retailer is teaming up with Circana to gain visibility for more effective planning and informed decisions.
 
 ## SDCExec
+- 2026-11-28 17:30 | The Hidden Cost of Poor Third-Party Compliance Management | https://www.sdcexec.com/sustainability/carbon-footprint/article/22977208/lrn-corporation-supplier-compliance-risk-protect-your-company-from-costly-failures
+  Companies cannot control every decision a supplier makes, but they can establish how they will recognize and respond when practices...
 - 2026-11-27 17:30 | Beyond Dashboards: Making Fleet Data Actually Work for You | https://www.sdcexec.com/transportation/fleet-management/article/22976075/element-mobility-fleet-data-management-turn-data-into-action
   The challenge begins with understanding which data matters, determining when and how it should trigger action, and making sure...
 - 2026-11-26 17:30 | Why Your Best Warehouse Leaders Never Stop Learning | https://www.sdcexec.com/professional-development/training/article/22976062/renewal-logistics-warehouse-leaders-continuous-learning-drives-success
@@ -108,8 +104,6 @@ Items per lane: planning 132, freight 36, management 15, companies 9
   Unfortunately, the businesses best optimized for speed and scale can also be the easiest to exploit at scale.
 - 2026-11-23 11:00 | Fuel Transport’s Nadia Damiani Details Importance of Putting Strategy Before Speed: Women in Supply Chain Forum™ Award | https://www.sdcexec.com/transportation/3pl-4pl/article/22974253/fuel-transport-fuel-transports-nadia-damiani-details-importance-of-putting-strategy-before-speed-women-in-supply-chain-forum-award
   Nadia Damiani, SVP for Fuel Transport, was named a recipient of this year's Women in Supply Chain Forum™ award.
-- 2026-11-22 19:00 | Why Data Cleanup Projects Fail Manufacturing Operations | https://www.sdcexec.com/software-technology/software-solutions/article/22977614/leandna-aipowered-data-investigation-for-manufacturers
-  If deliveries keep arriving late, increasing the lead time setting without investigating the cause can normalize the delay instead...
 
 ## Manufacturing Dive
 - 2026-11-23 13:20 | How Lego is leveraging automation with its latest Portugal factory | https://www.manufacturingdive.com/news/lego-group-coo-carsten-rasmussen-manufacturing-portugal-virginia/875444/ [planning terms]
@@ -239,19 +233,24 @@ Items per lane: planning 132, freight 36, management 15, companies 9
 (nothing in the window)
 
 ## produktion.de
-- no date | Facturee - Smarte Beschaffung von Zeichnungsteilen | https://www.produktion.de/smarte-beschaffung-von-zeichnungsteilen-by-facturee [planning terms]
-- no date | Ersatzteilmanagement in der Industrie Ersatzteilmanagement zwischen Bestand und Bedarf Digitales Ersatzteilmanagement soll Anlagen verfügbar halten und die Kapitalbindung senken. Sparetech-COO Lukas Biedermann, wie Werke Dubletten erkennen, Bestände abgleichen und KI einsetzen können. Anja Ringel | https://www.produktion.de/instandhaltung/ersatzteilmanagement-zwischen-bestand-und-bedarf/2775138 [planning terms]
-- no date | Autonome Lieferkette auf dem Prüfstand Unternehmen investieren verstärkt in KI-Lieferketten Unternehmen investieren verstärkt in KI-Agenten, doch die Erwartungen an die vollautonome Lieferkette sinken. Eine Capgemini-Studie zeigt, welche Rolle menschliche Entscheidungskompetenz und Datenqualität… | https://www.produktion.de/wirtschaft/unternehmen-investieren-verstaerkt-in-ki-lieferketten/2774971 [planning terms]
-- no date | KI-Assistent Claude in der Fertigung Infor bindet Claude an seine Fertigungssoftware an Infor und Anthropic verbinden Claude mit Infors Fertigungssoftware. Produktionsplaner, Einkäufer und Kundenservice können Betriebsdaten im Chat abfragen und Änderungen an Aufträgen oder Bestellungen zur… | https://www.produktion.de/technik/infor-bindet-claude-an-seine-fertigungssoftware-an/2772872 [planning terms]
-- no date | Defence Hub Kassel-Calden Spatenstich für den Defence Hub Kassel-Calden: Rheinmetall und Panattoni bauen Logistik- und Trainingszentrum Drei Monate nach der Standortentscheidung fällt in Calden der offizielle Startschuss: Rheinmetall und Panattoni errichten am Kassel Airport ein 38.000 m² großes… | https://www.produktion.de/ruestung-aerospace/spatenstich-fuer-den-defence-hub-kassel-calden-rheinmetall-und-panattoni-bauen-logistik-und-trainingszentrum/2774961 [planning terms]
-- no date | Konjunktur & Industriestandort Deutschland Deutsche Zulieferindustrie im November 2026: Geschäftslage trübt sich ein, Erwartungen brechen ein Knapp im Plus, aber der Schwung ist raus: Während der ifo-Index insgesamt steigt, sinken Geschäftslage und Erwartungen der deutschen Zulieferer im November… | https://www.produktion.de/wirtschaft/deutsche-zulieferindustrie-im-november-2026-geschaeftslage-truebt-sich-ein-erwartungen-brechen-ein/2775624
-- no date | Logistikautomatisierung mit mobilen Robotern Bis zu 30 Monate Zeitverlust, die niemand einplant Bis zu 42 statt zwölf Monate: Bei der Logistikautomatisierung unterschätzen Unternehmen den zeitlichen Vorlauf. Laut Safelog liegt das Problem weniger in der Robotertechnik als in der eigenen… | https://www.produktion.de/technik/bis-zu-30-monate-zeitverlust-die-niemand-einplant/2774381
-- no date | Artilleriemunition: Ausbau der Fertigung Artilleriemunition: Diehl baut Produktion aus Diehl Metall und Diehl Defence haben in Röthenbach a.d. Pegnitz eine neue Produktionslinie für Komponenten von Artilleriemunition eingeweiht. Das Investitionsvolumen liegt im mittleren zweistelligen… | https://www.produktion.de/ruestung-aerospace/artilleriemunition-diehl-baut-produktion-aus/2776090
-- no date | Podcast Industry Insights mit Sparetech Ersatzteilmanagement: Wie KI Lagerbestände reduzieren kann Wie lassen sich Ersatzteilbestände reduzieren? Sparetech-Mitgründer Lukas Biedermann spricht im Podcast Industry Inisghts über KI, Kosten und Ersatzteillager. Anja Ringel 18. November 2026 | https://www.produktion.de/mediathek/ersatzteilmanagement-wie-ki-lagerbestaende-reduzieren-kann/2769671
-- no date | Industry Insights: Podcast mit DMG Mori DMG Mori: Irene Bader über die Zukunft der Industrie Deutschland bleibt für DMG Mori ein wichtiger Produktions- und Entwicklungsstandort. Im Podcast Industry Insights spricht Vorständin Dr. Irene Bader unter anderem über Wettbewerbsfähigkeit, Automatisierung… | https://www.produktion.de/mediathek/dmg-mori-irene-bader-ueber-die-zukunft-der-industrie/2752180
+- 2026-11-27 06:18 | Ersatzteilmanagement in der Industrie Ersatzteilmanagement zwischen Bestand und Bedarf Digitales Ersatzteilmanagement soll Anlagen verfügbar halten und die Kapitalbindung senken. Sparetech-COO Lukas Biedermann, wie Werke Dubletten erkennen, Bestände abgleichen und KI einsetzen können. Anja Ringel | https://www.produktion.de/instandhaltung/ersatzteilmanagement-zwischen-bestand-und-bedarf/2775138 [planning terms]
+  Digitales Ersatzteilmanagement soll Anlagen verfügbar halten und die Kapitalbindung senken. Sparetech-COO Lukas Biedermann, wie Werke Dubletten erkennen, Bestände abgleichen und KI einsetzen können. Laut Sparetech können Dubletten an einem einzelnen Standort schnell 10 bis 15 % des Ersatzteilbestands ausmachen. Mehr als die Hälfte der von Sparetech befragten Unternehmen hat keinen standortübergreifenden Überblick über ihre Ersatzteilbestände.
+- 2026-11-26 07:24 | Autonome Lieferkette auf dem Prüfstand Unternehmen investieren verstärkt in KI-Lieferketten Unternehmen investieren verstärkt in KI-Agenten, doch die Erwartungen an die vollautonome Lieferkette sinken. Eine Capgemini-Studie zeigt, welche Rolle menschliche Entscheidungskompetenz und Datenqualität… | https://www.produktion.de/wirtschaft/unternehmen-investieren-verstaerkt-in-ki-lieferketten/2774971 [planning terms]
+  Unternehmen investieren verstärkt in KI-Agenten, doch die Erwartungen an die vollautonome Lieferkette sinken. Eine Capgemini-Studie zeigt, welche Rolle menschliche Entscheidungskompetenz und Datenqualität künftig spielen. 78 % der Unternehmen betrachten geopolitische Instabilität als erhebliche Herausforderung für ihre Lieferketten. 22 % der Unternehmen erproben oder nutzen bereits KI-Agenten im Supply-Chain-Management.
+- 2026-11-26 07:20 | Defence Hub Kassel-Calden Spatenstich für den Defence Hub Kassel-Calden: Rheinmetall und Panattoni bauen Logistik- und Trainingszentrum Drei Monate nach der Standortentscheidung fällt in Calden der offizielle Startschuss: Rheinmetall und Panattoni errichten am Kassel Airport ein 38.000 m² großes… | https://www.produktion.de/ruestung-aerospace/spatenstich-fuer-den-defence-hub-kassel-calden-rheinmetall-und-panattoni-bauen-logistik-und-trainingszentrum/2774961 [planning terms]
+  Drei Monate nach der Standortentscheidung fällt in Calden der offizielle Startschuss: Rheinmetall und Panattoni errichten am Kassel Airport ein 38.000 m² großes Logistik- und Trainingszentrum. Bis zu 200 neue Arbeitsplätze sind geplant. Projektstart am Kassel Airport: Rheinmetall und Projektentwickler Panattoni haben den offiziellen Spatenstich für den neuen Defence Hub Kassel-Calden auf einem rund 9 Hektar großen ehemaligen Flughafengrundstück gesetzt. Flächenaufteilung: Bis Ende Juni 2027…
+- 2026-11-23 10:19 | KI-Assistent Claude in der Fertigung Infor bindet Claude an seine Fertigungssoftware an Infor und Anthropic verbinden Claude mit Infors Fertigungssoftware. Produktionsplaner, Einkäufer und Kundenservice können Betriebsdaten im Chat abfragen und Änderungen an Aufträgen oder Bestellungen zur… | https://www.produktion.de/technik/infor-bindet-claude-an-seine-fertigungssoftware-an/2772872 [planning terms]
+  Infor und Anthropic verbinden Claude mit Infors Fertigungssoftware. Produktionsplaner, Einkäufer und Kundenservice können Betriebsdaten im Chat abfragen und Änderungen an Aufträgen oder Bestellungen zur Ausführung freigeben. Infor und Anthropic haben die Partnerschaft am 17. November 2026 bekannt gegeben. Nutzer prüfen und genehmigen vorgeschlagene Aktionen. Infor führt sie aus und protokolliert sie.
+- 2026-11-27 14:18 | Artilleriemunition: Ausbau der Fertigung Artilleriemunition: Diehl baut Produktion aus Diehl Metall und Diehl Defence haben in Röthenbach a.d. Pegnitz eine neue Produktionslinie für Komponenten von Artilleriemunition eingeweiht. Das Investitionsvolumen liegt im mittleren zweistelligen… | https://www.produktion.de/ruestung-aerospace/artilleriemunition-diehl-baut-produktion-aus/2776090
+  Diehl Metall und Diehl Defence haben in Röthenbach a.d. Pegnitz eine neue Produktionslinie für Komponenten von Artilleriemunition eingeweiht. Das Investitionsvolumen liegt im mittleren zweistelligen Millionenbereich. Diehl baut gemeinsam mit dem norwegischen Partner Nammo seine Produktionskapazitäten aus. Für das Projekt wurde eine bestehende Fertigungshalle auf rund 7.000 Quadratmetern umgebaut.
+- 2026-11-27 07:12 | Konjunktur & Industriestandort Deutschland Deutsche Zulieferindustrie im November 2026: Geschäftslage trübt sich ein, Erwartungen brechen ein Knapp im Plus, aber der Schwung ist raus: Während der ifo-Index insgesamt steigt, sinken Geschäftslage und Erwartungen der deutschen Zulieferer im November… | https://www.produktion.de/wirtschaft/deutsche-zulieferindustrie-im-november-2026-geschaeftslage-truebt-sich-ein-erwartungen-brechen-ein/2775624
+  Knapp im Plus, aber der Schwung ist raus: Während der ifo-Index insgesamt steigt, sinken Geschäftslage und Erwartungen der deutschen Zulieferer im November 2026 wieder. Besonders im Automobilsektor drohen Stellenabbau und Investitionsstopps. Eingetrübte Geschäftslage: Die saisonbereinigte Bewertung der aktuellen Lage in der deutschen Zulieferindustrie fiel im November 2026 um 0,5 Punkte auf 1,6 Punkte (nach revidiert 2,1 Punkten im Oktober) und bleibt damit nur knapp im positiven Bereich.…
+- 2026-11-26 06:59 | Logistikautomatisierung mit mobilen Robotern Bis zu 30 Monate Zeitverlust, die niemand einplant Bis zu 42 statt zwölf Monate: Bei der Logistikautomatisierung unterschätzen Unternehmen den zeitlichen Vorlauf. Laut Safelog liegt das Problem weniger in der Robotertechnik als in der eigenen… | https://www.produktion.de/technik/bis-zu-30-monate-zeitverlust-die-niemand-einplant/2774381
+  Bis zu 42 statt zwölf Monate: Bei der Logistikautomatisierung unterschätzen Unternehmen den zeitlichen Vorlauf. Laut Safelog liegt das Problem weniger in der Robotertechnik als in der eigenen Organisation. Logistikautomatisierung mit mobilen Transportrobotern benötigt laut Safelog zwischen 21 und 42 Monaten bis zum stabilen Betrieb. Unklare Zuständigkeiten, langwierige Entscheidungsprozesse und fehlende IT-Kompetenzen verzögern die Umsetzung.
 
 ## Ny Teknik
-(failed: https://www.nyteknik.se/rss/feed/: HTTPError; https://www.nyteknik.se/rss: no feed and no article links; https://www.nyteknik.se/: no feed and no article links)
+- 2026-11-23 08:36 | LKAB kan bli långsiktig leverantör till Stegras stålfabrik | https://www.nyteknik.se/industri/lkab-kan-bli-langsiktig-leverantoer-till-stegras-stalfabrik/4515662
+  Den statliga gruvkoncernen LKAB och ståltillverkaren Stegra utökar samarbetet kring leveranser och tester av järnmalmspellets, skriver de båda bolagen i ett gemensamt pressmeddelande. En avsiktsförklaring har tecknats, som syftar till att gå vidare med det gemensamma arbetet inom kommersiella, tekniska och logistiska områden, enligt bolagen. ”Det omfattar arbete mot ett långsiktigt leveransavtal, ett strukturerat program för testning av DR-pellets samt detaljerad planering av…
 
 ## Dagens Industri
 (nothing in the window)
@@ -266,8 +265,6 @@ Items per lane: planning 132, freight 36, management 15, companies 9
   Designing simple inventory policies becomes increasingly difficult as operational features and system configurations expand. We develop an Agentic Inventory-Policy Discovery System based on explicitly defined simple operational formula (SOF) policy and template classes. Large language models (LLMs) revise symbolic structures, while a numerical engine fits parameters separately for each instance and evaluates the induced policies. Multicriteria parent selection, state-specific operational diagnostics, and reusable symbolic motifs guide structural evolution. A three-stage progression develops shared templates across instances and configurations with varying state dimensions. Experiments on 15,600 instances spanning 50 demand distributions cover lead times, perishability, their combination, and lead times with limited customer patience. The discovered templates improve aggregate empirical performance over evaluated SOF benchmarks and are competitive with policies requiring more elaborate online computations. For a lost-sales system with a three-period lead time, we develop an average-cost decomposition and prove that, under specified demand and cost conditions, a capped dual-shortfall specialization of a discovered policy strictly outperforms every policy in the considered capped base-stock benchmark class. This analysis links the performance advantage to the discovered replenishment mechanism. Together, these results highlight the potential of agentic discovery to generate…
 - 2026-11-21 06:02 | Multi-location Newsvendor: An Interpretable Inventory Policy | https://arxiv.org/abs/2611.28596v1 [planning terms]
   We study a multilocation newsvendor problem in which inventory is chosen before demand is observed and surplus stock can subsequently be transshipped to locations with shortages. The objective is to minimize expected holding, backlog, and transportation costs over a metric network. Under uniform transportation costs, the optimality conditions balance local and aggregate demand coverage and reduce to a scalar search under mild regularity conditions. We use this structure to develop an interpretable iterative heuristic for general metrics. The heuristic calibrates effective transportation costs from lateral shipments under independent stocking and uses them to construct location-dependent pooling weights. These weights have a direct operational interpretation through the cost of serving demand at other locations. Under the stated assumptions, the heuristic recovers the exact uniform-metric solution. Numerical experiments on structured and random networks show costs close to the sampled optimum on average and substantial savings relative to independent stocking.
-- 2026-11-21 01:41 | A hybrid Graph-based Machine Learning Model for predicting Delivery Times in Supply Chain Logistics | https://arxiv.org/abs/2611.28467v1
-  Global supply chains are increasingly vulnerable to disruptions arising from external events, such as natural disasters and geopolitical crises, and from internal operational inefficiencies, including supplier delays and bottlenecks in order shipping. This work, conducted within the Horizon Europe project M4ESTRO, introduces a hybrid modelling approach combining graph theory and machine learning to represent supply chain logistics operations, with a focus on predicting delays in inbound flows between industrial suppliers and manufacturing entities. The various stages of order fulfilment are modelled through a formal mathematical framework, by defining disruption indicators computed from both historical and real-time data drawn from heterogeneous sources, including traffic and weather conditions and supplier dispatch readiness. Building on a graph-based representation of the supply chain, stochastic methods based on Markov chains are applied to estimate delivery times, detect schedule deviations, quantify prediction uncertainty, and produce interpretable metrics to support operational decision-making. Within the M4ESTRO project, the proposed framework was applied to build a web application for real-time tracking of inbound logistics, and was validated in a use case with an industrial project partner. The web application successfully enabled early detection of logistics disruptions along the supply chain and provided stakeholders with the visibility needed to act before…
 
 ## NVIDIA Technical Blog (optimisation)
 - 2026-11-23 19:59 | Accelerating Direct Sparse Solvers for Computational Engineering with NVIDIA cuDSS 1.0 | https://developer.nvidia.com/blog/accelerating-direct-sparse-solvers-for-computational-engineering-with-nvidia-cudss-1-0/ [planning terms]
@@ -276,8 +273,6 @@ Items per lane: planning 132, freight 36, management 15, companies 9
 ## Talking Logistics
 - 2026-11-24 15:09 | Everything Else Is Just Gravy | https://talkinglogistics.com/2026/11/24/everything-else-is-just-gravy/
   Thanksgiving is two days away, but traffic is already building on the roads, and airport lines are long with people flying home or elsewhere. Today is one of the busiest travel days of the year. Thankfully, I’m not going anywhere. My two younger kids are home from college, and my two older kids have hit ... Read more The post Everything Else Is Just Gravy appeared first on Talking Logistics with…
-- 2026-11-20 15:03 | Above the Fold: Supply Chain Logistics News (November 20, 2026) | https://talkinglogistics.com/2026/11/20/above-the-fold-supply-chain-logistics-news-november-20-2026/
-  It’s been another busy week in the world of supply chain and logistics. Since I’m short on time this morning, let’s go straight to the news that caught my attention this week: The Most Powerful 250 Workers in the United States? There may or may not be a strike tomorrow (November 21) at the ports ... Read more The post Above the Fold: Supply Chain Logistics News (November 20, 2026) appeared first…
 
 ## Supply Chain Shaman
 (nothing in the window)
@@ -299,14 +294,6 @@ Items per lane: planning 132, freight 36, management 15, companies 9
   For partners weighing whether SAP Store certification effort is worth it, Vertex's experience makes the case.
 - 2026-11-23 05:15 | Interview with Sindhu Gangadharan: “I Want People to Say ‘That Idea Started in India’” | https://news.sap.com/2026/11/interview-sindhu-gangadharan-sap-labs-india/
   As SAP's biggest R&D base outside Walldorf, SAP Labs India sits at the center of the company's AI ambitions. Managing Director Sindhu Gangadharan explains why the location matters.
-- 2026-11-20 14:15 | How SAP and Microsoft Innovate Together to Deliver AI Value for the Enterprise | https://news.sap.com/2026/11/how-sap-microsoft-innovate-deliver-ai-value-enterprise/
-  Together, SAP and Microsoft solve challenges and unlock exponential AI value.
-- 2026-11-20 13:15 | From Melbourne to Mexico: How SAP Concur and AI Help the San Francisco 49ers Take Their Game Global | https://news.sap.com/2026/11/how-sap-concur-helps-san-francisco-49ers-take-game-global/
-  Traveling across continents during the 2026 NFL International Series, SAP software keeps the team moving seamlessly.
-- 2026-11-20 12:15 | Takeda Turns to SAP S/4HANA to Support Digital Transformation | https://news.sap.com/2026/11/takeda-turns-to-sap-erp-digital-transformation/
-  The biotech company’s move to SAP S/4HANA supports process simplification, AI adoption, and a more connected way of working.
-- 2026-11-20 11:15 | Why Enterprise Architecture Is Becoming Key to Successful AI | https://news.sap.com/2026/11/why-enterprise-architecture-is-becoming-key-to-successful-ai/
-  Trusted data, business context, and human accountability are essential to turning AI ambition into business value.
 
 # Management, operations research and planning research sources
 
@@ -326,7 +313,16 @@ Items per lane: planning 132, freight 36, management 15, companies 9
   Soon after the government launched its "Be Ready" campaign, supermarket shelves were empty where the bottled water usually sits. Flashlights quickly went out of stock too.
 
 ## idw-online (DACH research)
-(failed: https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP)
+- 2026-11-26 10:37 | Mit dem »Digitalen Testfeld Air Cargo« in die Luftfrachtzukunft | http://idw-online.de/de/news881599
+  Wie lassen sich in der Luftfracht Daten nahtlos vernetzen, Frachtkapazitäten mit Künstlicher Intelligenz (KI) vorausschauend planen und Transporte autonom bewegen? Antworten liefert das Forschungsprojekt »Digitales Testfeld Air Cargo« (DTAC). Seit 2021 haben Forschende des Fraunhofer-Instituts für Materialfluss und Logistik IML gemeinsam mit der Frankfurt University of Applied Sciences und neun…
+- 2026-11-24 13:52 | 30 Jahre nach Dayton: Internationale Konferenz versammelt aktuelle Forschung zu Jugoslawienkriegen | http://idw-online.de/de/news881453
+  Mehr als 30 Jahre nach dem Abkommen von Dayton, das den Krieg in Bosnien-Herzegowina beendete, stehen der Forschung erstmals bislang gesperrte Archivbestände zur Verfügung. Welche neuen Facetten sich daraus für das Verständnis der Jugoslawienkriege und ihrer Folgen für Europa ergeben können, diskutiert eine internationale Konferenz am Leibniz-Institut für Ost- und Südosteuropaforschung (IOS) in…
+- 2026-11-24 12:21 | Express delivery! Local supply chain keeps nerve cells’ mitochondria in check | http://idw-online.de/de/news881440
+  •Two production sites: Nerve cells make a protein that marks faulty mitochondria for recycling, called PINK1, next to mitochondria and a short distance away. Energy signals such as insulin affect how much is made where •Hidden chaperone: PINK1 made at a distance needs a courier protein to reach the mitochondria: When the courier is absent, damaged mitochondria are not properly cleared •Zooming…
+- 2026-11-24 10:46 | DITF-Forschungszentrum CYCLOTEXUM fördert Kreislaufwirtschaft in der Textilbranche | http://idw-online.de/de/news881424
+  Mit dem Forschungsprojekt CYCLOTEXUM wurde an den Deutschen Instituten für Textil- und Faserforschung Denkendorf (DITF) das gleichnamige Recyclingzentrum geschaffen. Dort werden gemeinsam mit Industriepartnern anwendungsorientierte Lösungen für mechanische und lösemittelbasierte Recyclingverfahren entwickelt. Die entwickelten Technologien leisten entlang der textilen Wertschöpfungskette einen…
+- 2026-11-23 12:46 | Black Friday: Wenn gute Vorsätze im Warenkorb landen | http://idw-online.de/de/news881354
+  Wissenschaftler der DHBW Karlsruhe, Jan Michael Rasimus zeigt, wie Werbung und Rabatte das Wunsch-Ich ansprechen – und worauf es beim Einkauf ankommt.
 
 ## KLU newsroom
 - 2026-11-27 11:48 | 10 Years, One Purpose: KLU Alumna Aida Nakyazze on Supply Chain and Social Impact | https://www.klu.org/article/10-years-one-purpose-klu-alumna-aida-nakyazze-on-supply-chain-and-social-impact
@@ -355,10 +351,6 @@ Items per lane: planning 132, freight 36, management 15, companies 9
   Autonome Maschinen stoßen dort an ihre Grenzen, wo GPS ausfällt und sich die Umgebung verändert. Das österreichische AIT hat eine Technologie entwickelt, die genau dieses Problem lösen soll und bereits bei Industriekunden eingesetzt wird. Warum das auch für die nächste Generation autonomer Logistiksysteme entscheidend sein könnte.
 - 2026-11-23 08:52 | Frischelogistik auf dem nächsten Automatisierungslevel | https://industriemagazin.at/logistik/frischelogistik-auf-dem-naechsten-automatisierungslevel/
   Die Logistik von Fleisch- und Wurstwaren stellt hohe Anforderungen an Verfügbarkeit, Prozesssicherheit und Flexibilität. Im EDEKA NORDfrische Center in Lüttow-Valluhn sorgt eine ganzheitliche Automatisierungslösung von KNAPP für effiziente Abläufe bei konstanten +2 °C.
-- 2026-11-20 11:38 | Neue EU-Zollregeln: Wo jetzt Lieferverzögerungen drohen | https://industriemagazin.at/logistik/eu-zollregeln-fehlerhafte-daten-lieferungen-speditionen/
-  Die neuen EU-Zollregeln stellen Speditionen und Importeure vor eine Herausforderung, die weit über zusätzliche Abgaben hinausgeht. Schon kleine Fehler können erhebliche Folgen für die Lieferkette haben. Wo die größten Risiken lauern, welche IT-Anpassungen bereits jetzt notwendig sind und warum Unternehmen nicht bis 2028 warten sollten, erklärt Zollexperte Rainer Roll.
-- 2026-11-20 11:15 | Österreichische Post testet Paketlogistik im digitalen Zwilling | https://industriemagazin.at/logistik/post-digitaler-zwilling-simba-paketlogistik/
-  Was passiert konkret, wenn mehr Pakete eintreffen, Personal fehlt oder Sortierabläufe verändert werden? Solche Szenarien testet die Österreichische Post jetzt virtuell in zwei ihrer Logistikzentren. Wie funktioniert die Simulation, und was bringt sie im Betrieb?
 
 ## Placera (Swedish business news)
 (nothing in the window)
@@ -503,7 +495,7 @@ Items per lane: planning 132, freight 36, management 15, companies 9
   DHL: Ocean rates are up 138% on 2025, and 3.6 million TEUs are stuck in congestion. It expects the disruption to keep shippers focused on resilience over price ahead of the 2027 RFQ season. The post Ocean rates still double last year as congestion idles 3.6 million TEUs appeared first on FreightWaves .
 
 ## Splash247
-(failed: https://splash247.com/rss: HTTPError; https://splash247.com/: no feed and no article links)
+(failed: https://splash247.com/: no feed and no article links)
 
 ## DC Velocity
 - 2026-11-25 17:22 | Frazier to build $20 million rack factory in Texas | https://www.dcvelocity.com/material-handling/storage/racking/frazier-to-build-20-million-rack-factory-in-texas [planning terms]
@@ -561,16 +553,21 @@ Items per lane: planning 132, freight 36, management 15, companies 9
 (failed: https://dagenslogistik.se/nyheter/: no feed and no article links)
 
 ## MT Logistikk
-- no date | Her er finalistene til IFOY Awards 2027 - for første gang er et norsk selskap nominert | https://www.mtlogistikk.no/ifoy-awards-internlogistikk-kunstig-intelligens/her-er-finalistene-til-ifoy-awards-2027-for-forste-gang-er-et-norsk-selskap-nominert/1368761
-- no date | Annonsørinnhold for Supercharge Ett gigantisk ladedepot bærer hele bussdriften | https://www.mtlogistikk.no/buss-connect-bus-elektrisk-drift/ett-gigantisk-ladedepot-baerer-hele-bussdriften/1370020
-- no date | Investerer millioner i norsk robotlager | https://www.mtlogistikk.no/blue-robot-lagerautomatisering-mysen/norsk-dun-investerer-millioner-i-norsk-robotlager/1369286
-- no date | Fjernet truckrattet for å få plass til en større skjerm | https://www.mtlogistikk.no/digital-logistikk-konecranes-nc-nielsen/fjernet-truckrattet-for-a-fa-plass-til-en-storre-skjerm/1368581
-- no date | Nytt maritimt støtteprogram - Enova ønsker innspill | https://www.mtlogistikk.no/enova-hybridskip-ladeinfrastruktur/nytt-maritimt-stotteprogram-enova-onsker-innspill/1367809
+- 2026-11-27 19:48 | Helgebrief uke 48: Planene møter virkeligheten | https://www.mtlogistikk.no/helgebrief-kronikk-ukerapport/helgebrief-uke-48-planene-moter-virkeligheten/1369857
+  Budsjettforhandlinger, tregere lastebilomstilling og et omstridt havnevedtak. Her er ukas viktigste saker – og litt av det du kan vente fra oss på mandag. Black Friday for noen. Høysesong på jobb for andre. Mens tilbudene fyller innboksen, skal varer plukkes, biler lastes og leveringsløfter holdes. Vi har brukt deler av uka ute i bransjen. Det er godt å komme seg bort fra skjermen og høre hvordan planene fungerer i praksis. Nettopp avstanden mellom ambisjoner og virkelighet går igjen i flere…
+- 2026-11-26 12:58 | Investerer millioner i norsk robotlager | https://www.mtlogistikk.no/blue-robot-lagerautomatisering-mysen/norsk-dun-investerer-millioner-i-norsk-robotlager/1369286
+  MYSEN: Etter en omsetningsvekst på 100 millioner kroner på fem år investerer Norvigroup Norsk Dun i lagerautomasjon fra norske Blue Robot. Den tradisjonsrike dyne- og puteprodusenten på Mysen skal investere flere millioner kroner i et kubebasert robotlager med kapasitet på flere tusen kasseplasser. Anlegget skal etter planen være i full drift i løpet av våren 2027, fremgår det av pressemeldinger fra Norsk Dun og Blue Robot. Robotlageret skal huse selskapets mest etterspurte varer og bidra til…
+- 2026-11-26 07:43 | Her er finalistene til IFOY Awards 2027 - for første gang er et norsk selskap nominert | https://www.mtlogistikk.no/ifoy-awards-internlogistikk-kunstig-intelligens/her-er-finalistene-til-ifoy-awards-2027-for-forste-gang-er-et-norsk-selskap-nominert/1368761
+  26 produkter og løsninger fra 24 selskaper i ti land kjemper om internlogistikkbransjens mest prestisjefylte priser. Robotisering og kunstig intelligens preger årets finalistfelt, der også norske Sonair er representert. 2025 , 2024 , 2023, 2022 , 2021 , 2020 , 2019 , 2018 , 2017 , 2016 , 2015 , 2014 , 2013 Juryen for International Intralogistics and Forklift Truck of the Year (IFOY) Award har nominert 21 produkter og løsninger fra 19 selskaper til finalen i 2027-utgaven av kåringen.…
+- 2026-11-26 07:03 | Fjernet truckrattet for å få plass til en større skjerm | https://www.mtlogistikk.no/digital-logistikk-konecranes-nc-nielsen/fjernet-truckrattet-for-a-fa-plass-til-en-storre-skjerm/1368581
+  Hos sagbruket SCA Rundvik er truckrattet byttet ut med dataskjermer. Førerne utfører nå en rekke logistikkoppgaver direkte fra maskinen. Bedriften i Nordmaling kommune i Sverige produserer årlig rundt 250 000 kubikkmeter skurlast. For å håndtere logistikken mottok sagbruket våren 2026 en Konecranes-truck av typen SMV 16-900 C der det tradisjonelle rattet er fjernet, ifølge en pressemelding. Trevirket spores med unike ID-koder, og maskinførerne registrerer alle forflytninger fortløpende gjennom…
+- 2026-11-25 07:11 | LastMile digitaliserer logistikken for matkasse­leverandør | https://www.mtlogistikk.no/hjemlevering-kokkeloren-lastmile/lastmile-digitaliserer-logistikken-for-matkasseleverandor/1367821
+  LastMile skal distribuere ferske matkasser for Kokkeløren. For å optimalisere kjøreruter og sikre ubrutt kjølekjede, tar logistikkselskapet nå i bruk programvaren pinDeliver. LastMile er en del av transportkonsernet Nor-Log AS. Nå har selskapet sikret seg ansvaret for hjemleveransene til matkasseprodusenten Kokkeløren. For oppdragsgiveren er presise tidsvinduer avgjørende for at ferskvarene skal holde seg. For å sikre kvaliteten, har LastMile valgt pinDeliver for å planlegge og gjennomføre…
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 458.0 cm, measured 2026-11-28T11:45:00+01:00
-- KAUB (Rhine km 546.23): 177.0 cm, measured 2026-11-28T11:45:00+01:00
-- KÖLN (Rhine km 688.0): 271.0 cm, measured 2026-11-28T11:45:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 387.0 cm, measured 2026-11-28T11:45:00+01:00
-- EMMERICH (Rhine km 851.9): 232.0 cm, measured 2026-11-28T11:45:00+01:00
+- MAXAU (Rhine km 362.327): 436.0 cm, measured 2026-11-29T05:45:00+01:00
+- KAUB (Rhine km 546.23): 163.0 cm, measured 2026-11-29T05:45:00+01:00
+- KÖLN (Rhine km 688.0): 253.0 cm, measured 2026-11-29T05:45:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 359.0 cm, measured 2026-11-29T05:45:00+01:00
+- EMMERICH (Rhine km 851.9): 215.0 cm, measured 2026-11-29T05:45:00+01:00
