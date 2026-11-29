@@ -1,7 +1,7 @@
 name: Log manual stats
 
 # For the numbers no API gives out: type them in from Spotify for Creators, Apple Podcasts
-# Connect and the LinkedIn Page analytics. Actions > Log manual stats > Run workflow.
+# Connect, the LinkedIn Page analytics and TikTok Studio. Actions > Log manual stats > Run workflow.
 # Leave any box blank to skip it. Saved to manual.csv on the "stats" branch.
 on:
   workflow_dispatch:
@@ -33,6 +33,15 @@ on:
       linkedin_comments:
         description: "LinkedIn Page: comments, last 7 days"
         required: false
+      tiktok_followers:
+        description: "TikTok: followers"
+        required: false
+      tiktok_views:
+        description: "TikTok: video views, last 7 days"
+        required: false
+      tiktok_likes:
+        description: "TikTok: likes, last 7 days"
+        required: false
       note:
         description: "Note (optional)"
         required: false
@@ -60,6 +69,9 @@ jobs:
       MANUAL_LINKEDIN_IMPRESSIONS: ${{ inputs.linkedin_impressions }}
       MANUAL_LINKEDIN_REACTIONS: ${{ inputs.linkedin_reactions }}
       MANUAL_LINKEDIN_COMMENTS: ${{ inputs.linkedin_comments }}
+      MANUAL_TIKTOK_FOLLOWERS: ${{ inputs.tiktok_followers }}
+      MANUAL_TIKTOK_VIEWS: ${{ inputs.tiktok_views }}
+      MANUAL_TIKTOK_LIKES: ${{ inputs.tiktok_likes }}
       MANUAL_NOTE: ${{ inputs.note }}
     steps:
       - uses: actions/checkout@v4

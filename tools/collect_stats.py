@@ -4,7 +4,7 @@
 Run from the repo root with the stats branch checked out in STATS_DIR (default: stats-branch/).
 
   python tools/collect_stats.py collect    # pull the numbers from every source that has an API
-  python tools/collect_stats.py manual     # log hand-typed numbers (Spotify, Apple, LinkedIn) from MANUAL_* env vars
+  python tools/collect_stats.py manual     # log hand-typed numbers (Spotify, Apple, LinkedIn, TikTok) from MANUAL_* env vars
 
 Files it keeps on the stats branch:
   episodes.csv   one row per episode, the latest numbers (rewritten every run)
@@ -486,7 +486,8 @@ def collect() -> int:
 
 
 MANUAL_FIELDS = ["date", "spotify_followers", "spotify_plays", "apple_followers", "apple_listeners",
-                 "linkedin_followers", "linkedin_impressions", "linkedin_reactions", "linkedin_comments", "note"]
+                 "linkedin_followers", "linkedin_impressions", "linkedin_reactions", "linkedin_comments",
+                 "tiktok_followers", "tiktok_views", "tiktok_likes", "note"]
 
 
 def manual() -> int:

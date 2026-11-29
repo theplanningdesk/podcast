@@ -115,11 +115,11 @@ def main() -> int:
             snap[c["date"]][key] = num(c["value"])
     for m in rows(a.stats / "manual.csv"):
         for col, key in (("spotify_followers", "spotify"), ("apple_followers", "apple"),
-                         ("linkedin_followers", "linkedin")):
+                         ("linkedin_followers", "linkedin"), ("tiktok_followers", "tiktok")):
             if num(m.get(col)) is not None:
                 snap[m["date"]][key] = num(m[col])
     followers = [{"date": d, **{k: snap[d].get(k) for k in
-                                ("linkedin", "youtube", "instagram", "spotify", "apple", "newsletter")}}
+                                ("linkedin", "youtube", "instagram", "spotify", "apple", "newsletter", "tiktok")}}
                  for d in sorted(snap)]
 
     for name, data in (("episodes", episodes), ("weeks", week_rows), ("followers", followers)):
