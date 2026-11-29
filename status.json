@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-11-29T10:57:09.197141+00:00",
+ "fetched_at": "2026-11-29T13:50:13.383229+00:00",
  "window_days": 8,
- "sources_ok": 72,
+ "sources_ok": 71,
  "sources_total": 75,
  "sources": [
   {
@@ -80,7 +80,7 @@
    "method": "feed https://scm.dk/feeds/articles",
    "items": 20,
    "error": null,
-   "raw_items": 29,
+   "raw_items": 30,
    "lane": "planning"
   },
   {
@@ -220,7 +220,7 @@
    "method": "feed https://techxplore.com/rss-feed/business-tech-news/",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 8,
+   "raw_items": 7,
    "lane": "management"
   },
   {
@@ -228,7 +228,7 @@
    "url": "https://techxplore.com/rss-feed/",
    "ok": true,
    "method": "feed https://techxplore.com/rss-feed/",
-   "items": 2,
+   "items": 1,
    "error": null,
    "raw_items": 30,
    "lane": "management"
@@ -246,11 +246,10 @@
   {
    "source": "idw-online (DACH research)",
    "url": "https://idw-online.de/de/pressreleasesrss",
-   "ok": true,
-   "method": "feed https://idw-online.de/de/pressreleasesrss",
-   "items": 5,
-   "error": null,
-   "raw_items": 390,
+   "ok": false,
+   "method": null,
+   "items": 0,
+   "error": "https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP",
    "lane": "management"
   },
   {
@@ -669,7 +668,7 @@
    "ok": false,
    "method": null,
    "items": 0,
-   "error": "https://splash247.com/: no feed and no article links",
+   "error": "https://splash247.com/rss: HTTPError; https://splash247.com/: no feed and no article links",
    "lane": "freight"
   },
   {

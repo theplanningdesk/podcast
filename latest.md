@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-11-29 10:57 UTC
-72 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2026-11-29 13:50 UTC
+71 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 120, freight 36, management 18, companies 9
+Items per lane: planning 120, freight 36, management 12, companies 9
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -157,6 +157,8 @@ Items per lane: planning 120, freight 36, management 18, companies 9
   Combining autone’s fashion expertise with the RELEX platform gives brands and retailers one engine for every range, seasonal or continuous, in one interface and with one company
 - 2026-11-23 13:41 | Når salgshistorikken ikke fortæller hele historien: AI giver bedre grundlag for forecasting | https://www.scm.dk/nar-salgshistorikken-ikke-fortaeller-hele-historien-ai-giver-bedre-grundlag-for-forecasting [planning terms]
   Et godt forecast begynder med gode data. Men hvad gør man, når salgshistorikken er ufuldstændig, efterspørgslen er uregelmæssig, eller sæsonmønstrene er svære at gennemskue?
+- 2026-11-29 11:15 | nShift kåret som Europas eneste markedsleder inden for både forsendelse og returhåndtering, mens markedet for leveringsteknologi konsolideres | https://www.scm.dk/nshift-karet-som-europas-eneste-markedsleder-inden-for-bade-forsendelse-og-returhandtering-mens-markedet-for-leveringsteknologi-konsolideres
+  Anerkendelsen kommer på et tidspunkt, hvor mindst fem fusioner og opkøb omformer markedet for leveringsteknologi op til højsæsonen. Samtidig viser markedsanalyser, at fuldt integreret returhåndtering fortsat er en sjældenhed.
 - 2026-11-29 06:45 | Nissens skridttæller har sagt op | https://www.scm.dk/nissens-skridttaeller-har-sagt-op
   Første låge i vores adventskalender ”Jul i produktionen”.
 - 2026-11-27 11:00 | Selskab samler automationsdata fra gamle og nye anlæg | https://www.scm.dk/selskab-samler-automationsdata-fra-gamle-og-nye-anlaeg
@@ -187,8 +189,6 @@ Items per lane: planning 120, freight 36, management 18, companies 9
   Lægemiddelbranchen har høje krav til sikkerhed, kvalitet og sporbarhed gennem hele logistikkæden i overensstemmelse med GDP (Good Distribution Practice). Derfor er den rigtige lagerløsning en vigtig del af indsatsen for at skabe sikre, kontrollerede og effektive lagerprocesser – fra producenter og distributører til apoteker.
 - 2026-11-24 14:01 | Nye krav behøver ikke føre til nye siloer | https://www.scm.dk/nye-krav-behover-ikke-fore-til-nye-siloer
   Resiliens, bæredygtighed, forsyningssikkerhed og cyber- og informationssikkerhed fylder stadig mere i mange organisationer. Men selv om nye hensyn kommer til, er den grundlæggende udfordring den samme, og her kan asset management og ISO 55000-serien give en fælles ramme.
-- 2026-11-24 11:00 | Strategisk indkøb fik fodfæste ved at løse problemer i driften | https://www.scm.dk/strategisk-indkob-fik-fodfaeste-ved-at-lose-problemer-i-driften
-  Et femårigt CBS-studie viser, hvordan indkøb fik en strategisk rolle i en medicinalvirksomhed ved at forbedre leverandøraftaler sammen med de faglige afdelinger.
 
 ## SC Effect
 - no date | Global logistics giants are exceeding forecasts—volumes are rebounding and margins are rising. | https://sceffect.se/en/de-globala-logistikjattarna-overtraffar-prognoserna-volymerna-ar-tillbaka-och-marginalerna-okar/ [planning terms]
@@ -300,8 +300,6 @@ Items per lane: planning 120, freight 36, management 18, companies 9
 ## TechXplore (all)
 - 2026-11-27 15:40 | Q&A: Evolutionary algorithms may automate the search for better energy forecasting model settings | https://techxplore.com/news/2026-11-qa-evolutionary-algorithms-automate-energy.html [planning terms]
   A doctoral dissertation of Aleksei Vakhnin in the field of Environmental Science will be examined at the Faculty of Science, Forestry and Technology, Kuopio campus.
-- 2026-11-26 14:20 | Autonomous crane system handles port containers with centimeter-level precision | https://techxplore.com/news/2026-11-autonomous-crane-port-centimeter-precision.html
-  Robotic systems have already been deployed in many factories, industrial sites and warehouses worldwide to automate processes and improve their efficiency. A taxing task that requires the precise control of large machinery is lifting and moving shipping containers in ports.
 
 ## Phys.org (economics and business)
 - 2026-11-25 20:00 | Sustainable procurement in multinational corporations depends on people and the operating environment | https://phys.org/news/2026-11-sustainable-multinational-corporations-people-environment.html [planning terms]
@@ -310,16 +308,7 @@ Items per lane: planning 120, freight 36, management 18, companies 9
   Soon after the government launched its "Be Ready" campaign, supermarket shelves were empty where the bottled water usually sits. Flashlights quickly went out of stock too.
 
 ## idw-online (DACH research)
-- 2026-11-26 10:37 | Mit dem »Digitalen Testfeld Air Cargo« in die Luftfrachtzukunft | http://idw-online.de/de/news881599
-  Wie lassen sich in der Luftfracht Daten nahtlos vernetzen, Frachtkapazitäten mit Künstlicher Intelligenz (KI) vorausschauend planen und Transporte autonom bewegen? Antworten liefert das Forschungsprojekt »Digitales Testfeld Air Cargo« (DTAC). Seit 2021 haben Forschende des Fraunhofer-Instituts für Materialfluss und Logistik IML gemeinsam mit der Frankfurt University of Applied Sciences und neun…
-- 2026-11-24 13:52 | 30 Jahre nach Dayton: Internationale Konferenz versammelt aktuelle Forschung zu Jugoslawienkriegen | http://idw-online.de/de/news881453
-  Mehr als 30 Jahre nach dem Abkommen von Dayton, das den Krieg in Bosnien-Herzegowina beendete, stehen der Forschung erstmals bislang gesperrte Archivbestände zur Verfügung. Welche neuen Facetten sich daraus für das Verständnis der Jugoslawienkriege und ihrer Folgen für Europa ergeben können, diskutiert eine internationale Konferenz am Leibniz-Institut für Ost- und Südosteuropaforschung (IOS) in…
-- 2026-11-24 12:21 | Express delivery! Local supply chain keeps nerve cells’ mitochondria in check | http://idw-online.de/de/news881440
-  •Two production sites: Nerve cells make a protein that marks faulty mitochondria for recycling, called PINK1, next to mitochondria and a short distance away. Energy signals such as insulin affect how much is made where •Hidden chaperone: PINK1 made at a distance needs a courier protein to reach the mitochondria: When the courier is absent, damaged mitochondria are not properly cleared •Zooming…
-- 2026-11-24 10:46 | DITF-Forschungszentrum CYCLOTEXUM fördert Kreislaufwirtschaft in der Textilbranche | http://idw-online.de/de/news881424
-  Mit dem Forschungsprojekt CYCLOTEXUM wurde an den Deutschen Instituten für Textil- und Faserforschung Denkendorf (DITF) das gleichnamige Recyclingzentrum geschaffen. Dort werden gemeinsam mit Industriepartnern anwendungsorientierte Lösungen für mechanische und lösemittelbasierte Recyclingverfahren entwickelt. Die entwickelten Technologien leisten entlang der textilen Wertschöpfungskette einen…
-- 2026-11-23 12:46 | Black Friday: Wenn gute Vorsätze im Warenkorb landen | http://idw-online.de/de/news881354
-  Wissenschaftler der DHBW Karlsruhe, Jan Michael Rasimus zeigt, wie Werbung und Rabatte das Wunsch-Ich ansprechen – und worauf es beim Einkauf ankommt.
+(failed: https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP)
 
 ## KLU newsroom
 - 2026-11-27 11:48 | 10 Years, One Purpose: KLU Alumna Aida Nakyazze on Supply Chain and Social Impact | https://www.klu.org/article/10-years-one-purpose-klu-alumna-aida-nakyazze-on-supply-chain-and-social-impact
@@ -480,6 +469,8 @@ Items per lane: planning 120, freight 36, management 18, companies 9
   Air cargo rates continue to face upward pressure as capacity constraints, rather than a surge in peak season demand, increasingly dictate pricing – with freighter capacity into Europe taking a significant hit ahead of Black Friday. Data published today by aviation consultant Aevean shows freighter capacity from Asia and the Middle East into Europe fell 15% year on year in the two weeks to 24…
 
 ## FreightWaves
+- 2026-11-29 12:00 | Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground | https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground
+  Former Toyota Mexico CEO Luis Lozano says the U.S., Mexico and Canada need a unified industrial and trade strategy to compete with competition from China. The post Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground appeared first on FreightWaves .
 - 2026-11-27 20:38 | Been a long time: Expeditors meets analysts, discloses revenue shares | https://www.freightwaves.com/news/been-a-long-time-expeditors-meets-analysts-discloses-revenue-shares
   The most shocking thing about the recent investors day presentation held by Expeditors International is that it was taking place at all. Daniel Wall, the president and CEO of the asset-light freight forwarder–among several other services–conceded at the start of the November 18 investors day event that “if you know me well, you know I […] The post Been a long time: Expeditors meets analysts,…
 - 2026-11-27 14:45 | Weekly US rail freight climbs 4.7% as intermodal surges 8.3% | https://www.freightwaves.com/news/weekly-us-rail-freight-climbs-4-7-as-intermodal-surges-8-3
@@ -488,11 +479,9 @@ Items per lane: planning 120, freight 36, management 18, companies 9
   Call it runway redux at Miami airport on Saturday when a FedEx cargo jet ran off the runway into a grassy field. The post Déjà vu in Miami as FedEx MD-11 freighter overshoots runway appeared first on FreightWaves .
 - 2026-11-26 15:28 | 5 non-domiciled drivers want CDLs reinstated as battle separately moves through courts | https://www.freightwaves.com/news/5-non-domiciled-drivers-want-cdls-reinstated-as-battle-separately-moves-through-courts
   A simultaneous request by five truck drivers to have their CDLs reinstated after losing them through the change in federal policy regarding non-domiciled drivers is open for comments in the Federal Register, and already has attracted both support and pushback on the possibility. The request by the five, published in Tuesday’s Federal Register, comes as […] The post 5 non-domiciled drivers want…
-- 2026-11-26 12:00 | Ocean rates still double last year as congestion idles 3.6 million TEUs | https://www.freightwaves.com/news/ocean-rates-still-double-last-year-as-congestion-idles-3-6-million-teus
-  DHL: Ocean rates are up 138% on 2025, and 3.6 million TEUs are stuck in congestion. It expects the disruption to keep shippers focused on resilience over price ahead of the 2027 RFQ season. The post Ocean rates still double last year as congestion idles 3.6 million TEUs appeared first on FreightWaves .
 
 ## Splash247
-(failed: https://splash247.com/: no feed and no article links)
+(failed: https://splash247.com/rss: HTTPError; https://splash247.com/: no feed and no article links)
 
 ## DC Velocity
 - 2026-11-25 17:22 | Frazier to build $20 million rack factory in Texas | https://www.dcvelocity.com/material-handling/storage/racking/frazier-to-build-20-million-rack-factory-in-texas [planning terms]
@@ -563,8 +552,8 @@ Items per lane: planning 120, freight 36, management 18, companies 9
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 424.0 cm, measured 2026-11-29T11:45:00+01:00
-- KAUB (Rhine km 546.23): 160.0 cm, measured 2026-11-29T11:45:00+01:00
-- KÖLN (Rhine km 688.0): 249.0 cm, measured 2026-11-29T11:45:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 354.0 cm, measured 2026-11-29T11:45:00+01:00
-- EMMERICH (Rhine km 851.9): 207.0 cm, measured 2026-11-29T11:45:00+01:00
+- MAXAU (Rhine km 362.327): 427.0 cm, measured 2026-11-29T14:45:00+01:00
+- KAUB (Rhine km 546.23): 156.0 cm, measured 2026-11-29T14:45:00+01:00
+- KÖLN (Rhine km 688.0): 245.0 cm, measured 2026-11-29T14:45:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 351.0 cm, measured 2026-11-29T14:45:00+01:00
+- EMMERICH (Rhine km 851.9): 204.0 cm, measured 2026-11-29T14:45:00+01:00
