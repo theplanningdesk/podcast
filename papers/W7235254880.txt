@@ -1,6 +1,6 @@
 TITLE: SLiDE: Structured Linear Dynamics for Forecasting with Exogenous Inputs
 AUTHORS: Sebastian Pütz, Theodore Glavas, Benjamin Schäfer, Boris N. Oreshkin, Mark Coates
-VENUE: arXiv (Cornell University) (2026-11-14)
+VENUE: arXiv (2026-11-14)
 DOI: https://doi.org/10.48550/arxiv.2611.19586
 LICENCE: cc-by
 LINK: https://arxiv.org/abs/2611.19586
@@ -216,9 +216,9 @@ uk+1,1.
 The forecasting task is to generate a point estimate from the conditional distribution of the target
 random variable Yk,[H] = [Yk,1, . . . , Yk,H ] = [Yk+1, . . . , Yk+H ]:
 P
-
+(
 Yk,[H] | θ, y[k], u[k], uk,[H]
-
+)
 , (1)
 where θ are the model parameters. Our desired point forecast of the target is denoted by ˆyk,[H].
 3https://github.com/KIT-IAI-DRACOS/slide.
@@ -373,7 +373,7 @@ the encoder Πψ z,k using a linear recurrent neural network with a hidden state
 The equality ˆzk = πk only holds at time k. We can write the closed-form equation for computing ˆz
 as repeated applications of the matrix W on the encoded y and u lags:
 Πψ z,k(y[k], u[k]) = ˆzk := dk + pk +
-k−1X
+k−1∑
 τ =1
 (W )τ (dk−τ + pk−τ ) (13)
 Block structure. We impose a block structure on the entire forecasting model by decomposing
@@ -382,7 +382,7 @@ capture different dynamics of the target system. We consider our full lifted sta
 N sub-states zb ∈ Rnz,N where z = [z1⊤ , . . . , zN ⊤ ]⊤ and nz,N = nz N . Each subspace is initialized
 by a separate encoder Πψ zb ,k. We enforce a block-diagonal structure: Aθ = diag(Aθ,1, . . . , Aθ,N ) ,
 which allows zb to evolve independently through time. A separate output MLP is used to obtain
-ˆyb k,[H], with the block forecasts summed to obtain the final output: ˆyk,[H] = PN b=1 ˆyb k,[H].
+ˆyb k,[H], with the block forecasts summed to obtain the final output: ˆyk,[H] = ∑N b=1 ˆyb k,[H].
 6 Experimental results
 In this section, we evaluate SLiDE along three axes: (1) Forecasting performance on real-world and
 synthetic benchmarks; (2) Generalization under shifted exogenous inputs, including out-of-range
@@ -763,16 +763,16 @@ yτ +1+j = C (◦j F )(zτ +1, uτ +1,[j]), j = 0, . . . , m − 1, (14)
 where, for j = 0, uτ +1,[0] is empty and ◦0F is the identity, so that yτ +1 = Czτ +1. Stacking these
 m outputs gives
 yτ,[m] = Γm(zτ +1, uτ +1,[m−1]). (15)
-Adapting Iacob et al. [2025] to our indexing, local observability from m output samples requires
+Adapting Iacob et al. [2025] to our indexing, local observability from m output samples requires[
 Γm(zτ +1, uτ +1,[m−1])
 Υ(zτ +1)
-
+]
 | {z }
 Oz,m (zτ +1 ,uτ +1,[m−1] )
 =
-yτ,[m]
+[yτ,[m]
 0
-
+]
 , (16)
 where Υ(·) are nonlinear constraints on the lifted state that ensure the linear dynamics A are equivalent
 to the original nonlinear system. Inverting Oz,m yields the observability map
@@ -783,9 +783,9 @@ agate the reconstructed window-start state to the end of the window, which takes
 steps:
 zτ +m = (◦m−1F )(zτ +1, uτ +1,[m−1])
 = (◦m−1F )
- 
+(
 Λz,m(yτ,[m], uτ +1,[m−1]), uτ +1,[m−1]
-
+)
 =: Πz,m(yτ,[m], uτ +1,[m−1]), (18)
 where Πz,m : Rmny × R(m−1)nu → Rnz is the reconstructability map. Reconstruction requires a
 sufficiently large window m.
@@ -826,7 +826,7 @@ sup
 Furthermore, assume that the linear latent operator A is Schur stable, i.e.,
 ρ(A) < 1. (24)
 For any λ satisfying ρ(A) < λ < 1, there then exists a constant c ≥ 1 such that
-Ah 2 ≤ cλh, h ≥ 0. (25)
+‖‖Ah‖‖ 2 ≤ cλh, h ≥ 0. (25)
 To isolate the error introduced by the state-independent forcing, consider the exact and input-
 decoupled lifted dynamics under the same input sequence:
 zh+1 = Azh + B(zh, uh+1)uh+1, (26a)
@@ -842,21 +842,21 @@ for all considered state-input pairs. Subtracting the two latent dynamics gives
 eh+1 = Aeh + δh, e0 = 0. (30)
 Unrolling this recursion yields
 eh =
-h−1X
+h−1∑
 j=0
 Ah−1−j δj . (31)
 15
 Therefore,
 ∥eh∥2 ≤
-h−1X
+h−1∑
 j=0
-Ah−1−j  2 ∥δj ∥2 (32)
+‖‖Ah−1−j ‖‖ 2 ∥δj ∥2 (32)
 ≤ cϵ
-h−1X
+h−1∑
 j=0
 λh−1−j (33)
 = cϵ
-h−1X
+h−1∑
 j=0
 λj (34)
 = c 1 − λh
@@ -1307,8 +1307,8 @@ Following Li et al. [2026], we use a 70%/10%/20% train/validation/test split, a 
 hours and a context length of one week (168 hours). In contrast to their evaluation setup, however,
 we extract inference samples with a stride of 24 hours rather than 1 hour in order to better reflect
 the application setting and realistic future-covariate availability. We train all models using a Mean
-Absolute Error (MAE) loss R = 1 DH PD d=1 PH h=1 ykd +h − ˆykd ,h  and evaluate performance with
-MAE and Mean Squared Error (MSE) R = 1 DH PD d=1 PH h=1  ykd +h − ˆykd ,h 2 . All datasets are
+Absolute Error (MAE) loss R = 1 DH ∑D d=1 ∑H h=1 ⏐⏐⏐ykd +h − ˆykd ,h ⏐⏐⏐ and evaluate performance with
+MAE and Mean Squared Error (MSE) R = 1 DH ∑D d=1 ∑H h=1 ( ykd +h − ˆykd ,h )2 . All datasets are
 standardized using mean and standard deviation statistics computed from the respective training sets,
 and performance is reported in standardized units.
 Favorita Sales Dataset. The Favorita Sales Dataset [Cook et al., 2021] is a large-scale retail
@@ -1330,16 +1330,16 @@ the preceding 28 days as the validation set. We fix the context length to 56 day
 to minimize an MSE loss in log-transformed space as the primary forecasting loss. As in the related
 Kaggle competition [Cook et al., 2021], we evaluate performance using the Root Mean Squared
 Logarithmic Error (RMSLE): R =
-r
+√
 1
 DH
-PD
+∑D
 d=1
-PH
+∑H
 h=1
-
+(
 log(1 + ykd +h) − log(1 + ˆykd ,kd +h)
-2
+)2
 .
 Bouc-Wen Hysteretic System. The Bouc-Wen benchmark [Schoukens and Noël, 2017, Noël and
 Schoukens, 2020] provides two noiseless datasets, originally intended for system identification: (a) a

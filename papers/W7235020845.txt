@@ -1,0 +1,1277 @@
+TITLE: Federated versus Centralized PV Capacity-Factor Forecasting: A Non-Inferiority Study Across Seven Stations in North Macedonia
+AUTHORS: Amar Kumar Mandal, Yuvraj Chaudhary, Dimitar Kitanovski, Eftim Zdravevski
+VENUE: arXiv (2026-11-14)
+DOI: https://doi.org/10.48550/arxiv.2611.19421
+LICENCE: cc-by-nc-nd
+LINK: https://arxiv.org/abs/2611.19421
+
+Federated versus Centralized PV Capacity-Factor Forecasting: A
+Non-Inferiority Study Across Seven Stations in North Macedonia
+Amar Kumar Mandala, Yuvraj Chaudharyb, Dimitar Kitanovskic,d, Eftim Zdravevskic,d
+aKadir Has University, Istanbul, Turkey
+bDepartment of Chemical and Biological Engineering, Friedrich Alexander University
+Erlangen-Nuremberg, 91058 Erlangen, Germany
+cFaculty of Computer Science and Engineering, Ss. Cyril and Methodius University, Rugjer Boshkovik
+16, Skopje, North Macedonia
+dMagix.AI, Vasil Gjorgov 19/1-3, Skopje, North Macedonia
+Corresponding author: eftim.zdravevski@magix.ai
+arXiv:2611.19421v1 [cs.LG] 14 Nov 2026
+Abstract
+Background: Photovoltaic (PV) forecasts inform energy commitments by PV operators and
+aggregators and guide charge–discharge scheduling in solar-plus-storage systems. Federated
+learning offers a framework for collaborative model training through the exchange of model up-
+dates in an environment where local operators cannot pool raw operational data. Its suitability
+for such collaboration depends in part on whether it can retain forecasting accuracy comparable
+to centralized training. This study evaluated whether federated training was non-inferior to cen-
+tralized training for PV capacity-factor prediction across seven stations in North Macedonia. A
+common multilayer perceptron architecture was used in an offline forecasting comparison with
+a 24-hour timestamp lag between historical inputs and target intervals. Exploratory validation
+compared local, centralized, Federated Averaging, and Federated Proximal (FedProx) training.
+FedProx (E = 1, µ = 1) was selected for a confirmatory non-inferiority comparison under a
+protocol fixed before test evaluation. This comparison used past-only offline inputs, five paired
+training seeds, macro-averaged mean absolute error (MAE), a pre-specified non-inferiority mar-
+gin of 0.005, and a paired day bootstrap with 10,000 repetitions over 49 test dates.
+Results: FedProx achieved a macro-MAE of 0.128397, compared with 0.133405 for centralized
+training. The paired difference (FedProx minus centralized) was −0.005008 (95% confidence
+interval: [−0.009926, −0.000537]). The upper confidence bound was below the pre-specified
+margin, satisfying the non-inferiority criterion. All five seed-specific differences favored Fed-
+Prox, and its mean MAE was lower at six of the seven stations. Post hoc calendar sensitivity
+analyses did not change the conclusion.
+Conclusions: These findings support further evaluation of federated forecasting for collabora-
+tion under data-pooling constraints. The study therefore demonstrates predictive non-inferiority
+within the evaluated setting. Benefits for energy commitments and battery scheduling remain
+potential applications requiring operational evaluation.
+Keywords: Photovoltaic forecasting, Day-ahead forecasting, Federated learning, Non-IID data,
+Non-inferiority testing, Bootstrap inference
+2
+1. Introduction
+PV has emerged as one of the most promising renewable energy technologies worldwide.
+Annual PV installations are growing exponentially, reaching nearly 700 GW in 2025 and near-
+ing 1 TW in annual capacity [1]. Solar intermittency still challenges technology penetration
+and reliability by inducing weather-driven fluctuations, grid instability, reserve requirements,
+etc. Additionally, incoming solar radiation is expected to be altered in future climates due to
+greenhouse gases, aerosols, and cloud cover, which complicates long-term planning [2, 3]. This
+underscores the need for PV power forecasts in complex meteorological conditions. Forecasting
+relies on either direct power predictions or indirect methods that first model solar irradiance be-
+fore converting it to power [4]. In radiometric terms, solar irradiance is the instantaneous radiant
+power incident per unit area (W/m2), whereas solar irradiation is the radiant energy per unit area
+integrated over a specified time interval (J/m2 or Wh/m2). Accurate prediction of this parameter
+is important for grid integration and energy markets, but it remained highly immature in the last
+decade compared to other energy forecasting [5]. PV operators and aggregators in day-ahead
+electricity markets use generation forecasts to decide how much energy to commit for each trad-
+ing interval. Forecast errors expose them to imbalance-settlement costs [6]. Operators of PV
+plants coupled with battery energy storage systems (BESS) use forecasts to plan when and how
+much to charge or discharge, subject to battery energy and power limits. Forecast-informed
+scheduling has been investigated in hybrid PV–wind plants with storage, linking generation pre-
+dictions to operating decisions [7]. These applications motivate reliable forecasting, although
+operational value depends on the decision strategy and operating conditions as well as prediction
+accuracy.
+Solar-forecasting methods relied on physical and statistical approaches earlier. Physical
+methods used solar geometry, clear-sky radiation models, atmospheric radiative-transfer models,
+and numerical weather prediction (NWP) to describe the influence of meteorological conditions
+on incoming radiation. Statistical approaches extracted temporal relationships from historical
+irradiance or PV-power measurements using persistence models, autoregressive models, regres-
+sion methods, and exponential smoothing techniques [8, 9]. Although these methods provided
+considerable accuracy, their reliability is often limited under rapidly changing cloud condi-
+tions and nonlinear relationships between climate parameters and PV output. Further, machine-
+learning-based models were subsequently adopted to model the nonlinear relationship between
+solar radiation, meteorological variables, and PV output. Approaches based on artificial neu-
+ral networks, support-vector regression, fuzzy systems, decision trees, and ensemble learning
+demonstrated improved reliability compared with conventional statistical models, particularly
+3
+for short-term forecasting [4, 10, 11]. The development of deep learning further expanded this
+research direction by enabling the automatic extraction of temporal and spatial features from
+large and heterogeneous datasets. Recurrent neural networks (RNN), long short-term memory
+networks (LSTM), convolutional neural networks (CNN), and hybrid CNN–LSTM architectures
+have been increasingly reported for solar forecasting, using historical time series, NWP data,
+satellite observations, and total-sky images as inputs [12, 13]. More recent studies have focused
+on hybrid and ensemble frameworks that combine physical knowledge with data-driven models,
+as well as on probabilistic forecasting approaches that quantify the uncertainty associated with
+future PV generation [14, 11]. This evolution reflects a gradual transition from single-site de-
+terministic prediction toward spatially distributed, uncertainty-aware, and operationally oriented
+forecasting systems [9].
+Existing studies have focused on improving model architecture and input features, but less at-
+tention has been paid to integrating data configuration for solar forecasting. Recent studies have
+addressed signal non-stationarity through decomposition, pairing Complete Ensemble Empiri-
+cal Mode Decomposition with Adaptive Noise (CEEMDAN) or variational mode decomposi-
+tion with LSTM ensembles [15, 16], while others incorporated sky-camera or webcam imagery
+alongside meteorological covariates for short-horizon irradiance forecasting [17, 18]. Some
+studies explored LSTM and Gated Recurrent Units (GRU) variants tailored to specific settings,
+including dynamic sunrise-sunset windowing with online learning [19], net-load forecasting in
+mixed solar-wind microgrids [20], and hybrids combining GRU with gradient boosting, swarm
+optimization, or model-predictive control for real-time dispatch [21, 22, 23]. CNN-LSTM archi-
+tectures were further extended with dimensionality reduction, physics-informed constraints, and
+attention-based encoder-decoder designs to better capture spatial-temporal dependencies and in-
+corporate domain knowledge such as clearness index and shortwave radiation [24, 25, 26]. More
+recently, Transformer-based architectures and Reformer variants have reported better stability
+and applicability over recurrent baselines for both short-term and ultra-short-term forecasting
+[27, 28, 29], and generative approaches based on Generative Adversarial Networks (GANs) and
+diffusion models have been proposed to produce probabilistic forecasts under complex weather
+conditions [30, 31]. A few studies have reported PV prediction as a reinforcement learning
+problem, using actor-critic or policy-gradient formulations with auxiliary outlier detection and
+interpretability analysis [32, 33]. Luo et al. proposed a physics-constrained LSTM for improved
+robustness under sparse data [34], while Akhter et al. proposed a Salp Swarm Algorithm (SSA)-
+optimized RNN–LSTM and compared it with genetic algorithm (GA)- and particle swarm op-
+timization (PSO)-based variants across three PV technologies [35]. Huang et al. combined
+CEEMDAN decomposition with an ensemble of deep temporal convolutional networks [36],
+4
+Abdel et al. introduced a convolutional-gated recurrent architecture with bidirectional residual
+blocks [37], and Cortez et al. developed a correction-based pipeline refining LSTM/GRU/MLP
+forecasts with an LSTM autoencoder [38]. Hu et al. addressed spatial heterogeneity using a
+graph attention network (GAT) to select representative stations before ensemble forecasting at
+the regional level [39]. Finally, Kumar et al. proposed an asymmetric actor-critic reinforcement
+learning framework for irradiance forecasting across climatically diverse sites [40], and Wang et
+al. used an LSTM-based TimeGAN to generate weather-correlated PV, load, and scenario data
+for system planning [41]. While these studies collectively demonstrate progress in architecture
+design and cross-site model selection, none address data locality or privacy-preserving training
+constraints.
+Applying forecasting models across multiple operators also raises questions about access to
+training data. Where commercial confidentiality or data-governance requirements prevent raw
+operational records from being pooled, federated learning offers a framework for collaboration
+through local model training and the exchange of model updates [42, 43]. This motivates eval-
+uating whether federated training can retain predictive performance comparable to centralized
+learning. Studies have also applied federated learning specifically to PV and solar forecasting
+in response to these data-locality concerns. Zhang et al. proposed a semi-asynchronous fed-
+erated CNN-LSTM with personalization for short-term solar forecasting, reporting substantial
+gains over fully local models [44]; Deng et al. extended this direction with a personalized fed-
+erated GAN combining TimesNet and DeepAR to address sample scarcity and heterogeneity
+across distributed PV stations [45] and Bukhari et al. combined federated learning with trans-
+fer learning in a hybrid Conv-SGRU architecture [46]. These studies showed that federated
+learning improves local training, but also used complex, custom-built architectures, such as gen-
+erative models, attention-based hybrids, and transfer-learning stages. This makes it difficult to
+discuss whether the improvements come from federated training itself or simply from using a
+more powerful model. In this regard, this study uses the simple MLP architecture across all
+training methods, including local, centralized, FedAvg, and FedProx, to hold architecture and
+primary hyperparameters fixed while comparing training regimes. Optimizer-state, aggregation,
+and stopping dynamics still differ; the comparison does not isolate data configuration as a sole
+cause.
+Two studies evaluate federated PV forecasting at a comparable scale to this one, using seven
+station-level clients. Rayappa et al. proposed SolarTransformer, a FedProx-trained two-layer
+Transformer evaluated across seven heterogeneous clients with real-time ECMWF weather in-
+tegration and post-training compression for edge deployment [47], and Michalakopoulos et al.
+compared six aggregation algorithms using a stacked BiLSTM across seven Portuguese PV
+5
+plants, reporting that FedProx-style proximal aggregation outperforms both centralized and lo-
+calized learning in short-term (1-day) scenarios [43]. Both studies are close in scale and fed-
+erated design to the present work, yet neither study set a statistical threshold for comparability
+before running the experiments. Both report performance gaps as simple numbers, such as a
+percentage drop in RMSE or R2. Neither study tested whether that gap was small enough to
+count as equivalent performance, and neither compared a purely operational feature set, using
+only forecast-origin weather data, against one using perfect-forecast weather data from reanaly-
+sis. This comparison is central to the present work. Hosseini et al. offer the closest architectural
+parallel, using a multi-layer perceptron to compare federated, centralized, and localized behind-
+the-meter PV forecasting and explicitly framing the trade-off between accuracy and privacy [42].
+However, their comparison is again outperformance-oriented rather than equivalence-tested, and
+relies on a single feature configuration without examining how forecast-input quality interacts
+with data locality. Riedel et al. similarly compare federated (with differential privacy), central-
+ized, and local LSTM/GRU baselines, but at a much smaller scale (three residential systems)
+and for grid feed-in rather than day-ahead capacity-factor prediction [48].
+Lastly, studies have shown that the benefits of federated learning in PV-related forecasting
+extend beyond privacy-preserving comparisons. Moradzadeh et al. use federation primarily to
+build a generalizable model for regions lacking historical data, emphasizing spatial transferabil-
+ity and cyberattack robustness rather than local-versus-pooled equivalence [49]. Zhang et al.
+apply federated variational Bayesian inference to probabilistic irradiance forecasting, focusing
+on uncertainty quantification rather than deterministic day-ahead power prediction [50]. In the
+load-forecasting domain, Briggs et al. compare federated, clustered-federated, centralized, and
+local models, followed by a personalization step. Their results show that federated learning can
+narrow the performance gap with centralized training, although they do not formally test for
+equivalence [51]. To fill this gap, this literature establishes that federated learning is technically
+viable for distributed PV and energy forecasting, and that FedAvg and FedProx based aggre-
+gation can approach centralized accuracy. The present study combines three design choices:
+a shared compact MLP architecture and primary hyperparameters across training regimes; a
+pre-specified non-inferiority test restricted to centralized MLP versus selected FedProx; and ex-
+ploratory seed-0 validation comparisons of past-only and perfect-weather inputs. These choices
+assess predictive utility on the public seven-station SolarMagix dataset [52] without establish-
+ing privacy protection. Energy commitment and BESS scheduling therefore provide potential
+application contexts for this predictive comparison. However, the present study doe not evaluate
+dispatch decisions or quantify operational or economic benefits.
+6
+2. Materials and Methods
+2.1. Experimental Framework
+The analysis evaluated photovoltaic (PV) capacity-factor forecasting across seven stations in
+North Macedonia using a nominal 24-hour interval-label horizon. Each station was treated as a
+separate client, and the dataset was partitioned by station. Two sets of model inputs, Variant A
+and Variant B, were prepared from the historical dataset. The two variants differed in the weather
+information provided to the model. In Variant A, weather and PV production data from the same
+hour on the previous day, labeled T − 24 h, were combined with solar-position and calendar
+features calculated for the target hour T . The earlier hourly data were complete only after that
+hour had ended, so they were not available exactly 24 hours before T . Variant A was therefore
+evaluated as an offline experiment rather than as a real-time forecasting system. In Variant
+B, ERA5 weather reanalysis data for the target hour were also included. These data provided
+retrospective estimates of the target-hour weather and were not available when a forecast would
+have been issued. Variant B was used to evaluate model performance when target-hour weather
+estimates were supplied as inputs. Its results therefore do not measure performance under real
+forecasting conditions.
+The objective is to determine whether federated training across the seven station clients
+achieved forecasting accuracy within a predefined tolerance of centralized training on their com-
+bined data. Both approaches were run in a single-process simulation with access to all station
+datasets. Validation inputs and targets from all stations were combined to calculate the error
+used for early stopping. This setup compared forecasting accuracy rather than data isolation or
+privacy. Non-inferiority was tested using mean absolute error (MAE) averaged equally across
+stations (Section 2.9). The upper limit of the 95% confidence interval for the MAE difference
+(federated minus centralized) had to be below 0.005.
+Exploratory seed-0 validation experiments compared four training regimes:
+1. Local Training: Each station client independently trains a dedicated model exclusively
+on its own local training partition without cross-site parameter sharing.
+2. Centralized Training: A single global model is trained directly on the pooled training
+partitions concatenated across all seven stations.
+3. Federated Averaging (FedAvg): Each client performs local gradient updates on its pri-
+vate partition and transmits updated model weights to a central coordinator, which aggre-
+gates client parameters via sample-count-weighted averaging.
+7
+4. Federated Proximal (FedProx): Extends FedAvg by incorporating an L2 proximal regu-
+larization penalty into each client’s local objective function to constrain client drift away
+from the broadcast global model parameters.
+The persistence baseline predicted the capacity factor observed at the same hour on the
+previous day. It was used to calculate skill scores, without a separate hypothesis test against
+persistence. Validation experiments with seed 0 compared locally and centrally trained Ridge
+regression and multilayer perceptron (MLP) models, along with FedAvg and FedProx using one
+or five local epochs per round (E = 1 or 5). These experiments used both input variants. Variant
+A included 12 input features, and Variant B included 17. Each variant included one feature with
+a constant value across the pooled data, leaving 11 nonconstant features in Variant A and 16 in
+Variant B. Variant A experiments were repeated with seeds 0–4 for centralized MLP, FedAvg
+(E = 1), and FedProx (E = 1) to assess variation in model performance across training seeds.
+The final non-inferiority test compared only centralized MLP and the selected FedProx model
+(E = 1, µ = 1), using Variant A and the same five training seeds for both methods. The test
+protocol was fixed before test evaluation. Local models, Ridge regression, FedAvg, E = 5,
+and Variant B were evaluated only on the validation split, not in the final non-inferiority test.
+Supplementary Table S1 summarizes the models, input variants, and training seeds used at each
+evaluation stage.
+The source code, configuration files, and accompanying assets used to execute this proto-
+col and regenerate the reported results and figures are archived in the Zenodo reproducibility
+repository for this study [53].
+2.2. Dataset and Grain
+This study used the public SolarMagix dataset, which combines inverter telemetry from
+seven stations in North Macedonia with ERA5/ERA5-Land weather reanalysis obtained through
+Open-Meteo [52]. The analysis used the station-level hourly records in hourly_pv_weat
+her_station.csv, one of the dataset’s 13 source CSV files. During data preprocessing,
+fixed station capacities were loaded from configs/station_labels.json and used to
+calculate capacity factors. The station capacities were recalculated from the source files to verify
+the stored values. This verification used devices.csv for inverter power ratings, statio
+ns.csv to verify each inverter’s station, and hourly_pv_weather_inverter.csv to
+identify inverters present in the hourly records.
+The dataset contains 17,983 hourly observations across seven stations, spanning 27 June
+2024 12:00 to 31 May 2025 23:00 UTC. Each observation represents one hour at one station.
+8
+Figure 1: Evaluation flow. Broad seed-0 validation sweeps preceded the frozen centralized-MLP versus FedProx
+(E = 1, µ = 1) test with paired seeds 0–4. Variant A used past-only inputs and a nominal 24-hour label lag, not
+verified dispatch-time availability. A/B input widths are 12/17 (11/16 pooled nonconstant columns). The common
+mask was used only for paired A/B validation. The confirmatory test used A and its future-independent past mask.
+Persistence served as the skill reference.
+9
+Records for S1–S6 began on 31 December 2024, except for S2, whose records began on 1
+January 2025. Records for S7 began on 27 June 2024. All seven stations had records through
+31 May 2025. S7 accounted for about 38% of the observations. The analysis used separate data
+splits and reported model performance for each station because the recording periods differed.
+2.2.1. Timestamp and Availability Convention
+Data Synchronization. Aligning the datasets required resolving a discrepancy in how intervals
+were originally labeled:
+• Open-Meteo Radiation Aggregates: Hourly solar radiation averages are indexed by the
+end of the averaging interval [54]. For example, a 14:00 timestamp represents the data
+from 13:00 to 14:00.
+• SolarMagix PV Telemetry: Reports hourly observations at the start of the interval. For
+example, a 13:00 timestamp represents the data from 13:00 to 14:00.
+Before merging, SolarMagix reassigned the preceding-hour weather aggregates to times-
+tamps one hour earlier, separately for each station [52]. The current study utilizes this pre-
+aligned dataset. Consequently, every timestamp T in the finalized dataset identifies the one-hour
+interval starting at T for both PV energy and mean irradiance. All timestamps remain in UTC
+without further local-time conversion.
+Offline Evaluation vs. Real-Time Forecasting. Variant A used PV and weather inputs from
+the same hour on the previous day. Because SolarMagix labels each interval by its start time,
+Monday’s 14:00 record covers 14:00–15:00 and cannot be complete before 15:00. Using this
+record to predict Tuesday’s 14:00–15:00 production therefore leaves at most 23 hours before
+the target interval starts. The study evaluated prediction accuracy offline without simulating
+data-processing or ERA5 access delays. Its 24-hour lag thus describes the gap between record
+timestamps, not a demonstrated ability to issue forecasts 24 hours in advance.
+2.3. Target Definition
+The regression target is the hourly capacity factor, defined in Equation 1, where E[T,T +1 h)
+denotes the energy generated during the target hour in kWh and Prated denotes the station ca-
+pacity in kW. The analysis calculated each station’s capacity by adding the power ratings of its
+included inverters, using the values in max_power. It included only inverters with a recorded
+power rating greater than zero and at least one hourly record during the full dataset period.
+10
+Table 1: Capacity-denominator reconstruction from the supplied station and device audits. Rated devices have
+positive, nonmissing max_power; retained devices also occur at least once in the full hourly inverter fact table.
+Excluded rated devices are absent from that table, not verified uncommissioned. Unrated metadata devices are
+omitted. Power sums and the final denominator are in kW.
+Client Rated Retained Excluded Unrated
+All rated
+kW
+Excluded
+kW Prated
+S1 1 1 0 2 44 0 44
+S2 1 1 0 1 44 0 44
+S3 5 5 0 2 220 0 220
+S4 8 8 0 2 440 0 440
+S5 14 11 3 4 770 165 605
+S6 11 11 0 2 605 0 605
+S7 13 13 0 0 1,300 0 1,300
+Total 53 50 3 13 3,423 165 3,258
+CFT = E[T,T +1 h)
+Prated · 1 h (1)
+53 out of total 66 devices had the power ratings and 50 of them met this inclusion rule. The
+13 devices without ratings were excluded, where three 55 kW inverters at S5 had no hourly
+records. Thus, S5’s capacity factor was calculated considering the rating of 605 kW rather than
+770 kW. Table 1 reports the capacities used for all seven stations. Stations were labeled S1–S7
+in ascending order of capacity, with ties resolved by station hash.
+Station capacities were calculated from inverter records across entire dataset. The calcula-
+tion did not account for when each inverter started functioning because commissioning dates
+were unavailable. The absence of an inverter from the hourly records could not verify if it was
+opreational or not. Therefore, the reported capacities were derived from the dataset rather than
+independently verified plant ratings. They provide a consistent basis for comparing forecasting
+errors across stations, but they may not represent the capacity information that would have been
+available at the time of a real-time forecast.
+Capacity factors greater than one were found in 87 of the 17,983 observations, with 86 from
+Station S7 and 1 from Station S3. These capacity-factor values were replaced with NaN instead
+of deleting the rows during processing. It was done in order to preserve the split manifest, which
+references observations by count and position.
+2.4. Feature Specification
+Input features were assembled into the model input matrix by build_features().
+11
+Table 2: Feature groups used in the study.
+Group Count Timestamp Contents
+history 1 T − 24 Capacity factor at T − 24
+geometry 6 T cos_zenith, is_daylight,
+hour_sin/cos, doy_sin/cos
+weather_past 5 T − 24 temperature_2m,
+direct_radiation,
+diffuse_radiation,
+global_tilted_irradiance, kt
+weather_future 5 T Same five variables from target-hour
+ERA5 reanalysis
+2.4.1. Feature Groups
+The input features were organized into four groups, summarized in Table 2.
+Variant A (12 features): Combines the history group (1 feature at T −24 h), the geometry
+group (6 target-hour solar-geometry and cyclic calendar features at T ), and the weather_past
+group (5 historical meteorological variables at T − 24 h).
+Variant B (17 features): Appends the weather_future group (the same 5 meteorological
+variables extracted from retrospective ERA5 reanalysis at target hour T ) to Variant A to
+establish a non-operational, perfect-weather performance ceiling.
+2.4.2. Derived Features
+Solar-geometry, clearness-index, and cyclic calendar features were derived from irradiance
+variables and UTC timestamps. Hourly-mean global horizontal irradiance (GHI), global tilted
+irradiance (GTI), and horizontal extraterrestrial irradiance (TOA) were obtained from the dataset
+fields shortwave_radiation, global_tilted_irradiance, and terrestria
+l_radiation, respectively [54, 55]. The provider’s interval-based TOA values were used
+without recomputation [56] and assigned to [T, T + 1 h) following the hour shift described in
+Section 2.2.1.
+The feature cos_zenith was calculated from these TOA values using Equation 2. This
+feature approximates the hourly-mean cosine of the solar zenith angle rather than an instanta-
+neous solar-position value.
+cos_zenithT = clip[0,1]
+( TOAT
+(1361 W/m2) E0(doyT )
+)
+. (2)
+12
+The calculation used a solar constant of 1361 W/m2 and the dimensionless Earth–Sun distance
+correction E0, defined in Equation 3.
+E0(doy) = 1 + 0.033 cos
+( 2π · doy
+365
+)
+. (3)
+The day of year (doy) was indexed from 1 using UTC timestamps, and the calculation retained
+the 365-day approximation in leap years.
+The dimensionless clearness index kt was calculated as the ratio of GHI to TOA when TOA
+exceeded 10 W/m2 and was assigned NaN otherwise, as specified in Equation 4. GTI was
+retained as a separate weather predictor.
+kt =
+
+
+
+GHI/TOA, TOA > 10 W/m2,
+NaN, otherwise.
+(4)
+The same TOA threshold determined is_daylight, which was set to 1 when TOA exceeded
+10 W/m2 and to 0 otherwise.
+Finally, the hour and day of year from UTC timestamps were encoded as the cyclic calendar
+features hour_sin, hour_cos, doy_sin, and doy_cos.
+2.4.3. Disclosed Degeneracy
+The observation sets selected by the past mask for Variant A and the common mask for
+paired A/B validation both retained only daytime observations. Daylight at the target hour was
+determined using deterministic solar geometry. Consequently, the is_daylight feature was
+constant in the final model input matrices. Variants A and B constituted 12 and 17 input fea-
+tures, respectively, of which 11 and 16 were nonconstant across the pooled observations in each
+split. Supplementary Table S3 summarizes these counts, which do not establish the number of
+independent information dimensions or the matrix rank.
+During standardization, the constant is_daylight column was centered to zero, and its
+zero standard deviation was replaced with 1. Retaining this column preserved the frozen fea-
+ture specification and model architecture, including the parameter count. No feature-removal
+experiment was performed.
+2.4.4. Exclusion
+System-state variables, including ac_power, dc_power, efficiency, device_t
+emperature, and perc_state_on/off/error, were excluded to prevent direct or
+indirect leakage of target capacity-factor information. Identifiers such as station_hash_id
+13
+and source were excluded to avoid memorization of station identities. Globally constant fea-
+tures such as tilt and azimuth were removed because they provided no variation across
+observations and thus no useful information for learning.
+shortwave_radiation and terrestrial_radiation were used to derive fea-
+tures but excluded as direct model inputs. Shortwave radiation equals direct + diffuse radiation,
+so including it alongside these components would introduce perfect multicollinearity without
+adding information. All *_instant columns were excluded because their stated interpreta-
+tion as instantaneous solar irradiance could not be validated.
+2.4.5. Row Set (Daylight-Only)
+Among daytime observations, the past filter required available Variant-A predictors and
+target values, whereas common additionally required the Variant-B target-hour reanalysis fea-
+tures. A sensitivity check confirmed that these additional requirements excluded no otherwise
+eligible Variant-A observations in this dataset. Both filters generated identical Variant-A times-
+tamps, inputs, and targets across the training, validation, and test splits, leaving the reported
+validation and test results unchanged without retraining or numerical revision.
+Table 3 summarizes preprocessing across the training, validation, and test splits. Of 17,983
+raw observations, 13,398 (74.5%) were daytime observations. After excluding unusable daytime
+observations, 12,872 (71.6% of the raw observations) remained eligible for modeling: 8,719
+training, 2,059 validation, and 2,094 test observations. Table 4 reports raw and retained counts
+separately. Across clients, 95.3% to 96.7% of daytime observations were retained; exclusions
+were primarily due to unavailable exact 24-hour lag values and invalid capacity factors. Sta-
+tion S7 contributed the largest number of raw observations (6799) and had the lowest daytime
+retention rate (95.3%), consistent with its highest number of invalid capacity-factor values.
+2.4.6. Lag Construction
+Lagged features were constructed by reindexing on T − 24 h rather than using row offsets
+because the client timelines contained missing hours. This ensured that the lagged capacity
+factor corresponded to the correct hour and was set to NaN if no observation existed at that
+timestamp. The lag was computed on the client’s full timeline before applying the split filter.
+Validation rows could therefore include lagged values from the training set. This procedure used
+earlier intervals rather than future targets but does not establish literal dispatch-time availability.
+The feature standardizer was fitted only on the training split to avoid information leakage from
+validation statistics.
+14
+Table 3: Sample counts per client across processing stages, summed over training, validation, and test partitions.
+“Model matrix” denotes all eligible rows, not training alone.
+Client Raw Daylight Model matrix Matrix/daylight
+S1 2,470 1,453 1,392 0.958
+S2 1,627 1,453 1,392 0.958
+S3 1,789 1,604 1,549 0.966
+S4 1,769 1,601 1,548 0.967
+S5 1,770 1,601 1,548 0.967
+S6 1,759 1,588 1,536 0.967
+S7 6,799 4,098 3,907 0.953
+Total 17,983 13,398 (74.5%) 12,872 (71.6%) —
+Table 4: Raw versus model-eligible counts by client and split, derived from split_counts.csv using Variant
+A and the past mask. Alternative B/common rows describe the same observations and are not added again; B test
+rows are a mask audit, not a model evaluation.
+Raw rows Model-eligible rows
+Client Train Val. Test Train Val. Test
+S1 1,729 370 371 882 247 263
+S2 1,138 244 245 934 229 229
+S3 1,252 268 269 1,051 246 252
+S4 1,238 265 266 1,051 248 249
+S5 1,239 265 266 1,051 248 249
+S6 1,231 264 264 1,041 248 247
+S7 4,759 1,020 1,020 2,709 593 605
+Total 12,586 2,696 2,701 8,719 2,059 2,094
+2.5. Data Partitioning
+Each client’s raw observations were sorted chronologically and partitioned independently
+by row position into training (70%), validation (15%), and test (15%) sets. The corresponding
+half-open intervals were
+[0, btrain), [btrain, bval), [bval, n).
+where n is the client’s total raw observation count and btrain and bval mark the ends of the training
+and validation sets. The deterministic split boundaries were frozen in a split manifest. When
+loading the data, the feature builder verified that the total number of observations for each client
+and the number in each split matched the manifest, raising an error if any count differed. Sup-
+15
+Figure 2: Chronological training, validation, and test split for each client (S1–S7). Boundaries and counts (n) refer
+to raw rows, not the retained model matrices. Table 4 gives the latter.
+plementary Table S2 reports the boundaries and split sizes, and Figure 2 shows the timing and
+relative duration of each client’s training, validation, and test periods.
+The data were split separately for each client because the stations began reporting at different
+times. A single cutoff date could therefore leave some stations with too few training observa-
+tions. The splits were based on the number of rows rather than the length of the recording period,
+which maintained the intended split proportions despite missing observations. Random splitting
+was not used because it could place closely related observations from adjacent hours in different
+datasets.
+The client-specific splits resulted in different seasonal coverage. Eligible validation obser-
+vations for the six shorter-running clients spanned 18 April–16 May 2025. For S7, they spanned
+19 February–13 April 2025.
+2.6. Model Architecture
+The feed-forward MLP architecture was used for local, centralized, FedAvg, and FedProx
+training. It comprised two fully connected hidden layers with 64 and 32 units, respectively,
+each followed by a rectified linear unit (ReLU) activation, and a single linear output unit for
+capacity-factor regression. Variant A used 12 past-only input features, whereas Variant B used
+17 features, including target-hour ERA5 reanalysis as a perfect-weather upper bound. The cor-
+16
+responding models had 2,945 and 3,265 trainable parameters, respectively. Supplementary Fig-
+ure S1 illustrates the architecture.
+The neural models were trained using Adam with a learning rate of 10−3 and mean squared
+error (MSE) loss. Centralized and federated early stopping used MAE pooled across all val-
+idation observations. FedProx hyperparameter selection used the same pooled validation set.
+This criterion gave equal weight to each observation, so clients with more validation rows had
+greater influence on both decisions. Early stopping used unclipped predictions and a patience
+of 25 epochs or communication rounds of 300 at most. The weights with the lowest validation
+MAE were then restored. FedProx hyperparameter selection used clipped predictions, and test
+predictions were also clipped to [0, 1]. All model and hyperparameter choices were made on the
+validation set. The test set remained frozen until the protocol had been fixed.
+2.7. Federated Learning Setup
+Federated training used a full-participation offline simulation with all seven station clients.
+Before the first communication round, each client calculated feature-wise sums, sums of squares,
+and sample counts from its training split. The server aggregated these statistics to obtain global
+means and standard deviations for standardizing the client datasets. This reproduced pooled
+centralized scaling without pooling training feature rows for the scaling calculation.
+In each communication round, the server broadcast the global weights to all clients (Fig-
+ure 3). Each client initialized a fresh Adam optimizer, loaded the global weights, and trained
+on its standardized training data for E local epochs with a nominal batch size of 256. Shuffled
+indices were partitioned using array_split, so actual batch sizes could differ from 256. The
+server averaged the returned client weights in proportion to each client’s retained training-row
+count, rather than its raw split count. Training continued for a maximum of 300 communica-
+tion rounds and followed the pooled-validation early-stopping and weight-restoration protocol
+described above. Supplementary Algorithm S1 summarizes the procedure.
+FedProx used the same communication and aggregation procedure as FedAvg but added a
+proximal penalty for deviation from the global weights received at the start of each round; setting
+µ = 0 recovers FedAvg. Both methods were evaluated with E ∈ {1, 5} local epochs to examine
+additional local computation between aggregations. For each feature variant and value of E,
+FedProx was evaluated with µ ∈ {0.001, 0.01, 0.1, 1.0}. Under Variant A, the clipped pooled
+validation criterion selected µ = 1 at E = 1, defining the primary federated model for the frozen
+test.
+Exploratory comparisons of model configurations on the validation set used seed 0, and the
+past-only validation analysis was repeated with seeds 0–4. For the frozen confirmatory test,
+17
+the centralized MLP and selected FedProx model were each trained with seeds 0, 1, 2, 3, and 4,
+pairing the same seed across methods.
+One local epoch per communication round (E = 1) approximately matches data exposure
+per centralized epoch, not computational cost. The architecture and primary hyperparameters
+were held fixed across training regimes, but centralized Adam retained its moment estimates
+across epochs, whereas federated Adam was reinitialized for each client in every round. Ag-
+gregation and stopping dynamics also differed (Supplementary Table S4), so performance dif-
+ferences cannot be attributed solely to pooling versus federation. The E = 5 configurations
+were secondary communication-computation analyses with more client-side training per round.
+They were not compute-matched to centralized training and were excluded from the primary
+non-inferiority conclusion.
+2.8. Evaluation Metrics
+Model performance was evaluated on valid daytime observations in the validation and test
+sets using mean absolute error (MAE), root mean squared error (RMSE), and an MAE-based
+skill score relative to persistence. MAE was the primary metric for model evaluation and se-
+lection, while RMSE provided a complementary measure that placed greater weight on large
+errors. Supplementary Section S6 provides the metric definitions and aggregation formulas.
+Metrics were reported separately for each client to show variation among stations. Validation
+and test macro-averages gave equal weight to all seven clients, regardless of their numbers of
+valid observations. The reported macro-averages therefore describe performance for an equally
+weighted set of clients. This aggregation differs from the pooled validation criterion used for
+training and selection, which weights observations rather than clients equally.
+2.9. Confirmatory Test and Non-Inferiority Analysis
+The confirmatory test compared the centralized MLP with full-participation FedProx (E =
+1, µ = 1), using offline Variant A, which only included past PV and weather data but excluded
+target-hour weather inputs. For training seed s, the paired macro-MAE difference is defined in
+Equation 5:
+Ds = MAEmacro FedProx,s − MAEmacro centralized,s, (5)
+The primary estimate, D, is the arithmetic mean of Ds over seeds s ∈ {0, 1, 2, 3, 4}; D < 0
+favors FedProx and D > 0 favors centralized training.
+The non-inferiority margin, ∆ = 0.005 macro-MAE, was fixed before test evaluation and
+recorded in the archived versioned decision log [53]. It represents a maximum acceptable in-
+crease of 0.5 percentage points in capacity-factor MAE. This margin is approximately 4.5% of
+18
+Figure 3: Full-participation simulated training. Seed s initializes the model. Fresh client-round Adam updates are
+weighted by retained training-row count. The global scaler uses training-only statistics. Centrally concatenated
+validation predictors and targets support stopping on unclipped MAE. Best weights are restored at early stopping
+or the round limit. The host can access all arrays. Arrows do not represent enforced privacy boundaries. FedProx
+adds a squared-distance penalty to broadcast weights. Setting µ = 0 gives FedAvg.
+19
+the centralized model’s macro-averaged validation MAE of 0.111986 (0.005/0.111986). The
+tolerance was based on the forecasting-error scale rather than economic cost because opera-
+tional cost data were unavailable. FedProx was declared non-inferior only if the upper limit of
+the two-sided 95% bootstrap confidence interval for the paired difference D was below 0.005.
+The uncertainty analysis was specified before final test evaluation. It used a paired union-
+calendar day bootstrap with 10,000 repetitions and random seed 0. Predictions were paired by
+client, timestamp, and training seed. The union contained 49 dates present in at least one client’s
+test set, while S1–S7 had 18, 16, 17, 17, 17, 17, and 49 test dates, respectively. Each repetition
+drew 49 dates with replacement and applied the same date weights to both methods, all clients,
+and all five training seeds. Each selected date contributed all available hourly observations for a
+client; dates without observations contributed no data, so the number of contributing date draws
+varied for clients with shorter calendars.
+Within each repetition, MAE was recalculated for each method, client, and seed using the
+selected observations. The FedProx-minus-centralized difference was averaged equally across
+the seven clients and then across seeds 0–4. All client–seed pairs had selected observations in
+every one of the 10,000 repetitions, as verified by reproducing the bootstrap analysis; no zero-
+observation cases occurred. The two-sided 95% percentile interval used the 2.5th and 97.5th
+percentiles. The five fitted model pairs remained fixed, so the interval reflects variation across
+sampled test days, not uncertainty from retraining on new datasets or deployment in new geo-
+graphical regions.
+Two post hoc sensitivity analyses examined whether the non-inferiority conclusion was ro-
+bust to differences in test-date coverage across clients. The common-overlap bootstrap used
+only the 16 dates shared by all seven clients and sampled 16 dates with replacement, applying
+the same date weights across clients, methods, and seeds. This approach ensured that every
+client contributed the same sampled dates, but it excluded S7’s additional dates and therefore
+evaluated a shorter period. The client-stratified bootstrap instead retained each client’s full set
+of test dates and independently sampled the original number of dates available for that client.
+Within each client, the sampled date weights were shared across methods and seeds, which pre-
+served method pairing and client-specific test periods but did not preserve common sampled
+weather conditions across clients. Both sensitivity analyses used 10,000 repetitions, random
+seed 0, a two-sided 95% percentile interval, and the unchanged 0.005 non-inferiority margin.
+20
+3. Results and Discussion
+3.1. Exploratory Validation and Configuration Selection
+Validation screening compared the baselines and selected the federated configuration before
+the test protocol was frozen. Under seed-0 Variant A, the local MLP ranked first on all three
+metrics (Table 5). It had a macro-MAE of 0.102, an RMSE of 0.147, and a persistence skill
+of 0.157. The centralized MLP scored 0.112, 0.158, and 0.066, respectively. Ridge showed
+the reverse local–centralized ordering. Centralized Ridge had lower MAE (0.115 versus 0.121),
+slightly lower RMSE (0.161 versus 0.163), and higher skill (0.047 versus 0.006). Pooling there-
+fore coincided with lower validation error for Ridge but higher error for the MLP. This reversal
+does not support a model-independent effect of pooling.
+Table 5: Validation performance in the initial seed-0 experiments. Values are unweighted means across the seven
+clients. Lower MAE and RMSE are better. Skill is calculated for each client as 1 − MAEmodel/MAEpersistence
+and then averaged across clients; higher values are better, and zero denotes equal MAE to same-hour-yesterday
+persistence. A is the past-only offline variant. B is the perfect-weather upper-bound variant, and its values are
+calculated from the archived rounded client scores without implying additional precision or a B test evaluation. E
+is the number of local epochs per round. The selected B FedProx configuration with E = 5 uses µ = 0.01, whereas
+the corresponding A configuration uses µ = 1.
+Variant A Variant B
+Model A configuration MAE RMSE Skill MAE RMSE Skill
+Persistence — 0.121 0.189 0.000 0.121 0.189 0.000
+Ridge Local 0.121 0.163 0.006 0.095 0.132 0.222
+Ridge Centralized 0.115 0.161 0.047 0.097 0.139 0.196
+MLP Local 0.102 0.147 0.157 0.086 0.123 0.286
+MLP Centralized 0.112 0.158 0.066 0.090 0.135 0.260
+FedAvg E = 1 0.119 0.168 0.007 0.098 0.144 0.188
+FedProx E = 1, µ = 1 0.116 0.160 0.039 0.093 0.137 0.240
+FedAvg E = 5 0.116 0.162 0.037 0.093 0.135 0.238
+FedProx E = 5, µ = 1 0.114 0.158 0.057 0.093 0.135 0.239
+At E = 1, FedProx had lower seed-0 validation error and higher skill than FedAvg. Macro-
+MAE was 0.116 versus 0.119, RMSE was 0.160 versus 0.168, and persistence skill was 0.039
+versus 0.007. Both federated models nevertheless had higher MAE and lower skill than the cen-
+tralized MLP. Across validation seeds 0–4, mean macro-MAE was 0.111986 for the centralized
+MLP, 0.114235 for FedProx, and 0.116544 for FedAvg. FedProx had lower macro-MAE than
+the centralized MLP in one of the five runs. FedProx received a four-value search for µ, whereas
+FedAvg had no matching search. These comparisons are therefore exploratory.
+21
+FedProx E = 1, µ = 1 was selected as the primary federated candidate. It was not the
+best validation model overall. FedProx E = 5 had a lower seed-0 Variant-A macro-MAE than
+FedProx E = 1 (0.114 versus 0.116), but used five local epochs per communication round.
+The E = 1 setting approximately matched the centralized model’s data exposure, not its com-
+putational cost. Within that setting, clipped pooled validation MAE selected µ = 1 from the
+four evaluated values. These choices fixed the federated configuration before the test without
+establishing validation superiority over the centralized MLP.
+Variant B produced lower MAE and RMSE and higher persistence skill than Variant A for
+every fitted model in Table 5. The persistence baseline was unchanged. For the centralized
+MLP, macro-MAE decreased from 0.112 to 0.090 and RMSE from 0.158 to 0.135. Its skill
+increased from 0.066 to 0.260. For FedProx E = 1, macro-MAE decreased from 0.116 to 0.093
+and RMSE from 0.160 to 0.137. Its skill increased from 0.039 to 0.240. Variant B includes
+target-hour ERA5 reanalysis that was unavailable at the nominal T − 24 forecast origin. It
+therefore provides a validation-only, non-operational perfect-weather upper bound rather than a
+deployable forecasting configuration.
+3.2. Primary Non-Inferiority Finding
+The selected FedProx configuration was next compared with the centralized MLP on the
+Variant-A test set. The local models, Ridge models, FedAvg, E = 5 settings, and Variant B
+remained exploratory validation comparisons. Across five paired training seeds, the centralized
+MLP had a macro-MAE of 0.133405. FedProx E = 1, µ = 1 had a macro-MAE of 0.128397.
+The pre-specified difference, D, was −0.005008. Its paired union-calendar day bootstrap 95%
+confidence interval was [−0.009926, −0.000537] (Figure 4). The upper endpoint, −0.000537,
+was below the fixed margin of 0.005. FedProx therefore met the primary non-inferiority crite-
+rion.
+The gap of 0.005008 capacity-factor units equals 0.5008 percentage points and a 3.75%
+lower macro-MAE relative to the centralized MLP. The margin of ∆ = 0.005 allowed a maxi-
+mum increase of 0.5 percentage points. This limit was about 4.5% of the centralized validation
+macro-MAE of 0.111986. It was based on the error scale because the study did not include
+an operational cost model. A post hoc check varied ∆ from 0 to 0.010, with no change in the
+decision (Supplementary Table S5).
+The primary analysis used the union calendar. Two post hoc checks then tested the effect of
+unequal client test dates (Table 6). The primary and client-stratified designs retained all avail-
+able dates and the gap of −0.005008. The common-overlap design used only the 16 dates shared
+by all clients. Its gap was −0.006766 for that shorter period. The upper 95% confidence limits
+22
+−0.0125 −0.0100 −0.0075 −0.0050 −0.0025 0.0000 0.0025 0.0050
+Macro-MAE difference (FedProx − centralized)
+-0.0050 [-0.0099, -0.0005]
+Lower error for FedProx ←
+FedProx satisfies the pre-specified non-inferiority criterion
+Equal performance
+NI margin = 0.005
+Training seeds 0–4
+Mean gap and 95% CI
+Figure 4: Frozen primary non-inferiority analysis. The estimand is the macro-MAE difference between FedProx
+and centralized training, averaged over training seeds 0–4; negative values favor FedProx. The diamond and hor-
+izontal interval show the observed gap and paired 49-date union-calendar day bootstrap 95% confidence interval,
+while circles show the five seed-specific gaps. The vertical line at zero denotes equal observed error and the dashed
+line at ∆ = 0.005 is the pre-specified non-inferiority margin. Non-inferiority is concluded only when the con-
+fidence interval’s upper endpoint is strictly below the margin, as occurred here. This confirmatory analysis uses
+past-only offline Variant A and its future-independent past row-set mask.
+were −0.000537, −0.001945, and −0.002050 for the primary, overlap, and stratified designs, re-
+spectively. Each limit was below 0.005, so the decision held under all three calendar treatments.
+The overlap design, however, estimated performance over a different period.
+Table 6: Calendar-bootstrap sensitivity of the non-inferiority conclusion. The union-calendar design is the origi-
+nally specified primary analysis; the other designs are post hoc. D is FedProx minus centralized macro-MAE. All
+analyses used 10,000 repetitions, random seed 0, a two-sided 95% percentile interval, and ∆ = 0.005; NI denotes
+the non-inferiority decision.
+Design
+Centralized
+MAE
+FedProx
+MAE D 95% CI NI
+Union calendar (primary)
+49 dates; synchronized
+0.133405 0.128397 −0.005008 [−0.009926, −0.000537] Pass
+Common overlap (post hoc)
+16 shared dates; synchronized
+0.139345 0.132578 −0.006766 [−0.012120, −0.001945] Pass
+Client stratified (post hoc)
+16–49 dates/client; independent
+0.133405 0.128397 −0.005008 [−0.008097, −0.002050] Pass
+All primary and calendar-check intervals lay below zero. The study did not pre-specify a
+superiority test, so this direction does not establish a formal superiority claim. The experiment
+23
+also did not identify why the methods differed. It did not isolate the proximal term, and the
+two training regimes differed in optimizer states, model averaging, and stopping rules. The gap
+therefore cannot be assigned solely to proximal regularization or to federation.
+The finding applies only to the seven clients, past-only Variant A, the selected architecture
+and training budgets, and the frozen test procedure. It does not establish privacy or dispatch-
+time availability. The simulation host could access all station arrays, validation data were joined
+centrally, and complete lagged intervals became available after their interval-start labels. The
+retrospective capacity rule was also retained without a new sensitivity test.
+3.3. Robustness Across Training Seeds
+The primary estimate averaged five paired training seeds. Table 7 shows the result from
+each fit. Every gap was negative, ranging from −0.008349 to −0.002538 macro-MAE. Thus,
+each seed produced lower macro-MAE for FedProx than for the centralized MLP. Seeds 3 and 4
+produced the largest gaps, −0.008349 and −0.006807. At those seeds, centralized macro-MAE
+rose to 0.136819 and 0.136788, while FedProx remained at 0.128470 and 0.129981. The larger
+gaps therefore arose mainly from higher centralized errors rather than unusually low FedProx
+errors.
+Table 7: Frozen test macro-MAE by paired training seed. Macro-MAE is the unweighted mean of the seven client
+MAEs. D is FedProx minus centralized, so negative values favor FedProx. The mean row is the primary point
+estimate; seeds are repeated fits on the same test observations, not independent test datasets. Differences were
+calculated before rounding, so displayed method values may not subtract exactly to the reported D.
+Seed Centralized MLP FedProx D
+0 0.130968 0.127309 -0.003660
+1 0.130857 0.127171 -0.003686
+2 0.131592 0.129054 -0.002538
+3 0.136819 0.128470 -0.008349
+4 0.136788 0.129981 -0.006807
+Mean 0.133405 0.128397 -0.005008
+Using five pre-specified seeds reduced reliance on one fitted model and prevented the se-
+lection of a favorable seed after test evaluation. However, every model pair used the same
+station-hour observations. The five rows therefore do not represent independent test datasets.
+They assess robustness to model initialization only. Formal uncertainty still comes from the
+paired union-calendar day bootstrap used for the primary confidence interval.
+24
+3.4. Client-Level Performance and Heterogeneity
+The consistent seed-level direction did not imply uniform performance across clients (Ta-
+ble 8 and Figure 5). FedProx had lower mean MAE at S1–S6. After rounding, the gaps ranged
+from 0.002 at S2 to 0.011 at S4. S7 showed the opposite pattern: its centralized MAE was lower
+by 0.006. RMSE followed the same station-level ordering, with lower FedProx values at S1–S6
+and a slightly lower centralized value at S7. The macro result therefore describes the average
+across clients, not a uniform station-level difference.
+Table 8: Frozen test metrics by station, reported as means across the five training seeds. ntest is constant across
+seeds and methods. C denotes centralized MLP and FP denotes FedProx E = 1, µ = 1. DMAE = MAEFP −
+MAEC, so negative differences favor FedProx. Lower MAE and RMSE are better; positive skill indicates lower
+MAE than same-hour-yesterday persistence. Differences were calculated from unrounded means, so displayed
+MAEs may not subtract exactly to the reported DMAE.
+Station ntest C MAE FP MAE DMAE C RMSE FP RMSE C skill FP skill
+S1 263 0.120 0.115 -0.005 0.177 0.161 0.085 0.123
+S2 229 0.127 0.126 -0.002 0.187 0.174 0.039 0.050
+S3 252 0.122 0.117 -0.006 0.183 0.165 0.053 0.097
+S4 249 0.123 0.112 -0.011 0.175 0.156 -0.003 0.087
+S5 249 0.140 0.131 -0.008 0.187 0.172 0.107 0.161
+S6 247 0.134 0.125 -0.009 0.179 0.164 0.098 0.161
+S7 605 0.168 0.174 0.006 0.230 0.233 -0.119 -0.159
+Persistence skill further qualified the station-level pattern. At S4, the centralized MLP was
+marginally worse than persistence, with a mean skill of −0.003, while FedProx had a positive
+skill of 0.087. At S7, neither method outperformed persistence. The centralized and FedProx
+skill scores were −0.119 and −0.159, indicating MAEs 11.9% and 15.9% above persistence,
+respectively. S7 also had the largest test set, with 605 observations. It did not dominate macro-
+MAE because each of the seven clients received equal weight. These results show that the
+favorable macro difference did not extend to every client or guarantee improvement over persis-
+tence.
+Additional exploratory seed-0 validation comparisons of local epochs and proximal regu-
+larization, and their communication-computation limitations, are provided in Supplementary
+Section S4.
+3.5. Practical Implications
+The non-inferiority finding supports further evaluation of federated forecasting where PV
+operators cannot centrally pool operational records. In such settings, exchanging model updates
+25
+0.11 0.12 0.13 0.14 0.15 0.16 0.17 0.18
+Mean absolute error (lower is better)
+S1
+S2
+S3
+S4
+S5
+S6
+S7 PV station
+Test MAE by client
+Centralized MLP
+FedProx
+Figure 5: Frozen test MAE by client. Large markers show the mean across training seeds 0–4 and smaller markers
+show individual-seed values for the centralized MLP and FedProx E = 1, µ = 1; gray segments connect the two
+method means within each station. Lower MAE is better. FedProx had lower mean MAE at S1–S6, whereas the
+centralized MLP had lower mean MAE at S7. Results use past-only offline Variant A and its future-independent
+past row-set mask.
+could enable collaborative training while retaining raw records locally. The present experiment
+addresses the predictive-performance component of this potential application: the selected Fed-
+Prox configuration met the pre-specified tolerance relative to centralized training. However, the
+simulation used centrally pooled validation data and did not establish enforced data isolation or
+privacy protection.
+Forecasts can inform the energy commitments of PV operators and aggregators, with de-
+viations between committed and delivered generation affecting imbalance exposure. Previous
+research connects forecast uncertainty to commitment strategies and shows that economic out-
+comes depend on deviation penalties and decision rules [6]. In PV-plus-storage systems, fore-
+casts also inform when and how much the battery should charge or discharge, subject to opera-
+tional constraints [7]. Comparisons of dispatch strategies show that sensitivity to forecast errors
+varies with the controller [57]. Predictive non-inferiority therefore does not establish equivalent
+revenues, balancing requirements, or battery performance.
+Practical adoption also requires station-level assessment. FedProx reduced mean MAE rel-
+26
+ative to centralized training at six stations, but both methods underperformed persistence at S7.
+This variation reinforces evidence that the benefits of federated forecasting differ among par-
+ticipants [58]. Operational evaluation should therefore compare federated, centralized, local,
+and persistence forecasts within the same commitment or battery-scheduling framework, us-
+ing inputs available at forecast issuance. The present offline comparison, based on a 24-hour
+timestamp lag, provides a basis for that evaluation rather than evidence of realized operational
+benefits.
+4. Conclusion
+The study evaluates whether selected FedProx training is non-inferior to centralized MLP
+training for PV capacity-factor forecasting in an offline comparison using a 24-hour timestamp
+lag. Across five paired training seeds, FedProx with E = 1 and µ = 1 achieved a macro-MAE
+of 0.128397, compared to 0.133405 for centralized training, giving a mean paired difference of
+−0.005008 with a 95% union-calendar day bootstrap confidence interval of [−0.009926, −0.000537].
+Because the upper bound was below the pre-specified non-inferiority margin of 0.005, FedProx
+satisfied the non-inferiority criterion. Post hoc calendar sensitivity analyses did not change this
+conclusion. All five seed-specific differences favored FedProx although station-level perfor-
+mance was heterogeneous. FedProx reduced mean MAE at six stations, whereas centralized
+training performed better at S7, where both methods underperformed persistence.
+These findings support further evaluation of federated forecasting for collaboration among
+PV operators where operational records cannot be centrally pooled. Such forecasts could inform
+energy commitments and BESS scheduling, although predictive non-inferiority does not estab-
+lish operational or economic benefits. The simulation used centrally pooled validation data and
+did not demonstrate privacy protection or forecast-input availability at issuance.
+The findings are limited to one observation period and to seven geographically close stations
+in North Macedonia, with full client participation. Client-specific temporal splits, retrospective
+capacity definitions, and differences in optimization further qualify the comparison. Future work
+should evaluate generalization across longer periods and additional regions, alongside station-
+level suitability, privacy mechanisms, and operational performance within market-commitment
+or battery-scheduling frameworks.
+Supplementary Material
+The accompanying supplementary material provides supporting tables, the MLP architecture
+diagram, the FedAvg/FedProx algorithm, secondary validation comparisons, margin sensitivity,
+27
+and evaluation metric definitions.
+Declarations
+Ethics approval and consent to participate
+Not applicable. This study analyzed photovoltaic production and meteorological data and
+did not involve human participants, human data or tissue, or animals.
+Consent for publication
+Not applicable. This manuscript does not contain any individual person’s data, images, or
+videos.
+Availability of data and materials
+The SolarMagix source data used in this study are publicly available through the original
+dataset publication [52]. The source code and accompanying assets required to reproduce the
+preprocessing, model training, evaluation, statistical analysis, and figures are archived on Zen-
+odo as SolarFL: Federated PV Forecasting, version v1.1.0, with DOI 10.5281/zenodo.22460184
+[53].
+Competing interests
+The authors declare that they have no known competing interests or personal relationships
+that could have appeared to influence the work reported in this paper.
+Funding
+This work was partially funded by the Faculty of Computer Science and Engineering, Ss.
+Cyril and Methodius University in Skopje. It was also partially financed by the Ministry of Ed-
+ucation and Science of the Republic of North Macedonia through the project “Utilising AI and
+National Large Language Models to Advance Macedonian Language Capabilities.” This work
+was co-funded by the European Union under Grant Agreement No. 101263128 (VEZILKA).
+The work presented in this article was also partially funded by Magix.AI, Skopje, North Mace-
+donia.
+Authors’ contributions
+Amar Mandal: Conceptualization, Methodology, Software, Formal Analysis, Data Cura-
+tion, Writing–Original Draft, Visualization. Yuvraj Chaudhary: Conceptualization, Methodol-
+ogy, Formal Analysis, Writing–Original Draft. Dimitar Kitanovski: Conceptualization, Method-
+ology, Validation, Resources, Writing–Review & Editing. Eftim Zdravevski: Conceptualiza-
+tion, Writing–Review & Editing, Supervision, Funding Acquisition.
+28
+Acknowledgements
+Not applicable.
+29
+References
+[1] M. de l’Epine, G. Dominguez, I. Kaizuka, A. Jäger-Waldau, Snapshot of global PV markets
+2026, Report IEA-PVPS T1-49:2026, IEA Photovoltaic Power Systems Programme (IEA
+PVPS) (Apr. 2026). doi:10.69766/WXLW1389.
+[2] J. Yin, A. Molini, A. Porporato, Impacts of solar intermittency on future photovoltaic reli-
+ability, Nature Communications 11 (1) (2020) 4781. doi:10.1038/s41467-020-1
+8602-6.
+[3] O. Boucher, D. Randall, P. Artaxo, C. Bretherton, G. Feingold, P. Forster, V.-M. Kerminen,
+Y. Kondo, H. Liao, U. Lohmann, P. Rasch, S. K. Satheesh, S. Sherwood, B. Stevens, X.-
+Y. Zhang, Clouds and aerosols, in: T. F. Stocker, D. Qin, G.-K. Plattner, M. Tignor, S. K.
+Allen, J. Boschung, A. Nauels, Y. Xia, V. Bex, P. M. Midgley (Eds.), Climate Change 2013:
+The Physical Science Basis. Contribution of Working Group I to the Fifth Assessment
+Report of the Intergovernmental Panel on Climate Change, Cambridge University Press,
+Cambridge, United Kingdom and New York, NY, USA, 2013, Ch. 7, pp. 571–658. doi:
+10.1017/CBO9781107415324.016.
+[4] J. Antonanzas, N. Osorio, R. Escobar, R. Urraca, F. J. M. de Pison, F. Antonanzas-Torres,
+Review of photovoltaic power forecasting, Solar Energy 136 (2016) 78–111. doi:10.1
+016/j.solener.2016.06.069.
+[5] T. Hong, P. Pinson, S. Fan, H. Zareipour, A. Troccoli, R. J. Hyndman, Probabilistic energy
+forecasting: Global energy forecasting competition 2014 and beyond, International Journal
+of Forecasting 32 (3) (2016) 896–913. doi:10.1016/j.ijforecast.2016.02.0
+01.
+[6] N. Bashir, D. Irwin, P. Shenoy, A probabilistic approach to committing solar energy in
+day-ahead electricity markets, Sustainable Computing: Informatics and Systems 29 (2021)
+100477. doi:10.1016/j.suscom.2020.100477.
+[7] Y. Yang, S. Bremner, C. Menictas, M. Kay, A mixed receding horizon control strategy
+for battery energy storage system scheduling in a hybrid PV and wind power plant with
+different forecast techniques, Energies 12 (12) (2019) 2326. doi:10.3390/en1212
+2326.
+30
+[8] R. H. Inman, H. T. C. Pedro, C. F. M. Coimbra, Solar forecasting methods for renewable
+energy integration, Progress in Energy and Combustion Science 39 (6) (2013) 535–576.
+doi:10.1016/j.pecs.2013.06.002.
+[9] D. Yang, J. Kleissl, C. A. Gueymard, H. T. C. Pedro, C. F. M. Coimbra, History and trends
+in solar irradiance and PV power forecasting: A preliminary assessment and review using
+text mining, Solar Energy 168 (2018) 60–101, advances in Solar Resource Assessment and
+Forecasting. doi:10.1016/j.solener.2017.11.023.
+[10] C. Voyant, G. Notton, S. Kalogirou, M.-L. Nivet, C. Paoli, F. Motte, A. Fouilloy, Machine
+learning methods for solar radiation forecasting: A review, Renewable Energy 105 (2017)
+569–582. doi:10.1016/j.renene.2016.12.095.
+[11] R. Ahmed, V. Sreeram, Y. Mishra, M. D. Arif, A review and evaluation of the state-of-the-
+art in PV solar power forecasting: Techniques and optimization, Renewable and Sustain-
+able Energy Reviews 124 (2020) 109792. doi:10.1016/j.rser.2020.109792.
+[12] H. Wang, Z. Lei, X. Zhang, B. Zhou, J. Peng, A review of deep learning for renewable
+energy forecasting, Energy Conversion and Management 198 (2019) 111799. doi:10.1
+016/j.enconman.2019.111799.
+[13] R. A. Rajagukguk, R. A. A. Ramadhan, H.-J. Lee, A review on deep learning models for
+forecasting time series data of solar irradiance and photovoltaic power, Energies 13 (24)
+(2020) 6623. doi:10.3390/en13246623.
+[14] D. W. van der Meer, J. Widén, J. Munkhammar, Review on probabilistic forecasting of
+photovoltaic power production and electricity consumption, Renewable and Sustainable
+Energy Reviews 81 (2018) 1484–1512. doi:10.1016/j.rser.2017.05.212.
+[15] S. R. Pattnaik, R. Bisoi, P. K. Dash, Solar irradiance forecasting using hybrid long-short-
+term-memory based recurrent ensemble deep random vector functional link network, Com-
+puters and Electrical Engineering 123 (2025) 110174. doi:10.1016/j.compelec
+eng.2025.110174.
+[16] Z. Hou, Y. Zhang, Q. Liu, X. Ye, A hybrid machine learning forecasting model for photo-
+voltaic power, Energy Reports 11 (2024) 5125–5138. doi:10.1016/j.egyr.2024.
+04.065.
+31
+[17] M. Ansong, A. M. Amakali, T. N. Nyang’onda, R. J. Musembi, P. Dobreva, B. S. Richards,
+Improving sky image-based short-term solar irradiance forecasting through the integration
+of meteorological data, Energy Reports 14 (2025) 4111–4124. doi:10.1016/j.egyr
+.2025.11.027.
+[18] R. Sarkis, I. Oguz, D. Psaltis, M. Paolone, C. Moser, L. Lambertini, Intraday solar ir-
+radiance forecasting using public cameras, Solar Energy 275 (2024) 112600. doi:
+10.1016/j.solener.2024.112600.
+[19] Z. Ullah, S. Maaz Shahid, J. Park, B. Min, S. Kwon, LSTM-based online learning for real-
+time solar power forecasting, IEEE Access 13 (2025) 160456–160465. doi:10.1109/
+ACCESS.2025.3606910.
+[20] J. Silva-Rodriguez, E. Raffoul, X. Li, LSTM-based net load forecasting for wind and solar
+power-equipped microgrids, in: 2024 56th North American Power Symposium (NAPS),
+2024, pp. 1–6. doi:10.1109/NAPS61145.2024.10741801.
+[21] A. Khayat, M. Kissaoui, L. Bahatti, A. Raihani, Y. Atifi, K. Errakkas, A novel hybrid
+GRU-XGBoost model for day-ahead photovoltaic generation forecasting in microgrids,
+Scientific African 29 (2025) e02884. doi:10.1016/j.sciaf.2025.e02884.
+[22] V. J. F. Kakeu, F. G. Y. Souhe, S. Eke, C. F. Mbey, A. T. Boum, A novel predictive control
+approach based on hybrid deep learning algorithm for photovoltaic power forecasting in
+microgrid, Journal of Electrical and Computer Engineering 2026 (1) (2026) 1560939. do
+i:10.1155/jece/1560939.
+[23] F. G. Y. Souhe, C. F. Mbey, V. J. F. Kakeu, A. E. Meyo, A. T. Boum, Optimized forecasting
+of photovoltaic power generation using hybrid deep learning model based on GRU and
+SVM, Electrical Engineering 106 (6) (2024) 7879–7898. doi:10.1007/s00202-0
+24-02492-8.
+[24] Y. Onal, Optimizing forecast accuracy in photovoltaic system with hybrid artificial intelli-
+gence model, Computers, Materials & Continua 88 (3) (2026). doi:10.32604/cmc.2
+026.082593.
+[25] T. Yao, J. Wang, H. Cao, F. Liu, X. Wang, Y. Wang, X. Chi, A multi-level attention-based
+LSTM network for ultra-short-term solar power forecast using meteorological knowledge,
+32
+in: G. Memmi, B. Yang, L. Kong, T. Zhang, M. Qiu (Eds.), Knowledge Science, En-
+gineering and Management, Springer International Publishing, Cham, 2022, pp. 16–28.
+doi:10.1007/978-3-031-10986-7_2.
+[26] J. Gou, X. Liao, S. Li, J. Xiang, X. Niu, L. Chen, J. Fang, Photovoltaic power generation
+forecasting based on CNN-LSTM-PINNs hybrid model, Energies 19 (14) (2026) 3277.
+doi:10.3390/en19143277.
+[27] D. Kothona, K. Spyropoulos, C. Valelis, C. Sarigiannidis, K. C. Chatzisavvas, G. C.
+Christoforidis, Efficient 24-hour ahead PV energy production forecasting employing a
+transformer-based model, in: 2022 2nd International Conference on Energy Transition
+in the Mediterranean Area (SyNERGY MED), 2022, pp. 1–6. doi:10.1109/SyNERG
+YMED55767.2022.9941461.
+[28] F. Tian, X. Fan, R. Wang, H. Qin, Y. Fan, A power forecasting method for ultra-short-
+term photovoltaic power generation using transformer model, Mathematical Problems in
+Engineering 2022 (1) (2022) 9421400. doi:10.1155/2022/9421400.
+[29] R. Liu, X. Li, P. Xu, H. Li, L. Wang, S. Tang, Short-term photovoltaic power forecast-
+ing using a reformer-based model with multi-scale dynamic temporal convolution and
+enhanced invertibleinstance normalization, Energy Reports 15 (2026) 109228. doi:
+10.1016/j.egyr.2026.109228.
+[30] Y. He, X. Chen, Y. Zhang, X. Yang, Day-ahead PV power probability density forecasting
+with GAN-QRCNLSTM based on high-resolution data reconstruction, IEEE Transactions
+on Industrial Informatics 22 (2) (2026) 1428–1439. doi:10.1109/TII.2025.362
+7108.
+[31] O. Lopez, J. Poland, J. L. Cremer, Deep diffusion on sky images for probabilistic ultra-
+short-term PV forecasting, in: 2025 IEEE Kiel PowerTech, 2025, pp. 1–6. doi:10.110
+9/PowerTech59965.2025.11180662.
+[32] Y. Xu, Z. Lu, Enhanced PV power prediction using LSTM-integrated soft actor–critic
+model based on long short-term memory, Journal of Computational Methods in Sciences
+and Engineering 25 (5) (2025) 4774–4786. doi:10.1177/14727978251337946.
+[33] R. Zhang, S. Bu, M. Zhou, G. Li, B. Zhan, Z. Zhang, Deep reinforcement learning based
+interpretable photovoltaic power prediction framework, Sustainable Energy Technologies
+and Assessments 67 (2024) 103830. doi:10.1016/j.seta.2024.103830.
+33
+[34] X. Luo, D. Zhang, X. Zhu, Deep learning based forecasting of photovoltaic power gener-
+ation by incorporating domain knowledge, Energy 225 (2021) 120240. doi:10.1016/
+j.energy.2021.120240.
+[35] M. N. Akhter, S. Mekhilef, H. Mokhlis, R. Ali, M. Usama, M. A. Muhammad, A. S. M.
+Khairuddin, A hybrid deep learning method for an hour ahead power output forecasting of
+three different photovoltaic systems, Applied Energy 307 (2022) 118185. doi:10.101
+6/j.apenergy.2021.118185.
+[36] Y. Huang, A. Wang, J. Jiao, J. Xie, H. Chen, Short-term PV power forecasting based on
+CEEMDAN and ensemble DeepTCN, IEEE Transactions on Instrumentation and Mea-
+surement 72 (2023) 1–12. doi:10.1109/TIM.2023.3310090.
+[37] M. Abdel-Basset, H. Hawash, R. K. Chakrabortty, M. Ryan, PV-Net: An innovative deep
+learning approach for efficient forecasting of short-term photovoltaic energy production,
+Journal of Cleaner Production 303 (2021) 127037. doi:10.1016/j.jclepro.2021
+.127037.
+[38] J. C. Cortez, J. C. López, H. R. Ullon, M. Giesbrecht, M. J. Rider, Day-ahead pho-
+tovoltaic power forecasting using deep learning with an autoencoder-based correction
+strategy, Journal of Control, Automation and Electrical Systems 35 (4) (2024) 662–676.
+doi:10.1007/s40313-024-01099-5.
+[39] K. Hu, C. Lang, Z. Fu, Y. Feng, S. Sun, B. Wang, Distributed regional photovoltaic power
+prediction based on stack integration algorithm, Mathematics 12 (16) (2024) 2561. doi:
+10.3390/math12162561.
+[40] H. Kumar, E. Hassan, A. K. Singh, N. K. Singh, Solar irradiance forecasting using DDPG
+reinforcement learning with novel asymmetric neural network architecture, in: 2026 Inter-
+national Conference on Electric Power and Renewable Energy (EPREC), 2026, pp. 1–6.
+doi:10.1109/EPREC66546.2026.11411944.
+[41] X. Wang, X. Liu, F. Zhong, Z. Li, K. Xuan, Z. Zhao, A scenario generation method for
+typical operations of power systems with PV integration considering weather factors, Sus-
+tainability 15 (20) (2023) 15007. doi:10.3390/su152015007.
+[42] P. Hosseini, S. Taheri, J. Akhavan, A. Razban, Privacy-preserving federated learning: Ap-
+plication to behind-the-meter solar photovoltaic generation forecasting, Energy Conversion
+and Management 283 (2023) 116900. doi:10.1016/j.enconman.2023.116900.
+34
+[43] V. Michalakopoulos, L. Spyropoulos, L. Ilias, E. Sarmas, V. Marinakis, D. Askounis, A
+comparative analysis of federated learning strategies for short-term photovoltaic power
+forecasting, Energy Reports 13 (2025) 4223–4235. doi:10.1016/j.egyr.2025.
+03.043.
+[44] W. Zhang, X. Chen, K. He, L. Chen, L. Xu, X. Wang, S. Yang, Semi-asynchronous per-
+sonalized federated learning for short-term photovoltaic power forecasting, Digital Com-
+munications and Networks 9 (5) (2023) 1221–1229. doi:10.1016/j.dcan.2022.
+03.022.
+[45] F. Deng, J. Wang, L. Wu, B. Gao, B. Wei, Z. Li, Distributed photovoltaic power forecast-
+ing based on personalized federated adversarial learning, Sustainable Energy, Grids and
+Networks 40 (2024) 101537. doi:10.1016/j.segan.2024.101537.
+[46] S. Muhammad Salman Bukhari, S. Kumayl Raza Moosavi, M. Hamza Zafar, M. Man-
+soor, H. Mohyuddin, S. Sajid Ullah, R. Alroobaea, F. Sanfilippo, Federated transfer
+learning with orchard-optimized Conv-SGRU: A novel approach to secure and accurate
+photovoltaic power forecasting, Renewable Energy Focus 48 (2024) 100520. doi:
+10.1016/j.ref.2023.100520.
+[47] A. R., R. D. Amar Raj, R. M. R. Yanamala, A. Pallakonda, S. Sreenu, K. P. K., Federated
+learning-enhanced non-IID solar power prediction using multi-layer transformers, Energy
+Conversion and Management: X 29 (2026) 101446. doi:10.1016/j.ecmx.2025.
+101446.
+[48] P. Riedel, K. Belkilani, M. Reichert, G. Heilscher, R. von Schwerin, Enhancing PV feed-in
+power forecasting through federated learning with differential privacy using LSTM and
+GRU, Energy and AI 18 (2024) 100452. doi:10.1016/j.egyai.2024.100452.
+[49] A. Moradzadeh, H. Moayyed, B. Mohammadi-Ivatloo, Z. Vale, C. Ramos, R. Ghor-
+bani, A novel cyber-resilient solar power forecasting model based on secure federated
+deep learning and data visualization, Renewable Energy 211 (2023) 697–705. doi:
+10.1016/j.renene.2023.04.055.
+[50] X. Zhang, F. Fang, J. Wang, Probabilistic solar irradiation forecasting based on variational
+bayesian inference with secure federated learning, IEEE Transactions on Industrial Infor-
+matics 17 (11) (2021) 7849–7859. doi:10.1109/TII.2020.3035807.
+35
+[51] C. Briggs, Z. Fan, P. Andras, Federated learning for short-term residential load forecasting,
+IEEE Open Access Journal of Power and Energy 9 (2022) 573–583. doi:10.1109/OA
+JPE.2022.3206220.
+[52] A. Daskalov, M. Dimitrova, T. Atanasovska, P. Lameski, B. Risteska Stojkoska,
+E. Zdravevski, SolarMagix: An integrated multi-station photovoltaic and weather dataset
+for solar energy forecasting, fault detection, and anomaly analysis, Data in Brief 67 (2026)
+112830. doi:10.1016/j.dib.2026.112830.
+[53] A. K. Mandal, Y. Chaudhary, SolarFL: Federated PV forecasting, Zenodo, software, ver-
+sion v1.1.0 (Sep. 2026). doi:10.5281/zenodo.22460184.
+[54] Open-Meteo, Historical weather API, accessed 6 September 2026 (2026).
+URL https://open-meteo.com/en/docs/historical-weather-api
+[55] Open-Meteo, CHMI aladin weather model API, accessed 6 September 2026 (2026).
+URL https://open-meteo.com/en/docs/chmi-api
+[56] Open-Meteo, ForecastapiController.swift, source code for extraterrestrial radiation calcu-
+lations; accessed 6 September 2026 (2026).
+URL https://github.com/open-meteo/open-meteo/blob/main/Sourc
+es/App/Controllers/ForecastapiController.swift
+[57] B. T. Mirletz, N. D. Laws, Impacts of dispatch strategies and forecast errors on the eco-
+nomics of behind-the-meter PV-battery systems, in: 2023 IEEE 50th Photovoltaic Special-
+ists Conference (PVSC), IEEE, 2023, pp. 228–232. doi:10.1109/PVSC48320.20
+23.10359894.
+[58] R. Nachtigall, M. L. Haller, A. Wagner, V. Walter, Revealing the effects of data heterogene-
+ity in federated learning regression models for short-term solar power forecasting, IEEE
+Access 12 (2024) 171472–171487. doi:10.1109/ACCESS.2024.3479737.
+36
+Supplementary Material
+Federated versus Centralized PV Capacity-Factor Forecasting:
+A Non-Inferiority Study Across Seven Stations in North Macedonia
+Amar Kumar Mandal, Yuvraj Chaudhary, Dimitar Kitanovski, and Eftim Zdravevski
+Station labels S1–S7 refer to the seven station clients throughout. The S-prefixed numbering
+of supplementary sections, tables, figures, algorithms, and equations is independent of these
+station labels.
+S1. Experimental Evidence Scope and Split Boundaries
+Table S1: Evidence scope, from experiment_scope.csv. Persistence is the skill reference, not a separate
+inferential endpoint. No additional model is fitted or selected on the test split. A and B denote past-only and
+perfect-weather inputs.
+Stage Seeds Variant Models and role
+Exploratory
+validation
+0 A, B Local/centralized Ridge and MLP; FedAvg/FedProx, E = 1, 5;
+configuration selection and A/B comparison.
+Validation
+robustness
+0–4 A Centralized MLP, FedAvg E = 1, and FedProx E = 1;
+initialization robustness, not test inference.
+Confirmatory
+test
+0–4
+paired
+A Centralized MLP versus selected FedProx E = 1, µ = 1 only;
+frozen non-inferiority analysis.
+Table S2: Frozen chronological split boundaries (dates only) and raw row counts before feature eligibility filtering.
+Full UTC boundaries and retained counts are supplied in split_counts.csv. S6’s last raw training interval
+was 28 April at 18:00. Its validation started on 29 April.
+Client Train from Train to Val. to Test to Rows (train/val./test)
+S1 2024-12-31 2025-04-17 2025-05-14 2025-05-31 1,729 / 370 / 371
+S2 2025-01-01 2025-05-01 2025-05-16 2025-05-31 1,138 / 244 / 245
+S3 2024-12-31 2025-04-28 2025-05-15 2025-05-31 1,252 / 268 / 269
+S4 2024-12-31 2025-04-28 2025-05-15 2025-05-31 1,238 / 265 / 266
+S5 2024-12-31 2025-04-28 2025-05-15 2025-05-31 1,239 / 265 / 266
+S6 2024-12-31 2025-04-28 2025-05-15 2025-05-31 1,231 / 264 / 264
+S7 2024-06-27 2025-02-19 2025-04-13 2025-05-31 4,759 / 1,020 / 1,020
+S1
+S2. Feature Dimensions and Optimization Protocol
+Table S3: Matrix widths and actual MLP parameter counts from feature_dimensions.csv. The retained
+constant column is is_daylight. Counts of pooled nonconstant columns are identical across training, valida-
+tion, and test matrices; they are not matrix ranks. B test-side counts are descriptive only. Both networks use 64 and
+32 ReLU hidden units and one linear output.
+Variant Input width Nonconstant columns Parameters
+A 12 11 2,945
+B 17 16 3,265
+Table S4: Optimization protocol from optimization_protocol.csv. Shared settings are Adam, learning
+rate 10−3, nominal batch size 256 using array_split, and strict improvement in pooled validation MAE on
+unclipped predictions. Best weights are restored at either early stopping or the budget limit. E = 1 approximately
+matches data exposure, not exact compute.
+Setting Centralized MLP FedAvg / FedProx
+Objective MSE MSE; FedProx adds µ 2 ∥wk − wt∥2 2
+Optimizer
+state
+Retained across epochs Fresh per client-round
+Budget /
+patience
+300 epochs / 25 epochs 300 rounds / 25 rounds
+Aggregation None Retained training-row-count weighted
+weights
+Initialization torch.manual_seed(s) torch.manual_seed(s)
+Shuffle stream default_rng(s) Persistent default_rng(s+i) for
+zero-based ordered client i
+Stopping data Pooled validation predictors and targets Centrally concatenated validation
+predictors and targets
+Test scoring Predictions clipped to [0, 1] Predictions clipped to [0, 1]
+S2
+S3. Model Architecture and Federated Training Algorithm
+Figure S1: Shared MLP: input widths 12/17 for A/B, with 11/16 pooled nonconstant columns and 2,945/3,265
+parameters. Hidden layers have 64 and 32 units with ReLU, followed by a linear output. Variant B adds non-
+operational target-hour reanalysis. The illustrated clipping applies to test scoring, not validation early stopping.
+Sharing an architecture does not eliminate optimizer-state or aggregation differences.
+S3
+Algorithm S1 FedAvg / FedProx (Full Participation, One Fit with Seed s)
+Require: Client training arrays {(Zk, yk)}K k=1 with retained counts {nk}K k=1, pooled validation
+arrays, training seed s, local epochs E, proximal strength µ (µ = 0 recovers FedAvg), maxi-
+mum rounds R = 300, patience P = 25
+Build the scaler from training-only (∑ x, ∑ x2, n)
+Apply it to each client’s training arrays and the pooled validation arrays
+Initialize w0 with seed s; best MAE ← ∞; stale rounds ← 0
+Initialize persistent client shuffle streams with seeds s + k − 1
+for t = 0, . . . , R − 1 do
+for k = 1, . . . , K do
+Initialize a fresh Adam optimizer (η = 10−3; nominal batch size 256)
+wk ← wt
+for e = 1, . . . , E do
+Shuffle using the client’s stream; partition with array_split
+Update wk by minimizing the mini-batch objective
+Lk(wk) = MSEk(wk) + µ 2 ‖‖wk − wt‖‖2 2
+end for
+end for
+Aggregate
+wt+1 =
+K∑
+k=1
+nk
+∑K
+j=1 nj
+wk
+Evaluate pooled validation MAE on unclipped predictions
+if MAE is strictly below the best MAE then
+Save wt+1 and its MAE; stale rounds ← 0
+else
+stale rounds ← stale rounds +1
+end if
+if stale rounds ≥ P then
+break
+end if
+end for
+Restore and return the best global weights, including at the round limit
+S4. Secondary Federated-Learning Findings
+The comparisons in this section are exploratory seed-0 validation results, not frozen test
+endpoints. For the past-only feature variant (Variant A), FedProx E = 1 had lower macro-MAE
+than FedAvg E = 1 (0.116 versus 0.119). When the local training epoch (E) increases from
+E = 1 to E = 5, the performance of both models improved, and the macro-MAE reduced
+S4
+from 0.119 to 0.116 for FedAvg and from 0.116 to 0.114 for FedProx. Additionally, under the
+same local-epoch setting E = 5, FedProx had a lower MAE than FedAvg (0.114 versus 0.116).
+These results are consistent with additional local training and proximal regularization affecting
+optimization, but validation results alone are insufficient to prove which mechanism caused the
+changes.
+Increasing the number of local epochs (E) allows each client to train longer between server
+aggregations. However, this alone does not establish communication efficiency. The E = 5
+configurations used approximately five times as much local training per communication round
+as E = 1 and were not compute-matched to centralized training. These exploratory comparisons
+therefore do not establish comparative computational or communication efficiency. The E = 5
+and FedAvg results remain outside the pre-specified confirmatory comparison and do not support
+the main non-inferiority conclusion under its margin of 0.005.
+S5. Non-Inferiority Margin Sensitivity
+Table S5 reports a post-hoc sensitivity check of the non-inferiority decision across alternative
+margins. The primary margin ∆ = 0.005 was pre-specified; all other margins were evaluated
+post hoc and do not replace the primary analysis.
+Table S5: Sensitivity of the non-inferiority decision to the margin. The upper confidence interval endpoint is
+unchanged because the fitted models, predictions, and bootstrap analysis for the primary union-calendar design are
+unchanged. The margin ∆ = 0.005 is the pre-specified primary margin; all other margins are post-hoc sensitivity
+checks.
+∆ CF percentage points Upper 95% CI Non-inferiority Role
+0 0 -0.000537 Pass Post-hoc sensitivity
+0.0025 0.25 -0.000537 Pass Post-hoc sensitivity
+0.005 0.5 -0.000537 Pass Pre-specified primary
+0.0075 0.75 -0.000537 Pass Post-hoc sensitivity
+0.010 1.0 -0.000537 Pass Post-hoc sensitivity
+S6. Evaluation Metric Definitions
+Let yk,i and ˆyk,i denote the observed and predicted capacity factors for observation i of client
+k, and let nk be the number of evaluated observations for that client. MAE measures the average
+absolute forecasting error in capacity-factor units:
+MAEk = 1 nk
+nk∑
+i=1
+|yk,i − ˆyk,i| . (S1)
+S5
+Because capacity factor is dimensionless and normalized by station capacity, MAE values are
+directly comparable across clients of different sizes. RMSE is defined as
+RMSEk =
+vuu√ 1
+nk
+nk∑
+i=1
+(yk,i − ˆyk,i)2. (S2)
+Squaring the residuals gives greater weight to large errors, so RMSE complements MAE by
+indicating whether forecasts occasionally have particularly large errors. Lower values of both
+metrics indicate better performance.
+For target hour T , the 24-hour persistence forecast is
+ˆypers k,T = yk,T −24 h. (S3)
+The skill score is based on MAE rather than RMSE:
+Skillk = 1 − MAEk,model
+MAEk,pers
+. (S4)
+Positive, zero, and negative skill scores indicate better, equal, and worse performance than per-
+sistence, respectively. A score of 0.20 corresponds to a 20% reduction in MAE. Persistence has
+a skill score of zero by construction.
+For a client-level metric qk, the macro-average is
+qmacro = 1 K
+K∑
+k=1
+qk, (S5)
+Each of the K = 7 clients contributes equally, regardless of its evaluation-set size. Pooled MAE
+is defined as
+MAEpooled = 1∑K
+k=1 nk
+K∑
+k=1
+nk∑
+i=1
+|yk,i − ˆyk,i| , (S6)
+This formulation weights observations equally and therefore gives greater influence to clients
+with larger evaluation sets.
+S6

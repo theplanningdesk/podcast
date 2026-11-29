@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-22",
- "since": "2026-09-08",
+ "generated": "2026-11-29",
+ "since": "2026-09-15",
  "lanes": {
-  "Journals": 231,
+  "Journals": 239,
   "arXiv": 400
  },
  "papers": [
@@ -47,46 +47,6 @@
     "reports a quantified result"
    ],
    "text_file": "papers/W7221014894.txt"
-  },
-  {
-   "openalex": "W7225117494",
-   "doi": "https://doi.org/10.1016/j.ijpe.2026.110258",
-   "title": "Impact of privacy-preserving horizontal retailer information sharing on the bullwhip effect in supply chains with multiple retailers",
-   "date": "2026-11-02",
-   "type": "article",
-   "venue": "International Journal of Production Economics",
-   "publisher": "Elsevier BV",
-   "authors": [
-    "Martin Hrušovský",
-    "Emel Arıkan",
-    "Lena Silbermayr"
-   ],
-   "institutions": [
-    "Vienna University of Economics and Business"
-   ],
-   "countries": [
-    "AT"
-   ],
-   "licence": "cc-by",
-   "landing": "https://doi.org/10.1016/j.ijpe.2026.110258",
-   "pdfs": [
-    "https://www.sciencedirect.com/science/article/pii/S092552732600349X/pdf"
-   ],
-   "cited_by": 0,
-   "language": "en",
-   "abstract": "Experiences from real-world supply chains as well as exhaustive research show that the lack of coordination within supply chains leads to bullwhip effect, in which the magnitude of fluctuations in orders increases in the upstream direction from retailer to the supplier. One potential solution for addressing this phenomenon is information sharing between supply chain actors that can reduce the impact of fluctuations in customer demand on the supply chain. However, sharing too much information might lead to higher vulnerability of stakeholders in negotiations with their partners or to an unwanted leakage of information to competitors. Therefore, relevant actors are often reluctant to share the necessary information. To overcome these problems, we propose a horizontal information sharing model where retailers share demand information in form of average values between each other without revealing the exact values of each individual partner. This could be achieved by, e.g., applying costly cryptographic methods. Therefore, we evaluate the potential effects of this type of information sharing on the whole supply chain by developing a simulation model representing a 4-echelon supply chain, which consists of multiple customers, each served by their own retailer, one wholesaler, one manufacturer and one supplier. We investigate the effect of horizontal information sharing of average customer demand among the retailers on the bullwhip effect and show its effects on the different supply chain actors. In addition, the influences of demand variability and demand correlations between customers, different forecasting methods, safety stock approaches, stochastic lead times and the number of retailers sharing the information on the bullwhip effect are analyzed.",
-   "lanes": [
-    "Forecasting",
-    "Inventory",
-    "Resilience and risk"
-   ],
-   "score": 8.5,
-   "why": [
-    "Nordic/DACH authors (AT)",
-    "established journal",
-    "practice signals: manufacturer, real-world, retailer"
-   ],
-   "text_file": "papers/W7225117494.txt"
   },
   {
    "openalex": "W7220372069",
@@ -301,8 +261,8 @@
    "title": "SLiDE: Structured Linear Dynamics for Forecasting with Exogenous Inputs",
    "date": "2026-11-14",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
-   "publisher": "Cornell University",
+   "venue": "arXiv",
+   "publisher": "arXiv",
    "authors": [
     "Sebastian Pütz",
     "Theodore Glavas",
@@ -391,8 +351,8 @@
    "title": "Quantifying the added value of human forecaster discussions for tropical cyclone intensity prediction",
    "date": "2026-11-16",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
-   "publisher": "Cornell University",
+   "venue": "arXiv",
+   "publisher": "arXiv",
    "authors": [
     "Ilia Azizi",
     "Frederick Iat‐Hin Tam",
@@ -546,67 +506,13 @@
    "text_file": ""
   },
   {
-   "openalex": "W7214065991",
-   "doi": "https://doi.org/10.1029/2026av002524",
-   "title": "PROSWIN: Probabilistic Solar Wind Speed Forecasting Using Deep Distributional Regression From Solar Images",
-   "date": "2026-10-30",
-   "type": "preprint",
-   "venue": "AGU Advances",
-   "publisher": "Wiley",
-   "authors": [
-    "Daniel Collin",
-    "Yuri Shprits",
-    "Luca Chiarabini",
-    "Stefan J. Hofmeister",
-    "Nadja Klein",
-    "Guillermo Gallego"
-   ],
-   "institutions": [
-    "GFZ Helmholtz Centre for Geosciences",
-    "Technische Universität Berlin",
-    "University of California, Los Angeles",
-    "University of Potsdam",
-    "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
-    "Columbia University",
-    "Karlsruhe Institute of Technology",
-    "Einstein Center Digital Future"
-   ],
-   "countries": [
-    "DE",
-    "US"
-   ],
-   "licence": "cc-by",
-   "landing": "https://doi.org/10.1029/2026av002524",
-   "pdfs": [
-    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2026AV002524",
-    "https://publikationen.bibliothek.kit.edu/1000198768/195035066",
-    "https://elib.dlr.de/228460/1/Collin_et_al.pdf",
-    "https://arxiv.org/pdf/2609.26683",
-    "https://gfzpublic.gfz.de/pubman/item/item_5038891_1/component/file_5040444/5038891.pdf"
-   ],
-   "cited_by": 1,
-   "language": "en",
-   "abstract": "Accurately predicting fast solar wind conditions is challenging, as uncertainties are large and unquantified by traditional single‐value prediction models. In particular, the risks of high‐speed solar wind streams (HSSs), which can cause damage to technological infrastructure, cannot be reliably assessed without probabilistic forecasts. We present PROSWIN, a probabilistic machine learning model that forecasts the hourly solar wind speed (SWS) at Earth with a 4‐day lead time. The approach combines solar images and magnetograms using a deep neural network coupled to a distributional regression algorithm. Because standard error metrics underweight the relevance of HSS peaks, we further introduce the prediction score (PS) , a model‐selection metric that jointly rewards timeline and HSS peak accuracy. On 14 years of data, our forecast achieves very well‐calibrated uncertainties (<1% average absolute coverage deviation). Using the continuous ranked probability score (CRPS), a metric that assesses distributional accuracy, we obtain a timeline CRPS of 41.0 km/s, an HSS peak CRPS of 45.3 km/s, and a PS of 42.3 km/s. We find that the 171 Å channel is an important complement to the typically used 193 and 211 Å channels and that the PS for model selection improves the applicability of the model. Compared to selected models from the literature, ours is the only one that is accurate for both timeline and HSS peak values, rather than trading one off against the other. These results support the advantages of probabilistic over single‐value solar wind models. The introduced methods are also transferable to other forecasting problems.",
-   "lanes": [
-    "Forecasting",
-    "AI in planning"
-   ],
-   "score": 5.6,
-   "why": [
-    "Nordic/DACH authors (DE)",
-    "preprint, not peer-reviewed",
-    "reports a quantified result"
-   ],
-   "text_file": "papers/W7214065991.txt"
-  },
-  {
    "openalex": "W7235020845",
    "doi": "https://doi.org/10.48550/arxiv.2611.19421",
    "title": "Federated versus Centralized PV Capacity-Factor Forecasting: A Non-Inferiority Study Across Seven Stations in North Macedonia",
    "date": "2026-11-14",
    "type": "preprint",
-   "venue": "arXiv (Cornell University)",
-   "publisher": "Cornell University",
+   "venue": "arXiv",
+   "publisher": "arXiv",
    "authors": [
     "Amar Kumar Mandal",
     "Yuvraj Chaudhary",
@@ -641,7 +547,7 @@
     "preprint, not peer-reviewed",
     "reports a quantified result"
    ],
-   "text_file": ""
+   "text_file": "papers/W7235020845.txt"
   },
   {
    "openalex": "W4414595207",
@@ -679,7 +585,7 @@
     "practice signals: case study",
     "reports a quantified result"
    ],
-   "text_file": ""
+   "text_file": "papers/W4414595207.txt"
   },
   {
    "openalex": "W7230603687",
@@ -719,6 +625,48 @@
     "established journal",
     "practice signals: real world",
     "reports a quantified result"
+   ],
+   "text_file": ""
+  },
+  {
+   "openalex": "W7220409911",
+   "doi": "https://doi.org/10.1080/01605682.2026.2740710",
+   "title": "Supply chain risk identification using AI-powered topic modelling: implications for demand forecasting in oil and gas companies",
+   "date": "2026-10-05",
+   "type": "article",
+   "venue": "Journal of the Operational Research Society",
+   "publisher": "Palgrave Macmillan",
+   "authors": [
+    "Arda Gezdur",
+    "Jyotirmoyee Bhattacharjya",
+    "Anastasios Panagiotelis",
+    "Hriddhi Doley"
+   ],
+   "institutions": [
+    "The University of Sydney",
+    "Monash University"
+   ],
+   "countries": [
+    "AU"
+   ],
+   "licence": "cc-by-nc-nd",
+   "landing": "https://doi.org/10.1080/01605682.2026.2740710",
+   "pdfs": [
+    "https://www.tandfonline.com/doi/pdf/10.1080/01605682.2026.2740710?needAccess=true"
+   ],
+   "cited_by": 1,
+   "language": "en",
+   "abstract": "The oil and gas industry is highly exposed to political, economic, and supply–demand disruptions, making early risk identification critical for supply chain performance. This study applies AI-enabled topic modelling to extract risk indicators from large unstructured datasets and integrates them into gasoline demand forecasting models, showing how qualitative risk signals can improve uncertainty management in supply chains. Building on these insights, the paper proposes a generalisable three-stage methodological framework that formalises the pipeline from automated text-based risk identification through forecast validation to short-term operational adjustment. In this context, short-term operational adjustments include tactical changes to procurement, inventory levels, production scheduling, logistics routeing, and short-term hedging decisions made in response to risk-aware demand and volatility forecasts. The framework’s principal methodological contribution lies in operationalising AI-enabled text analytics within real-world supply chain planning processes through a formally specified decision-flow model. Results from the empirical validation on a 15-year gasoline demand dataset show that incorporating text-derived risk indicators, selected via rigorous feature selection, improves both point-forecast accuracy and density-forecast calibration relative to naive and seasonal baselines, offering transferable guidance for policymakers and industry stakeholders seeking to strengthen energy system resilience.",
+   "lanes": [
+    "Forecasting",
+    "Inventory",
+    "Production planning and scheduling",
+    "Resilience and risk"
+   ],
+   "score": 5.0,
+   "why": [
+    "established journal",
+    "practice signals: empirical, real-world"
    ],
    "text_file": ""
   },
@@ -763,89 +711,6 @@
    "why": [
     "established journal",
     "practice signals: empirical, implementation"
-   ],
-   "text_file": ""
-  },
-  {
-   "openalex": "W7220409911",
-   "doi": "https://doi.org/10.1080/01605682.2026.2740710",
-   "title": "Supply chain risk identification using AI-powered topic modelling: implications for demand forecasting in oil and gas companies",
-   "date": "2026-10-05",
-   "type": "article",
-   "venue": "Journal of the Operational Research Society",
-   "publisher": "Palgrave Macmillan",
-   "authors": [
-    "Arda Gezdur",
-    "Jyotirmoyee Bhattacharjya",
-    "Anastasios Panagiotelis",
-    "Hriddhi Doley"
-   ],
-   "institutions": [
-    "The University of Sydney",
-    "Monash University"
-   ],
-   "countries": [
-    "AU"
-   ],
-   "licence": "cc-by-nc-nd",
-   "landing": "https://doi.org/10.1080/01605682.2026.2740710",
-   "pdfs": [
-    "https://www.tandfonline.com/doi/pdf/10.1080/01605682.2026.2740710?needAccess=true"
-   ],
-   "cited_by": 0,
-   "language": "en",
-   "abstract": "The oil and gas industry is highly exposed to political, economic, and supply–demand disruptions, making early risk identification critical for supply chain performance. This study applies AI-enabled topic modelling to extract risk indicators from large unstructured datasets and integrates them into gasoline demand forecasting models, showing how qualitative risk signals can improve uncertainty management in supply chains. Building on these insights, the paper proposes a generalisable three-stage methodological framework that formalises the pipeline from automated text-based risk identification through forecast validation to short-term operational adjustment. In this context, short-term operational adjustments include tactical changes to procurement, inventory levels, production scheduling, logistics routeing, and short-term hedging decisions made in response to risk-aware demand and volatility forecasts. The framework’s principal methodological contribution lies in operationalising AI-enabled text analytics within real-world supply chain planning processes through a formally specified decision-flow model. Results from the empirical validation on a 15-year gasoline demand dataset show that incorporating text-derived risk indicators, selected via rigorous feature selection, improves both point-forecast accuracy and density-forecast calibration relative to naive and seasonal baselines, offering transferable guidance for policymakers and industry stakeholders seeking to strengthen energy system resilience.",
-   "lanes": [
-    "Forecasting",
-    "Inventory",
-    "Production planning and scheduling",
-    "Resilience and risk"
-   ],
-   "score": 4.9,
-   "why": [
-    "established journal",
-    "practice signals: empirical, real-world"
-   ],
-   "text_file": ""
-  },
-  {
-   "openalex": "W7212026277",
-   "doi": "https://doi.org/10.1007/s10479-026-07397-2",
-   "title": "A sustainability-aware optimization framework for port-hinterland truck scheduling",
-   "date": "2026-09-09",
-   "type": "article",
-   "venue": "Annals of Operations Research",
-   "publisher": "Springer Science+Business Media",
-   "authors": [
-    "Ali Mokhtari Moghadam",
-    "Trung Thành Nguyễn",
-    "Massoud Mohsendokht",
-    "Jin Wang",
-    "Zaili Yang"
-   ],
-   "institutions": [
-    "Liverpool John Moores University"
-   ],
-   "countries": [
-    "GB"
-   ],
-   "licence": "cc-by",
-   "landing": "https://doi.org/10.1007/s10479-026-07397-2",
-   "pdfs": [
-    "https://link.springer.com/content/pdf/10.1007/s10479-026-07397-2.pdf",
-    "https://researchonline.ljmu.ac.uk/id/eprint/29486/1/A%20sustainability-aware%20optimization%20framework%20for%20port-hinterland%20truck%20scheduling.pdf"
-   ],
-   "cited_by": 2,
-   "language": "en",
-   "abstract": "Ports are critical gateways for trade and regional growth but also generate substantial externalities such as emissions, congestion, and safety risks. Growing maritime transport and port throughput intensify long-haul diesel truck traffic on hinterland access roads, causing peak-hour bottlenecks, long queues, and higher environmental impacts. Despite many proposed operational strategies, these challenges remain insufficiently addressed. This paper develops a mixed-integer linear programming (MILP) model for sustainable port-hinterland truck scheduling within an integrated chassis-based remote gate (CRG) and battery-electric trucks (BET) framework for short-haul transport. Using a major UK port case study with real traffic data, the model minimizes total logistics costs, including fixed investments, transport, waiting and idling times for short- and long-haul trucks, and $$\\hbox {CO}_2$$ CO 2 emissions. To handle large-scale instances, a two-stage adaptive genetic algorithm (TS-AGA) is proposed and benchmarked against the MILP and a two-stage simulated annealing approach. Collaborative and non-collaborative scheduling strategies are compared to assess the benefits of coordinated decision-making. Results show that collaborative scheduling reduces total system costs by about 13.6% by better synchronizing long-haul diesel truck arrivals with short-haul battery-electric truck operations. Sensitivity analysis further examines how long-haul travel-time uncertainty affects congestion and economic performance. Overall, the proposed MILP model and TS-AGA solution approach demonstrate that coordinated truck scheduling can substantially improve the operational efficiency and sustainability of CRG-BET-based port-hinterland systems. By jointly optimizing long-haul and short-haul operations under collaborative and uncertainty-aware strategies, the study offers a practical and scalable scheduling methodology to reduce logistics costs, congestion, and emissions while supporting sustainable port-city connectivity.",
-   "lanes": [
-    "Production planning and scheduling"
-   ],
-   "score": 4.9,
-   "why": [
-    "established journal",
-    "practice signals: case study",
-    "reports a quantified result"
    ],
    "text_file": ""
   },
@@ -993,7 +858,7 @@
     "TR",
     "US"
    ],
-   "licence": "cc-by-nc-nd",
+   "licence": "cc-by",
    "landing": "https://doi.org/10.1016/j.sca.2026.100243",
    "pdfs": [
     "https://www.sciencedirect.com/science/article/pii/S294986352600052X/pdf"
@@ -1044,6 +909,122 @@
    "why": [
     "established journal",
     "practice signals: empirical, real-world, retailer"
+   ],
+   "text_file": ""
+  },
+  {
+   "openalex": "W7221630436",
+   "doi": "https://doi.org/10.1080/00207543.2026.2744927",
+   "title": "MTA model for finished goods inventory management aimed at minimising inventory costs and maximising product availability",
+   "date": "2026-10-13",
+   "type": "article",
+   "venue": "International Journal of Production Research",
+   "publisher": "Taylor & Francis",
+   "authors": [
+    "Anna Kosieradzka",
+    "Cezary Szwed",
+    "Olga V. Sinitsyna"
+   ],
+   "institutions": [
+    "Warsaw University of Technology"
+   ],
+   "countries": [
+    "PL"
+   ],
+   "licence": "cc-by-nc-nd",
+   "landing": "https://doi.org/10.1080/00207543.2026.2744927",
+   "pdfs": [
+    "https://www.tandfonline.com/doi/pdf/10.1080/00207543.2026.2744927?needAccess=true"
+   ],
+   "cited_by": 0,
+   "language": "en",
+   "abstract": "This paper presents an original Make-to-Availability (MTA) model for repetitive production, identifying conditions where it outperforms the classical Make-to-Stock (MTS) model. While the MTA concept originated from the Theory of Constraints, it lacked detailed operational definitions. The authors define these parameters and conduct a comparative study using computer simulations based on a real industrial automation enterprise to ensure high-fidelity test parameters. The primary objective is to find an optimal trade-off between conflicting metrics: minimising operational costs and maximising product availability. Unlike cyclical MTS, the dynamic MTA model continuously monitors inventory across three buffer zones. Production triggers and prioritisation depend on buffer penetration, synchronising output with demand while actively managing capacity. The study employs a multi-criteria objective function to evaluate these models under varying demand and capacity loading. Although based on a single case study – a recognised method for testing innovative models – the findings offer analytical generalisations for high-volume consumer goods manufacturing. To enhance credibility, a bootstrap analysis was incorporated for statistical verification, demonstrating result stability. Findings show MTA’s superiority under high demand volatility and capacity constraints, where it significantly improves customer service levels while avoiding excessive inventory costs and capital engagement.",
+   "lanes": [
+    "Inventory"
+   ],
+   "score": 4.4,
+   "why": [
+    "established journal",
+    "practice signals: case study, industrial"
+   ],
+   "text_file": ""
+  },
+  {
+   "openalex": "W7236856269",
+   "doi": "https://doi.org/10.1016/j.sca.2026.100254",
+   "title": "A systematic review of artificial intelligence and simulation analytics for decision support in supply chain and industrial systems",
+   "date": "2026-11-19",
+   "type": "article",
+   "venue": "Supply Chain Analytics",
+   "publisher": "Elsevier BV",
+   "authors": [
+    "Filippo Ghisi",
+    "Marco Gotelli",
+    "Xhulia Sina",
+    "Vittorio Solina",
+    "Flavio Tonelli"
+   ],
+   "institutions": [
+    "University of Genoa",
+    "University of Calabria"
+   ],
+   "countries": [
+    "IT"
+   ],
+   "licence": "cc-by",
+   "landing": "https://doi.org/10.1016/j.sca.2026.100254",
+   "pdfs": [
+    "https://www.sciencedirect.com/science/article/pii/S2949863526000634/pdf",
+    "https://unige.iris.cineca.it/bitstream/11567/1327518/1/1-s2.0-S2949863526000634-main.pdf"
+   ],
+   "cited_by": 0,
+   "language": "en",
+   "abstract": "The increasing complexity, uncertainty, and interconnectedness of industrial operations and supply chains have created a need for decision-support approaches capable of combining predictive intelligence with dynamic system analysis. This systematic review investigates how Artificial Intelligence (AI) and Modeling and Simulation (M&S) are being integrated to support operational decision-making in industrial and supply-chain environments. A PRISMA-guided literature review was conducted using Scopus for the 2022-2026 period, followed by bibliometric analysis and full-text screening of studies addressing practical industrial applications. The analysis identifies five major research streams: machine learning for predictive modeling, AI-enabled supply-chain optimization, AI-Internet of Things integration, Digital Twins for smart manufacturing, and decision-making for sustainability and resilience. Across these domains, AI is increasingly used for prediction, anomaly detection, scheduling, optimization, and adaptive control, while M&S provides scenario evaluation, uncertainty representation, and a controlled environment for testing decisions. However, the reviewed literature remains fragmented: most studies integrate only two of the relevant technological layers, while fully integrated architectures combining AI, simulation, Digital Twins, and operational decision support remain scarce. The review therefore proposes a four-dimensional integration taxonomy based on methodological core, integration maturity, intelligence and autonomy, and operational scope. The findings highlight the need for stronger validation, explainability, human oversight, cybersecurity, lifecycle cost assessment, and energy-aware design before highly autonomous industrial decision-support systems can be deployed reliably at scale.",
+   "lanes": [
+    "Production planning and scheduling",
+    "Resilience and risk",
+    "AI in planning"
+   ],
+   "score": 4.2,
+   "why": [
+    "established journal",
+    "practice signals: industrial"
+   ],
+   "text_file": ""
+  },
+  {
+   "openalex": "W7235845239",
+   "doi": "https://doi.org/10.1016/j.cie.2026.112520",
+   "title": "Graph-based attack-path identification for smart and resilient additive manufacturing supply chains",
+   "date": "2026-11-18",
+   "type": "article",
+   "venue": "Computers & Industrial Engineering",
+   "publisher": "Elsevier BV",
+   "authors": [
+    "Mahender Kumar",
+    "Gregory Epiphaniou",
+    "Carsten R. Maple"
+   ],
+   "institutions": [
+    "University of Warwick"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "licence": "cc-by",
+   "landing": "https://doi.org/10.1016/j.cie.2026.112520",
+   "pdfs": [],
+   "cited_by": 0,
+   "language": "en",
+   "abstract": "Additive manufacturing (AM) supply chains are increasingly cyber–physical, data-driven, and interconnected. While this integration enables smart and sustainable operations, it also enlarges the attack surface: subtle compromises to CAD files, firmware, build parameters, or cloud workflows can cascade into quality losses, scrap, unplanned downtime, and supplier disruption that traditional point monitoring struggles to anticipate. We present metA4API , a decision-support framework that leverages meta-path and meta-graph analysis over a Threat Intelligence Knowledge Graph (TIKG) to model, detect, and prioritise multi-stage cyber attack routes across AM supply chains. Heterogeneous entities (e.g., threat actors, vulnerabilities, files, devices, platforms, and attack methods) are unified in an industrial knowledge graph; a novel Meta-Graph instance-based Threat Similarity (MeGiTS) measure captures higher-order dependencies and feeds a MeGiTS-weighted graph convolutional network (GCN) to learn risk patterns that are both accurate and explainable. Outputs are ranked using eigenvector centrality to focus analysts on high-impact attack paths and associated Indicators of Compromise (IOCs), supporting actionable decisions such as inspection gating, maintenance scheduling, supplier quarantine, and production rescheduling. Evaluation on the curated AM-focused CTI corpus indicates that metA4API improves Macro-F1 and Micro-F1 over the selected CTI extraction and graph-learning baselines under the reported evaluation setting, while providing interpretable graph-based evidence for analyst validation. By connecting cyber detections to operational decision points, the framework offers a decision-support basis for identifying cyber–physical attack paths that may contribute to disruption, scrap, rework, and recovery delays when not mitigated.",
+   "lanes": [
+    "Production planning and scheduling",
+    "Resilience and risk"
+   ],
+   "score": 4.2,
+   "why": [
+    "established journal",
+    "practice signals: industrial"
    ],
    "text_file": ""
   }
