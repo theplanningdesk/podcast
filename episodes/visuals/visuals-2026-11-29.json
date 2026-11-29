@@ -1,0 +1,1515 @@
+{
+  "stem": "2026-11-29",
+  "cues": [
+    {
+      "line": 0,
+      "kicker": "US Trade Representative",
+      "headline": "15% Section 301 tariff proposed on EU goods",
+      "kpis": [
+        {
+          "value": 15,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "proposed duty on EU goods",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Proposed Section 301 rate, % (up to)",
+          "items": [
+            {
+              "label": "EU",
+              "value": 15,
+              "highlight": true
+            },
+            {
+              "label": "Switzerland",
+              "value": 15
+            },
+            {
+              "label": "Japan",
+              "value": 15
+            },
+            {
+              "label": "China",
+              "value": 20
+            }
+          ],
+          "suffix": "%"
+        }
+      },
+      "source": "Baker McKenzie"
+    },
+    {
+      "line": 2,
+      "kicker": "This week",
+      "headline": "Four threads",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "US tariff proposal",
+              "detail": "15% for the EU, comments by 5 January",
+              "say": "U S tariff proposal"
+            },
+            {
+              "label": "German capacity",
+              "detail": "Defence, chips and raw materials",
+              "say": "German industry booking capacity"
+            },
+            {
+              "label": "AI agents in planning",
+              "detail": "People still sign off",
+              "say": "A I agents moving into planning"
+            },
+            {
+              "label": "Headcount and footprint",
+              "detail": "Automation and plant cuts",
+              "say": "automation and plant cuts"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 4,
+      "at": "our voices are synthetic",
+      "keep": true,
+      "kicker": "About this show",
+      "headline": "Made with AI, synthetic voices",
+      "sub": "AI agents gather the news. Anna and Erik are synthetic voices."
+    },
+    {
+      "line": 5,
+      "keep": true,
+      "kicker": "This week",
+      "headline": "AI agents at work, automation in the headcount plan"
+    },
+    {
+      "line": 6,
+      "kicker": "Washington, Section 301",
+      "headline": "New tariffs proposed on 14 economies",
+      "sub": "After this year's probes into structural excess manufacturing capacity.",
+      "kpis": [
+        {
+          "value": 14,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "economies on the list",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Proposed Section 301 rate, % (up to)",
+          "items": [
+            {
+              "label": "EU",
+              "value": 15,
+              "highlight": true
+            },
+            {
+              "label": "Switzerland",
+              "value": 15
+            },
+            {
+              "label": "Japan",
+              "value": 15
+            },
+            {
+              "label": "China",
+              "value": 20
+            }
+          ],
+          "suffix": "%"
+        }
+      },
+      "source": "Baker McKenzie"
+    },
+    {
+      "line": 7,
+      "keep": true,
+      "kicker": "Proposed rates",
+      "headline": "EU 15%, Switzerland and Japan up to 15%, China up to 20%",
+      "kpis": [
+        {
+          "value": 15,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "EU, on top of normal duties",
+          "accent": true
+        },
+        {
+          "value": 20,
+          "prefix": "up to ",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "China"
+        }
+      ]
+    },
+    {
+      "line": 8,
+      "kicker": "Section 301 timeline",
+      "headline": "Comments by 5 January, hearings from 25 January",
+      "sub": "Section 232 goods exempt for all but China. Norway is not on the list.",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "25 Nov",
+              "detail": "Proposal published",
+              "say": "Goods already under"
+            },
+            {
+              "label": "5 Jan",
+              "detail": "Written comments due",
+              "say": "fifth of January"
+            },
+            {
+              "label": "25 Jan",
+              "detail": "Hearings start",
+              "say": "hearings start"
+            },
+            {
+              "label": "Not set",
+              "detail": "Effective date",
+              "say": "no effective date",
+              "alert": true
+            }
+          ]
+        }
+      },
+      "source": "Baker McKenzie"
+    },
+    {
+      "line": 9,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Put a 15% US duty scenario in the January S&OP cycle"
+    },
+    {
+      "line": 11,
+      "kicker": "VDMA, VDA and others",
+      "headline": "A joint trading house for critical raw materials",
+      "sub": "Pooled purchasing to cut dependence on China.",
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 2,
+          "points": [
+            {
+              "name": "Wetzlar (Hensoldt Theon)",
+              "lat": 50.56,
+              "lon": 8.5
+            },
+            {
+              "name": "Kassel Airport (Rheinmetall)",
+              "lat": 51.41,
+              "lon": 9.38
+            },
+            {
+              "name": "Frankfurt (VDMA)",
+              "lat": 50.11,
+              "lon": 8.68,
+              "muted": true
+            },
+            {
+              "name": "Berlin (VDA)",
+              "lat": 52.52,
+              "lon": 13.4,
+              "muted": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "produktion.de"
+    },
+    {
+      "line": 12,
+      "keep": true,
+      "kicker": "Hensoldt Theon, Wetzlar",
+      "headline": "New night-vision line against firm orders",
+      "kpis": [
+        {
+          "value": 178500,
+          "prefix": "more than ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "sets on firm order, Germany and Belgium",
+          "accent": true
+        }
+      ],
+      "source": "produktion.de"
+    },
+    {
+      "line": 13,
+      "kicker": "ams OSRAM, Kulim 2, Malaysia",
+      "headline": "Samsung Display reserves a capacity corridor",
+      "kpis": [
+        {
+          "value": 210,
+          "prefix": "€",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "Samsung Display equity stake",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 3,
+          "points": [
+            {
+              "name": "Kulim 2 fab",
+              "lat": 5.37,
+              "lon": 100.56,
+              "alert": true
+            },
+            {
+              "name": "Penang",
+              "lat": 5.41,
+              "lon": 100.33,
+              "muted": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "ams-OSRAM"
+    },
+    {
+      "line": 14,
+      "kicker": "Rheinmetall, Kassel Airport",
+      "headline": "Ground broken on a 38,000 m² logistics hub",
+      "sub": "First areas due by the end of June 2027.",
+      "kpis": [
+        {
+          "value": 38000,
+          "prefix": "",
+          "suffix": " m²",
+          "decimals": 0,
+          "label": "logistics and training hub",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 1.2,
+          "points": [
+            {
+              "name": "Kassel Airport, Calden",
+              "lat": 51.41,
+              "lon": 9.38,
+              "alert": true
+            },
+            {
+              "name": "Kassel",
+              "lat": 51.31,
+              "lon": 9.48,
+              "muted": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "produktion.de"
+    },
+    {
+      "line": 15,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Expect tighter allocations and longer DACH quotes in 2027"
+    },
+    {
+      "line": 16,
+      "kicker": "Capgemini Research Institute",
+      "headline": "More large firms run supply chain AI agents",
+      "sub": "Survey of 1,000 executives at firms with over $1bn revenue, 13 countries.",
+      "kpis": [
+        {
+          "value": 22,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "piloting or running agents",
+          "accent": true
+        },
+        {
+          "value": 16,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "a year earlier"
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Firms piloting or running supply chain AI agents, %",
+          "items": [
+            {
+              "label": "2025",
+              "value": 16
+            },
+            {
+              "label": "2026",
+              "value": 22,
+              "highlight": true
+            }
+          ],
+          "suffix": "%"
+        }
+      },
+      "source": "Capgemini"
+    },
+    {
+      "line": 17,
+      "at": "In Germany, a B M E pulse check",
+      "kicker": "BME pulse check, Germany",
+      "headline": "Two in three firms use AI in procurement",
+      "kpis": [
+        {
+          "value": 67,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "use at least one AI tool in procurement",
+          "accent": true
+        }
+      ],
+      "source": "BME"
+    },
+    {
+      "line": 18,
+      "kicker": "The week's research",
+      "headline": "Agents design methods, solvers carry the load",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "Design methods",
+              "detail": "Policies and solving strategies",
+              "say": "design methods"
+            },
+            {
+              "label": "Draft decisions",
+              "detail": "Recommendations, not orders",
+              "say": "draft decisions"
+            },
+            {
+              "label": "People and solvers",
+              "detail": "Carry the daily load",
+              "say": "people and proven solvers"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 19,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Build method reviews and a named approver into pilots"
+    },
+    {
+      "line": 20,
+      "kicker": "Procter & Gamble",
+      "headline": "Up to 30% of product-supply staff gone by 2030",
+      "kpis": [
+        {
+          "value": 30,
+          "prefix": "up to ",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "product-supply headcount by 2030",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Product-supply headcount, index",
+          "items": [
+            {
+              "label": "Today",
+              "value": 100
+            },
+            {
+              "label": "2030, at most",
+              "value": 70,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "Supply Chain Dive"
+    },
+    {
+      "line": 21,
+      "kicker": "Norsk Hydro",
+      "headline": "Workforce adjustment done, extrusion footprint still shrinking",
+      "kpis": [
+        {
+          "value": 1,
+          "prefix": "NOK ",
+          "suffix": "bn",
+          "decimals": 0,
+          "label": "annual run-rate savings",
+          "accent": true
+        }
+      ],
+      "source": "Norsk Hydro"
+    },
+    {
+      "line": 22,
+      "kicker": "UPM and Sappi",
+      "headline": "EU signals the graphic-paper joint venture is unlikely",
+      "sub": "Capacity will come out mill by mill. Expect closures announced one at a time.",
+      "source": "UPM"
+    },
+    {
+      "line": 24,
+      "kicker": "For planners",
+      "headline": "Plan headcount and footprint together for 2030",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Procter & Gamble",
+              "detail": "Up to 30% of product-supply staff by 2030",
+              "say": "people and plants"
+            },
+            {
+              "label": "Norsk Hydro",
+              "detail": "NOK 1bn saved, smaller extrusion footprint",
+              "say": "headcount"
+            },
+            {
+              "label": "UPM and Sappi",
+              "detail": "Merger route closed",
+              "say": "savings target"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 25,
+      "kicker": "German raw-materials trading house",
+      "headline": "Pooled buying for steadier supply and less risk",
+      "sub": "No timeline, budget or list of materials yet.",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "Pool purchasing",
+              "say": "pool purchasing"
+            },
+            {
+              "label": "Stabilise supply",
+              "say": "stabilise supply"
+            },
+            {
+              "label": "Cut supply risk",
+              "say": "cut supply risk"
+            }
+          ]
+        }
+      },
+      "source": "produktion.de"
+    },
+    {
+      "line": 26,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Rethink safety stock and dual sourcing for rare earths"
+    },
+    {
+      "line": 27,
+      "kicker": "ams OSRAM and Samsung Display",
+      "headline": "Anchor funding covers running and part of fixed costs",
+      "sub": "Annual revenue in the high double-digit millions of euros, the company says.",
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 3,
+          "points": [
+            {
+              "name": "Kulim 2 fab",
+              "lat": 5.37,
+              "lon": 100.56,
+              "alert": true
+            },
+            {
+              "name": "Penang",
+              "lat": 5.41,
+              "lon": 100.33,
+              "muted": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "ams-OSRAM"
+    },
+    {
+      "line": 28,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Other customers compete for what's left of Kulim 2"
+    },
+    {
+      "line": 29,
+      "kicker": "Rheinmetall and Panattoni, Kassel",
+      "headline": "A logistics hub built before the volumes arrive",
+      "kpis": [
+        {
+          "value": 9,
+          "prefix": "about ",
+          "suffix": " ha",
+          "decimals": 0,
+          "label": "hectare plot"
+        },
+        {
+          "value": 200,
+          "prefix": "up to ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "jobs planned",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 1.2,
+          "points": [
+            {
+              "name": "Kassel Airport, Calden",
+              "lat": 51.41,
+              "lon": 9.38,
+              "alert": true
+            },
+            {
+              "name": "Kassel",
+              "lat": 51.31,
+              "lon": 9.48,
+              "muted": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "produktion.de, Rheinmetall"
+    },
+    {
+      "line": 30,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Northern Hesse call-offs redrawn from mid-2027"
+    },
+    {
+      "line": 31,
+      "kicker": "Under Armour",
+      "headline": "From a quarter fewer SKUs to half the assortment",
+      "kpis": [
+        {
+          "value": 50,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "target assortment cut",
+          "accent": true
+        },
+        {
+          "value": 25,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "SKU cut already done"
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Assortment size, index",
+          "items": [
+            {
+              "label": "Before",
+              "value": 100
+            },
+            {
+              "label": "After first cut",
+              "value": 75
+            },
+            {
+              "label": "New target",
+              "value": 50,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "Supply Chain Dive"
+    },
+    {
+      "line": 32,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "A smaller range is the cheapest inventory lever"
+    },
+    {
+      "line": 33,
+      "kicker": "TSMC, Texas",
+      "headline": "A $22.6bn advanced wafer site proposed",
+      "kpis": [
+        {
+          "value": 22.6,
+          "prefix": "$",
+          "suffix": "bn",
+          "decimals": 1,
+          "label": "proposed investment",
+          "accent": true
+        },
+        {
+          "value": 3200,
+          "prefix": "more than ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "acres"
+        }
+      ],
+      "source": "Manufacturing Dive"
+    },
+    {
+      "line": 34,
+      "kicker": "For planners",
+      "headline": "Expect US allocation priority for advanced chips",
+      "sub": "Plan buffers for advanced components."
+    },
+    {
+      "line": 35,
+      "kicker": "LEGO Group",
+      "headline": "A factory close to each major market",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Portugal",
+              "detail": "Newest factory, automated",
+              "say": "Portugal"
+            },
+            {
+              "label": "United States",
+              "detail": "Plant due to open soon",
+              "say": "U S plant"
+            },
+            {
+              "label": "2027",
+              "detail": "Plans discussed by COO Carsten Rasmussen",
+              "say": "plans for 2027"
+            }
+          ]
+        }
+      },
+      "source": "Manufacturing Dive"
+    },
+    {
+      "line": 36,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Regional demand planning becomes the main job"
+    },
+    {
+      "line": 37,
+      "kicker": "OptinAGI research blog",
+      "headline": "One coding agent takes on all of MIPLIB 2017",
+      "sub": "OpenAI's Codex CLI, web and network off, four open-source solvers, two hours per instance.",
+      "kpis": [
+        {
+          "value": 240,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "benchmark instances"
+        }
+      ],
+      "source": "OptinAGI"
+    },
+    {
+      "line": 38,
+      "kicker": "Disclosure",
+      "headline": "This show's AI agents run on Anthropic's Claude",
+      "sub": "The agent in this study is OpenAI's Codex, not Claude."
+    },
+    {
+      "line": 39,
+      "kicker": "MIPLIB 2017, instances proved",
+      "headline": "220 proved, close to the best commercial solver's 225",
+      "kpis": [
+        {
+          "value": 220,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "proved by agent and open-source solvers",
+          "accent": true
+        },
+        {
+          "value": 225,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "leading commercial solver"
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Instances solved to proof, of 240",
+          "items": [
+            {
+              "label": "Agent + open source",
+              "value": 220,
+              "highlight": true
+            },
+            {
+              "label": "Leading commercial",
+              "value": 225
+            },
+            {
+              "label": "HiGHS alone",
+              "value": 185
+            }
+          ]
+        }
+      },
+      "source": "OptinAGI, Mittelmann benchmark"
+    },
+    {
+      "line": 41,
+      "kicker": "Speed",
+      "headline": "Much slower, about 590 seconds against 71",
+      "kpis": [
+        {
+          "value": 590,
+          "prefix": "about ",
+          "suffix": " s",
+          "decimals": 0,
+          "label": "agent, shifted geometric mean",
+          "accent": true
+        },
+        {
+          "value": 71,
+          "prefix": "",
+          "suffix": " s",
+          "decimals": 0,
+          "label": "leading commercial solver"
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Shifted geometric mean time, seconds",
+          "items": [
+            {
+              "label": "Agent + open source",
+              "value": 590,
+              "highlight": true
+            },
+            {
+              "label": "Leading commercial",
+              "value": 71
+            }
+          ]
+        }
+      },
+      "source": "OptinAGI",
+      "sub": "About half the proofs came from reformulations and custom methods the agent built."
+    },
+    {
+      "line": 42,
+      "keep": true,
+      "kicker": "Caveats",
+      "headline": "One run per instance, different hardware, not every proof checked"
+    },
+    {
+      "line": 43,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Agent designs the method once, the daily run goes without it"
+    },
+    {
+      "line": 44,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Does the model match reality?"
+    },
+    {
+      "line": 45,
+      "kicker": "arXiv preprint",
+      "headline": "LLM agents rewrite simple inventory policies",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "Agent revises structure",
+              "say": "rewrite the structure"
+            },
+            {
+              "label": "Engine fits parameters",
+              "say": "fitted the parameters"
+            },
+            {
+              "label": "Score and compare",
+              "say": "scored them"
+            }
+          ]
+        }
+      },
+      "source": "arXiv 2611.29440"
+    },
+    {
+      "line": 46,
+      "keep": true,
+      "kicker": "Results",
+      "headline": "Beats simple benchmark policies across 15,600 cases",
+      "kpis": [
+        {
+          "value": 15600,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "test instances",
+          "accent": true
+        },
+        {
+          "value": 50,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "demand distributions"
+        }
+      ]
+    },
+    {
+      "line": 47,
+      "keep": true,
+      "kicker": "Proof",
+      "headline": "Beats every capped base-stock policy in one lost-sales case",
+      "sub": "Three-period lead time. Preprint, not peer reviewed."
+    },
+    {
+      "line": 48,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Readable policies, found by an agent, checked by a solver"
+    },
+    {
+      "line": 49,
+      "kicker": "Capgemini Research Institute",
+      "headline": "Only a quarter expect fully automated supply chains soon",
+      "kpis": [
+        {
+          "value": 25,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "expect full automation in 3 to 5 years",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Executives, %",
+          "items": [
+            {
+              "label": "Running agents",
+              "value": 22
+            },
+            {
+              "label": "Expect full automation",
+              "value": 25,
+              "highlight": true
+            },
+            {
+              "label": "Want human sign-off",
+              "value": 84
+            }
+          ],
+          "suffix": "%"
+        }
+      },
+      "source": "Capgemini",
+      "sub": "Design approval steps and exception rules into the pilot."
+    },
+    {
+      "line": 51,
+      "kicker": "Procter & Gamble",
+      "headline": "Supply Chain 3.0, built on automation and digital tools",
+      "kpis": [
+        {
+          "value": 30,
+          "prefix": "20 to ",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "manufacturing workforce cut, per Placera",
+          "accent": true
+        }
+      ],
+      "source": "Supply Chain Dive, Placera"
+    },
+    {
+      "line": 52,
+      "kicker": "For planners",
+      "headline": "A five-year staffing plan written around machines"
+    },
+    {
+      "line": 53,
+      "kicker": "Aurubis, Richmond, Georgia",
+      "headline": "Furnace fixes delay the new US smelter",
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 3,
+          "points": [
+            {
+              "name": "Richmond, Georgia",
+              "lat": 33.47,
+              "lon": -81.97,
+              "alert": true
+            },
+            {
+              "name": "Atlanta",
+              "lat": 33.75,
+              "lon": -84.39,
+              "muted": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "Aurubis",
+      "sub": "Full technical ramp-up now expected in the second half of 2028."
+    },
+    {
+      "line": 54,
+      "at": "Plan new-site capacity",
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Plan new sites on a ramp curve, keep the old route open"
+    },
+    {
+      "line": 55,
+      "kicker": "Norsk Hydro",
+      "headline": "More primary aluminium from Slovalco and Qatalum",
+      "kpis": [
+        {
+          "value": 70,
+          "prefix": "about ",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "Qatalum capacity",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 8,
+          "points": [
+            {
+              "name": "Slovalco, Slovakia",
+              "lat": 48.59,
+              "lon": 18.85,
+              "alert": true
+            },
+            {
+              "name": "Qatalum, Qatar",
+              "lat": 24.99,
+              "lon": 51.55,
+              "alert": true
+            },
+            {
+              "name": "Oslo",
+              "lat": 59.91,
+              "lon": 10.75,
+              "muted": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "Norsk Hydro"
+    },
+    {
+      "line": 56,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "More local metal, fewer profile suppliers, check which survive"
+    },
+    {
+      "line": 57,
+      "kicker": "Molson Coors and Primo Brands",
+      "headline": "Fuel hedging to steady logistics costs",
+      "sub": "Predictable, but costly and hard to execute, experts say.",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "line": 58,
+      "kicker": "For planners",
+      "headline": "Agree the S&OP volume before treasury locks the price",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "S&OP volume",
+              "say": "S and OP volume"
+            },
+            {
+              "label": "Finance and planning agree",
+              "say": "finance and planning"
+            },
+            {
+              "label": "Treasury locks the price",
+              "say": "treasury locks the price"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 59,
+      "kicker": "BME Gehaltsreport Einkauf 2026",
+      "headline": "Database and software skills pay more in procurement",
+      "kpis": [
+        {
+          "value": 1145,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "procurement staff surveyed",
+          "accent": true
+        }
+      ],
+      "source": "BME",
+      "sub": "Budget for the data-skills premium, or train for it in-house."
+    },
+    {
+      "line": 61,
+      "kicker": "LKAB and Stegra, Norrbotten",
+      "headline": "Letter of intent towards long-term pellet supply",
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 1.5,
+          "points": [
+            {
+              "name": "Kiruna (LKAB)",
+              "lat": 67.86,
+              "lon": 20.23
+            },
+            {
+              "name": "Malmberget",
+              "lat": 67.17,
+              "lon": 20.66,
+              "muted": true
+            },
+            {
+              "name": "Boden (Stegra)",
+              "lat": 65.82,
+              "lon": 21.69,
+              "alert": true
+            },
+            {
+              "name": "Luleå port",
+              "lat": 65.58,
+              "lon": 22.15,
+              "muted": true
+            }
+          ],
+          "routes": [
+            {
+              "style": "primary",
+              "label": "Ore line by rail",
+              "points": [
+                [
+                  20.23,
+                  67.86
+                ],
+                [
+                  20.66,
+                  67.17
+                ],
+                [
+                  20.95,
+                  66.6
+                ],
+                [
+                  21.69,
+                  65.82
+                ],
+                [
+                  22.15,
+                  65.58
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      "source": "Ny Teknik",
+      "sub": "Includes pellet tests and detailed logistics planning, after test runs in 2025 and 2026."
+    },
+    {
+      "line": 62,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Rail and port plans in the north follow the feedstock"
+    },
+    {
+      "line": 63,
+      "kicker": "Sandvik, Brazil",
+      "headline": "Buying wear-parts maker Del Rey Minerals",
+      "sub": "Spare parts next to the mines cut service lead times without shipping stock across an ocean.",
+      "source": "Sandvik"
+    },
+    {
+      "line": 65,
+      "kicker": "Atlas Copco, Busan",
+      "headline": "Novasen joins, making valves for chip and display fabs",
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 3,
+          "points": [
+            {
+              "name": "Busan",
+              "lat": 35.18,
+              "lon": 129.08,
+              "alert": true
+            },
+            {
+              "name": "Seoul",
+              "lat": 37.57,
+              "lon": 126.98,
+              "muted": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "Atlas Copco",
+      "sub": "More Swedish chip-industry supply now sits in Korea and China."
+    },
+    {
+      "line": 66,
+      "kicker": "Jungheinrich, near Dresden",
+      "headline": "Plant refocused on special vehicles and small series",
+      "kpis": [
+        {
+          "value": 5,
+          "prefix": "about €",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "investment",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 1.2,
+          "points": [
+            {
+              "name": "Klipphausen",
+              "lat": 51.07,
+              "lon": 13.52,
+              "alert": true
+            },
+            {
+              "name": "Dresden",
+              "lat": 51.05,
+              "lon": 13.74,
+              "muted": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "VerkehrsRundschau",
+      "sub": "Low-volume, high-variety work in one plant lets volume plants run long series."
+    },
+    {
+      "line": 68,
+      "kicker": "Svensk Handel, Sweden",
+      "headline": "Black Week forecast at 34 billion kronor",
+      "kpis": [
+        {
+          "value": 34,
+          "prefix": "",
+          "suffix": " bn kr",
+          "decimals": 0,
+          "label": "forecast Black Week goods sales",
+          "accent": true
+        },
+        {
+          "value": 36,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "of Swedes planning to shop"
+        }
+      ],
+      "source": "Svensk Handel via Dagens Logistik",
+      "sub": "October online sales down 3% on a year earlier, with cheap imports from China halved."
+    },
+    {
+      "line": 69,
+      "kicker": "For planners",
+      "headline": "The outcome tests every Swedish peak plan"
+    },
+    {
+      "line": 70,
+      "kicker": "Market moves",
+      "headline": "RELEX Solutions buys autone",
+      "sub": "London AI inventory planning for fashion and luxury. Terms not disclosed. New unit RELEX Lifestyle.",
+      "source": "Business News Today"
+    },
+    {
+      "line": 71,
+      "kicker": "For software buyers",
+      "headline": "Ask what a niche tool's roadmap looks like inside a suite"
+    },
+    {
+      "line": 72,
+      "kicker": "Market moves",
+      "headline": "SAP to develop on planqc's quantum hardware",
+      "sub": "No use cases, timelines or performance figures. A research signal, not a 2027 planning tool.",
+      "source": "SAP News Center"
+    },
+    {
+      "line": 74,
+      "kicker": "Freight desk",
+      "headline": "The week's freight readings",
+      "kpis": [
+        {
+          "value": 4800,
+          "prefix": "about $",
+          "suffix": "",
+          "decimals": 0,
+          "label": "Shanghai to Genoa per 40ft",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Drewry Shanghai to Genoa",
+              "detail": "+8% week on week, $4,802 per 40ft",
+              "say": "Shanghai to Genoa"
+            },
+            {
+              "label": "Peak-season surcharges",
+              "detail": "Carriers launching them now",
+              "say": "peak-season surcharges"
+            },
+            {
+              "label": "DHL on ocean rates",
+              "detail": "More than double 2025, resilience over price in tenders",
+              "say": "more than double"
+            },
+            {
+              "label": "Rhine at Kaub",
+              "detail": "163 cm, falling, well above the ~77 cm needed",
+              "say": "Rhine at Kaub"
+            }
+          ]
+        }
+      },
+      "source": "Drewry via The Loadstar, FreightWaves, Pegelonline"
+    },
+    {
+      "line": 75,
+      "keep": true,
+      "kicker": "DHL, 2027 tenders",
+      "headline": "Shippers to put resilience over price"
+    },
+    {
+      "line": 76,
+      "kicker": "Nvidia, Southeast Asia",
+      "headline": "Server shipments reportedly halted to four markets",
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 6,
+          "points": [
+            {
+              "name": "Malaysia",
+              "lat": 3.14,
+              "lon": 101.69,
+              "alert": true
+            },
+            {
+              "name": "Singapore",
+              "lat": 1.35,
+              "lon": 103.82,
+              "alert": true
+            },
+            {
+              "name": "Thailand",
+              "lat": 13.75,
+              "lon": 100.5,
+              "alert": true
+            },
+            {
+              "name": "Indonesia",
+              "lat": -6.2,
+              "lon": 106.85,
+              "alert": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "The Loadstar, citing the FT"
+    },
+    {
+      "line": 77,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Ask your provider which capacity is affected"
+    },
+    {
+      "line": 78,
+      "kicker": "Los Angeles and Long Beach",
+      "headline": "Tentative deal averts a watchmen's strike",
+      "sub": "Unwind West Coast buffer stock once the deal is ratified.",
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 1,
+          "points": [
+            {
+              "name": "Port of Los Angeles",
+              "lat": 33.74,
+              "lon": -118.27
+            },
+            {
+              "name": "Port of Long Beach",
+              "lat": 33.75,
+              "lon": -118.19
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "SupplyChainBrain"
+    },
+    {
+      "line": 79,
+      "kicker": "Bundestag, 2027 budget",
+      "headline": "Transport ministry's core budget cut",
+      "sub": "Modal-shift assumptions in German network designs get harder to bank on.",
+      "kpis": [
+        {
+          "value": 2.5,
+          "prefix": "about €",
+          "suffix": "bn",
+          "decimals": 1,
+          "label": "less than in 2026",
+          "accent": true
+        }
+      ],
+      "source": "VerkehrsRundschau"
+    },
+    {
+      "line": 80,
+      "kicker": "Week ahead",
+      "headline": "Dates to watch",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "1 Dec",
+              "detail": "EU cap on Chinese hybrid imports starts",
+              "say": "hybrid imports"
+            },
+            {
+              "label": "1 Dec",
+              "detail": "Swedbank/Silf PMI for November",
+              "say": "purchasing managers' index"
+            },
+            {
+              "label": "8-9 Dec",
+              "detail": "BME Netzwerktreffen Defence, Kassel",
+              "say": "eighth and ninth"
+            },
+            {
+              "label": "5 Jan",
+              "detail": "Section 301 comments due",
+              "say": "fifth of January",
+              "alert": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 81,
+      "keep": true,
+      "kicker": "Sweden PMI",
+      "headline": "Is Swedish industry still building?",
+      "kpis": [
+        {
+          "value": 60.5,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 1,
+          "label": "October PMI, highest since Jan 2022"
+        }
+      ],
+      "source": "Swedbank/Silf"
+    },
+    {
+      "line": 82,
+      "keep": true,
+      "kicker": "Kassel, 8 to 9 December",
+      "headline": "BME defence network meeting on Bundeswehr procurement"
+    },
+    {
+      "line": 83,
+      "keep": true,
+      "kicker": "One thing to watch",
+      "headline": "Section 301 comments are due on 5 January"
+    },
+    {
+      "line": 84,
+      "kicker": "The Planning Desk",
+      "headline": "Daily briefing tomorrow, weekly review next Sunday",
+      "sub": "Put a tariff scenario in the January plan, and keep a person signing off on the agent."
+    }
+  ]
+}

@@ -1,0 +1,696 @@
+{
+  "show": "The Planning Desk",
+  "episode_title": "Section 301 Tariffs, AI Agents, Defence Capacity",
+  "week": "2026-W48",
+  "run_date": "2026-11-29",
+  "brief_file": "news-brief-2026-11-29.md",
+  "target_runtime_sec": 900,
+  "word_count": 2589,
+  "hosts": {
+    "F": {
+      "name": "Anna",
+      "voice": "female, senior news anchor, calm, quick, warm"
+    },
+    "M": {
+      "name": "Erik",
+      "voice": "male, senior news anchor, calm, quick, dry"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 10
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-W48-25",
+        "2026-W48-T1"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Washington has put a number on the next tariff round, fifteen percent on E U goods, with comments due on the fifth of January."
+        },
+        {
+          "speaker": "M",
+          "text": "European exporters now have a rate and a calendar to plan against. This is The Planning Desk, the week in review."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-W48-T1",
+        "2026-W48-T2",
+        "2026-W48-T3",
+        "2026-W48-T4"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, this is The Planning Desk and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic. Our first thread is the U S tariff proposal, and the second is German industry booking capacity for defence, chips and raw materials."
+        },
+        {
+          "speaker": "M",
+          "text": "The third is A I agents moving into planning work with people still signing off, and the fourth is automation and plant cuts showing up in the headcount plan."
+        }
+      ]
+    },
+    {
+      "id": "week_threads",
+      "type": "speech",
+      "items": [
+        "2026-W48-T1",
+        "2026-W48-25",
+        "2026-W48-T3",
+        "2026-W48-01",
+        "2026-W48-05",
+        "2026-W48-03",
+        "2026-W48-04",
+        "2026-W48-T2",
+        "2026-W48-12",
+        "2026-W48-22",
+        "2026-W48-11",
+        "2026-W48-10",
+        "2026-W48-T4",
+        "2026-W48-15",
+        "2026-W48-16",
+        "2026-W48-17"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "We start in Washington. On Wednesday the U S Trade Representative proposed new Section three oh one tariffs on fourteen economies, after this year's probes into excess manufacturing capacity."
+        },
+        {
+          "speaker": "M",
+          "text": "The E U is down for fifteen percent on top of normal duties, Switzerland and Japan for up to fifteen, and China for up to twenty. Higher alternative rates are still under review."
+        },
+        {
+          "speaker": "F",
+          "text": "Goods already under Section two thirty-two tariffs, like steel, aluminium, vehicles and semiconductors, are exempt for everyone but China, and Norway isn't on the list. Comments are due on the fifth of January and hearings start on the twenty-fifth."
+        },
+        {
+          "speaker": "M",
+          "text": "There's no effective date yet, and nothing new had moved by Saturday. That's exactly why the January S and OP cycle should carry a fifteen percent U S duty scenario before the hearings, not after."
+        },
+        {
+          "speaker": "F",
+          "text": "Test pre-shipping and U S final assembly against simply absorbing the duty."
+        },
+        {
+          "speaker": "M",
+          "text": "Second thread, Germany is booking capacity years ahead. On Tuesday engineering association V D M A, carmakers' association V D A and others said they're drafting a joint trading house for critical raw materials, to cut dependence on China."
+        },
+        {
+          "speaker": "F",
+          "text": "The same day Hensoldt Theon opened a night-vision line in Wetzlar, against firm orders from Germany and Belgium for more than one hundred seventy-eight thousand sets."
+        },
+        {
+          "speaker": "M",
+          "text": "On Wednesday Austria's ams OSRAM sold Samsung Display a reserved slice of its Kulim 2 fab in Malaysia, with Samsung taking a two hundred ten million euro equity stake."
+        },
+        {
+          "speaker": "F",
+          "text": "And on Thursday Rheinmetall broke ground on a thirty-eight thousand square metre logistics hub at Kassel Airport, with the first areas due by the end of June 2027."
+        },
+        {
+          "speaker": "M",
+          "text": "Defence and chip programmes are now locking in capacity, materials and skilled labour for years. Civil manufacturers that share those suppliers should expect tighter allocations and longer quotes from DACH sources in 2027."
+        },
+        {
+          "speaker": "F",
+          "text": "Third thread, A I agents move from pilots into planning work. A Capgemini survey of a thousand large companies found twenty-two percent piloting or running supply chain agents, up from sixteen percent a year earlier."
+        },
+        {
+          "speaker": "M",
+          "text": "And eighty-four percent say humans must keep the authority to validate A I decisions. In Germany, a B M E pulse check finds two in three companies already use at least one A I tool in procurement."
+        },
+        {
+          "speaker": "F",
+          "text": "Research moved too, with agents designing inventory policies and steering optimisation solvers, and Erik has both on the A I desk. The pattern is agents that design methods and draft decisions, while people and proven solvers carry the daily load."
+        },
+        {
+          "speaker": "M",
+          "text": "Planning teams should build method reviews and a named approver into their agent pilots now, while the pilots are still small."
+        },
+        {
+          "speaker": "F",
+          "text": "Last thread, cost-out reaches the headcount plan. Procter and Gamble expects to cut as much as thirty percent of its product-supply headcount by 2030 as automation spreads, Supply Chain Dive reports."
+        },
+        {
+          "speaker": "M",
+          "text": "Norsk Hydro says its workforce adjustment is done, at one billion Norwegian kroner in yearly savings, and it keeps trimming its extrusion footprint."
+        },
+        {
+          "speaker": "F",
+          "text": "Then on Friday UPM said the E U's competition directorate signalled that its graphic-paper joint venture with Sappi is unlikely to go ahead, even with remedies."
+        },
+        {
+          "speaker": "M",
+          "text": "That leaves capacity in Europe's shrinking graphic-paper market to come out mill by mill, so printers and packaging buyers should expect closures announced one at a time."
+        },
+        {
+          "speaker": "F",
+          "text": "Across all three, people and plants are now planned together. Supply chain leaders will be asked for a 2030 headcount and footprint number of their own, not only a savings target."
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "type": "speech",
+      "items": [
+        "2026-W48-01",
+        "2026-W48-03",
+        "2026-W48-04",
+        "2026-W48-02",
+        "2026-W48-06",
+        "2026-W48-08"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "On the planning desk, more on that raw-materials trading house. The idea is to pool purchasing, stabilise supply and cut supply risk, though there's no timeline, budget or list of materials yet."
+        },
+        {
+          "speaker": "M",
+          "text": "For German manufacturers the sourcing question moves from which Chinese supplier to use to how much to route through a shared, possibly stockpiled channel. That changes safety stock and dual-sourcing plans for rare earths and battery metals."
+        },
+        {
+          "speaker": "F",
+          "text": "The ams OSRAM deal is a load-planning story. Samsung's multi-year funding should bring annual revenue in the high double-digit millions of euros, covering the programme's running costs and part of the fab's fixed costs, the company says."
+        },
+        {
+          "speaker": "M",
+          "text": "Selling a reserved corridor to an anchor customer fixes part of the load plan for years. The company says capacity stays free for growth, but every other ams OSRAM customer now competes for what's left of Kulim 2."
+        },
+        {
+          "speaker": "F",
+          "text": "Rheinmetall's Kassel hub is a network bet made early. The plot covers about nine hectares, up to two hundred jobs are planned, and the company says it's preparing for large military-vehicle orders from Germany and abroad."
+        },
+        {
+          "speaker": "M",
+          "text": "A defence maker building its central logistics node before the volumes arrive is betting on the order book. Suppliers in northern Hesse should expect call-offs and delivery points to be redrawn around it from mid 2027."
+        },
+        {
+          "speaker": "F",
+          "text": "Under Armour hit its goal of cutting stock-keeping units, or S K Us, by twenty-five percent earlier this year, and now aims to cut its assortment in half, Supply Chain Dive reports. It's also working to shorten lead times."
+        },
+        {
+          "speaker": "M",
+          "text": "Halving the range is the cheapest forecast-accuracy and inventory lever there is. It also shows how fast an apparel network can shorten lead times once the long tail is gone."
+        },
+        {
+          "speaker": "F",
+          "text": "In chips, T S M C has proposed a twenty-two point six billion dollar advanced wafer site in Texas, on more than three thousand two hundred acres, Manufacturing Dive reports."
+        },
+        {
+          "speaker": "M",
+          "text": "It would make chips for A I, high-performance computing and mobile devices, with no start date or capacity figure given. More leading-edge capacity in the U S means European electronics buyers should expect U S allocation priority and plan buffers for advanced components."
+        },
+        {
+          "speaker": "F",
+          "text": "And Lego's chief operating officer Carsten Rasmussen told Manufacturing Dive about automation at the Danish toymaker's newest factory in Portugal, the U S plant due to open soon, and plans for 2027."
+        },
+        {
+          "speaker": "M",
+          "text": "The interview gives no volumes, but the design choice is plain, a factory close to each major market. That shortens replenishment loops and makes regional demand planning the main job, not global allocation."
+        }
+      ]
+    },
+    {
+      "id": "ai_tech",
+      "type": "speech",
+      "items": [
+        "2026-W48-10",
+        "2026-W48-11",
+        "2026-W48-12"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "On the A I desk, a new research blog called OptinAGI ran one coding agent, OpenAI's Codex, on anonymised, shuffled copies of all two hundred forty instances in the MIPLIB 2017 benchmark, with web access switched off."
+        },
+        {
+          "speaker": "F",
+          "text": "A disclosure first, the A I agents that make this show run on Anthropic's Claude. The agent in this study is OpenAI's Codex, not Claude."
+        },
+        {
+          "speaker": "M",
+          "text": "The agent steered four open-source solvers and proved two hundred twenty instances, against two hundred twenty-five for the leading commercial solver and one hundred eighty-five for HiGHS, the best open-source solver on its own."
+        },
+        {
+          "speaker": "F",
+          "text": "And the catch?"
+        },
+        {
+          "speaker": "M",
+          "text": "It was much slower, about five hundred ninety seconds on the benchmark's average time measure against seventy-one. And about half the proofs rested on reformulations and custom methods the agent built rather than direct solves."
+        },
+        {
+          "speaker": "F",
+          "text": "The authors call it a research note, with one run per instance and not every proof checked. The hardware also differed from the benchmark, so the times aren't a clean comparison."
+        },
+        {
+          "speaker": "M",
+          "text": "The authors argue agents should design solving strategies while solvers execute them. For daily replanning, seventy-one seconds beats five hundred ninety. But planning models come back every day with the same structure, so the agent can design the method once per model family and the daily run can go without it."
+        },
+        {
+          "speaker": "F",
+          "text": "The planner's question stays the same, whether the model matches reality."
+        },
+        {
+          "speaker": "M",
+          "text": "Second, a preprint on inventory. Researchers had large language model agents rewrite the structure of simple formula-based ordering policies, while a numerical engine fitted the parameters and scored them."
+        },
+        {
+          "speaker": "F",
+          "text": "Across fifteen thousand six hundred test cases and fifty demand patterns, with lead times, perishable goods and impatient customers, the agent's policies beat the simple benchmark policies."
+        },
+        {
+          "speaker": "M",
+          "text": "They also held up against policies that need much heavier computation. For one lost-sales case with a three-period lead time, the authors prove a discovered policy beats a whole class of capped base-stock rules, and it's a preprint, not yet peer reviewed."
+        },
+        {
+          "speaker": "F",
+          "text": "That's the likely first use of A I in replenishment, policies a planner can read and explain, found by an agent and checked by a solver, rather than a black-box ordering bot."
+        },
+        {
+          "speaker": "M",
+          "text": "Back to Capgemini for the reality check. Only a quarter of executives expect fully automated supply chains within three to five years."
+        },
+        {
+          "speaker": "F",
+          "text": "Agents recommend and people sign off, so design the exception rules and approval steps into the pilot instead of waiting for lights-out planning."
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "type": "speech",
+      "items": [
+        "2026-W48-15",
+        "2026-W48-18",
+        "2026-W48-16",
+        "2026-W48-23",
+        "2026-W48-20"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "In management and operations, one more detail on Procter and Gamble. The cuts come with a programme it calls Supply Chain three point oh, built on automation and digital tools, and Swedish wire Placera reported plans to cut twenty to thirty percent of its manufacturing workforce."
+        },
+        {
+          "speaker": "M",
+          "text": "That's a five-year staffing plan written around machines, and operations leaders at its peers will be asked for one of their own."
+        },
+        {
+          "speaker": "F",
+          "text": "Hamburg copper and recycling group Aurubis cut its outlook because its new plant in Richmond, Georgia, needs changes to smelting-furnace components."
+        },
+        {
+          "speaker": "M",
+          "text": "The technical ramp-up is now expected in the second half of 2028, according to the company. Plan new-site capacity on a ramp curve, and keep the old supply route open until the new one proves itself."
+        },
+        {
+          "speaker": "F",
+          "text": "Norsk Hydro's investor day had a sourcing angle beyond the savings. More primary aluminium comes from restarting the Slovalco smelter in Slovakia and ramping Qatalum to about seventy percent of capacity."
+        },
+        {
+          "speaker": "M",
+          "text": "Hydro says European customers want local metal and recycling because of regionalisation and disruption. More local metal but fewer profile suppliers changes the map, so check which extrusion sites survive."
+        },
+        {
+          "speaker": "F",
+          "text": "Brewer Molson Coors and bottled-water maker Primo Brands are hedging fuel to steady logistics costs, Supply Chain Dive reports. Experts quoted say it buys predictability but can be costly and hard to execute."
+        },
+        {
+          "speaker": "M",
+          "text": "A hedge fixes the freight line only if the S and OP volume holds, so finance and planning have to agree the volume before treasury locks the price."
+        },
+        {
+          "speaker": "F",
+          "text": "And the B M E's 2026 salary report, from more than eleven hundred procurement staff in Germany, finds that people who know databases and specialist procurement software earn notably higher median pay."
+        },
+        {
+          "speaker": "M",
+          "text": "Teams building planning and procurement skills for 2027 should budget for that data premium, or plan to train for it in-house."
+        }
+      ]
+    },
+    {
+      "id": "nordics_dach",
+      "type": "speech",
+      "items": [
+        "2026-W48-07",
+        "2026-W48-21",
+        "2026-W48-19",
+        "2026-W48-09",
+        "2026-W48-24"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "Over to the Nordics and DACH. State miner LKAB and green-steel maker Stegra signed a letter of intent towards long-term iron-ore pellet supply, Ny Teknik reports, covering commercial, technical and logistics work. It includes a test programme for direct-reduction pellets and detailed logistics planning, after test runs in 2025 and 2026."
+        },
+        {
+          "speaker": "F",
+          "text": "A Boden steel plant tying its feedstock to the state miner is a sourcing decision for the whole Norrbotten corridor, and rail and port plans in the north will follow from it."
+        },
+        {
+          "speaker": "M",
+          "text": "Sandvik is buying Del Rey Minerals, a Brazilian maker of wear and spare parts for mineral processing, with no price given."
+        },
+        {
+          "speaker": "F",
+          "text": "A local wear-parts producer puts spare parts next to the mines, which cuts service lead times without carrying more stock across an ocean."
+        },
+        {
+          "speaker": "M",
+          "text": "Atlas Copco is adding Novasen of Busan, South Korea, which makes pressure control valves for chip and display makers. Swedish industrials keep adding capacity next to Asia's fabs, so more of their semiconductor supply sits in Korea and China."
+        },
+        {
+          "speaker": "F",
+          "text": "Hamburg forklift maker Jungheinrich is putting about five million euros into its plant near Dresden and refocusing it on special vehicles and small series, VerkehrsRundschau reports."
+        },
+        {
+          "speaker": "M",
+          "text": "Giving one plant the low-volume, high-variety work is a classic footprint split, and the volume plants then run long series with fewer changeovers."
+        },
+        {
+          "speaker": "F",
+          "text": "And Svensk Handel expected Black Week goods sales of thirty-four billion kronor, with thirty-six percent of Swedes planning to shop. October online sales were down three percent on a year earlier, with low-price imports from China halved."
+        },
+        {
+          "speaker": "M",
+          "text": "That forecast is the test for every Swedish retailer's peak plan, and we'll come back to it when Svensk Handel publishes the outcome."
+        }
+      ]
+    },
+    {
+      "id": "market_moves",
+      "type": "speech",
+      "items": [
+        "2026-W48-28",
+        "2026-W48-13"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "In market moves, Helsinki planning software company RELEX Solutions has bought autone, a London start-up founded in 2021 that does A I inventory planning for fashion, apparel and luxury brands. Terms weren't disclosed, and autone becomes the core of a new unit, RELEX Lifestyle."
+        },
+        {
+          "speaker": "M",
+          "text": "Fashion planning is consolidating into the big retail suites, so brands on a niche tool should ask what the roadmap looks like inside a larger platform."
+        },
+        {
+          "speaker": "F",
+          "text": "SAP announced a collaboration with Munich quantum computing company planqc, letting it develop directly on planqc's hardware. It names no use cases, timelines or performance figures."
+        },
+        {
+          "speaker": "M",
+          "text": "For buyers that's a research signal from the E R P supplier, not a 2027 planning tool."
+        }
+      ]
+    },
+    {
+      "id": "week_ahead",
+      "type": "speech",
+      "items": [
+        "2026-W48-F2",
+        "2026-W48-F5",
+        "2026-W48-F1",
+        "2026-W48-26",
+        "2026-W48-27",
+        "2026-W48-29",
+        "2026-W48-E1",
+        "2026-W48-E2",
+        "2026-W48-E3",
+        "2026-W48-E4",
+        "2026-W48-25"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Here's the week ahead, starting with the freight desk. Drewry's Shanghai to Genoa rate rose eight percent in a week to about four thousand eight hundred dollars per forty-foot box, as carriers launch peak-season surcharges."
+        },
+        {
+          "speaker": "M",
+          "text": "D H L says ocean rates are still more than double last year's, and expects shippers to put resilience over price in 2027 tenders. The Rhine at Kaub is falling but stays well above what a full channel needs."
+        },
+        {
+          "speaker": "F",
+          "text": "Three more items sit at the edge of the plan. Nvidia has reportedly told partners to stop shipping servers with its chips to Malaysia, Singapore, Thailand and Indonesia under new U S export rules, The Loadstar reports, citing the Financial Times."
+        },
+        {
+          "speaker": "M",
+          "text": "If you host planning or analytics workloads in Southeast Asian data centres, ask your provider which capacity is affected."
+        },
+        {
+          "speaker": "F",
+          "text": "Watchmen at the ports of Los Angeles and Long Beach reached a tentative deal and averted a strike. Shippers holding buffer stock for a West Coast stoppage can start unwinding it once the deal is ratified."
+        },
+        {
+          "speaker": "M",
+          "text": "And the Bundestag passed a 2027 budget that cuts the transport ministry's core budget by about two and a half billion euros. That makes modal-shift assumptions in German network designs harder to bank on."
+        },
+        {
+          "speaker": "F",
+          "text": "On the calendar, Tuesday the first of December brings two things. The E U's two hundred day cap on hybrid imports from China starts, and Swedbank and Silf publish Sweden's November purchasing managers' index."
+        },
+        {
+          "speaker": "M",
+          "text": "October's index hit sixty point five, the highest since January 2022, so November shows whether Swedish factories are still building or starting to cut inventory purchases."
+        },
+        {
+          "speaker": "F",
+          "text": "The week after, the B M E meets in Kassel on the eighth and ninth of December for its defence network event, on scaling procurement for the Bundeswehr."
+        },
+        {
+          "speaker": "M",
+          "text": "The one thing to watch is the tariff calendar. Comments on the Section three oh one proposal are due on the fifth of January, so the scenario work starts now, not after the holidays."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-W48-T1",
+        "2026-W48-T2"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the week in review on The Planning Desk. The daily briefing is back tomorrow morning, and the next weekly review comes next Sunday."
+        },
+        {
+          "speaker": "M",
+          "text": "Put a tariff scenario in the January plan, and keep a person signing off on the agent. We'll see you tomorrow morning."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 10
+    }
+  ],
+  "linkedin": {
+    "page_post": "The US wants a 15% Section 301 tariff on EU goods, and comments close 5 January. That's your January S&OP cycle.\n\nThe proposal covers 14 economies, with up to 15% for Switzerland and Japan and up to 20% for China. Hearings start 25 January and no effective date is set. EU and Swiss exporters should carry a 15% US-duty scenario now and test pre-shipping or US final assembly against absorbing it.\n\nGerman industry spent the week booking capacity years ahead. VDMA and VDA are drafting a joint raw-materials trading house, ams OSRAM sold Samsung Display a reserved corridor in its Kulim 2 fab, and Rheinmetall broke ground on a logistics hub at Kassel Airport. Civil manufacturers that share those suppliers should expect tighter allocations in 2027.\n\nAI agents are moving into planning work, with people still signing off. Capgemini finds 22% of large firms piloting or running supply chain agents, and 84% say humans must validate AI decisions. Build the approval step into the pilot now.\n\nWho in your team signs off when an AI agent proposes a change to an inventory policy?\n\nWatch or listen: The Planning Desk, the week in review every Sunday.\n\n#supplychain #sop #tariffs",
+    "tags": [
+      "Capgemini",
+      "VDMA",
+      "Rheinmetall"
+    ]
+  },
+  "newsletter": {
+    "subject": "Section 301 Tariffs: 15% for the EU, German Capacity, AI Agents",
+    "body_md": "Washington put a rate and a calendar on the next tariff round, while German industry booked capacity for defence, chips and raw materials years ahead. AI agents also moved a step closer to real planning work, with people still holding the pen.\n\n**A 15% US tariff scenario belongs in January S&OP**\nThe US Trade Representative has [proposed Section 301 tariffs](https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/) on 14 economies: 15% on EU goods, up to 15% on Switzerland and Japan, up to 20% on China. Comments are due 5 January and hearings start 25 January; no effective date is set, and Section 232 goods are exempt except for China. Test pre-shipping and US final assembly against absorbing the duty before the hearings, not after.\n\n**Germany books capacity years ahead**\nVDMA, VDA and other associations are drafting a [joint trading house for critical raw materials](https://www.produktion.de/wirtschaft/kritische-rohstoffe-industrie-plant-handelshaus/2773456). ams OSRAM sold Samsung Display a [reserved capacity corridor](https://www.produktion.de/wirtschaft/ams-osram-und-samsung-display-schliessen-microled-partnerschaft-210-mio-euro-investment-fuer-werk-kulim-2/2774332) in its Kulim 2 fab with a €210m equity stake, and Rheinmetall [broke ground on a 38,000 m² logistics hub](https://www.produktion.de/ruestung-aerospace/spatenstich-fuer-den-defence-hub-kassel-calden-rheinmetall-und-panattoni-bauen-logistik-und-trainingszentrum/2774961) at Kassel Airport. Civil manufacturers sharing those suppliers should expect tighter allocations and longer quotes in 2027.\n\n**AI agents design, people sign off**\nA [Capgemini survey](https://www.capgemini.com/wp-content/uploads/2026/11/Resilient-by-design_Supply-chain-executive-brief_05112026_v2.pdf) finds 22% of large firms piloting or running supply chain agents, up from 16%, and 84% want humans to validate AI decisions. On the research side, a [preprint](https://arxiv.org/abs/2611.29440v1) had LLM agents find simple inventory policies that beat benchmarks, and the [OptinAGI blog](https://optinagi.blog/posts/agentic-mip-solvers/) had OpenAI's Codex prove 220 of 240 MIPLIB instances, against 225 for the leading commercial solver, but about eight times slower. (The AI agents behind this newsletter run on Anthropic's Claude.) Build method reviews and approval steps into agent pilots now.\n\n**Automation reaches the headcount plan**\nP&G expects to cut [up to 30% of its product-supply headcount by 2030](https://www.supplychaindive.com/news/procter-gamble-plans-supply-chain-workforce-cuts-as-automation-expands/875533/), Norsk Hydro has [booked NOK 1bn in yearly savings](https://mfn.se/ob/a/norsk-hydro/norsk-hydro-investor-day-2026-defining-the-future-of-aluminium-turning-leadership-into-growth-6133c391) while trimming extrusion sites, and the EU signalled that [UPM and Sappi's graphic-paper joint venture](https://mfn.se/cis/a/upm-kymmene/inside-information-european-commissions-directorate-general-for-competition-indicates-upms-proposed-graphic-paper-joint-venture-with-sappi-unlikely-to-proceed-despite-remedies-a05cadb9) is unlikely to go ahead. Expect to be asked for a 2030 headcount and footprint number, not only a savings target.\n\n**Footprint moves worth a look**\nUnder Armour now aims to [cut its assortment in half](https://www.supplychaindive.com/news/under-armour-continues-efforts-to-trim-skus-lead-times/875483/), Aurubis expects its [Richmond smelter](https://www.finanznachrichten.de/nachrichten-2026-11/70213261-eqs-adhoc-aurubis-ag-aurubis-erwartet-wegen-verlaengerten-hochlaufs-in-richmond-fuer-das-geschaeftsjahr-2026-27-ein-operatives-ergebnis-vor-steuern-unt-022.htm) to reach full ramp-up only in the second half of 2028, and LKAB and Stegra signed a [letter of intent on pellet supply](https://www.nyteknik.se/industri/lkab-kan-bli-langsiktig-leverantoer-till-stegras-stalfabrik/4515662).\n\nNext week: the EU cap on Chinese hybrid imports and Sweden's November PMI, both on 1 December."
+  },
+  "show_notes": {
+    "summary": "US Section 301 tariffs: Washington proposes 15% on EU goods and up to 20% on China, with comments due 5 January. German industry books capacity for defence, chips and raw materials, AI agents move into planning with people still signing off, and P&G, Norsk Hydro and UPM show automation and footprint cuts reaching the headcount plan. Plus RELEX buys autone, freight rates and the week ahead.",
+    "sources": [
+      {
+        "title": "Baker McKenzie Global Import Blog: USTR proposes Section 301 tariffs on 14 economies",
+        "url": "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/"
+      },
+      {
+        "title": "Supply Chain Dive: US readies tariffs over manufacturing capacity concerns",
+        "url": "https://www.supplychaindive.com/news/us-readies-tariffs-over-manufacturing-capacity-production-concerns/875639/"
+      },
+      {
+        "title": "produktion.de: Kritische Rohstoffe, Industrie plant Handelshaus",
+        "url": "https://www.produktion.de/wirtschaft/kritische-rohstoffe-industrie-plant-handelshaus/2773456"
+      },
+      {
+        "title": "produktion.de: Hensoldt Theon baut Nachtsichtbrillen-Fertigung in Wetzlar aus",
+        "url": "https://www.produktion.de/ruestung-aerospace/hensoldt-theon-baut-nachtsicht-brillen-fertigung-in-wetzlar-aus/2773935"
+      },
+      {
+        "title": "ams OSRAM: ad hoc release on Kulim 2 and Samsung Display",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70222052-eqs-adhoc-ams-osram-ag-ams-osram-hebt-potenzial-des-werks-kulim-2-durch-strategische-partnerschaft-mit-samsung-display-reservierten-kapazitaetskorri-022.htm"
+      },
+      {
+        "title": "produktion.de: ams OSRAM and Samsung Display, 210 million euro investment for Kulim 2",
+        "url": "https://www.produktion.de/wirtschaft/ams-osram-und-samsung-display-schliessen-microled-partnerschaft-210-mio-euro-investment-fuer-werk-kulim-2/2774332"
+      },
+      {
+        "title": "produktion.de: Spatenstich für den Defence Hub Kassel-Calden",
+        "url": "https://www.produktion.de/ruestung-aerospace/spatenstich-fuer-den-defence-hub-kassel-calden-rheinmetall-und-panattoni-bauen-logistik-und-trainingszentrum/2774961"
+      },
+      {
+        "title": "Rheinmetall: new logistics centre at Kassel Airport",
+        "url": "https://www.rheinmetall.com/en/media/news-watch/news/2026/08/2026-08-27-rheinmetall-to-build-new-logistics-centre-at-kassel-airport-north-hesse-defence-hub"
+      },
+      {
+        "title": "Capgemini Research Institute: Resilient by design, supply chain executive brief",
+        "url": "https://www.capgemini.com/wp-content/uploads/2026/11/Resilient-by-design_Supply-chain-executive-brief_05112026_v2.pdf"
+      },
+      {
+        "title": "VerkehrsRundschau: Studie, vollautonome Lieferkette verliert an Zustimmung",
+        "url": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/studie-vollautonome-lieferkette-verliert-an-zustimmung-3941240"
+      },
+      {
+        "title": "BME: KI-Pilotprojekt und dann systematische Integration in Einkaufsprozesse",
+        "url": "https://www.bme.de/news/ki-pilotprojekt-und-dann-systematische-integration-von-kuenstlicher-intelligenz-in-einkaufsprozesse/"
+      },
+      {
+        "title": "arXiv 2611.29440: LLM agents discover simple inventory policies",
+        "url": "https://arxiv.org/abs/2611.29440v1"
+      },
+      {
+        "title": "OptinAGI: Agentic MIP solvers",
+        "url": "https://optinagi.blog/posts/agentic-mip-solvers/"
+      },
+      {
+        "title": "Supply Chain Dive: Procter & Gamble plans supply chain workforce cuts as automation expands",
+        "url": "https://www.supplychaindive.com/news/procter-gamble-plans-supply-chain-workforce-cuts-as-automation-expands/875533/"
+      },
+      {
+        "title": "Norsk Hydro: Investor Day 2026",
+        "url": "https://mfn.se/ob/a/norsk-hydro/norsk-hydro-investor-day-2026-defining-the-future-of-aluminium-turning-leadership-into-growth-6133c391"
+      },
+      {
+        "title": "UPM: EU competition directorate indicates graphic-paper joint venture with Sappi unlikely to proceed",
+        "url": "https://mfn.se/cis/a/upm-kymmene/inside-information-european-commissions-directorate-general-for-competition-indicates-upms-proposed-graphic-paper-joint-venture-with-sappi-unlikely-to-proceed-despite-remedies-a05cadb9"
+      },
+      {
+        "title": "PYMNTS/CPI: EU regulators poised to block UPM-Sappi paper venture",
+        "url": "https://www.pymnts.com/cpi-posts/eu-regulators-poised-to-block-upm-sappi-paper-venture/"
+      },
+      {
+        "title": "Supply Chain Dive: Under Armour continues efforts to trim SKUs and lead times",
+        "url": "https://www.supplychaindive.com/news/under-armour-continues-efforts-to-trim-skus-lead-times/875483/"
+      },
+      {
+        "title": "Manufacturing Dive: TSMC proposes $22.6B advanced wafer fab in Texas",
+        "url": "https://www.manufacturingdive.com/news/tsmc-proposes-226b-advanced-wafer-fab-texas-AI-semiconductors/875671/"
+      },
+      {
+        "title": "Manufacturing Dive: Lego Group COO Carsten Rasmussen on Portugal and Virginia",
+        "url": "https://www.manufacturingdive.com/news/lego-group-coo-carsten-rasmussen-manufacturing-portugal-virginia/875444/"
+      },
+      {
+        "title": "Aurubis: ad hoc release on Richmond ramp-up and 2026/27 outlook",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70213261-eqs-adhoc-aurubis-ag-aurubis-erwartet-wegen-verlaengerten-hochlaufs-in-richmond-fuer-das-geschaeftsjahr-2026-27-ein-operatives-ergebnis-vor-steuern-unt-022.htm"
+      },
+      {
+        "title": "Supply Chain Dive: Molson Coors and Primo Brands use fuel hedging to tackle logistics costs",
+        "url": "https://www.supplychaindive.com/news/molson-coors-primo-brands-use-fuel-hedging-to-tackle-logistics-costs/875552/"
+      },
+      {
+        "title": "BME: Gehaltsreport Einkauf 2026",
+        "url": "https://www.bme.de/news/bme-gehaltsreport-einkauf-2026-digitalisierungsgrad-hat-einfluss-auf-die-verguetung/"
+      },
+      {
+        "title": "Ny Teknik: LKAB kan bli långsiktig leverantör till Stegras stålfabrik",
+        "url": "https://www.nyteknik.se/industri/lkab-kan-bli-langsiktig-leverantoer-till-stegras-stalfabrik/4515662"
+      },
+      {
+        "title": "Sandvik: to acquire Brazilian wear and spare parts maker Del Rey Minerals",
+        "url": "https://mfn.se/cis/a/sandvik/sandvik-to-acquire-brazilian-mining-wear-and-spare-parts-manufacturer-del-rey-minerals-1c5614b5"
+      },
+      {
+        "title": "Atlas Copco: South Korean vacuum valve company to join the group",
+        "url": "https://mfn.se/cis/a/atlas-copco/south-korean-vacuum-valve-company-to-become-part-of-atlas-copco-group-5a8b75a0"
+      },
+      {
+        "title": "VerkehrsRundschau: Jungheinrich investiert am Standort Dresden",
+        "url": "https://www.verkehrsrundschau.de/nachrichten/lager-umschlag/jungheinrich-investiert-am-standort-dresden-3942663"
+      },
+      {
+        "title": "Dagens Logistik: Black Week går mot 34 miljarder i omsättning",
+        "url": "https://dagenslogistik.se/black-week-gar-mot-34-miljarder-i-omsattning/"
+      },
+      {
+        "title": "Business News Today: RELEX acquires autone",
+        "url": "https://business-news-today.com/relex-acquires-autone-as-ai-inventory-planning-moves-into-luxury-and-fashion-retail/"
+      },
+      {
+        "title": "The Daily Buyout: RELEX acquires AI fashion planning start-up autone",
+        "url": "https://www.thedailybuyout.com/deals/relex-acquires-ai-fashion-planning-startup-autone-20261123-237k"
+      },
+      {
+        "title": "SAP News Center: SAP and planqc bring quantum computing to business processes",
+        "url": "https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/"
+      },
+      {
+        "title": "The Loadstar: Container spot rates set to rise as carriers launch peak-season surcharges",
+        "url": "https://theloadstar.com/container-spot-rates-set-to-rise-as-carriers-launch-peak-season-surcharges/"
+      },
+      {
+        "title": "FreightWaves: Ocean rates still double last year as congestion idles 3.6 million TEUs",
+        "url": "https://www.freightwaves.com/news/ocean-rates-still-double-last-year-as-congestion-idles-3-6-million-teus"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "The Loadstar: Nvidia halts server shipments to Asian markets as new US export rules bite",
+        "url": "https://theloadstar.com/nvidia-halts-server-shipments-to-asian-markets-as-new-us-export-rules-bite/"
+      },
+      {
+        "title": "The Standard (Reuters): US AI chip curbs threaten Southeast Asia data centre boom",
+        "url": "https://www.thestandard.com.hk/innovation/article/348740/US-AI-chip-curbs-threaten-Southeast-Asia-data-center-boom-shares-slump"
+      },
+      {
+        "title": "SupplyChainBrain: Watchmen at LA-Long Beach ports agree to tentative labor deal",
+        "url": "https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16542504/watchmen-at-la-long-beach-ports-agree-to-tentative-labor-deal"
+      },
+      {
+        "title": "FreightWaves: Tentative union deal averts strike at Port of LA-Long Beach",
+        "url": "https://www.freightwaves.com/news/tentative-union-deal-averts-strike-at-port-of-la-long-beach"
+      },
+      {
+        "title": "VerkehrsRundschau: Deutliche Kritik am Verkehrshaushalt",
+        "url": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/deutliche-kritik-am-verkehrshaushalt-3942911"
+      },
+      {
+        "title": "SupplyChainBrain: EU to temporarily cap hybrid vehicle imports from China",
+        "url": "https://www.supplychainbrain.com/industries/automotive/article/16542694/eu-to-temporarily-cap-hybrid-vehicle-imports-from-china"
+      },
+      {
+        "title": "Placera: Swedbank PMI ökade till 60,5 i oktober",
+        "url": "https://www.placera.se/pressmeddelanden/swedbank-pmi-okade-till-60-5-i-oktober-hogtryck-i-industrin-20261102"
+      },
+      {
+        "title": "BME: Countdown läuft für das 2. BME-Netzwerktreffen Defence",
+        "url": "https://www.bme.de/news/countdown-laeuft-fuer-das-2-bme-netzwerktreffen-defence/"
+      }
+    ]
+  }
+}
