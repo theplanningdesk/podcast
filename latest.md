@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-11-29 04:59 UTC
+# Source digest, fetched 2026-11-29 10:57 UTC
 72 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 121, freight 36, management 18, companies 9
+Items per lane: planning 120, freight 36, management 18, companies 9
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -42,8 +42,6 @@ Items per lane: planning 121, freight 36, management 18, companies 9
   The President said he would impose a "tremendous tax" on companies that build data centers abroad.
 - 2026-11-23 07:40 | How Old Material-Handling Equipment Is Exposing Warehouses to Cyber Risk | https://www.supplychainbrain.com/scb-feature/article/16542153/how-old-materialhandling-equipment-is-exposing-warehouses-to-cyber-risk
   Warehouses that insist on sticking with aging equipment are especially vulnerable to the techniques of modern-day cyber attackers...
-- 2026-11-21 07:39 | EU's Hansen Says U.S. Trade Uncertainty Is Drawing Mexico, Europe Closer | https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16542364/eus-hansen-says-us-trade-uncertainty-is-drawing-mexico-europe-closer
-  On-and-off tariff threats under U.S. President Donald Trump's second term in office have thrown long-established supply chains...
 
 ## SCMR
 - 2026-11-25 13:56 | First Shift: Tariff escalation and cobalt controls | https://www.scmr.com/article/first-shift-tariff-escalation-and-cobalt-controls [planning terms]
@@ -159,6 +157,8 @@ Items per lane: planning 121, freight 36, management 18, companies 9
   Combining autone’s fashion expertise with the RELEX platform gives brands and retailers one engine for every range, seasonal or continuous, in one interface and with one company
 - 2026-11-23 13:41 | Når salgshistorikken ikke fortæller hele historien: AI giver bedre grundlag for forecasting | https://www.scm.dk/nar-salgshistorikken-ikke-fortaeller-hele-historien-ai-giver-bedre-grundlag-for-forecasting [planning terms]
   Et godt forecast begynder med gode data. Men hvad gør man, når salgshistorikken er ufuldstændig, efterspørgslen er uregelmæssig, eller sæsonmønstrene er svære at gennemskue?
+- 2026-11-29 06:45 | Nissens skridttæller har sagt op | https://www.scm.dk/nissens-skridttaeller-har-sagt-op
+  Første låge i vores adventskalender ”Jul i produktionen”.
 - 2026-11-27 11:00 | Selskab samler automationsdata fra gamle og nye anlæg | https://www.scm.dk/selskab-samler-automationsdata-fra-gamle-og-nye-anlaeg
   Det svenske forsyningsselskab Roslagsvatten har indført en fælles datamodel og softwaredefineret automation, så det kan genbruge styringssoftware på tværs af pumpestationer og renseanlæg.
 - 2026-11-27 07:00 | To ud af tre ejerledere forventer større investeringer fremover | https://www.scm.dk/to-ud-af-tre-ejerledere-forventer-storre-investeringer-fremover
@@ -189,8 +189,6 @@ Items per lane: planning 121, freight 36, management 18, companies 9
   Resiliens, bæredygtighed, forsyningssikkerhed og cyber- og informationssikkerhed fylder stadig mere i mange organisationer. Men selv om nye hensyn kommer til, er den grundlæggende udfordring den samme, og her kan asset management og ISO 55000-serien give en fælles ramme.
 - 2026-11-24 11:00 | Strategisk indkøb fik fodfæste ved at løse problemer i driften | https://www.scm.dk/strategisk-indkob-fik-fodfaeste-ved-at-lose-problemer-i-driften
   Et femårigt CBS-studie viser, hvordan indkøb fik en strategisk rolle i en medicinalvirksomhed ved at forbedre leverandøraftaler sammen med de faglige afdelinger.
-- 2026-11-24 09:15 | Hvordan har du det med fugtige gulve og høje hygiejnekrav? | https://www.scm.dk/hvordan-har-du-det-med-fugtige-gulve-og-hoje-hygiejnekrav
-  En AGV til fødevare- eller medicinalproduktion skal have mere end løftekapacitet på CV’et.
 
 ## SC Effect
 - no date | Global logistics giants are exceeding forecasts—volumes are rebounding and margins are rising. | https://sceffect.se/en/de-globala-logistikjattarna-overtraffar-prognoserna-volymerna-ar-tillbaka-och-marginalerna-okar/ [planning terms]
@@ -253,7 +251,8 @@ Items per lane: planning 121, freight 36, management 18, companies 9
   Den statliga gruvkoncernen LKAB och ståltillverkaren Stegra utökar samarbetet kring leveranser och tester av järnmalmspellets, skriver de båda bolagen i ett gemensamt pressmeddelande. En avsiktsförklaring har tecknats, som syftar till att gå vidare med det gemensamma arbetet inom kommersiella, tekniska och logistiska områden, enligt bolagen. ”Det omfattar arbete mot ett långsiktigt leveransavtal, ett strukturerat program för testning av DR-pellets samt detaljerad planering av…
 
 ## Dagens Industri
-(nothing in the window)
+- 2026-11-29 10:40 | Elpriserna rusar – så sparar du bäst | https://www.di.se/nyheter/elpriserna-rusar-sa-sparar-du-bast/
+  Solceller som investering framstår som omöjligt att räkna hem för en typisk svensk villa. Men branschen har nu helt bytt fokus – från elproduktion till energilagring. Kan batterier i kombination med solceller göra villaägarens kalkyl mer aptitlig, frågar sig Di:s systertidning Privata Affärer.
 
 ## MIT Sloan Management Review
 (nothing in the window)
@@ -263,8 +262,6 @@ Items per lane: planning 121, freight 36, management 18, companies 9
   Software dependencies execute within the trust boundary of downstream applications, yet provenance, static analysis, and package-level behavioral approaches do not directly determine how a released artifact behaves for a specific program. We present Preflight, a program-scoped pre-execution verifier for Python dependencies that extracts application-referenced symbols, iteratively synthesizes and validates function-level harnesses, executes resolved artifacts in a restricted environment, records behavioral fingerprints, and compares target behavior against prior versions when suitable baselines exist. We evaluate Preflight on four real software-supply-chain incidents under five application contexts, a 100-package benign corpus, and a controlled function-level versus import-only ablation. Preflight returns malicious verdicts in four incident contexts and a clean verdict in the LiteLLM client context, where the affected proxy-server path is not exercised. All 100 evaluated benign packages receive clean verdicts, with zero observed false positives. In a controlled ablation on Ultralytics and ctx, function-level harnesses expose malicious behavior in both incidents, whereas import-only probing exposes neither. Together, these results show that conditioning behavioral verification on the downstream program can expose security-relevant dependency behavior while remaining selective on benign workloads.
 - 2026-11-22 12:38 | Agentic Discovery of Simple Symbolic Inventory Policies | https://arxiv.org/abs/2611.29440v1 [planning terms]
   Designing simple inventory policies becomes increasingly difficult as operational features and system configurations expand. We develop an Agentic Inventory-Policy Discovery System based on explicitly defined simple operational formula (SOF) policy and template classes. Large language models (LLMs) revise symbolic structures, while a numerical engine fits parameters separately for each instance and evaluates the induced policies. Multicriteria parent selection, state-specific operational diagnostics, and reusable symbolic motifs guide structural evolution. A three-stage progression develops shared templates across instances and configurations with varying state dimensions. Experiments on 15,600 instances spanning 50 demand distributions cover lead times, perishability, their combination, and lead times with limited customer patience. The discovered templates improve aggregate empirical performance over evaluated SOF benchmarks and are competitive with policies requiring more elaborate online computations. For a lost-sales system with a three-period lead time, we develop an average-cost decomposition and prove that, under specified demand and cost conditions, a capped dual-shortfall specialization of a discovered policy strictly outperforms every policy in the considered capped base-stock benchmark class. This analysis links the performance advantage to the discovered replenishment mechanism. Together, these results highlight the potential of agentic discovery to generate…
-- 2026-11-21 06:02 | Multi-location Newsvendor: An Interpretable Inventory Policy | https://arxiv.org/abs/2611.28596v1 [planning terms]
-  We study a multilocation newsvendor problem in which inventory is chosen before demand is observed and surplus stock can subsequently be transshipped to locations with shortages. The objective is to minimize expected holding, backlog, and transportation costs over a metric network. Under uniform transportation costs, the optimality conditions balance local and aggregate demand coverage and reduce to a scalar search under mild regularity conditions. We use this structure to develop an interpretable iterative heuristic for general metrics. The heuristic calibrates effective transportation costs from lateral shipments under independent stocking and uses them to construct location-dependent pooling weights. These weights have a direct operational interpretation through the cost of serving demand at other locations. Under the stated assumptions, the heuristic recovers the exact uniform-metric solution. Numerical experiments on structured and random networks show costs close to the sampled optimum on average and substantial savings relative to independent stocking.
 
 ## NVIDIA Technical Blog (optimisation)
 - 2026-11-23 19:59 | Accelerating Direct Sparse Solvers for Computational Engineering with NVIDIA cuDSS 1.0 | https://developer.nvidia.com/blog/accelerating-direct-sparse-solvers-for-computational-engineering-with-nvidia-cudss-1-0/ [planning terms]
@@ -566,8 +563,8 @@ Items per lane: planning 121, freight 36, management 18, companies 9
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 436.0 cm, measured 2026-11-29T05:45:00+01:00
-- KAUB (Rhine km 546.23): 163.0 cm, measured 2026-11-29T05:45:00+01:00
-- KÖLN (Rhine km 688.0): 253.0 cm, measured 2026-11-29T05:45:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 359.0 cm, measured 2026-11-29T05:45:00+01:00
-- EMMERICH (Rhine km 851.9): 215.0 cm, measured 2026-11-29T05:45:00+01:00
+- MAXAU (Rhine km 362.327): 424.0 cm, measured 2026-11-29T11:45:00+01:00
+- KAUB (Rhine km 546.23): 160.0 cm, measured 2026-11-29T11:45:00+01:00
+- KÖLN (Rhine km 688.0): 249.0 cm, measured 2026-11-29T11:45:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 354.0 cm, measured 2026-11-29T11:45:00+01:00
+- EMMERICH (Rhine km 851.9): 207.0 cm, measured 2026-11-29T11:45:00+01:00

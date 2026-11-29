@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T04:59:29.110950+00:00",
+ "fetched_at": "2026-11-29T10:57:09.197141+00:00",
  "window_days": 8,
  "sources_ok": 72,
  "sources_total": 75,
@@ -180,16 +180,6 @@
    "link": "https://www.supplychainbrain.com/scb-feature/article/16542153/how-old-materialhandling-equipment-is-exposing-warehouses-to-cyber-risk",
    "published": "2026-11-23T07:40:00+00:00",
    "summary": "Warehouses that insist on sticking with aging equipment are especially vulnerable to the techniques of modern-day cyber attackers...",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": false
-  },
-  {
-   "source": "SupplyChainBrain",
-   "title": "EU's Hansen Says U.S. Trade Uncertainty Is Drawing Mexico, Europe Closer",
-   "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16542364/eus-hansen-says-us-trade-uncertainty-is-drawing-mexico-europe-closer",
-   "published": "2026-11-21T07:39:00+00:00",
-   "summary": "On-and-off tariff threats under U.S. President Donald Trump's second term in office have thrown long-established supply chains...",
    "via": "feed",
    "lane": "planning",
    "planning_terms": false
@@ -696,6 +686,16 @@
   },
   {
    "source": "SCM.dk",
+   "title": "Nissens skridttæller har sagt op",
+   "link": "https://www.scm.dk/nissens-skridttaeller-har-sagt-op",
+   "published": "2026-11-29T06:45:00+00:00",
+   "summary": "Første låge i vores adventskalender ”Jul i produktionen”.",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": false
+  },
+  {
+   "source": "SCM.dk",
    "title": "Selskab samler automationsdata fra gamle og nye anlæg",
    "link": "https://www.scm.dk/selskab-samler-automationsdata-fra-gamle-og-nye-anlaeg",
    "published": "2026-11-27T11:00:00+00:00",
@@ -840,16 +840,6 @@
    "link": "https://www.scm.dk/strategisk-indkob-fik-fodfaeste-ved-at-lose-problemer-i-driften",
    "published": "2026-11-24T11:00:00+00:00",
    "summary": "Et femårigt CBS-studie viser, hvordan indkøb fik en strategisk rolle i en medicinalvirksomhed ved at forbedre leverandøraftaler sammen med de faglige afdelinger.",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": false
-  },
-  {
-   "source": "SCM.dk",
-   "title": "Hvordan har du det med fugtige gulve og høje hygiejnekrav?",
-   "link": "https://www.scm.dk/hvordan-har-du-det-med-fugtige-gulve-og-hoje-hygiejnekrav",
-   "published": "2026-11-24T09:15:00+00:00",
-   "summary": "En AGV til fødevare- eller medicinalproduktion skal have mere end løftekapacitet på CV’et.",
    "via": "feed",
    "lane": "planning",
    "planning_terms": false
@@ -1085,6 +1075,16 @@
    "planning_terms": false
   },
   {
+   "source": "Dagens Industri",
+   "title": "Elpriserna rusar – så sparar du bäst",
+   "link": "https://www.di.se/nyheter/elpriserna-rusar-sa-sparar-du-bast/",
+   "published": "2026-11-29T10:40:10+00:00",
+   "summary": "Solceller som investering framstår som omöjligt att räkna hem för en typisk svensk villa. Men branschen har nu helt bytt fokus – från elproduktion till energilagring. Kan batterier i kombination med solceller göra villaägarens kalkyl mer aptitlig, frågar sig Di:s systertidning Privata Affärer.",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": false
+  },
+  {
    "source": "arXiv (planning and OR preprints)",
    "title": "Preflight: Agentic Last-Mile Verification for AI Software Supply Chains",
    "link": "https://arxiv.org/abs/2611.31110v1",
@@ -1100,16 +1100,6 @@
    "link": "https://arxiv.org/abs/2611.29440v1",
    "published": "2026-11-22T12:38:12+00:00",
    "summary": "Designing simple inventory policies becomes increasingly difficult as operational features and system configurations expand. We develop an Agentic Inventory-Policy Discovery System based on explicitly defined simple operational formula (SOF) policy and template classes. Large language models (LLMs) revise symbolic structures, while a numerical engine fits parameters separately for each instance and evaluates the induced policies. Multicriteria parent selection, state-specific operational diagnostics, and reusable symbolic motifs guide structural evolution. A three-stage progression develops shared templates across instances and configurations with varying state dimensions. Experiments on 15,600 instances spanning 50 demand distributions cover lead times, perishability, their combination, and lead times with limited customer patience. The discovered templates improve aggregate empirical performance over evaluated SOF benchmarks and are competitive with policies requiring more elaborate online computations. For a lost-sales system with a three-period lead time, we develop an average-cost decomposition and prove that, under specified demand and cost conditions, a capped dual-shortfall specialization of a discovered policy strictly outperforms every policy in the considered capped base-stock benchmark class. This analysis links the performance advantage to the discovered replenishment mechanism. Together, these results highlight the potential of agentic discovery to generate…",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": true
-  },
-  {
-   "source": "arXiv (planning and OR preprints)",
-   "title": "Multi-location Newsvendor: An Interpretable Inventory Policy",
-   "link": "https://arxiv.org/abs/2611.28596v1",
-   "published": "2026-11-21T06:02:30+00:00",
-   "summary": "We study a multilocation newsvendor problem in which inventory is chosen before demand is observed and surplus stock can subsequently be transshipped to locations with shortages. The objective is to minimize expected holding, backlog, and transportation costs over a metric network. Under uniform transportation costs, the optimality conditions balance local and aggregate demand coverage and reduce to a scalar search under mild regularity conditions. We use this structure to develop an interpretable iterative heuristic for general metrics. The heuristic calibrates effective transportation costs from lateral shipments under independent stocking and uses them to construct location-dependent pooling weights. These weights have a direct operational interpretation through the cost of serving demand at other locations. Under the stated assumptions, the heuristic recovers the exact uniform-metric solution. Numerical experiments on structured and random networks show costs close to the sampled optimum on average and substantial savings relative to independent stocking.",
    "via": "feed",
    "lane": "planning",
    "planning_terms": true
@@ -1859,41 +1849,41 @@
   {
    "gauge": "MAXAU",
    "km": 362.327,
-   "level_cm": 436.0,
+   "level_cm": 424.0,
    "trend": null,
-   "measured_at": "2026-11-29T05:45:00+01:00",
+   "measured_at": "2026-11-29T11:45:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "KAUB",
    "km": 546.23,
-   "level_cm": 163.0,
+   "level_cm": 160.0,
    "trend": null,
-   "measured_at": "2026-11-29T05:45:00+01:00",
+   "measured_at": "2026-11-29T11:45:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "KÖLN",
    "km": 688.0,
-   "level_cm": 253.0,
+   "level_cm": 249.0,
    "trend": null,
-   "measured_at": "2026-11-29T05:45:00+01:00",
+   "measured_at": "2026-11-29T11:45:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "DUISBURG-RUHRORT",
    "km": 780.8,
-   "level_cm": 359.0,
+   "level_cm": 354.0,
    "trend": null,
-   "measured_at": "2026-11-29T05:45:00+01:00",
+   "measured_at": "2026-11-29T11:45:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "EMMERICH",
    "km": 851.9,
-   "level_cm": 215.0,
+   "level_cm": 207.0,
    "trend": null,
-   "measured_at": "2026-11-29T05:45:00+01:00",
+   "measured_at": "2026-11-29T11:45:00+01:00",
    "unit": "cm"
   }
  ]
