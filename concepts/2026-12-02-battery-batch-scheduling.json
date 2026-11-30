@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-02",
+  "publish_local": "12:00",
+  "topic": "Batch scheduling",
+  "kicker": "Research",
+  "series": "Research",
+  "viz": "paper",
+  "source": {
+    "cite": "Bokor, Braune, Altendorfer & Wagner (2026). Energy- and labour-aware scheduling under uncertainty: a decomposition framework for stochastic batch-processing systems. International Journal of Production Research. Open access, CC BY.",
+    "card": "Bokor et al. (2026), International Journal of Production Research. Open access, CC BY.",
+    "title": "Energy- and labour-aware scheduling under uncertainty: a decomposition framework for stochastic batch-processing systems",
+    "authors": ["Balwin Bokor", "Roland Braune", "Klaus Altendorfer", "Ştefan Wagner"],
+    "institutions": ["University of Applied Sciences Upper Austria", "University of Vienna"],
+    "venue": "International Journal of Production Research",
+    "year": 2026,
+    "doi": "https://doi.org/10.1080/00207543.2026.2752510",
+    "openalex": "W7224456260",
+    "licence": "cc-by",
+    "fulltext": "Published version, saved full text papers/W7224456260.txt on the sources branch (theplanningdesk/podcast)",
+    "checked": [
+      "European lead-acid battery manufacturer; pallets must start heat-treatment within a maximum waiting time or are scrapped: Section 1.1, Section 3.1",
+      "31 heat-treatment chambers (15 with 32-pallet, 16 with 16-pallet capacity): Section 3.1, Section 5",
+      "Current practice: one job per chamber, no programme mixing, start when the job is fully assigned, conservative planned processing times: Sections 1.1 and 4.1",
+      "High utilisation = about 20% more demand on the same chambers: Section 6, Section 7.3.1",
+      "High utilisation, current practice: €24,057 per day, scrap 83% of cost, fill rate 60%, loading time 2.4 h: Table 7 (CP, Base Setting)",
+      "High utilisation, best rule set: €3,502 per day, fill rate 95%, loading time 7.8 h: Table 7 (LS, Best Setting), Table 10",
+      "Cost -85.4% at high and -40.8% at low utilisation vs current practice: Table 10, Section 8",
+      "Scrap per day €19,780 -> €31 (high utilisation): Table 10",
+      "Best rule set: slack-based pallet ranking (LS), identical-programme batching across jobs (IH), time-based start (TC, 30 h), lower processing-energy factors: Section 7.3.1",
+      "Evolved rules (genetic programming): -41.9% vs current practice (€24,057 -> €13,971); on top of the best rule set €3,502 -> €3,484, -0.5%, not significant: Section 7.2.1, Table 10, Table 12",
+      "Results come from an agent-based discrete-event simulation mirroring the company's production, 20 replications, 150-day window; no implementation reported: Sections 5-7",
+      "Rounded in text: 85.4% -> 85%, 41.9% -> 42% (our rounding)"
+    ]
+  },
+  "acts": [
+    {"start": 0, "head": "Wait too long and the battery plates are scrap.", "sub": "At a European battery maker, pallets of lead plates must start curing in one of 31 chambers within a strict time limit. Miss it and the pallet is scrapped."},
+    {"start": 210, "head": "One job per chamber leaves chambers 60% full.", "sub": "Today's rules batch one job per chamber and run long, safe cycles. With 20% more demand, scrap is 83% of a €24,057 daily cost."},
+    {"start": 420, "head": "Four simple rules, tuned together, cut cost 85%.", "sub": "Urgent pallets first, same-recipe pallets from any job share a chamber, start on a timer, run leaner cycles. In simulation, daily cost falls to €3,502."},
+    {"start": 630, "head": "Smarter rules found almost nothing left.", "sub": "Computer-evolved rules cut cost 42% from today's practice, but only 0.5% on top of the tuned simple rules. The price: chambers take 7.8 hours to load, not 2.4."}
+  ],
+  "endStart": 810,
+  "total": 900,
+  "endTitle": "Fix the batching rules first",
+  "endTag": "85% lower daily cost at 20% more demand, for chambers that wait longer to fill.",
+  "footnote": "Source: Bokor et al. (2026), Int. J. Production Research, Tables 7 and 10, high utilisation.",
+  "cta": "New research explainer every Wednesday · Paper link in the post",
+  "goodFrom": 434,
+  "kpis": [
+    {"label": "Daily cost at +20% demand", "decimals": 0, "prefix": "€", "steps": [[40, 24057], [434, 3502]]},
+    {"label": "Chamber loading time", "decimals": 1, "suffix": " h", "steps": [[40, 2.4], [434, 7.8]], "goodFrom": 100000}
+  ],
+  "model": {
+    "flow": {
+      "title": "How the tuned rules work",
+      "steps": ["Rank pallets by time left", "Same recipe shares a chamber", "Start on a timer, not job end", "Shorter, leaner curing cycles"],
+      "reveal": [0, 2, 2, 2],
+      "lit": [[2, 0], [2, 1], [2, 2], [2, 3], [3, 1]]
+    },
+    "compare": {
+      "title": "Daily cost at high load, €",
+      "rightTitle": "Scrap per day, €",
+      "decimals": 0, "rightDecimals": 0, "unit": "", "rightUnit": "", "rightWorse": false, "best": 1,
+      "rows": [
+        {"label": "Current practice", "value": 24057, "right": 19780, "act": 0},
+        {"label": "Tuned simple rules", "value": 3502, "right": 31, "act": 2},
+        {"label": "Plus computer-evolved rule", "value": 3484, "right": 13, "act": 3}
+      ]
+    }
+  },
+  "post": {
+    "linkedin": "A battery plant could absorb 20% more demand on the same chambers and cut daily cost 85%, in a new study, by fixing how it batches. Computer-evolved rules added just 0.5% on top.\n\nNew open-access research in the International Journal of Production Research, from authors at the University of Applied Sciences Upper Austria and the University of Vienna, simulates heat-treatment at a European lead-acid battery maker. Pallets of lead plates must start curing in one of 31 chambers within a time limit, or they're scrapped.\n\nToday's rules put one job in each chamber and run long, safe cycles. Chambers run 60% full, and with 20% more demand scrap is 83% of a €24,057 daily cost. Four simple rules tuned together (urgent pallets first, same-recipe pallets from any job share a chamber, a timed start, leaner cycles) bring that to €3,502. At today's load the saving is 40.8%.\n\nThe trade-off: chambers wait longer to fill, 7.8 hours of loading instead of 2.4.\n\nHow many of your scheduling rules are there because nobody has tested the alternative?\n\nPaper link in the first comment. A new research explainer every Wednesday.\n\nFull show: The Planning Desk, supply chain news every weekday on Apple Podcasts and Spotify.\n\n#productionplanning #scheduling #manufacturing #operations",
+    "comment_paper": "Paper (open access): Bokor, Braune, Altendorfer & Wagner (2026), Energy- and labour-aware scheduling under uncertainty: a decomposition framework for stochastic batch-processing systems. International Journal of Production Research. https://doi.org/10.1080/00207543.2026.2752510",
+    "short_title": "85% Lower Daily Cost From Better Batching Rules | Research",
+    "short_caption": "In simulations of a European battery plant at 20% more demand, four tuned batching rules cut daily cost 85%, and computer-evolved rules added only 0.5%. Bokor, Braune, Altendorfer & Wagner (2026), International Journal of Production Research, open access. AI-generated explainer.",
+    "hashtags": ["productionplanning", "scheduling", "manufacturing", "operations"],
+    "tags": ["University of Applied Sciences Upper Austria", "Universität Wien", "International Journal of Production Research"]
+  }
+}
