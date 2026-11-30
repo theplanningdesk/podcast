@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-11-29 13:50 UTC
+# Source digest, fetched 2026-11-30 03:13 UTC
 71 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 120, freight 36, management 12, companies 9
+Items per lane: planning 119, freight 36, management 13, companies 9
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -82,6 +82,8 @@ Items per lane: planning 120, freight 36, management 12, companies 9
   The retailer is teaming up with Circana to gain visibility for more effective planning and informed decisions.
 
 ## SDCExec
+- 2026-11-29 17:30 | Warehouse Automation: Build on Trusted Data | https://www.sdcexec.com/warehousing/automation/article/22977210/cloudera-warehouse-automation-build-on-trusted-data
+  For warehouses that depend on many systems and types of equipment, a trusted data foundation is critical.
 - 2026-11-28 17:30 | The Hidden Cost of Poor Third-Party Compliance Management | https://www.sdcexec.com/sustainability/carbon-footprint/article/22977208/lrn-corporation-supplier-compliance-risk-protect-your-company-from-costly-failures
   Companies cannot control every decision a supplier makes, but they can establish how they will recognize and respond when practices...
 - 2026-11-27 17:30 | Beyond Dashboards: Making Fleet Data Actually Work for You | https://www.sdcexec.com/transportation/fleet-management/article/22976075/element-mobility-fleet-data-management-turn-data-into-action
@@ -100,8 +102,6 @@ Items per lane: planning 120, freight 36, management 12, companies 9
   Understanding both the opportunities and challenges of warehouse optimization is key to building a warehouse that performs effectively...
 - 2026-11-23 14:00 | Scaling Trust: How AI Is Transforming Supplier Payment Risk | https://www.sdcexec.com/software-technology/ai-ar/article/22977212/trustmi-ai-payment-risk-transform-supplier-trust-at-scale
   Unfortunately, the businesses best optimized for speed and scale can also be the easiest to exploit at scale.
-- 2026-11-23 11:00 | Fuel Transport’s Nadia Damiani Details Importance of Putting Strategy Before Speed: Women in Supply Chain Forum™ Award | https://www.sdcexec.com/transportation/3pl-4pl/article/22974253/fuel-transport-fuel-transports-nadia-damiani-details-importance-of-putting-strategy-before-speed-women-in-supply-chain-forum-award
-  Nadia Damiani, SVP for Fuel Transport, was named a recipient of this year's Women in Supply Chain Forum™ award.
 
 ## Manufacturing Dive
 - 2026-11-23 13:20 | How Lego is leveraging automation with its latest Portugal factory | https://www.manufacturingdive.com/news/lego-group-coo-carsten-rasmussen-manufacturing-portugal-virginia/875444/ [planning terms]
@@ -251,8 +251,7 @@ Items per lane: planning 120, freight 36, management 12, companies 9
   Den statliga gruvkoncernen LKAB och ståltillverkaren Stegra utökar samarbetet kring leveranser och tester av järnmalmspellets, skriver de båda bolagen i ett gemensamt pressmeddelande. En avsiktsförklaring har tecknats, som syftar till att gå vidare med det gemensamma arbetet inom kommersiella, tekniska och logistiska områden, enligt bolagen. ”Det omfattar arbete mot ett långsiktigt leveransavtal, ett strukturerat program för testning av DR-pellets samt detaljerad planering av…
 
 ## Dagens Industri
-- 2026-11-29 10:40 | Elpriserna rusar – så sparar du bäst | https://www.di.se/nyheter/elpriserna-rusar-sa-sparar-du-bast/
-  Solceller som investering framstår som omöjligt att räkna hem för en typisk svensk villa. Men branschen har nu helt bytt fokus – från elproduktion till energilagring. Kan batterier i kombination med solceller göra villaägarens kalkyl mer aptitlig, frågar sig Di:s systertidning Privata Affärer.
+(nothing in the window)
 
 ## MIT Sloan Management Review
 (nothing in the window)
@@ -348,7 +347,8 @@ Items per lane: planning 120, freight 36, management 12, companies 9
 (nothing in the window)
 
 ## STT Info (Finnish releases)
-(nothing in the window)
+- 2026-11-29 15:26 | Keski-Suomen pelastuslaitos onnettomuustiedote | https://www.sttinfo.fi/tiedote/72545690/keski-suomen-pelastuslaitos-onnettomuustiedote?lang=fi
+  Kannonkoskella varastokäytössä olevan navetan lisälämmittimen poistoputken läpivienti seinässä alkoi kyteä 29.11.2026. Henkilö- tai merkittäviä materiaalivahinkoja ei syntynyt. Pelastuslaitos purki seinää varmistaakseen palon leviämättömyyden. Paikalle hälytettiin 9 yksikköä, joista 3 kävi kohteessa.
 
 ## DACH ad hoc releases (finanznachrichten)
 - 2026-11-27 12:15 | EQS-Adhoc: Branicks Group AG: Anpassung der vorläufigen Finanzinformationen für 2025 und das erste Halbjahr 2026 aufgrund periodengerechter Zuordnung von Wertberichtigungen; Prognose für das Geschäftsjahr 2026 | https://www.finanznachrichten.de/nachrichten-2026-11/70246182-eqs-adhoc-branicks-group-ag-anpassung-der-vorlaeufigen-finanzinformationen-fuer-2025-und-das-erste-halbjahr-2026-aufgrund-periodengerechter-zuordnung-022.htm [planning terms]
@@ -457,6 +457,8 @@ Items per lane: planning 120, freight 36, management 12, companies 9
 # Freight desk (capped: for the Freight dashboard and genuine score-5 events, not routine items)
 
 ## The Loadstar
+- 2026-11-29 17:00 | News in Brief Podcast | Week 47 | Pre-CNY contracting and DAWB woes | https://theloadstar.com/news-in-brief-podcast-week-47-pre-cny-contracting-and-dawb-woes/
+  https://youtu.be/3lESHBPLjYQ To lock in ocean freight rates or wait until after Chinese New Year? And are smaller air freight forwarders being squeezed out by IATA’s new direct air waybill (DAWB) rules? In this week’s News in Brief Podcast, Nyshex’s Rich Heath unpacks the latest ocean freight rate movements, widespread port congestion and pre-CNY contracting strategies, as well as the potential…
 - 2026-11-27 13:33 | Container spot rates set to rise as carriers launch peak season surcharges | https://theloadstar.com/container-spot-rates-set-to-rise-as-carriers-launch-peak-season-surcharges/
   Container spot freight rates on the Asia-Mediterranean trade were the only deepsea route prices that gained this week, as Transpacific and Asia-Europe rates further diverged. According to this week’s World Container Index (WCI) by Drewry, its spot rate for Shanghai-Genoa saw an 8% week-on-week increase, to end at $4,802 per 40ft, while Shanghai-Rotterdam was unchanged for a second week. at…
 - 2026-11-27 13:16 | Hyundai Glovis eyes more third-party airfreight with new Incheon hub | https://theloadstar.com/hyundai-glovis-eyes-more-third-party-airfreight-with-new-incheon-hub/
@@ -465,8 +467,6 @@ Items per lane: planning 120, freight 36, management 12, companies 9
   WiseTech Global has offered 16 major CargoWise customers an early move to its new pricing model, opening the way for it to charge for AI-driven labour savings. One has already signed, the company told shareholders at its AGM on Friday. WiseTech is starting with the 20 largest customers still on long-term contracts under its previous pricing model. This group represents just 3.7% of CargoWise…
 - 2026-11-27 12:20 | DSV, Kuehne, Mærsk & DHL – forward earnings power gauge | https://theloadstar.com/dsv-kuehne-maersk-dhl-forward-earnings-power-gauge/
   November drawing to a close, just over three working weeks ahead of the Christmas break – it’s the time of year when predictions start hitting my inbox, making me fall off my chair more regularly, twice a day at least, given the not-so-predictive nonsense highlighted and/or produced by some pundits. Or AI. (Rant corner: LinkedIn is the best for AI-generated cr*p in T&L these days, if I may…)…
-- 2026-11-27 11:23 | ‘Black Friday or Red Friday?’ Ecommerce air hubs take a capacity hit | https://theloadstar.com/black-friday-or-red-friday-ecommerce-air-hubs-take-a-capacity-hit/
-  Air cargo rates continue to face upward pressure as capacity constraints, rather than a surge in peak season demand, increasingly dictate pricing – with freighter capacity into Europe taking a significant hit ahead of Black Friday. Data published today by aviation consultant Aevean shows freighter capacity from Asia and the Middle East into Europe fell 15% year on year in the two weeks to 24…
 
 ## FreightWaves
 - 2026-11-29 12:00 | Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground | https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground
@@ -539,8 +539,8 @@ Items per lane: planning 120, freight 36, management 12, companies 9
 (failed: https://dagenslogistik.se/nyheter/: no feed and no article links)
 
 ## MT Logistikk
-- 2026-11-27 19:48 | Helgebrief uke 48: Planene møter virkeligheten | https://www.mtlogistikk.no/helgebrief-kronikk-ukerapport/helgebrief-uke-48-planene-moter-virkeligheten/1369857
-  Budsjettforhandlinger, tregere lastebilomstilling og et omstridt havnevedtak. Her er ukas viktigste saker – og litt av det du kan vente fra oss på mandag. Black Friday for noen. Høysesong på jobb for andre. Mens tilbudene fyller innboksen, skal varer plukkes, biler lastes og leveringsløfter holdes. Vi har brukt deler av uka ute i bransjen. Det er godt å komme seg bort fra skjermen og høre hvordan planene fungerer i praksis. Nettopp avstanden mellom ambisjoner og virkelighet går igjen i flere…
+- 2026-11-29 17:35 | Fjernet truckrattet for å få plass til en større skjerm | https://www.mtlogistikk.no/digital-logistikk-konecranes-nc-nielsen/fjernet-truckrattet-for-a-fa-plass-til-en-storre-skjerm/1370508
+  Hos sagbruket SCA Rundvik er truckrattet byttet ut med dataskjermer. Førerne utfører nå en rekke logistikkoppgaver direkte fra maskinen. Bedriften i Nordmaling kommune i Sverige produserer årlig rundt 250 000 kubikkmeter skurlast. For å håndtere logistikken mottok sagbruket våren 2026 en Konecranes-truck av typen SMV 16-900 C der det tradisjonelle rattet er fjernet, ifølge en pressemelding. Trevirket spores med unike ID-koder, og maskinførerne registrerer alle forflytninger fortløpende gjennom…
 - 2026-11-26 12:58 | Investerer millioner i norsk robotlager | https://www.mtlogistikk.no/blue-robot-lagerautomatisering-mysen/norsk-dun-investerer-millioner-i-norsk-robotlager/1369286
   MYSEN: Etter en omsetningsvekst på 100 millioner kroner på fem år investerer Norvigroup Norsk Dun i lagerautomasjon fra norske Blue Robot. Den tradisjonsrike dyne- og puteprodusenten på Mysen skal investere flere millioner kroner i et kubebasert robotlager med kapasitet på flere tusen kasseplasser. Anlegget skal etter planen være i full drift i løpet av våren 2027, fremgår det av pressemeldinger fra Norsk Dun og Blue Robot. Robotlageret skal huse selskapets mest etterspurte varer og bidra til…
 - 2026-11-26 07:43 | Her er finalistene til IFOY Awards 2027 - for første gang er et norsk selskap nominert | https://www.mtlogistikk.no/ifoy-awards-internlogistikk-kunstig-intelligens/her-er-finalistene-til-ifoy-awards-2027-for-forste-gang-er-et-norsk-selskap-nominert/1368761
@@ -552,8 +552,8 @@ Items per lane: planning 120, freight 36, management 12, companies 9
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 427.0 cm, measured 2026-11-29T14:45:00+01:00
-- KAUB (Rhine km 546.23): 156.0 cm, measured 2026-11-29T14:45:00+01:00
-- KÖLN (Rhine km 688.0): 245.0 cm, measured 2026-11-29T14:45:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 351.0 cm, measured 2026-11-29T14:45:00+01:00
-- EMMERICH (Rhine km 851.9): 204.0 cm, measured 2026-11-29T14:45:00+01:00
+- MAXAU (Rhine km 362.327): 424.0 cm, measured 2026-11-30T04:00:00+01:00
+- KAUB (Rhine km 546.23): 146.0 cm, measured 2026-11-30T04:00:00+01:00
+- KÖLN (Rhine km 688.0): 236.0 cm, measured 2026-11-30T04:00:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 341.0 cm, measured 2026-11-30T04:00:00+01:00
+- EMMERICH (Rhine km 851.9): 191.0 cm, measured 2026-11-30T04:00:00+01:00

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T13:50:13.383229+00:00",
+ "fetched_at": "2026-11-30T03:13:22.116064+00:00",
  "window_days": 8,
  "sources_ok": 71,
  "sources_total": 75,
@@ -148,8 +148,8 @@
    "url": "https://www.di.se/rss",
    "ok": true,
    "method": "feed https://www.di.se/rss",
-   "items": 1,
-   "error": null,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
    "raw_items": 20,
    "lane": "planning"
   },
@@ -337,8 +337,8 @@
    "url": "https://www.sttinfo.fi/rss/releases/latest",
    "ok": true,
    "method": "feed https://www.sttinfo.fi/rss/releases/latest",
-   "items": 0,
-   "error": "no matching posts in the window (normal for this source)",
+   "items": 1,
+   "error": null,
    "raw_items": 25,
    "lane": "management"
   },
@@ -659,7 +659,7 @@
    "method": "feed https://www.freightwaves.com/news/feed/",
    "items": 5,
    "error": null,
-   "raw_items": 45,
+   "raw_items": 43,
    "lane": "freight"
   },
   {
