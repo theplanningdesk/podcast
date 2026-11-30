@@ -1,0 +1,281 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "German Auto Suppliers: Business Slips to 1.6",
+  "week": "2026-W49",
+  "run_date": "2026-11-30",
+  "brief_file": "news-brief-daily-2026-11-30.md",
+  "target_runtime_sec": 221,
+  "word_count": 663,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-11-30-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Germany's supplier industry slipped to a barely positive reading in November, even as the wider economy improved."
+        },
+        {
+          "speaker": "M",
+          "text": "For anyone buying from German auto suppliers, that's a warning for twenty twenty-seven. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-11-30-01",
+        "2026-11-30-02",
+        "2026-11-30-04"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, it's Monday the thirtieth of November, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "Today, German suppliers lose more ground, Danish owner-managers put A I at the top of their budgets, and ninety-seven towns in New York stop data-centre projects."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2026-11-30-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "The ifo institute's November survey shows the overall German business index rising, but supplier companies moved the other way, produktion dot de reported on Friday."
+        },
+        {
+          "speaker": "M",
+          "text": "Their assessment of the current situation fell half a point to one point six, from a revised two point one in October. That's only just positive."
+        },
+        {
+          "speaker": "F",
+          "text": "Their expectations fell again too, and the report says job cuts and investment stops are a threat, above all in automotive supply."
+        },
+        {
+          "speaker": "M",
+          "text": "So the wider economy is steadying while the parts makers who feed the car plants stay under pressure, and that gap matters for anyone with German tier one suppliers on the books."
+        },
+        {
+          "speaker": "F",
+          "text": "Here's why it lands on the planning desk. When a supplier stops investing, spare capacity and engineering support for new parts get scarce."
+        },
+        {
+          "speaker": "M",
+          "text": "And those are exactly what you need when a new model ramps up or a volume plan changes late."
+        },
+        {
+          "speaker": "F",
+          "text": "Many buyers are agreeing twenty twenty-seven volumes with their suppliers right now. Before you lock them, check the financial health of your key German auto suppliers, and ask who would carry the work if one of them pulls back."
+        },
+        {
+          "speaker": "M",
+          "text": "Where there's no second source, that's the scenario to model first, with the lead time and the cost of qualifying a new supplier built in."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2026-11-30-02",
+        "2026-11-30-04",
+        "2026-11-30-F1",
+        "2026-11-30-F3",
+        "2026-11-30-F2"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Over to Denmark, where two in three owner-managers expect to invest more in the coming years, according to P W C's owner-manager analysis for twenty twenty-six, as reported by S C M dot D K."
+        },
+        {
+          "speaker": "M",
+          "text": "Sixty-six percent name A I, innovation and technology as an investment area for the next three years, and fifty-nine percent expect to invest in their employees. The report as we have it doesn't say how many companies took part."
+        },
+        {
+          "speaker": "F",
+          "text": "These are mid-sized Danish manufacturers and distributors budgeting for technology now, so twenty twenty-seven is when many of them will pick their first planning and forecasting tools."
+        },
+        {
+          "speaker": "M",
+          "text": "And the tool will only be as good as the data under it. Get item masters, lead times and customer hierarchies clean before the project starts, not during it."
+        },
+        {
+          "speaker": "F",
+          "text": "Erik, the tech desk is yours."
+        },
+        {
+          "speaker": "M",
+          "text": "Local officials in ninety-seven New York towns have halted data-centre projects, on top of a statewide pause, SupplyChainBrain reports. Heavy electricity use and other drawbacks led the towns to change their zoning rules."
+        },
+        {
+          "speaker": "F",
+          "text": "That makes power and permits the limit on A I compute, alongside the chips themselves."
+        },
+        {
+          "speaker": "M",
+          "text": "If you plan to run heavy forecasting or optimisation workloads in the cloud, expect capacity limits in some regions and price gaps between them. Ask your provider where next year's extra capacity actually sits."
+        },
+        {
+          "speaker": "F",
+          "text": "On the freight desk, the Rhine at Kaub fell to a hundred and forty-six centimetres by this morning, still well above what full barges need, and Xeneta expects Far East to Europe rates to rise again in December."
+        },
+        {
+          "speaker": "M",
+          "text": "And U S rail freight grew on the year in the latest week, with intermodal in the lead, FreightWaves reports."
+        }
+      ]
+    },
+    {
+      "id": "quick_hits",
+      "type": "speech",
+      "items": [
+        "2026-11-30-03",
+        "2026-W48-E2",
+        "2026-W48-E1"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "In Finland, a doctoral dissertation from the Kuopio campus tests evolutionary algorithms that tune energy forecasting models automatically. Demand planners face the same tuning problem across hundreds of models, but there are no accuracy figures yet, so watch it rather than act on it."
+        },
+        {
+          "speaker": "F",
+          "text": "And tomorrow, Swedbank and Silf publish the Swedish purchasing managers' index for November, on the same day the E U quota on Chinese hybrid cars starts."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-11-30-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Monday."
+        },
+        {
+          "speaker": "M",
+          "text": "We're back tomorrow morning with more."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "German Auto Suppliers Slip to 1.6 in ifo November Survey",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "German auto suppliers' business has slipped to barely positive."
+      },
+      {
+        "speaker": "M",
+        "text": "In the ifo institute's November survey, supplier companies rated their current situation at one point six, down from two point one in October."
+      },
+      {
+        "speaker": "F",
+        "text": "That happened while the overall German business index rose, and expectations at suppliers fell again."
+      },
+      {
+        "speaker": "M",
+        "text": "The report says job cuts and investment stops are a threat, above all in automotive supply."
+      },
+      {
+        "speaker": "F",
+        "text": "For planners, a supplier that stops investing has less spare capacity and engineering support for new parts. Check supplier health and second sources before you lock twenty twenty-seven volumes."
+      },
+      {
+        "speaker": "M",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "German auto suppliers' business situation fell to 1.6 points in the ifo November survey, from 2.1 in October, even as the overall index rose. Job cuts and investment stops threaten, so check supplier health and second sources before locking 2027 volumes. Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "procurement",
+      "automotive",
+      "suppliers"
+    ]
+  },
+  "linkedin": {
+    "page_post": "German suppliers rated their business at just 1.6 points in November, a warning for anyone setting 2027 supply plans.\n\nGermany's ifo Institut found supplier companies' view of their current situation fell 0.5 points to 1.6, from a revised 2.1 in October, even as the overall ifo index rose, produktion.de reports. Job cuts and investment stops threaten above all in automotive supply.\n\nA supplier that stops investing has less spare capacity and engineering support for new parts. Check supplier health and second sources before you lock 2027 volumes with German tier-1s.\n\nAlso on today's desk:\nTwo in three Danish owner-managers plan to invest more, and 66% name AI and technology, according to PwC.\n97 New York towns have halted data-center projects on top of a state pause, over power use.\n\nWhich German supplier would you struggle to replace if it cut capacity next year?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #procurement #automotive",
+    "tags": [
+      "ifo Institut",
+      "PwC",
+      "produktion.de"
+    ]
+  },
+  "show_notes": {
+    "summary": "German auto suppliers: the ifo November survey puts suppliers' business situation at 1.6 points, down from 2.1, as job cuts loom. Also: PwC's Danish owner-manager analysis on AI investment, 97 New York towns halting data centres and a Finnish dissertation on automated forecast tuning, plus the Rhine at Kaub, ocean rates and US rail.",
+    "sources": [
+      {
+        "title": "produktion.de: Deutsche Zulieferindustrie im November 2026, Geschäftslage trübt sich ein, Erwartungen brechen ein",
+        "url": "https://www.produktion.de/wirtschaft/deutsche-zulieferindustrie-im-november-2026-geschaeftslage-truebt-sich-ein-erwartungen-brechen-ein/2775624"
+      },
+      {
+        "title": "SCM.dk: To ud af tre ejerledere forventer større investeringer fremover",
+        "url": "https://www.scm.dk/to-ud-af-tre-ejerledere-forventer-storre-investeringer-fremover"
+      },
+      {
+        "title": "SupplyChainBrain: Why 97 NY towns halted data centers on top of state pause",
+        "url": "https://www.supplychainbrain.com/technology/artificial-intelligence/article/16543008/why-97-ny-towns-halted-data-centers-on-top-of-state-pause"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "Xeneta: Ocean freight market update, 27 November",
+        "url": "https://www.xeneta.com/news/ocean-freight-market-update-2026-11-27"
+      },
+      {
+        "title": "FreightWaves: Weekly US rail freight climbs 4.7% as intermodal surges 8.3%",
+        "url": "https://www.freightwaves.com/news/weekly-us-rail-freight-climbs-4-7-as-intermodal-surges-8-3"
+      },
+      {
+        "title": "TechXplore: Q&A, evolutionary algorithms automate energy forecasting",
+        "url": "https://techxplore.com/news/2026-11-qa-evolutionary-algorithms-automate-energy.html"
+      }
+    ]
+  }
+}

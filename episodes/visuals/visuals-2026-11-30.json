@@ -1,0 +1,126 @@
+{
+  "stem": "2026-11-30",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "ifo survey, November",
+        "title": "German auto suppliers slip to barely positive"
+      }
+    },
+    {
+      "line": 1,
+      "template": "stat",
+      "props": {
+        "kicker": "Supplier business situation",
+        "value": 1.6,
+        "label": "points in November",
+        "source": "ifo via produktion.de"
+      }
+    },
+    {
+      "line": 1,
+      "at": "down from two point one",
+      "template": "bars",
+      "props": {
+        "kicker": "Current situation",
+        "title": "Balance, points",
+        "decimals": 1,
+        "items": [
+          {
+            "label": "October",
+            "value": 2.1
+          },
+          {
+            "label": "November",
+            "value": 1.6,
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "template": "headline",
+      "props": {
+        "kicker": "Germany overall",
+        "title": "The overall ifo index rose"
+      }
+    },
+    {
+      "line": 2,
+      "at": "expectations at suppliers fell again",
+      "template": "headline",
+      "props": {
+        "kicker": "Supplier outlook",
+        "title": "Supplier expectations fell again"
+      }
+    },
+    {
+      "line": 3,
+      "template": "list",
+      "props": {
+        "kicker": "Under threat",
+        "items": [
+          {
+            "label": "Job cuts",
+            "say": "job cuts"
+          },
+          {
+            "label": "Investment stops",
+            "say": "investment stops"
+          }
+        ]
+      }
+    },
+    {
+      "line": 3,
+      "at": "automotive supply",
+      "template": "headline",
+      "props": {
+        "kicker": "Hardest hit",
+        "title": "Automotive supply"
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Less spare capacity and engineering support for new parts"
+      }
+    },
+    {
+      "line": 4,
+      "at": "Check supplier health",
+      "template": "list",
+      "props": {
+        "kicker": "Before you lock 2027",
+        "items": [
+          {
+            "label": "Supplier health",
+            "say": "supplier health"
+          },
+          {
+            "label": "Second sources",
+            "say": "second sources"
+          },
+          {
+            "label": "2027 volumes",
+            "say": "twenty twenty-seven volumes"
+          }
+        ]
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
