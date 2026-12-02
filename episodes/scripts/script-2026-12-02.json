@@ -1,0 +1,293 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "Ford Cologne: Car Assembly Ends After 100 Years",
+  "week": "2026-W49",
+  "run_date": "2026-12-02",
+  "brief_file": "news-brief-daily-2026-12-02.md",
+  "target_runtime_sec": 273,
+  "word_count": 789,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-12-02-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Ford will stop building cars in Cologne in June twenty twenty-eight, and that ends a hundred years of Ford vehicle production in Germany."
+        },
+        {
+          "speaker": "M",
+          "text": "The plant keeps making components, so the suppliers around it now have a date to plan back from. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-12-02-01",
+        "2026-12-02-02",
+        "2026-12-02-06"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, it's Wednesday the second of December, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "Today, Ford sets an end date for car assembly in Cologne, Dole closes two California plants, and Gartner finds A I saving procurement time faster than money."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2026-12-02-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Ford confirmed on Tuesday that vehicle assembly at its Cologne Niehl plant ends in June twenty twenty-eight. About two thousand three hundred jobs go, mainly in assembly and the administration around it, produktion dot de reports."
+        },
+        {
+          "speaker": "M",
+          "text": "Supply Chain Brain puts it in history terms, this ends a hundred years of Ford building vehicles in Germany."
+        },
+        {
+          "speaker": "F",
+          "text": "The site doesn't empty out, though. Component manufacturing stays at Niehl, the Merkenich development campus gets a forty-five million dollar upgrade, and Ford plans five new multi-energy passenger cars by twenty twenty-nine."
+        },
+        {
+          "speaker": "M",
+          "text": "So this is a plant exit with a firm date on it, and for the people who plan around that plant, the date is the most useful part of the news."
+        },
+        {
+          "speaker": "F",
+          "text": "For the tier one and tier two suppliers around Cologne, it gives them about eighteen months to re-plan volumes, decide what happens to tooling, and find other customers for the capacity."
+        },
+        {
+          "speaker": "M",
+          "text": "And Ford's European network now leans on fewer assembly sites. If you supply Ford in Europe, ask now where your parts go after June twenty twenty-eight, and who owns the tooling plan."
+        },
+        {
+          "speaker": "F",
+          "text": "If you buy from those same Cologne suppliers for your own products, put their utilisation on your watch list too, because losing a large assembly customer changes how they run their plants."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2026-12-02-02",
+        "2026-12-02-05",
+        "2026-12-02-06",
+        "2026-12-02-07",
+        "2026-12-02-F1",
+        "2026-12-02-F2"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "Another plant decision, this time in food. Dole Packaged Foods, owned by Japan's Itochu, will close two facilities in California next March, with more than four hundred layoffs, Supply Chain Dive reports."
+        },
+        {
+          "speaker": "F",
+          "text": "The company calls it a move to streamline its supply chain. In practice, the volume from those two plants has to be re-planned onto the rest of Dole's network, and onto co-packers, before the spring season."
+        },
+        {
+          "speaker": "M",
+          "text": "Back in Germany, more than two thousand three hundred industrial companies took part in the D I H K's location survey this year, and they rate the country's economic policy conditions critically."
+        },
+        {
+          "speaker": "F",
+          "text": "Bureaucracy, energy costs and permit procedures come out as the biggest problems. Out on the same day as Ford's decision, it reads like the list of reasons behind footprint moves in the D A C H region."
+        },
+        {
+          "speaker": "M",
+          "text": "For network designers, energy cost is the line you'll feel most, because it goes straight into the plant level cost models you use to compare sites."
+        },
+        {
+          "speaker": "F",
+          "text": "A Gartner survey of chief procurement officers, reported by D C Velocity, finds A I delivering less value on purchasing costs and commercial outcomes than elsewhere. Only twenty-three percent see very high value there, against thirty-four percent for staff productivity and speed."
+        },
+        {
+          "speaker": "M",
+          "text": "So A I is saving time faster than it saves money. If your sourcing team runs agents, measure them on price and terms, not on hours saved."
+        },
+        {
+          "speaker": "F",
+          "text": "Gartner also warns that agent capabilities will outrun procurement's ability to absorb them, and an A R C Advisory piece on Logistics Viewpoints takes up the same problem from the operations side."
+        },
+        {
+          "speaker": "M",
+          "text": "It argues that as A I makes operational decisions faster, humans can't check each one. It proposes risk based review, independent acceptance tests and evidence of business outcomes instead."
+        },
+        {
+          "speaker": "F",
+          "text": "For planners handing replenishment or scheduling to an agent, that's the design question after go-live, which decisions get a human gate, and what test proves the agent is still right."
+        },
+        {
+          "speaker": "M",
+          "text": "On the freight desk, the Gemini partners Hapag-Lloyd and Maersk will cut more port calls in next year's network as congestion drags on reliability, and the Rhine at Kaub is at a hundred and nineteen centimetres, down from a hundred and thirty-one a day earlier, still well clear of low water."
+        }
+      ]
+    },
+    {
+      "id": "quick_hits",
+      "type": "speech",
+      "items": [
+        "2026-12-02-03",
+        "2026-12-02-04"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "In Denmark, a Korn Ferry analysis shown at the Supply Chain Leaders Forum finds three in four candidates fall short of the profile for chief supply chain officer. It says the efficiency skills that built careers now hold leaders back, and future ones need empathy and storytelling."
+        },
+        {
+          "speaker": "M",
+          "text": "And Norway's Orkla set its targets for twenty twenty-seven to twenty thirty, including a rise of three percentage points in return on capital employed, which puts inventory and plant use on the table as much as price."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-12-02-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Wednesday."
+        },
+        {
+          "speaker": "M",
+          "text": "We're back tomorrow morning with more."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "Ford Ends Car Production in Cologne in June 2028",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "Ford stops building cars in Cologne in June twenty twenty-eight."
+      },
+      {
+        "speaker": "M",
+        "text": "Ford confirmed the date on Tuesday, and about two thousand three hundred jobs go, mainly in assembly and the administration around it."
+      },
+      {
+        "speaker": "F",
+        "text": "It ends a hundred years of Ford building vehicles in Germany, but component production stays at the Cologne plant."
+      },
+      {
+        "speaker": "M",
+        "text": "The Merkenich development campus gets a forty-five million dollar upgrade, and five new multi-energy cars are planned by twenty twenty-nine."
+      },
+      {
+        "speaker": "F",
+        "text": "For suppliers around Cologne, that's about eighteen months to re-plan volumes, tooling and customers, so start working back from that date now, not in twenty twenty-seven."
+      },
+      {
+        "speaker": "M",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "Ford will stop building cars in Cologne in June 2028, ending 100 years of Ford vehicle production in Germany, with about 2,300 jobs affected while component production stays. Suppliers around the plant have about 18 months to re-plan. Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "manufacturing",
+      "automotive",
+      "ford"
+    ]
+  },
+  "linkedin": {
+    "page_post": "Ford has set a date to stop building cars in Cologne, and its suppliers now have about 18 months to re-plan.\n\nFord confirmed that vehicle assembly at Cologne-Niehl ends in June 2028, with about 2,300 jobs affected, produktion.de reports. Component manufacturing stays on the site, and SupplyChainBrain notes it ends 100 years of Ford building vehicles in Germany.\n\nIf you supply the plant, or buy from the suppliers around it, work back from June 2028 now: volumes, tooling, and which customers take up the freed capacity.\n\nAlso on today's desk:\nDole Packaged Foods closes two California plants in March, and their volume has to move elsewhere in its network.\nA Gartner survey finds only 23% of procurement chiefs see very high value from AI on purchasing costs.\n\nHow many of your suppliers depend on one customer plant for most of their volume?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #manufacturing #automotive",
+    "tags": [
+      "Ford",
+      "Gartner",
+      "produktion.de"
+    ]
+  },
+  "show_notes": {
+    "summary": "Ford Cologne: Ford will end car assembly at Cologne-Niehl in June 2028, with about 2,300 jobs affected and component production staying. Also: Dole closes two California plants, the DIHK location survey, a Gartner survey on AI value in procurement, ARC on human review of AI agents, Korn Ferry on the CSCO role and Orkla's 2027 to 2030 targets, plus Gemini port calls and the Rhine at Kaub.",
+    "sources": [
+      {
+        "title": "produktion.de: Ford stellt Autoproduktion in Köln 2028 ein, 2.300 Jobs betroffen",
+        "url": "https://www.produktion.de/wirtschaft/ford-stellt-autoproduktion-in-koeln-2028-ein-2300-jobs-betroffen/2777258"
+      },
+      {
+        "title": "SupplyChainBrain: Ford to end vehicle production in Germany",
+        "url": "https://www.supplychainbrain.com/industries/automotive/article/16579520/ford-to-end-vehicle-production-in-germany"
+      },
+      {
+        "title": "Supply Chain Dive: Dole Packaged Foods to close plants to streamline supply chain",
+        "url": "https://www.supplychaindive.com/news/dole-packaged-foods-to-close-plants-to-streamline-supply-chain/875932/"
+      },
+      {
+        "title": "produktion.de: Industriestandort Deutschland, was Firmen jetzt fordern",
+        "url": "https://www.produktion.de/wirtschaft/industriestandort-deutschland-was-firmen-jetzt-fordern/2777006"
+      },
+      {
+        "title": "DC Velocity: Gartner survey finds low value of AI in procurement",
+        "url": "https://www.dcvelocity.com/finance-strategy/procurement/gartner-survey-finds-low-value-of-ai-in-procurement"
+      },
+      {
+        "title": "Logistics Viewpoints: When AI agents run the supply chain, what should humans review?",
+        "url": "https://logisticsviewpoints.com/2026/12/01/when-ai-agents-run-the-supply-chain-what-should-humans-review/"
+      },
+      {
+        "title": "The Loadstar: Gemini partners to cut more port calls as congestion drags down reliability",
+        "url": "https://theloadstar.com/gemini-partners-to-cut-more-port-calls-as-congestion-drags-down-reliability/"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "SCM.dk: 3 ud af 4 dumper CSCO-testen",
+        "url": "https://www.scm.dk/3-ud-af-4-dumper-csco-testen"
+      },
+      {
+        "title": "Inderes: Orkla sets strategic priorities and financial targets for 2027-2030",
+        "url": "https://www.inderes.fi/en/releases/orkla-sets-strategic-priorities-and-financial-targets-for-2027-2030"
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "stem": "2026-12-02",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Cologne, Germany",
+        "title": "Ford stops building cars in Cologne in 2028"
+      }
+    },
+    {
+      "line": 0,
+      "at": "Cologne",
+      "template": "route",
+      "props": {
+        "kicker": "Cologne-Niehl",
+        "title": "Ford's Cologne plant",
+        "points": [
+          {
+            "name": "Cologne",
+            "lat": 50.94,
+            "lon": 6.96,
+            "alert": true
+          }
+        ],
+        "pad": 3
+      }
+    },
+    {
+      "line": 1,
+      "template": "stat",
+      "props": {
+        "kicker": "Ford Cologne",
+        "value": 2300,
+        "label": "jobs affected",
+        "source": "produktion.de"
+      }
+    },
+    {
+      "line": 1,
+      "at": "mainly in assembly",
+      "template": "headline",
+      "props": {
+        "kicker": "Who's affected",
+        "title": "Mainly assembly and related admin"
+      }
+    },
+    {
+      "line": 2,
+      "template": "stat",
+      "props": {
+        "kicker": "Ford in Germany",
+        "value": 100,
+        "label": "years of vehicle production end",
+        "source": "SupplyChainBrain"
+      }
+    },
+    {
+      "line": 2,
+      "at": "component production stays",
+      "template": "headline",
+      "props": {
+        "kicker": "What stays",
+        "title": "Component production stays in Cologne"
+      }
+    },
+    {
+      "line": 3,
+      "template": "stat",
+      "props": {
+        "kicker": "Merkenich campus",
+        "value": 45,
+        "label": "million dollar upgrade",
+        "source": "produktion.de"
+      }
+    },
+    {
+      "line": 3,
+      "at": "five new multi-energy cars",
+      "template": "headline",
+      "props": {
+        "kicker": "By 2029",
+        "title": "Five new multi-energy cars planned"
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "About 18 months to re-plan volumes, tooling and customers"
+      }
+    },
+    {
+      "line": 4,
+      "at": "start working back",
+      "template": "list",
+      "props": {
+        "kicker": "Work back from June 2028",
+        "items": [
+          {
+            "label": "Volumes",
+            "say": "volumes"
+          },
+          {
+            "label": "Tooling",
+            "say": "tooling"
+          },
+          {
+            "label": "Customers",
+            "say": "customers"
+          }
+        ]
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
