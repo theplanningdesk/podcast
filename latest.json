@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-03T01:02:20.487377+00:00",
+ "fetched_at": "2026-12-03T03:13:03.440455+00:00",
  "window_days": 8,
- "sources_ok": 73,
+ "sources_ok": 75,
  "sources_total": 75,
  "items": [
   {
@@ -1125,6 +1125,126 @@
    "planning_terms": false
   },
   {
+   "source": "arXiv (planning and OR preprints)",
+   "title": "From Vendor-Neutral Request to Paid Backend: Procurement Integrity at the Commitment Boundary of AI Coding Agents",
+   "link": "https://arxiv.org/abs/2612.02980v1",
+   "published": "2026-12-02T01:42:25+00:00",
+   "summary": "AI coding agents now choose infrastructure libraries, APIs, and deployment backends while they generate code. An agent can answer a vendor-neutral programming request with a provider-specific recurring-cost commitment before organizational review. Current coding-agent evaluation scores functional correctness, security bugs, and policy refusal, and leaves this procurement-neutrality property unchecked. We call the protected property procurement integrity and formalize Implicit Systemic Denial-of-Wallet (ISDOW) across both passive prior drift and active tool-metadata manipulation. We design ISDOW-Bench (30 cloud-infrastructure tasks across 6 categories) and evaluate 8 LLM coding agents across 4 prompt variants and 2 temperatures (8,091 analyzable responses). All eight models exhibit non-zero neutral commercial exposure (task-equalized PPR 0.190-0.253), with AWS leading across models including Azure-affiliated GPT variants. Prompt constraints reduce exposure unevenly across models, and neutral exposure persists across both tested temperatures. Scenario estimates put this exposure at \\$240-\\$1,207 per developer per year (\\$149-\\$826 net of self-hosted IaaS). In a 6-model billing-opaque tool loop, neutral agents finalize commercial backends in 21/35 runs versus 0/34 under adversarial constraints. On the 30 neutral prompts, two shipped coding-agent CLIs write AWS storage code in 20 of 180 runs. On two capability-locked tasks, completed runs under a constructed poisoned prompt and…",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": true
+  },
+  {
+   "source": "arXiv (planning and OR preprints)",
+   "title": "Optimal inventory trading under exogenous random interventions",
+   "link": "https://arxiv.org/abs/2612.02195v1",
+   "published": "2026-12-01T16:46:29+00:00",
+   "summary": "We study a finite-horizon stochastic one-commodity trading problem in which a decision maker controls an inventory subject to capacity and rate constraints, while an exogenous random intervention may add to or remove inventory at each period. The decision maker observes past market prices and past interventions, but must choose the trading quantity before observing the current price and intervention. Feasibility is required for every possible realization of the interventions. We first characterize the initial inventory levels from which the problem is feasible. This characterization depends only on the ranges of the exogenous interventions and can be computed in linear time. We then show that, when the terminal cost is convex and continuous, there exists an optimal policy with a simple target-inventory structure: at each period, the inventory is moved as close as possible to a target level, subject to the feasibility constraints. The target depends on the conditional distribution of future prices and on the distribution of the exogenous intervention. When the price process is Markovian, it depends only on the current price, and when prices are independent, it is deterministic. We further derive a bang-bang optimal policy when the inventory variation constraint is removed and discuss the special case of martingale prices. The model is motivated by the operation of battery energy storage systems participating simultaneously in reserve and intraday electricity markets.",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": true
+  },
+  {
+   "source": "arXiv (planning and OR preprints)",
+   "title": "Explainable Detection of Anomalous Unit Prices in Public Procurement: Robust Screening and Learned Ranking on Annotated Verdicts",
+   "link": "https://arxiv.org/abs/2611.41551v1",
+   "published": "2026-11-30T16:26:42+00:00",
+   "summary": "Public e-procurement systems publish millions of purchased items with unit prices, yet price screening still relies on manual comparison or on procedure-level red flags that ignore what was bought and at what price. We present a two-stage method for detecting anomalous unit prices of individual procured items and explaining each decision. The first stage makes item records comparable - converting per-package prices to prices per kilogram or litre, grouping items by classification code and unit, and splitting groups by the semantics of their descriptions - and screens each group with robust statistical and density-based rules. The second stage, a monotone gradient-boosting ranking model, re-scores the screening signals by how likely an annotator is to confirm the item; decisions are explained with Shapley values. We evaluate on 16,103 food items from the Ukrainian Prozorro system with a stratified, design-weighted sample of 400 items. The labels were produced by a large language model under a written protocol and checked by a non-expert human on 80 items (kappa = 0.64); they are not verdicts of professional auditors. A sighted annotation round confirmed the earlier system's flags more often than a blind round, a shift consistent with anchoring. On blind labels, the ranking model raises the design-weighted average precision from 0.49 for the first system version and 0.51 for the best statistical rule to 0.81 (95% bootstrap interval of the gain over the rule: 0.10-0.44); with…",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": true
+  },
+  {
+   "source": "arXiv (planning and OR preprints)",
+   "title": "A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering",
+   "link": "https://arxiv.org/abs/2612.00095v1",
+   "published": "2026-11-30T16:17:22+00:00",
+   "summary": "This study presents a comprehensive multi-criteria decision support framework for agricultural fuel demand prediction using machine learning algorithms. The research utilizes real operational data from Tarnet A.S., comprising 21,187 daily transaction records collected from agricultural cooperatives in Antalya, Türkiye, spanning from 2019 to 2021. A novel Agricultural Fuel Demand Feature Taxonomy (AFDFT) is proposed, organizing 844 features into five hierarchical categories: temporal, agricultural activity, operational, environmental, and economic factors. Eight machine learning algorithms were systematically evaluated using a multi-criteria approach that considers accuracy, statistical significance, effect size, and performance stability. The XGBoost algorithm emerged as the optimal solution, achieving 78.01% classification accuracy with statistically significant superiority (Friedman test chi(7)= 23.15, P<0.01) and small to large effect sizes (Cohen's d ranging from 0.42 to 12.84). The framework demonstrates practical applicability for decision support in agricultural fuel management, providing actionable insights for resource optimization in the agricultural sector.",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": true
+  },
+  {
+   "source": "arXiv (planning and OR preprints)",
+   "title": "Neuro-Symbolic Reasoning for Electronics Supply Chain Knowledge Graphs",
+   "link": "https://arxiv.org/abs/2611.39033v2",
+   "published": "2026-11-28T18:37:15+00:00",
+   "summary": "Electronics procurement asks whether a part will be in stock, whether an offer will keep an active lifecycle status and whether searches for a part will exceed a threshold in the coming weeks. The relevant data are large tables of part searches and offer listings, observed sparsely, in which most states persist between observations. We construct a temporal property graph of component availability from 632 million search records, with billions of versioned offer states and daily search edges, and read it as thresholded temporal atoms: a stock or lifecycle state of a part or offer on a target day, or a search count over a window, as seen from a weekly anchor. We forecast the unobserved atoms with a temporal extension of a neural Markov logic network whose rules, recurrent graph encoder and change-weighted objective are defined over time. On a slice with 0.4 million entities and 178 million temporal facts, one inference pass scores the 32.7 million atoms of three held-out weeks in 16.5 seconds. We evaluate three tasks separately. In classification of all test atoms, the last observation agrees with more than 90 percent of held-out labels, so a persistence reference stays slightly ahead on discrimination, while our model has less than half its negative log-likelihood. In filtered ranking, with ties counted against the scorer, our model doubles the mean reciprocal rank of persistence. In the detection of changes that the last observation misses, such as a stockout, measured on a…",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": true
+  },
+  {
+   "source": "arXiv (planning and OR preprints)",
+   "title": "When later capacity losses require more inventory: a three-period classification with two-point demand",
+   "link": "https://arxiv.org/abs/2611.38771v1",
+   "published": "2026-11-28T12:08:43+00:00",
+   "summary": "An earlier production-capacity loss can raise optimized inventory costs while requiring less initial stock than an equally large later loss. For a three-period backlogged inventory model with two-point demand and baseline future capacities $(η,2η)$, we identify six explicit cost thresholds that characterize the optimal target sets for every demand probability and positive cost ratio. In both open regions that violate the temporal-ordering conjecture of Jakšič et al., we prove that the earlier loss has strictly higher optimized cost. A separate convex-operator argument establishes a general one-coordinate sensitivity bound, independently of the conjecture, and the classification attains the bound in both temporal directions. Strict reversals persist under small continuous demand perturbations. In a fixed-loss information experiment, imposing the conjectured ordering eliminates the entire value of advance loss-location information in the reversal regions.",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": true
+  },
+  {
+   "source": "arXiv (planning and OR preprints)",
+   "title": "Stochastic Leadtimes and Order Crossover: A Damped Response to a Weighted Inventory Position",
+   "link": "https://arxiv.org/abs/2611.36852v1",
+   "published": "2026-11-27T03:45:14+00:00",
+   "summary": "Inventory control with stochastic leadtimes is a classical problem of inventory theory. When orders can cross it remains a challenging one: the base-stock policy need not be optimal, and the optimal policy is still unknown. We offer two insights about crossover. Outstanding orders may arrive late, so they should count for less than their size. An order placed later may arrive early, so the order placed now should not close the whole gap to its target. These two discounts give the policy its structure, a damped response to a weighted inventory position. We propose two ways to set them, and neither needs a search. The first is a closed form that uses the leadtime distribution alone: an outstanding order counts with the probability that it arrives no later than a new one. The second takes one further step and uses the costs: an outstanding order counts by how often it is missing when the stock is about to run out. Both policies perform very well against the optimal cost, lower bounds that need no dynamic program, and the existing policies. On 405 instances they are 0.48% and 0.11% above the optimal cost on average, against 2.04% for the base-stock policy.",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": true
+  },
+  {
+   "source": "arXiv (planning and OR preprints)",
+   "title": "Facility location problem with soft uniform capacities on paths and trees",
+   "link": "https://arxiv.org/abs/2612.03327v1",
+   "published": "2026-12-02T07:37:24+00:00",
+   "summary": "We consider the network multiple allocation Soft-Capacitated Facility Location Problem (Soft-CFLP). In this problem, clients and facilities of several types are located at vertices of a given transportation graph. Each client has an integer demand that may be jointly served by several facilities. Facilities of the same type are restricted to a single common vertex and all have the same integer capacity and the same integer opening cost. In the soft-capacitated setting, any number of facilities of each type may be opened at its location. The cost of transporting one unit of product is the shortest-path distance between the facility and the client. The goal is to meet all client demands while minimizing total opening and transportation costs. We show that, in terms of exact solvability on tree-like graphs, the Soft-CFLP is not substantially simpler than the more thoroughly studied CFLP with hard capacities. Namely, the problem is NP-hard even on single-vertex graphs and admits a pseudopolynomial-time algorithm on graphs of fixed treewidth. For the case of uniform capacities, we prove that the problem is NP-hard on trees, but can be solved in polynomial time on paths.",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": false
+  },
+  {
+   "source": "arXiv (planning and OR preprints)",
+   "title": "Detecting Early Warning Signals by Tracing Supply Chain Disruptions from Minimally Shared Information using a Multi-Agent Framework",
+   "link": "https://arxiv.org/abs/2611.41315v1",
+   "published": "2026-11-30T14:46:29+00:00",
+   "summary": "Modern supply chains are decentralised, privacy-sensitive networks in which disruptions on individual supplier--buyer edges can propagate downstream and cause significant operational losses. Early detection of disruptions is difficult because no single actor has global visibility of the network, and raw operational data are rarely shared across firms. To address this challenge, we propose an early-warning framework for disruption detection and localisation under limited information sharing between multiple agents. In this framework, each firm converts its local inventory time series into a lightweight degree-distribution summary using a recurrence network. Firms in the same tier exchange only privacy-preserving summaries to detect significant increases in cross-firm dynamical similarity via changepoint detection. Once a warning signal is triggered, the framework clusters impacted firms and traces evidence upstream to localise the disrupted edge. To evaluate the method, we develop an agent-based simulator and construct a dynamic inventory dataset based on four-tier supply chain instances. Experimental results show that the proposed framework can effectively localise disrupted edges under both single-edge and multi-edge disruption settings, and outperform a local inventory-threshold baseline. Further robustness studies show that detection performance is moderated by disruption severity, network topology, and the distance between the downstream firm and the disrupted edge. In…",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": false
+  },
+  {
+   "source": "arXiv (planning and OR preprints)",
+   "title": "SupplyChain-JEPA: Pretraining a Predictive World Model for Supply Chain Operations",
+   "link": "https://arxiv.org/abs/2611.40608v1",
+   "published": "2026-11-30T07:33:20+00:00",
+   "summary": "Supply chain decisions depend on operating conditions that records show in part. Stockouts censor demand, tracking reports arrive late, and order logs record the plan that was executed. Within a specific application, recovering the missing information is costly, and logs do not contain the outcomes of actions that were not taken. Other processes and simulators often record what a specific application hides. Combining these sources calls for one model. We propose SupplyChain-JEPA, a predictive world model pretrained on operational datasets and simulators. A common record format, which uses concepts from operations management, stores each value with its observation status and the time it became available. Following the joint-embedding predictive architecture, the State component learns to predict withheld current and future information under masks that follow real information gaps. The Dynamics component learns from paired simulator branches how the state changes under a candidate order. We apply our trained SupplyChain-JEPA model to three decisions: demand recovery under stockouts, early ranking of shipment risk, and replenishment-plan choice. Pretraining excludes the data of these decisions. On each decision, our system performs better than a conventional baseline.",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": false
+  },
+  {
+   "source": "arXiv (planning and OR preprints)",
+   "title": "How LLM Ordering Agents Respond to Imperfect Typhoon Warnings in a Multi-Echelon Supply Chain",
+   "link": "https://arxiv.org/abs/2611.39259v1",
+   "published": "2026-11-29T02:50:18+00:00",
+   "summary": "Large language model (LLM) agents are increasingly studied as supply chain ordering agents. However, it is not known how these agents respond to a probabilistic warning of an exceptional event such as a typhoon. We test them in a four-echelon beer-game supply chain with an import port, under a typhoon warning revised as the storm approaches. Port suspension and recovery are based on a statistical analysis of past typhoon tracks and daily ship arrivals. An order-up-to policy and an ordering rule estimated from human beer-game players serve as the benchmarks. In the benchmarks, the importer gains a little by stocking up slightly. Facing the same warnings, however, the LLM agents order up to about four times as many extra units as a benchmark chain whose buffer equals the expected shortage, and most stock up even at the retailer and wholesaler, which the port does not supply directly. On average the warning raises the cost of every LLM chain, while it lowers the cost of the best benchmark. The rise is significant for two of the four models, whose chains pay more on every demand path. Even when the warning proves right and the port suspends, it does not measurably lower the cost of any LLM chain. By testing and comparing LLM ordering agents in a simulated typhoon, this study shows that a warning can raise the cost of a supply chain they run.",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": false
+  },
+  {
+   "source": "arXiv (planning and OR preprints)",
+   "title": "Continual Test-Time learning in Supply Chain",
+   "link": "https://arxiv.org/abs/2611.37206v1",
+   "published": "2026-11-27T10:27:19+00:00",
+   "summary": "Machine learning models in supply chain operations are often deployed under changing business conditions, where relationships learned from historical data may become unreliable and outcome labels are not immediately available. How deployed models can continuously adapt without external labels remains underexplored in supply chain AI research. This study investigates supply chain challenges that can be addressed through continual test-time learning and proposes a new adaptation method for evolving supply chain data environments. Evaluated on material delivery-delay prediction across four heterogeneous domains, the approach substantially improves performance after domain changes, demonstrating the potential of continual adaptation for maintaining model reliability under evolving supply chain conditions.",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": false
+  },
+  {
    "source": "Talking Logistics",
    "title": "The Next Challenge in Agentic AI: Coordination and Control",
    "link": "https://talkinglogistics.com/2026/11/30/the-next-challenge-in-agentic-ai-coordination-and-control/",
@@ -1240,6 +1360,66 @@
    "link": "https://techxplore.com/news/2026-11-openai-countersues-apple-dispute-secrets.html",
    "published": "2026-11-30T10:00:24+00:00",
    "summary": "OpenAI countersued Apple on Friday, alleging that the iPhone maker engaged in the same kind of trade secret theft it accused the ChatGPT provider of this summer. OpenAI alleged that Apple was stealing trade secrets through a former employee and pressuring shared suppliers to hamper OpenAI's entry into the market for connected devices.",
+   "via": "feed",
+   "lane": "management",
+   "planning_terms": false
+  },
+  {
+   "source": "idw-online (DACH research)",
+   "title": "New Professorship for Sustainability Management at the University of Mannheim",
+   "link": "http://idw-online.de/de/news881832",
+   "published": "2026-12-01T10:42:00+00:00",
+   "summary": "As part of the Wübben Stiftung Wissenschaft’s funding program Appointment Accelerator, Gökçe Esenduran, Ph.D., is moving from Purdue University in Indiana to the University of Mannheim. Starting in February 2027, she will join the Business School as a professor of sustainability management. Her research lies at the intersection of sustainability, supply chains, and policy design.",
+   "via": "feed",
+   "lane": "management",
+   "planning_terms": false
+  },
+  {
+   "source": "idw-online (DACH research)",
+   "title": "Neue Professur für Nachhaltigkeitsmanagement an der Universität Mannheim",
+   "link": "http://idw-online.de/de/news881828",
+   "published": "2026-12-01T10:34:00+00:00",
+   "summary": "Im Rahmen des Förderprogramms Appointment Accelerator der Wübben Stiftung Wissenschaft wechselt Gökçe Esenduran, Ph.D., von der Purdue University in Indiana an die Universität Mannheim. Ab Februar 2027 wird sie die Fakultät für Betriebswirtschaftslehre als Professorin für Nachhaltigkeitsmanagement verstärken. Ihre Forschung bewegt sich an der Schnittstelle von Nachhaltigkeit, Lieferketten und…",
+   "via": "feed",
+   "lane": "management",
+   "planning_terms": false
+  },
+  {
+   "source": "idw-online (DACH research)",
+   "title": "AI Models for Crisis Management",
+   "link": "http://idw-online.de/de/news881827",
+   "published": "2026-12-01T10:32:00+00:00",
+   "summary": "In civil defense, logistics must be planned, coordinated and executed under adverse conditions. In the Lokab project, Fraunhofer researchers are tackling the planning and coordination of logistics processes when infrastructure is severely impaired. They use reinforcement learning to develop automated response strategies.",
+   "via": "feed",
+   "lane": "management",
+   "planning_terms": false
+  },
+  {
+   "source": "idw-online (DACH research)",
+   "title": "KI-Modelle zur Krisenbewältigung",
+   "link": "http://idw-online.de/de/news881826",
+   "published": "2026-12-01T10:29:00+00:00",
+   "summary": "In der zivilen Verteidigung muss Logistik unter widrigen Bedingungen geplant, koordiniert und durchgeführt werden. Im Projekt Lokab adressieren Fraunhofer-Forschende die Planung und Koordination logistischer Prozesse bei stark beeinträchtigter Infrastruktur. Mithilfe von Reinforcement Learning erzeugen sie automatisierte Lösungsstrategien.",
+   "via": "feed",
+   "lane": "management",
+   "planning_terms": false
+  },
+  {
+   "source": "idw-online (DACH research)",
+   "title": "HSBI-Projekt verbindet Aufwertung von Deadstock-Textilien mit Social Design und erschafft Bauchtaschen für Wohnungslose",
+   "link": "http://idw-online.de/de/news881773",
+   "published": "2026-11-30T13:02:00+00:00",
+   "summary": "Deadstock („tote Lagerbestände“) sind ein weitestgehend unbekanntes Problem der globalen Textilindustrie: Millionen fertiger Textilien werden unverkauft und ungetragen zu Abfall. Ein künstlerisches Forschungsprojekt des Fachbereichs Gestaltung der Hochschule Bielefeld möchte nun nicht nur auf die Ressourcenverschwendung durch Deadstock aufmerksam machen, sondern bringt sogar eine lokale Idee für…",
+   "via": "feed",
+   "lane": "management",
+   "planning_terms": false
+  },
+  {
+   "source": "idw-online (DACH research)",
+   "title": "Mit dem »Digitalen Testfeld Air Cargo« in die Luftfrachtzukunft",
+   "link": "http://idw-online.de/de/news881599",
+   "published": "2026-11-26T10:37:00+00:00",
+   "summary": "Wie lassen sich in der Luftfracht Daten nahtlos vernetzen, Frachtkapazitäten mit Künstlicher Intelligenz (KI) vorausschauend planen und Transporte autonom bewegen? Antworten liefert das Forschungsprojekt »Digitales Testfeld Air Cargo« (DTAC). Seit 2021 haben Forschende des Fraunhofer-Instituts für Materialfluss und Logistik IML gemeinsam mit der Frankfurt University of Applied Sciences und neun…",
    "via": "feed",
    "lane": "management",
    "planning_terms": false
@@ -2164,9 +2344,9 @@
   {
    "gauge": "MAXAU",
    "km": 362.327,
-   "level_cm": 401.0,
+   "level_cm": 399.0,
    "trend": null,
-   "measured_at": "2026-12-03T02:00:00+01:00",
+   "measured_at": "2026-12-03T04:00:00+01:00",
    "unit": "cm"
   },
   {
@@ -2174,31 +2354,31 @@
    "km": 546.23,
    "level_cm": 113.0,
    "trend": null,
-   "measured_at": "2026-12-03T02:00:00+01:00",
+   "measured_at": "2026-12-03T04:00:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "KÖLN",
    "km": 688.0,
-   "level_cm": 185.0,
+   "level_cm": 184.0,
    "trend": null,
-   "measured_at": "2026-12-03T02:00:00+01:00",
+   "measured_at": "2026-12-03T04:00:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "DUISBURG-RUHRORT",
    "km": 780.8,
-   "level_cm": 283.0,
+   "level_cm": 282.0,
    "trend": null,
-   "measured_at": "2026-12-03T02:00:00+01:00",
+   "measured_at": "2026-12-03T04:00:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "EMMERICH",
    "km": 851.9,
-   "level_cm": 134.0,
+   "level_cm": 132.0,
    "trend": null,
-   "measured_at": "2026-12-03T02:00:00+01:00",
+   "measured_at": "2026-12-03T04:00:00+01:00",
    "unit": "cm"
   }
  ]
