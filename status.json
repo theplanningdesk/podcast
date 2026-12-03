@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T03:13:34.353213+00:00",
+ "fetched_at": "2026-12-03T01:02:20.487377+00:00",
  "window_days": 8,
  "sources_ok": 73,
  "sources_total": 75,
@@ -11,7 +11,7 @@
    "method": "feed https://www.supplychainbrain.com/rss/articles",
    "items": 20,
    "error": null,
-   "raw_items": 27,
+   "raw_items": 28,
    "lane": "planning"
   },
   {
@@ -29,7 +29,7 @@
    "url": "https://www.supplychaindive.com/feeds/news/",
    "ok": true,
    "method": "feed https://www.supplychaindive.com/feeds/news/",
-   "items": 8,
+   "items": 10,
    "error": null,
    "raw_items": 10,
    "lane": "planning"
@@ -81,7 +81,7 @@
    "method": "feed https://scm.dk/feeds/articles",
    "items": 20,
    "error": null,
-   "raw_items": 39,
+   "raw_items": 43,
    "lane": "planning"
   },
   {
@@ -139,8 +139,8 @@
    "url": "https://www.nyteknik.se/",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 1,
-   "error": null,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
    "raw_items": 40,
    "lane": "planning"
   },
@@ -149,8 +149,8 @@
    "url": "https://www.di.se/rss",
    "ok": true,
    "method": "feed https://www.di.se/rss",
-   "items": 1,
-   "error": null,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
    "raw_items": 20,
    "lane": "planning"
   },
@@ -161,7 +161,7 @@
    "method": "feed https://sloanreview.mit.edu/feed/",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 1,
+   "raw_items": 0,
    "lane": "planning"
   },
   {
@@ -180,7 +180,7 @@
    "method": "feed https://developer.nvidia.com/blog/feed/",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 10,
+   "raw_items": 9,
    "lane": "planning"
   },
   {
@@ -188,9 +188,9 @@
    "url": "https://talkinglogistics.com/",
    "ok": true,
    "method": "feed https://talkinglogistics.com/feed/",
-   "items": 3,
+   "items": 2,
    "error": null,
-   "raw_items": 3,
+   "raw_items": 2,
    "lane": "planning"
   },
   {
@@ -208,9 +208,9 @@
    "url": "https://news.sap.com/",
    "ok": true,
    "method": "feed https://news.sap.com/feed/",
-   "items": 10,
+   "items": 9,
    "error": null,
-   "raw_items": 10,
+   "raw_items": 9,
    "lane": "planning"
   },
   {
@@ -220,7 +220,7 @@
    "method": "feed https://techxplore.com/rss-feed/business-tech-news/",
    "items": 1,
    "error": null,
-   "raw_items": 9,
+   "raw_items": 10,
    "lane": "management"
   },
   {
@@ -228,8 +228,8 @@
    "url": "https://techxplore.com/rss-feed/",
    "ok": true,
    "method": "feed https://techxplore.com/rss-feed/",
-   "items": 1,
-   "error": null,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
    "raw_items": 30,
    "lane": "management"
   },
@@ -238,8 +238,8 @@
    "url": "https://phys.org/rss-feed/science-news/economics-business/",
    "ok": true,
    "method": "feed https://phys.org/rss-feed/science-news/economics-business/",
-   "items": 1,
-   "error": null,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
    "raw_items": 30,
    "lane": "management"
   },
@@ -297,9 +297,9 @@
    "url": "https://industriemagazin.at/rss.xml",
    "ok": true,
    "method": "feed https://industriemagazin.at/rss.xml",
-   "items": 3,
+   "items": 7,
    "error": null,
-   "raw_items": 18,
+   "raw_items": 25,
    "lane": "management"
   },
   {
@@ -319,7 +319,7 @@
    "method": "feed https://via.tt.se/rss/releases/latest?publisherId=2732851",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 2,
+   "raw_items": 1,
    "lane": "management"
   },
   {
@@ -347,7 +347,7 @@
    "url": "https://www.finanznachrichten.de/rss-aktien-adhoc/",
    "ok": true,
    "method": "feed https://www.finanznachrichten.de/rss-aktien-adhoc/",
-   "items": 3,
+   "items": 2,
    "error": null,
    "raw_items": 20,
    "lane": "management"
@@ -367,9 +367,9 @@
    "url": "https://mfn.se/all/a/skf.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/skf.rss",
-   "items": 1,
+   "items": 2,
    "error": null,
-   "raw_items": 2,
+   "raw_items": 4,
    "lane": "companies"
   },
   {
@@ -377,9 +377,9 @@
    "url": "https://mfn.se/all/a/sandvik.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/sandvik.rss",
-   "items": 2,
+   "items": 1,
    "error": null,
-   "raw_items": 4,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -397,9 +397,9 @@
    "url": "https://mfn.se/all/a/epiroc.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/epiroc.rss",
-   "items": 0,
-   "error": "no releases in the window (normal off-season)",
-   "raw_items": 0,
+   "items": 1,
+   "error": null,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -437,9 +437,9 @@
    "url": "https://mfn.se/all/a/husqvarna.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/husqvarna.rss",
-   "items": 0,
-   "error": "no releases in the window (normal off-season)",
-   "raw_items": 0,
+   "items": 1,
+   "error": null,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -447,9 +447,9 @@
    "url": "https://mfn.se/all/a/essity.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/essity.rss",
-   "items": 1,
+   "items": 2,
    "error": null,
-   "raw_items": 4,
+   "raw_items": 6,
    "lane": "companies"
   },
   {
@@ -487,9 +487,9 @@
    "url": "https://mfn.se/all/a/assa-abloy.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/assa-abloy.rss",
-   "items": 0,
-   "error": "no releases in the window (normal off-season)",
-   "raw_items": 0,
+   "items": 2,
+   "error": null,
+   "raw_items": 4,
    "lane": "companies"
   },
   {
@@ -597,9 +597,9 @@
    "url": "https://mfn.se/all/a/upm-kymmene.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/upm-kymmene.rss",
-   "items": 1,
+   "items": 3,
    "error": null,
-   "raw_items": 2,
+   "raw_items": 5,
    "lane": "companies"
   },
   {
@@ -607,9 +607,9 @@
    "url": "https://mfn.se/all/a/stora-enso.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/stora-enso.rss",
-   "items": 0,
-   "error": "no releases in the window (normal off-season)",
-   "raw_items": 0,
+   "items": 1,
+   "error": null,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -617,9 +617,9 @@
    "url": "https://mfn.se/all/a/orkla.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/orkla.rss",
-   "items": 3,
+   "items": 4,
    "error": null,
-   "raw_items": 9,
+   "raw_items": 10,
    "lane": "companies"
   },
   {
@@ -647,7 +647,7 @@
    "url": "https://theloadstar.com/feed/",
    "ok": true,
    "method": "feed https://theloadstar.com/feed/",
-   "items": 6,
+   "items": 5,
    "error": null,
    "raw_items": 10,
    "lane": "freight"
@@ -677,9 +677,9 @@
    "url": "https://www.dcvelocity.com/",
    "ok": true,
    "method": "feed https://www.dcvelocity.com/feeds/feed.rss",
-   "items": 8,
+   "items": 7,
    "error": null,
-   "raw_items": 22,
+   "raw_items": 17,
    "lane": "freight"
   },
   {
@@ -687,9 +687,9 @@
    "url": "https://www.sea-intelligence.com/press-room",
    "ok": true,
    "method": "feed https://www.sea-intelligence.com/press-room?format=feed&type=rss",
-   "items": 2,
+   "items": 3,
    "error": null,
-   "raw_items": 2,
+   "raw_items": 3,
    "lane": "freight"
   },
   {
@@ -707,7 +707,7 @@
    "url": "https://www.verkehrsrundschau.de/nachrichten",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 5,
+   "items": 6,
    "error": null,
    "raw_items": 40,
    "lane": "freight"
@@ -717,9 +717,9 @@
    "url": "https://www.logistik-journal.de/",
    "ok": true,
    "method": "feed https://www.logistik-journal.de/feed/",
-   "items": 1,
+   "items": 0,
    "error": null,
-   "raw_items": 1,
+   "raw_items": 0,
    "lane": "freight"
   },
   {
@@ -727,7 +727,7 @@
    "url": "https://dagenslogistik.se/nyheter/",
    "ok": true,
    "method": "feed https://dagenslogistik.se/feed/",
-   "items": 5,
+   "items": 6,
    "error": null,
    "raw_items": 10,
    "lane": "freight"
