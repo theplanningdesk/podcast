@@ -1,0 +1,106 @@
+{
+  "stem": "2026-12-03",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Network design",
+        "title": "La-Z-Boy: 15 distribution sites become 3 hubs"
+      }
+    },
+    {
+      "line": 0,
+      "at": "three hubs",
+      "template": "bars",
+      "props": {
+        "title": "La-Z-Boy distribution sites",
+        "items": [
+          {
+            "label": "Before",
+            "value": 15
+          },
+          {
+            "label": "After",
+            "value": 3,
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "line": 1,
+      "template": "headline",
+      "props": {
+        "kicker": "US furniture maker",
+        "title": "Programme running since 2024"
+      }
+    },
+    {
+      "line": 1,
+      "at": "by next April",
+      "template": "stat",
+      "props": {
+        "kicker": "Central hubs",
+        "value": 3,
+        "label": "hubs due to open by April",
+        "source": "Supply Chain Dive"
+      }
+    },
+    {
+      "line": 2,
+      "template": "headline",
+      "props": {
+        "kicker": "Finish line",
+        "title": "Overhaul due to finish in fiscal 2028"
+      }
+    },
+    {
+      "line": 3,
+      "template": "list",
+      "props": {
+        "kicker": "The trade-off",
+        "items": [
+          {
+            "label": "Longer last mile",
+            "say": "longer last-mile runs"
+          },
+          {
+            "label": "Pooled stock",
+            "say": "stock is pooled"
+          },
+          {
+            "label": "Less handling",
+            "say": "fewer handling points"
+          }
+        ]
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Model the transition years, not only the end state"
+      }
+    },
+    {
+      "line": 4,
+      "at": "old and new sites",
+      "template": "headline",
+      "props": {
+        "kicker": "During the move",
+        "title": "Old and new sites run side by side"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
