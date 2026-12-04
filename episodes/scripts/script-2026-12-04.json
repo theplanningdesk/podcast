@@ -1,0 +1,306 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "Manufacturing Footprint: Volvo's New Mexico Truck Plant",
+  "week": "2026-W49",
+  "run_date": "2026-12-04",
+  "brief_file": "news-brief-daily-2026-12-04.md",
+  "target_runtime_sec": 288,
+  "word_count": 834,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-12-04-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Volvo Group has opened a seven point two billion kronor truck plant in Monterrey, Mexico, and it calls the move resilience."
+        },
+        {
+          "speaker": "M",
+          "text": "That's a plant network decision with a tariff map behind it. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-12-04-01",
+        "2026-12-04-03",
+        "2026-12-04-04"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, it's Friday the fourth of December, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "Today, Volvo adds a second truck country in North America, KNDS expands in Munich, and a new A I scheduler copes when factory rules change."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2026-12-04-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Volvo Group inaugurated its new heavy-duty truck plant in Monterrey, Mexico, on Thursday. Dagens Industri puts the investment at seven point two billion kronor."
+        },
+        {
+          "speaker": "M",
+          "text": "The plant builds for two brands, Volvo Trucks and Mack Trucks. It adds capacity for their growth plans in North America, plus Mack sales in Latin America."
+        },
+        {
+          "speaker": "F",
+          "text": "Volvo frames it as making its North American industrial footprint more resilient and more flexible. That's the language of network design, more than a simple capacity add."
+        },
+        {
+          "speaker": "M",
+          "text": "The logic is simple, with a second assembly country for the same truck brands, Volvo can shift volume between the U S and Mexico as tariffs and demand move."
+        },
+        {
+          "speaker": "F",
+          "text": "That flexibility has a price. Two plants for the same trucks turn the volume split into a decision you make again every planning cycle, not once."
+        },
+        {
+          "speaker": "M",
+          "text": "Plenty of Nordic manufacturers are weighing the same dual footprint for their own U S business. Volvo has now put seven point two billion kronor behind its answer."
+        },
+        {
+          "speaker": "F",
+          "text": "If you design plant networks, model the swing capacity, meaning how much volume each site can take from the other and at what cost, because that's what you're paying for."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2026-12-04-03",
+        "2026-12-04-04",
+        "2026-12-04-06",
+        "2026-12-04-07",
+        "2026-12-04-F1",
+        "2026-12-04-F2",
+        "2026-12-04-F3"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Over to Munich, where defence vehicle maker KNDS is putting about three hundred million euros into its Allach plant by twenty twenty-nine. It's the biggest site development at KNDS Deutschland in twenty-six years, produktion dot de reports."
+        },
+        {
+          "speaker": "M",
+          "text": "The site covers a hundred and sixty-five thousand square metres and gets new production halls and its own fire station, with more than a thousand jobs planned."
+        },
+        {
+          "speaker": "F",
+          "text": "That's the fourth D A C H defence capacity move this week, after Rheinmetall in Weeze, Safran in Ludwigsburg and Carlyle's Stahlkontor deal. Bavarian machining and electronics suppliers should plan for KNDS volumes competing with civil orders from twenty twenty-seven."
+        },
+        {
+          "speaker": "M",
+          "text": "On the A I desk, a new preprint takes on a weak spot in learned scheduling. Policies trained with deep reinforcement learning usually break when shop-floor rules change, and the PACT framework trains one policy that copes with time lags, setups, downtime windows and release dates in sixteen combinations."
+        },
+        {
+          "speaker": "F",
+          "text": "Four of those combinations it never saw in training. In a simulated modular construction factory, its schedules finished about four percent sooner than the best dispatching rule, and about three percent sooner than specialist policies."
+        },
+        {
+          "speaker": "M",
+          "text": "Plants add a setup rule or a maintenance window all the time, and each change usually means retraining, so a policy that survives those changes is what makes learned scheduling usable. It's a preprint, so it isn't peer-reviewed yet."
+        },
+        {
+          "speaker": "F",
+          "text": "In Germany, a study by I W Consult for ZVEI, the electrical and digital industry association, says grids, e-mobility and industrial A I will push the sector's raw material needs sharply higher by twenty thirty-five."
+        },
+        {
+          "speaker": "M",
+          "text": "In its growth scenario, copper demand rises about three hundred and ninety percent compared with twenty twenty-four, and lithium about three hundred and sixty percent. The study warns that concentrated supply chains put security of supply at risk."
+        },
+        {
+          "speaker": "F",
+          "text": "A demand curve that steep on concentrated supply is a case for long-term contracts and second sources now, before lead times on electrical components start to show it."
+        },
+        {
+          "speaker": "M",
+          "text": "Back in Sweden, grid operator Svenska kraftnät is pausing new connection decisions for large power users for seven months, Dagens Industri reports. Projects equal to Sweden's entire power demand are already waiting to be connected."
+        },
+        {
+          "speaker": "F",
+          "text": "The agency now aims to give priority to applicants who build their own fossil-free generation. For network planners, grid access is becoming a site-selection constraint, so check the connection date on any new electrified site before its build date."
+        },
+        {
+          "speaker": "M",
+          "text": "On the freight desk, Uber Freight expects U S truckload contract rates to rise twelve and a half percent next year, Liverpool is winning extra vessel calls as congestion hits Felixstowe, London Gateway and Southampton, and the Rhine at Kaub is down to a hundred and seven centimetres."
+        }
+      ]
+    },
+    {
+      "id": "quick_hits",
+      "type": "speech",
+      "items": [
+        "2026-12-04-05",
+        "2026-12-04-02"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "Supply Chain Management Review lays out an A I agent architecture that moves planners from human in the loop to human on the loop, so planners set the limits agents work within instead of running every weekly cycle themselves."
+        },
+        {
+          "speaker": "F",
+          "text": "And Husqvarna has given notice covering a thousand salaried jobs, most of them in Sweden, the company told Jönköpings-Posten. No cause is given yet, so watch whether supply chain planning gets centralised as part of it."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-12-04-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Friday."
+        },
+        {
+          "speaker": "M",
+          "text": "Tomorrow it's the book of the week, and the full week in review is out on Sunday."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "Volvo's 7.2 Billion Kronor Truck Plant in Mexico",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "Volvo opened a seven point two billion kronor truck plant in Mexico."
+      },
+      {
+        "speaker": "M",
+        "text": "The new heavy-duty plant in Monterrey opened on Thursday, and it builds for two brands, Volvo Trucks and Mack Trucks."
+      },
+      {
+        "speaker": "F",
+        "text": "It adds capacity for their growth plans in North America, and for Mack sales in Latin America."
+      },
+      {
+        "speaker": "M",
+        "text": "Volvo calls it a resilience move, a way to make its North American footprint more flexible."
+      },
+      {
+        "speaker": "F",
+        "text": "With a second assembly country for the same trucks, volume can shift between the U S and Mexico as tariffs and demand move."
+      },
+      {
+        "speaker": "M",
+        "text": "If you design plant networks, model how much volume each site can take from the other, because that swing capacity is what you're paying for."
+      },
+      {
+        "speaker": "F",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "Volvo Group has opened a 7.2 billion kronor heavy-duty truck plant in Monterrey, Mexico, adding capacity for Volvo Trucks and Mack Trucks in North America. A second assembly country lets truck volume shift between the US and Mexico as tariffs and demand move. Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "networkdesign",
+      "manufacturing",
+      "tariffs"
+    ]
+  },
+  "linkedin": {
+    "page_post": "Volvo's new 7.2 billion kronor truck plant in Mexico puts a price on the flexibility to shift volume across borders.\n\nVolvo Group opened its heavy-duty truck plant in Monterrey on 3 December, a 7.2 billion kronor investment according to Dagens Industri. It builds Volvo and Mack trucks, and Volvo calls it a resilience move.\n\nA second assembly country for the same products lets volume move between the US and Mexico as tariffs and demand change. Model how much each site can take from the other, and at what cost.\n\nAlso on today's desk:\nKNDS is investing about 300 million euros in its Munich-Allach plant by 2029, with more than 1,000 jobs planned.\nA preprint shows one learned scheduler coping with changing factory rules and beating the best dispatching rule by 4%.\n\nHow much volume could your second plant take over from your first within one quarter?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #networkdesign #manufacturing",
+    "tags": [
+      "Volvo Group",
+      "Dagens Industri",
+      "KNDS"
+    ]
+  },
+  "show_notes": {
+    "summary": "Manufacturing footprint: Volvo Group opens a 7.2 billion kronor heavy-duty truck plant in Monterrey, Mexico, for Volvo and Mack. Also: KNDS expands its Munich-Allach plant, a preprint on a reinforcement-learning scheduler that survives rule changes, a ZVEI study on copper and lithium demand to 2035 and Svenska kraftnät's pause on large grid connections. Plus SCMR on human-on-the-loop planning agents, Husqvarna's notice covering 1,000 jobs and the freight desk.",
+    "sources": [
+      {
+        "title": "AB Volvo: Volvo Group inaugurates new North American heavy-duty truck plant in Monterrey",
+        "url": "https://mfn.se/cis/a/volvo/ab-volvo-volvo-group-inaugurates-new-north-american-heavy-duty-truck-plant-in-monterrey-d4b91e44"
+      },
+      {
+        "title": "Dagens Industri: AB Volvo inviger nya jättefabriken",
+        "url": "https://www.di.se/live/ab-volvo-inviger-nya-jattefabriken/"
+      },
+      {
+        "title": "produktion.de: KNDS baut Standort Allach aus",
+        "url": "https://www.produktion.de/ruestung-aerospace/knds-baut-standort-allach-aus-rund-300-millionen-euro-fuer-erweiterung-und-modernisierung-in-muenchen/2778545"
+      },
+      {
+        "title": "arXiv: PACT, one scheduling policy across changing factory constraints (preprint 2612.05285)",
+        "url": "https://arxiv.org/abs/2612.05285v1"
+      },
+      {
+        "title": "produktion.de: Rohstoffbedarf der Elektroindustrie steigt bis 2035 drastisch",
+        "url": "https://www.produktion.de/wirtschaft/rohstoffbedarf-der-elektroindustrie-steigt-bis-2035-drastisch-lieferketten-bleiben-konzentriert/2778393"
+      },
+      {
+        "title": "Dagens Industri: SvK bromsar datacenter, ger förtur åt de som bygger egen el",
+        "url": "https://www.di.se/nyheter/skv-bromsar-datacenter-ger-fortur-at-de-som-bygger-egen-el/"
+      },
+      {
+        "title": "FreightWaves: Uber Freight forecasts 12.5% jump in truckload contract rates in 2027",
+        "url": "https://www.freightwaves.com/news/uber-freight-forecasts-12-5-jump-in-truckload-contract-rates-in-2027"
+      },
+      {
+        "title": "The Loadstar: Liverpool wins ad hoc port calls as carriers seek alternatives to congestion-hit gateways",
+        "url": "https://theloadstar.com/liverpool-wins-ad-hoc-port-calls-as-carriers-seek-alternatives-to-congestion-hit-gateways/"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "Supply Chain Management Review: Human-in-the-loop to human-on-the-loop, an AI agent architecture for proactive planning",
+        "url": "https://www.scmr.com/article/human-in-the-loop-to-human-on-the-loop-an-ai-agent-architecture-for-proactive-planning-dec"
+      },
+      {
+        "title": "Placera: Husqvarna varslar 1000 personer",
+        "url": "https://www.placera.se/nyheter/husqvarna-varslar-1000-personer-2026-12-03"
+      }
+    ]
+  }
+}

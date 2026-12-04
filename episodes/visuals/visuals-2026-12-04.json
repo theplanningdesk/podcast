@@ -1,0 +1,118 @@
+{
+  "stem": "2026-12-04",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Monterrey, Mexico",
+        "title": "Volvo opens a 7.2 billion kronor truck plant"
+      }
+    },
+    {
+      "line": 0,
+      "at": "in Mexico",
+      "template": "route",
+      "props": {
+        "kicker": "Monterrey, Mexico",
+        "title": "New heavy-duty truck plant",
+        "points": [
+          {
+            "name": "Monterrey",
+            "lat": 25.67,
+            "lon": -100.31,
+            "alert": true
+          }
+        ],
+        "pad": 8
+      }
+    },
+    {
+      "line": 1,
+      "template": "stat",
+      "props": {
+        "kicker": "Monterrey plant",
+        "value": 7.2,
+        "label": "billion kronor invested",
+        "source": "Dagens Industri"
+      }
+    },
+    {
+      "line": 1,
+      "at": "two brands",
+      "template": "list",
+      "props": {
+        "kicker": "Built for",
+        "items": [
+          {
+            "label": "Volvo Trucks",
+            "say": "Volvo Trucks"
+          },
+          {
+            "label": "Mack Trucks",
+            "say": "Mack Trucks"
+          }
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "template": "headline",
+      "props": {
+        "kicker": "New capacity",
+        "title": "North America growth, Latin America sales"
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "Volvo's framing",
+        "title": "A more resilient, flexible footprint"
+      }
+    },
+    {
+      "line": 4,
+      "template": "list",
+      "props": {
+        "kicker": "Shift volume as",
+        "items": [
+          {
+            "label": "Tariffs move",
+            "say": "tariffs"
+          },
+          {
+            "label": "Demand moves",
+            "say": "demand move"
+          }
+        ]
+      }
+    },
+    {
+      "line": 5,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Model how much volume each site can take from the other"
+      }
+    },
+    {
+      "line": 5,
+      "at": "swing capacity",
+      "template": "headline",
+      "props": {
+        "kicker": "The real cost",
+        "title": "Swing capacity is what you pay for"
+      }
+    },
+    {
+      "line": 6,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
