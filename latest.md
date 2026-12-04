@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-04 03:13 UTC
-74 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2026-12-04 03:33 UTC
+75 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 152, freight 49, management 26, companies 23
+Items per lane: planning 152, freight 49, management 31, companies 23
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -368,7 +368,16 @@ Items per lane: planning 152, freight 49, management 26, companies 23
 (nothing in the window)
 
 ## idw-online (DACH research)
-(failed: https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP)
+- 2026-12-01 10:42 | New Professorship for Sustainability Management at the University of Mannheim | http://idw-online.de/de/news881832
+  As part of the Wübben Stiftung Wissenschaft’s funding program Appointment Accelerator, Gökçe Esenduran, Ph.D., is moving from Purdue University in Indiana to the University of Mannheim. Starting in February 2027, she will join the Business School as a professor of sustainability management. Her research lies at the intersection of sustainability, supply chains, and policy design.
+- 2026-12-01 10:34 | Neue Professur für Nachhaltigkeitsmanagement an der Universität Mannheim | http://idw-online.de/de/news881828
+  Im Rahmen des Förderprogramms Appointment Accelerator der Wübben Stiftung Wissenschaft wechselt Gökçe Esenduran, Ph.D., von der Purdue University in Indiana an die Universität Mannheim. Ab Februar 2027 wird sie die Fakultät für Betriebswirtschaftslehre als Professorin für Nachhaltigkeitsmanagement verstärken. Ihre Forschung bewegt sich an der Schnittstelle von Nachhaltigkeit, Lieferketten und…
+- 2026-12-01 10:32 | AI Models for Crisis Management | http://idw-online.de/de/news881827
+  In civil defense, logistics must be planned, coordinated and executed under adverse conditions. In the Lokab project, Fraunhofer researchers are tackling the planning and coordination of logistics processes when infrastructure is severely impaired. They use reinforcement learning to develop automated response strategies.
+- 2026-12-01 10:29 | KI-Modelle zur Krisenbewältigung | http://idw-online.de/de/news881826
+  In der zivilen Verteidigung muss Logistik unter widrigen Bedingungen geplant, koordiniert und durchgeführt werden. Im Projekt Lokab adressieren Fraunhofer-Forschende die Planung und Koordination logistischer Prozesse bei stark beeinträchtigter Infrastruktur. Mithilfe von Reinforcement Learning erzeugen sie automatisierte Lösungsstrategien.
+- 2026-11-30 13:02 | HSBI-Projekt verbindet Aufwertung von Deadstock-Textilien mit Social Design und erschafft Bauchtaschen für Wohnungslose | http://idw-online.de/de/news881773
+  Deadstock („tote Lagerbestände“) sind ein weitestgehend unbekanntes Problem der globalen Textilindustrie: Millionen fertiger Textilien werden unverkauft und ungetragen zu Abfall. Ein künstlerisches Forschungsprojekt des Fachbereichs Gestaltung der Hochschule Bielefeld möchte nun nicht nur auf die Ressourcenverschwendung durch Deadstock aufmerksam machen, sondern bringt sogar eine lokale Idee für…
 
 ## KLU newsroom
 - 2026-12-03 10:44 | Disruption as the New Normal: How Companies Can Strengthen Their Supply Chains | https://www.klu.org/article/disruption-as-the-new-normal-how-companies-can-strengthen-their-supply-chains
@@ -630,8 +639,7 @@ Items per lane: planning 152, freight 49, management 26, companies 23
   Sea-Intelligence has published issue 183 of the Global Liner Performance (GLP) report , with schedule reliability figures up to and including October 2026. As the 120-page report is quite comprehensive and covers schedule reliability across 34 different trade lanes and 60+ carriers, this press release will only cover highlights from the full report. Schedule reliability decreased by ‑3.7…
 
 ## Xeneta
-- no date | Weekly ocean freight market update: 27 November 2026 | https://www.xeneta.com/news/ocean-freight-market-update-2026-11-27
-  US shippers still feeling the most pain despite further rate increases expected into Europe in December The Xeneta Weekly Ocean Container Shipping Market Update provides data and intelligence including the latest freight rate and capacity movements across global trades with supporting insight from Peter Sand, Xeneta Chief Analyst. âThere are contrasting fortunes across Far East fronthauls into Europe and the US, but the implications for shippers vary dramatically depending on your perspective.
+- no date | Read news arrow_forward | https://www.xeneta.com/news/ocean-freight-market-update-2026-11-27
 - no date | Weekly ocean freight market update: 20 November 2026 | https://www.xeneta.com/news/ocean-freight-market-update-2026-11-20
   Far East to Mediterranean spot rates move in mysterious ways as return to Red Sea stalls The Xeneta Weekly Ocean Container Shipping Market Update provides data and intelligence including the latest freight rate and capacity movements across global trades with supporting insight from Peter Sand, Xeneta Chief Analyst. âOffered capacity is increasing on all fronthauls out of the Far East to Europe and the US, with average spot rates unsurprisingly continuing to soften â with one exception.…
 - no date | Weekly ocean freight market update: 13 November 2026 | https://www.xeneta.com/news/ocean-freight-market-update-2026-11-13
@@ -687,8 +695,8 @@ Items per lane: planning 152, freight 49, management 26, companies 23
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 394.0 cm, measured 2026-12-04T04:00:00+01:00
-- KAUB (Rhine km 546.23): 107.0 cm, measured 2026-12-04T04:00:00+01:00
-- KÖLN (Rhine km 688.0): 176.0 cm, measured 2026-12-04T04:00:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 270.0 cm, measured 2026-12-04T04:00:00+01:00
-- EMMERICH (Rhine km 851.9): 117.0 cm, measured 2026-12-04T04:00:00+01:00
+- MAXAU (Rhine km 362.327): 393.0 cm, measured 2026-12-04T04:30:00+01:00
+- KAUB (Rhine km 546.23): 107.0 cm, measured 2026-12-04T04:30:00+01:00
+- KÖLN (Rhine km 688.0): 176.0 cm, measured 2026-12-04T04:30:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 269.0 cm, measured 2026-12-04T04:30:00+01:00
+- EMMERICH (Rhine km 851.9): 116.0 cm, measured 2026-12-04T04:30:00+01:00

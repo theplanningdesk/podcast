@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-04T03:13:01.229759+00:00",
+ "fetched_at": "2026-12-04T03:33:34.382524+00:00",
  "window_days": 8,
- "sources_ok": 74,
+ "sources_ok": 75,
  "sources_total": 75,
  "sources": [
   {
@@ -247,10 +247,11 @@
   {
    "source": "idw-online (DACH research)",
    "url": "https://idw-online.de/de/pressreleasesrss",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP",
+   "ok": true,
+   "method": "feed https://idw-online.de/de/pressreleasesrss",
+   "items": 5,
+   "error": null,
+   "raw_items": 409,
    "lane": "management"
   },
   {
