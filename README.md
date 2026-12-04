@@ -1,6 +1,6 @@
 # The Planning Desk: engagement scorecard
 
-Updated 2026-12-03. Numbers refresh every morning; the full data is in the CSV files on this branch.
+Updated 2026-12-04. Numbers refresh every morning; the full data is in the CSV files on this branch.
 
 OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 
@@ -9,7 +9,7 @@ OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 | Channel | Metric | Now |
 |---|---|---|
 | instagram | followers | 5 |
-| instagram | posts | 37 |
+| instagram | posts | 38 |
 | newsletter | last email | Section 301 Tariffs: 15% for the EU, German Capacity, AI Agents |
 | newsletter | last email clicks | 1 |
 | newsletter | last email deliveries | 2 |
@@ -18,11 +18,11 @@ OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 | newsletter | last email recipients | 2 |
 | newsletter | last email unsubscriptions | 0 |
 | newsletter | subscribers | 2 |
-| podcast | github mp3 fetches all episodes | 1199 |
+| podcast | github mp3 fetches all episodes | 1246 |
 | podcast | op3 downloads all episodes | 68 |
 | youtube | subscribers | 6 |
-| youtube | total views | 691 |
-| youtube | videos | 48 |
+| youtube | total views | 709 |
+| youtube | videos | 49 |
 | spotify (typed in 2026-10-30) | followers | 1 |
 | spotify (typed in 2026-10-30) | plays | 8 |
 | linkedin (typed in 2026-10-30) | followers | 3 |
@@ -37,14 +37,15 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 
 | Date | Format | Episode | Podcast 7d | Raw | YouTube | Short | IG |
 |---|---|---|---|---|---|---|---|
-| 2026-12-02 | daily | Ford Cologne: Car Assembly Ends After 100 Years |  | 20 |  | 1 | 23 |
-| 2026-12-01 | daily | Defence Supply Chain: Rheinmetall Builds F-35 Parts |  | 24 |  | 15 | 109 |
-| 2026-11-30 | daily | German Auto Suppliers: Business Slips to 1.6 |  | 29 |  | 1 |  |
-| 2026-11-29 | weekly | Supply Chain News, Week 48: Section 301 Tariffs, AI Agents, Defence Capacity |  | 35 | 9 |  |  |
-| 2026-11-28 | saturday | S&OP: The How-To Handbook by Wallace and Stahl: Book Summary |  | 38 | 2 | 6 | 9 |
-| 2026-11-27 | daily | Defence Supply Chain: Rheinmetall Breaks Ground in Kassel |  | 35 |  | 8 | 17 |
-| 2026-11-26 | daily | Capacity Planning: ams OSRAM Reserves Fab for Samsung |  | 34 |  | 1 | 32 |
-| 2026-11-25 | daily | Critical Raw Materials: German Industry Pools Buying |  | 39 |  | 9 | 1 |
+| 2026-12-03 | daily | Network Design: La-Z-Boy Folds 15 Sites Into 3 |  | 22 |  | 8 | 7 |
+| 2026-12-02 | daily | Ford Cologne: Car Assembly Ends After 100 Years |  | 28 |  | 1 | 23 |
+| 2026-12-01 | daily | Defence Supply Chain: Rheinmetall Builds F-35 Parts |  | 27 |  | 15 | 109 |
+| 2026-11-30 | daily | German Auto Suppliers: Business Slips to 1.6 |  | 32 |  | 1 |  |
+| 2026-11-29 | weekly | Supply Chain News, Week 48: Section 301 Tariffs, AI Agents, Defence Capacity |  | 38 | 11 |  |  |
+| 2026-11-28 | saturday | S&OP: The How-To Handbook by Wallace and Stahl: Book Summary |  | 41 | 2 | 6 | 9 |
+| 2026-11-27 | daily | Defence Supply Chain: Rheinmetall Breaks Ground in Kassel |  | 37 |  | 9 | 17 |
+| 2026-11-26 | daily | Capacity Planning: ams OSRAM Reserves Fab for Samsung |  | 36 |  | 1 | 32 |
+| 2026-11-25 | daily | Critical Raw Materials: German Industry Pools Buying |  | 40 |  | 10 | 1 |
 | 2026-11-24 | daily | Black Week Sweden: 34 Billion Kronor Tests Forecasts |  | 38 |  | 6 | 87 |
 | 2026-11-23 | daily | Swedish Sawmills: Closures Spread, More Expected |  | 38 |  | 17 | 20 |
 | 2026-11-22 | weekly | Supply Chain News, Week 47: Plant Closures, IG Metall Strikes, AI Capacity |  | 43 | 18 |  |  |
@@ -52,9 +53,9 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 | 2026-11-20 | daily | Production Planning: Jim Beam Idles Clermont |  | 36 |  | 14 | 28 |
 | 2026-11-19 | daily | Inventory Planning: Wrangler's Owner Restocks |  | 32 |  | 10 | 2 |
 | 2026-11-18 | daily | Network Design: Conagra Shuts a Missouri Plant |  | 31 |  | 6 | 17 |
-| 2026-11-17 | daily | Mars Kellanova: $1.4bn Into US Snack Plants |  | 36 |  | 19 | 62 |
+| 2026-11-17 | daily | Mars Kellanova: $1.4bn Into US Snack Plants |  | 36 |  | 20 | 62 |
 | 2026-11-16 | daily | Mercedes Plant Review: The Five-to-One Labour Gap |  | 34 |  | 13 | 122 |
-| 2026-11-15 | weekly | Supply Chain News, Week 46: Mercedes Plants, Cyberattacks, AI Optimisation | 10 | 35 | 19 |  |  |
+| 2026-11-15 | weekly | Supply Chain News, Week 46: Mercedes Plants, Cyberattacks, AI Optimisation | 10 | 35 | 20 |  |  |
 | 2026-11-14 | saturday | The Box by Levinson: Book Summary |  | 31 | 8 | 26 | 23 |
 | 2026-11-13 | daily | EV Battery Sourcing: BMW Goes Local for Local | 18 | 38 |  | 19 | 9 |
 | 2026-11-12 | daily | Manufacturing Footprint: Deere Closes Two Iowa Plants |  | 37 |  | 6 | 6 |
@@ -80,13 +81,13 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 ## Top podcast episodes so far
 
 1. BMW Q3 Results: China Deliveries Drop a Quarter (daily, Thu): 24
-2. Ford Cologne: Car Assembly Ends After 100 Years (daily, Wed): 20
+2. Network Design: La-Z-Boy Folds 15 Sites Into 3 (daily, Thu): 22
 3. Tue 27 Oct: Who Signs Off on AI (daily, Tue): 19
 
 ## Source status
 
 - buttondown: ok
-- carried: ok: 63 numbers kept from the previous run where today's lookup came back empty
+- carried: ok: 66 numbers kept from the previous run where today's lookup came back empty
 - github: ok
 - instagram: ok
 - op3: ok
