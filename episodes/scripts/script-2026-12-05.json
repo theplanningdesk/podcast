@@ -1,0 +1,420 @@
+{
+  "show": "The Planning Desk",
+  "format": "saturday",
+  "episode_title": "The Resilient Enterprise by Sheffi",
+  "week": "2026-W49",
+  "run_date": "2026-12-05",
+  "target_runtime_sec": 483,
+  "word_count": 1420,
+  "book": {
+    "key": "resilient",
+    "title": "The Resilient Enterprise",
+    "author": "Yossi Sheffi",
+    "year": 2005,
+    "edition": "MIT Press paperback, 2007 (first published October 2005)"
+  },
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "N": {
+      "name": "Narrator"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "book_intro",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "It's Saturday, the fifth of December. I'm Anna, and this is the book of the week on The Planning Desk."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents research the book, and the voices are synthetic."
+        },
+        {
+          "speaker": "F",
+          "text": "Today it's The Resilient Enterprise, by Yossi Sheffi, a business book on supply chain disruption from two thousand and five. Here's our narrator."
+        }
+      ]
+    },
+    {
+      "id": "book_open",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Resilience is usually sold as insurance, money you spend and hope never to use. This book argues that the best protection is flexibility, and flexibility pays you on ordinary days too."
+        }
+      ]
+    },
+    {
+      "id": "book_context",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "The Resilient Enterprise is a management book built on case studies, written for executives and the people who run their supply chains."
+        },
+        {
+          "speaker": "N",
+          "text": "Yossi Sheffi is an engineering professor at M I T and the long-time director of its Center for Transportation and Logistics. M I T Press published the book in October two thousand and five."
+        },
+        {
+          "speaker": "N",
+          "text": "He wrote it in the years after the September eleventh attacks, when closed borders and grounded flights showed how quickly a lean supply chain could stall."
+        },
+        {
+          "speaker": "N",
+          "text": "In the last quarter of two thousand and one, Ford's output came in thirteen percent below plan, mainly because parts trucks were stuck at the borders."
+        },
+        {
+          "speaker": "N",
+          "text": "The subject is the rare event with a big impact. An earthquake at a key supplier, a port strike, a fire, a terror attack."
+        },
+        {
+          "speaker": "N",
+          "text": "The book's claim is that a company's fate depends more on what it does before the disruption than on what it does during it."
+        },
+        {
+          "speaker": "N",
+          "text": "It was named Book of the Year for business and economics by ForeWord Magazine in two thousand and five, and has been translated into several languages."
+        },
+        {
+          "speaker": "N",
+          "text": "The paperback runs to about three hundred and fifty pages. It reads easily, because the stories carry it, but there's a lot of it."
+        }
+      ]
+    },
+    {
+      "id": "big_ideas",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "The first big idea is the vulnerability map. Plot every threat on two axes, how likely it is and how bad the consequences would be."
+        },
+        {
+          "speaker": "N",
+          "text": "Frequent, small problems like late trucks are handled by routine buffers. The danger sits in the corner where events are rare but severe."
+        },
+        {
+          "speaker": "N",
+          "text": "Companies under-prepare for that corner, because rare events are easy to discount when you rank risks by how often they happen."
+        },
+        {
+          "speaker": "N",
+          "text": "Toyota learned this in February nineteen ninety-seven. A fire destroyed an Aisin Seiki plant that made almost all of Toyota's brake proportioning valves, a small but essential brake part."
+        },
+        {
+          "speaker": "N",
+          "text": "Toyota had to stop its car plants. Dozens of suppliers and partners improvised production, and the first replacement valves reached Toyota four days after the fire."
+        },
+        {
+          "speaker": "N",
+          "text": "For planners, the lesson is to rank parts by consequence, not by spend. A cheap single-sourced component can stop a whole network."
+        },
+        {
+          "speaker": "N",
+          "text": "The second idea is that a disruption has a shape in time. Sheffi and his M I T colleague James Rice describe eight phases."
+        },
+        {
+          "speaker": "N",
+          "text": "Preparation comes first, then the disruptive event and the first response. Performance slides through the initial impact into the full impact."
+        },
+        {
+          "speaker": "N",
+          "text": "Then comes preparation for recovery, the recovery itself, and the long-term impact, which can leave a company stronger or weaker than before."
+        },
+        {
+          "speaker": "N",
+          "text": "The book's central story shows why the early phases matter. In March two thousand, lightning set off a fire at a Philips chip plant in Albuquerque, New Mexico."
+        },
+        {
+          "speaker": "N",
+          "text": "The fire burned for about ten minutes, but smoke and sprinkler water put the clean rooms out of action for months. Nokia and Ericsson together bought about forty percent of the plant's radio chips."
+        },
+        {
+          "speaker": "N",
+          "text": "Nokia noticed odd gaps in its incoming orders within days. It escalated fast, sent a team to Philips, redesigned some chips and secured other sources."
+        },
+        {
+          "speaker": "N",
+          "text": "Ericsson got the same news, but it moved slowly inside the company. Its mobile phone chief only heard about the chip problem in early April."
+        },
+        {
+          "speaker": "N",
+          "text": "It had also cut its backup suppliers in the mid nineties to save money, so there was nowhere else to turn."
+        },
+        {
+          "speaker": "N",
+          "text": "Ericsson's own history puts the shortfall at about seven million phones. In October two thousand and one, its handset unit was merged into a joint venture with Sony."
+        },
+        {
+          "speaker": "N",
+          "text": "For planners, detection speed is a planning parameter. The days between a supplier's problem and your first missed order are worth more than any later firefight."
+        },
+        {
+          "speaker": "N",
+          "text": "The third idea is the book's main strategic choice, redundancy against flexibility."
+        },
+        {
+          "speaker": "N",
+          "text": "Redundancy means spare resources. Extra safety stock, a backup supplier on retainer, idle capacity. It works, but it costs money every day and earns nothing until disaster strikes."
+        },
+        {
+          "speaker": "N",
+          "text": "Flexibility means being able to reconfigure what you already have. Plants that can switch products, suppliers that can take each other's volume, staff who can move to the bottleneck."
+        },
+        {
+          "speaker": "N",
+          "text": "The levers are familiar design tools. Standard parts and processes, so one line or plant can cover another. Postponement, so stock stays generic until demand is clear."
+        },
+        {
+          "speaker": "N",
+          "text": "In a later article, Sheffi points to Intel, which builds its chip plants to identical designs so it can move production between them, and to Benetton, which dyes garments only once demand is clearer."
+        },
+        {
+          "speaker": "N",
+          "text": "Sheffi and Rice also cite research showing that most of the benefit of flexibility comes from letting each plant make two products instead of one."
+        },
+        {
+          "speaker": "N",
+          "text": "For network designers, that's the practical point. You rarely need full flexibility, a little in the right places captures most of the value, and it pays back in normal months."
+        },
+        {
+          "speaker": "N",
+          "text": "The fourth idea is culture. Design sets the ceiling, but people decide how much of it you get."
+        },
+        {
+          "speaker": "N",
+          "text": "Resilient firms keep communicating, so employees know what's going on. They push decisions to the front line, the way any Toyota worker can stop the line."
+        },
+        {
+          "speaker": "N",
+          "text": "They also treat small disruptions as normal. Sheffi uses U P S as the example, a company that deals with weather, traffic and breakdowns every single day."
+        },
+        {
+          "speaker": "N",
+          "text": "For planners, that means bad news has to travel fast and without blame. A weak signal from a buyer or a carrier should reach someone who is allowed to act on it."
+        }
+      ]
+    },
+    {
+      "id": "for_planners",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Why read it now? Since two thousand and five, planners have lived through a tsunami, a pandemic, a blocked Suez Canal and new tariffs."
+        },
+        {
+          "speaker": "N",
+          "text": "The core tools have held up well. The vulnerability map, the disruption profile and the case for flexibility over pure buffers still describe the problem clearly."
+        },
+        {
+          "speaker": "N",
+          "text": "It has dated in places. The case stories come from the early two thousands, and the book came before supply chain risk tools and A I made it easier to watch suppliers."
+        },
+        {
+          "speaker": "N",
+          "text": "Sheffi has updated the thinking himself. A two thousand and fifteen article adds a third dimension to the map, detection lead time, the warning you get before an event hits you."
+        },
+        {
+          "speaker": "N",
+          "text": "He followed with two more books, The Power of Resilience in two thousand and fifteen and a pandemic book in two thousand and twenty."
+        },
+        {
+          "speaker": "N",
+          "text": "A fair reservation is the evidence. Much of the argument rests on memorable stories rather than data across many firms, so read the Nokia story as an illustration, not proof."
+        },
+        {
+          "speaker": "N",
+          "text": "For network designers, the book is a useful counterweight to cost-only models. It gives you the words to explain why a second source or a flexible plant can be worth more than its price."
+        }
+      ]
+    },
+    {
+      "id": "reading_guide",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Who should read it? Supply planners, buyers, network designers and anyone who owns a business continuity plan."
+        },
+        {
+          "speaker": "N",
+          "text": "It's also a good book to hand a finance or sales leader who sees safety stock and second sources only as cost."
+        },
+        {
+          "speaker": "N",
+          "text": "Read the early chapters on vulnerability and the disruption profile first, then the chapters on flexibility. The security chapters are the most dated and can be skimmed."
+        },
+        {
+          "speaker": "N",
+          "text": "The M I T Press paperback from two thousand and seven is the easy edition to find. Allow two or three weekends."
+        },
+        {
+          "speaker": "N",
+          "text": "For a shorter taste, Sheffi gave a FEMA PrepTalk called Private Sector Resilience, It Is All in the Supply Chain, free to watch online."
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Also on the shelf, two books that pair well with today's."
+        },
+        {
+          "speaker": "N",
+          "text": "The New Abnormal, by Yossi Sheffi, from two thousand and twenty, takes the same ideas into the pandemic years. Read it to see how the framework held up under a global disruption."
+        },
+        {
+          "speaker": "N",
+          "text": "Operations Rules, by David Simchi-Levi, also of M I T, from two thousand and ten, calls flexibility the single most important capability in operations strategy."
+        },
+        {
+          "speaker": "N",
+          "text": "It also warns that lean, offshore and just-in-time strategies can carry hidden risk, which makes it a good, more quantitative partner to Sheffi."
+        }
+      ]
+    },
+    {
+      "id": "book_sign_off",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Next Saturday it's Thinking, Fast and Slow, by Daniel Kahneman."
+        },
+        {
+          "speaker": "F",
+          "text": "News is back Monday morning, and the week in review is out tomorrow. I'm Anna, thanks for listening."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "The Resilient Enterprise: One Fire, Two Phone Makers",
+    "lines": [
+      {
+        "speaker": "N",
+        "text": "One small chip fire helped Nokia gain share and cost Ericsson dearly."
+      },
+      {
+        "speaker": "N",
+        "text": "Yossi Sheffi's book The Resilient Enterprise shows why. Nokia spotted the problem within days and found other sources. Ericsson reacted later and had no backup supplier."
+      },
+      {
+        "speaker": "N",
+        "text": "His main advice is to reach for flexibility before redundancy. Spare stock only pays in a crisis, but plants and suppliers that can switch pay every month."
+      },
+      {
+        "speaker": "N",
+        "text": "And rank your risks by consequence as well as by how often they happen."
+      },
+      {
+        "speaker": "N",
+        "text": "Read it if you plan supply, design networks or own the continuity plan."
+      },
+      {
+        "speaker": "F",
+        "text": "A book every Saturday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "Book of the week: The Resilient Enterprise by Yossi Sheffi (2005). It explains why lean, single-sourced supply chains break, and why flexibility beats spare stock as a defence because it also pays off on ordinary days. The Nokia and Ericsson chip fire story alone is worth the read for anyone who plans supply or designs networks. Full episode: The Planning Desk, every Saturday on Apple Podcasts and Spotify. AI-generated: AI agents research the book and the voices are synthetic.",
+    "hashtags": [
+      "books",
+      "supplychain",
+      "supplychainresilience",
+      "riskmanagement"
+    ]
+  },
+  "linkedin": {
+    "page_post": "One 10-minute chip plant fire in 2000 helped Nokia gain share and cost Ericsson millions of phones.\n\nBook of the week: The Resilient Enterprise by Yossi Sheffi, MIT Press, 2005.\n\nMap risks by consequence as well as likelihood. Toyota got nearly all of one brake valve from a single Aisin plant, and a fire stopped its car plants. Rank parts by what a loss would stop.\n\nThe early days of a disruption decide it. Nokia spotted the Philips fire within days and locked up other supply. Detection speed is a planning parameter.\n\nChoose flexibility before redundancy. Spare stock only pays in a crisis. Plants and suppliers that can switch pay every month.\n\nFor supply planners, buyers and network designers.\n\nWhich single-sourced part in your network would stop production fastest, and how soon would you hear about it?\n\nListen: The Planning Desk, a book every Saturday on Apple Podcasts and Spotify.\n\n#SupplyChain #SupplyChainResilience #RiskManagement",
+    "tags": [
+      "Yossi Sheffi",
+      "MIT Press"
+    ]
+  },
+  "show_notes": {
+    "summary": "The Resilient Enterprise by Yossi Sheffi, summarised for supply chain planners. It explains the vulnerability map, the eight phases of a disruption, and why flexibility beats spare stock, told through the Nokia and Ericsson chip fire. For supply planners, buyers and network designers.",
+    "sources": [
+      {
+        "title": "Yossi Sheffi (MIT): The Resilient Enterprise, book page",
+        "url": "https://sheffi.mit.edu/book/resilient-enterprise"
+      },
+      {
+        "title": "Penguin Australia: The Resilient Enterprise, MIT Press paperback (2007)",
+        "url": "https://www.penguin.com.au/books/the-resilient-enterprise-9780262693493"
+      },
+      {
+        "title": "MIT Sloan Management Review: A Supply Chain View of the Resilient Enterprise (Sheffi and Rice, 2005)",
+        "url": "https://sloanreview.mit.edu/article/a-supply-chain-view-of-the-resilient-enterprise"
+      },
+      {
+        "title": "Wall Street Journal via MIT: Nokia handles supply chain shock (2001)",
+        "url": "https://stuff.mit.edu/afs/athena/course/15/15.795/WSJ_Nokia%20HandlesSupplyChainShock.pdf"
+      },
+      {
+        "title": "Ericsson history: The problem with mobile phones",
+        "url": "https://www.ericsson.com/en/about-us/history/changing-the-world/big-bang/the-problem-with-mobile-phones"
+      },
+      {
+        "title": "Ericsson history: 2001, Sony Ericsson is created",
+        "url": "https://www.ericsson.com/en/about-us/history/company/timeline-placeholder/timeline-2001-sony-ericsson-is-created"
+      },
+      {
+        "title": "Wikipedia: 1997 Aisin fire",
+        "url": "https://en.wikipedia.org/wiki/1997_Aisin_fire"
+      },
+      {
+        "title": "Yossi Sheffi: Preparing for the Big One (IEE Manufacturing Engineer, 2005)",
+        "url": "https://web.mit.edu/sheffi/www/PreparingfortheBigOne.pdf"
+      },
+      {
+        "title": "Yossi Sheffi: Building a Resilient Supply Chain (2007)",
+        "url": "https://sheffi.mit.edu/sites/sheffi.mit.edu/files/2021-12/Building%20a%20Resilient%20Supply%20Chain_2007.pdf"
+      },
+      {
+        "title": "MIT Sloan Management Review: Preparing for Disruptions Through Early Detection (Sheffi, 2015)",
+        "url": "https://sheffi.mit.edu/sites/sheffi.mit.edu/files/2019-01/Preparing%20for%20Disruptions%20Through%20Early%20Detection.pdf"
+      },
+      {
+        "title": "MIT CTL: Lessons from The Resilient Enterprise and The Power of Resilience",
+        "url": "https://ctl.mit.edu/news/lessons-resilient-enterprise-and-power-resilience-speak-our-time"
+      },
+      {
+        "title": "Harvard Business School Working Knowledge: The Resilient Enterprise",
+        "url": "https://hbswk.hbs.edu/archive/the-resilient-enterprise"
+      },
+      {
+        "title": "FEMA PrepTalks: Private Sector Resilience, It Is All in the Supply Chain",
+        "url": "https://sheffi.mit.edu/node/476"
+      },
+      {
+        "title": "Yossi Sheffi (MIT): The New (Ab)Normal, book page",
+        "url": "https://sheffi.mit.edu/book/new-abnormal"
+      },
+      {
+        "title": "MIT ILP: Operations Rules by David Simchi-Levi (2010)",
+        "url": "https://ilp.mit.edu/node/24993"
+      }
+    ]
+  }
+}

@@ -1,0 +1,769 @@
+{
+  "stem": "2026-12-05",
+  "cues": [
+    {
+      "line": 0,
+      "kicker": "Book of the week",
+      "headline": "The Resilient Enterprise, by Yossi Sheffi",
+      "sub": "A case-led business book on supply chain disruption, 2005",
+      "source": "MIT Press"
+    },
+    {
+      "line": 1,
+      "kicker": "AI disclosure",
+      "headline": "Researched by AI agents, read by synthetic voices"
+    },
+    {
+      "line": 3,
+      "kicker": "The big idea",
+      "headline": "Flexibility protects you and pays on ordinary days",
+      "sub": "Resilience as a design choice, not an insurance premium"
+    },
+    {
+      "line": 4,
+      "kicker": "What kind of book",
+      "headline": "A management book built on case studies",
+      "sub": "Written for executives and the people who run supply chains"
+    },
+    {
+      "line": 5,
+      "kicker": "The author",
+      "headline": "Yossi Sheffi, MIT engineering professor",
+      "sub": "Long-time director of the MIT Center for Transportation and Logistics",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "kicker": "Timeline",
+          "title": "The book and its world",
+          "items": [
+            {
+              "label": "Sep 2001",
+              "detail": "Attacks close borders, flights grounded",
+              "say": "September eleventh"
+            },
+            {
+              "label": "Q4 2001",
+              "detail": "Ford output 13% below plan",
+              "say": "thirteen percent"
+            },
+            {
+              "label": "Oct 2005",
+              "detail": "MIT Press publishes the book",
+              "say": "October two thousand and five"
+            }
+          ]
+        }
+      },
+      "source": "MIT Press"
+    },
+    {
+      "line": 6,
+      "keep": true,
+      "kicker": "After 9/11",
+      "headline": "Closed borders showed how fast lean chains stall"
+    },
+    {
+      "line": 7,
+      "keep": true,
+      "kicker": "Ford, Q4 2001",
+      "headline": "Parts trucks stuck at the borders",
+      "kpis": [
+        {
+          "value": 13,
+          "suffix": "%",
+          "label": "output below plan",
+          "accent": true
+        }
+      ],
+      "source": "MIT Sloan Management Review"
+    },
+    {
+      "line": 8,
+      "kicker": "The subject",
+      "headline": "Rare events with a big impact",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "The disruptions it covers",
+          "items": [
+            {
+              "label": "Earthquake at a key supplier",
+              "say": "An earthquake"
+            },
+            {
+              "label": "Port strike",
+              "say": "a port strike"
+            },
+            {
+              "label": "Fire",
+              "say": "a fire"
+            },
+            {
+              "label": "Terror attack",
+              "say": "a terror attack"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 9,
+      "keep": true,
+      "kicker": "The claim",
+      "headline": "What you do before matters more than what you do during"
+    },
+    {
+      "line": 10,
+      "kicker": "Reception",
+      "headline": "ForeWord Book of the Year 2005, business and economics",
+      "sub": "Translated into several languages",
+      "source": "sheffi.mit.edu"
+    },
+    {
+      "line": 11,
+      "kicker": "Reading time",
+      "headline": "Easy to read, but long",
+      "kpis": [
+        {
+          "value": 352,
+          "label": "pages, 2007 paperback"
+        }
+      ],
+      "source": "Penguin Australia"
+    },
+    {
+      "line": 12,
+      "kicker": "Big idea 1",
+      "headline": "Map threats by likelihood and consequence",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "The vulnerability map",
+          "items": [
+            {
+              "label": "Frequent, minor",
+              "detail": "Routine buffers",
+              "say": "Frequent, small problems"
+            },
+            {
+              "label": "Frequent, severe",
+              "detail": "Managed or exited",
+              "say": "routine buffers"
+            },
+            {
+              "label": "Rare, severe",
+              "detail": "The blind spot",
+              "say": "rare but severe"
+            }
+          ]
+        }
+      },
+      "source": "Sheffi and Rice, 2005"
+    },
+    {
+      "line": 14,
+      "keep": true,
+      "kicker": "The blind spot",
+      "headline": "Rare events are easy to discount"
+    },
+    {
+      "line": 15,
+      "kicker": "Toyota, February 1997",
+      "headline": "One Aisin plant, almost all of one cheap valve",
+      "kpis": [
+        {
+          "value": 99,
+          "prefix": "about ",
+          "suffix": "%",
+          "label": "of P-valves from one plant",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "kicker": "Aisin fire",
+          "title": "Four days to first valves",
+          "items": [
+            {
+              "label": "1 Feb 1997",
+              "detail": "Fire at Aisin Seiki plant",
+              "say": "A fire destroyed"
+            },
+            {
+              "label": "Next days",
+              "detail": "Toyota plants stop",
+              "say": "stop its car plants"
+            },
+            {
+              "label": "Same week",
+              "detail": "Suppliers improvise production",
+              "say": "improvised production"
+            },
+            {
+              "label": "5 Feb 1997",
+              "detail": "First replacement valves",
+              "say": "four days after the fire"
+            }
+          ]
+        }
+      },
+      "source": "Wikipedia; Sheffi, 2005"
+    },
+    {
+      "line": 16,
+      "keep": true,
+      "kicker": "Toyota recovery",
+      "headline": "Dozens of partners rebuilt supply in days"
+    },
+    {
+      "line": 17,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Rank parts by consequence, not by spend"
+    },
+    {
+      "line": 18,
+      "kicker": "Big idea 2",
+      "headline": "A disruption has a shape in time",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "The disruption profile",
+          "items": [
+            {
+              "label": "Preparation",
+              "say": "Preparation comes first"
+            },
+            {
+              "label": "Event and first response",
+              "say": "the first response"
+            },
+            {
+              "label": "Initial impact",
+              "say": "initial impact"
+            },
+            {
+              "label": "Full impact",
+              "say": "the full impact"
+            },
+            {
+              "label": "Recovery",
+              "say": "the recovery itself"
+            },
+            {
+              "label": "Long-term impact",
+              "say": "long-term impact"
+            }
+          ]
+        }
+      },
+      "source": "Sheffi and Rice, MIT Sloan Management Review"
+    },
+    {
+      "line": 20,
+      "keep": true,
+      "kicker": "Eight phases",
+      "headline": "The end point can be stronger or weaker than before"
+    },
+    {
+      "line": 21,
+      "kicker": "Albuquerque, March 2000",
+      "headline": "Lightning starts a fire at a Philips chip plant",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "kicker": "Philips fire",
+          "title": "Two customers, two speeds",
+          "items": [
+            {
+              "label": "17 Mar 2000",
+              "detail": "Fire at the Philips plant",
+              "say": "lightning set off a fire"
+            },
+            {
+              "label": "Within days",
+              "detail": "Nokia spots gaps in orders",
+              "say": "odd gaps"
+            },
+            {
+              "label": "Early Apr 2000",
+              "detail": "Ericsson's phone chief hears",
+              "say": "early April"
+            },
+            {
+              "label": "Oct 2001",
+              "detail": "Sony Ericsson is formed",
+              "say": "October two thousand and one"
+            }
+          ]
+        }
+      },
+      "source": "Wall Street Journal; Ericsson"
+    },
+    {
+      "line": 22,
+      "keep": true,
+      "kicker": "The fire",
+      "headline": "Ten minutes of fire, months out of action",
+      "kpis": [
+        {
+          "value": 10,
+          "suffix": " min",
+          "label": "fire burned"
+        },
+        {
+          "value": 40,
+          "prefix": "about ",
+          "suffix": "%",
+          "label": "of radio chips to Nokia and Ericsson",
+          "accent": true
+        }
+      ],
+      "source": "Wall Street Journal"
+    },
+    {
+      "line": 23,
+      "kicker": "Two responses",
+      "headline": "Nokia noticed in days and escalated fast",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Handset market share, %",
+          "items": [
+            {
+              "label": "Nokia, before",
+              "value": 27
+            },
+            {
+              "label": "Nokia, after",
+              "value": 30
+            },
+            {
+              "label": "Ericsson, before",
+              "value": 12
+            },
+            {
+              "label": "Ericsson, after",
+              "value": 9,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "Wall Street Journal"
+    },
+    {
+      "line": 24,
+      "keep": true,
+      "kicker": "Ericsson",
+      "headline": "Same news, slower inside the company"
+    },
+    {
+      "line": 25,
+      "keep": true,
+      "kicker": "Ericsson",
+      "headline": "Backup suppliers cut in the mid-1990s"
+    },
+    {
+      "line": 26,
+      "kicker": "Ericsson",
+      "headline": "A shortfall of about seven million phones",
+      "kpis": [
+        {
+          "value": 7,
+          "suffix": " million",
+          "label": "phones short",
+          "accent": true
+        }
+      ],
+      "sub": "Handset unit merged into Sony Ericsson in October 2001",
+      "source": "Ericsson history"
+    },
+    {
+      "line": 27,
+      "kicker": "For planners",
+      "headline": "Detection speed is a planning parameter"
+    },
+    {
+      "line": 28,
+      "kicker": "Big idea 3",
+      "headline": "Redundancy or flexibility",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Two ways to absorb a shock",
+          "items": [
+            {
+              "label": "Redundancy",
+              "detail": "Spare stock, backup suppliers, idle capacity",
+              "say": "Redundancy means"
+            },
+            {
+              "label": "Flexibility",
+              "detail": "Reconfigure what you already have",
+              "say": "Flexibility means"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 29,
+      "keep": true,
+      "kicker": "Redundancy",
+      "headline": "Costs every day, pays only in a crisis"
+    },
+    {
+      "line": 30,
+      "keep": true,
+      "kicker": "Flexibility",
+      "headline": "Switch products, shift volume, move people"
+    },
+    {
+      "line": 31,
+      "kicker": "Design levers",
+      "headline": "Familiar tools, used for resilience",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "kicker": "Levers",
+          "title": "Flexibility by design",
+          "steps": [
+            {
+              "label": "Standardise",
+              "say": "Standard parts"
+            },
+            {
+              "label": "Postpone",
+              "say": "Postponement"
+            },
+            {
+              "label": "Identical plants",
+              "say": "identical designs"
+            },
+            {
+              "label": "Late finishing",
+              "say": "dyes garments"
+            }
+          ]
+        }
+      },
+      "source": "Sheffi, 2007"
+    },
+    {
+      "line": 32,
+      "keep": true,
+      "kicker": "Intel and Benetton",
+      "headline": "Identical fabs and undyed stock"
+    },
+    {
+      "line": 33,
+      "kicker": "Research cited",
+      "headline": "Two products per plant gets most of the benefit",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Products each plant can make",
+          "items": [
+            {
+              "label": "Dedicated",
+              "value": 1
+            },
+            {
+              "label": "A little flexibility",
+              "value": 2,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "Sheffi and Rice, citing Jordan and Graves"
+    },
+    {
+      "line": 34,
+      "keep": true,
+      "kicker": "For network designers",
+      "headline": "A little flexibility in the right places"
+    },
+    {
+      "line": 35,
+      "kicker": "Big idea 4",
+      "headline": "Culture decides how much of the design you get",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Traits of resilient firms",
+          "items": [
+            {
+              "label": "Keep communicating",
+              "say": "keep communicating"
+            },
+            {
+              "label": "Decide at the front line",
+              "say": "front line"
+            },
+            {
+              "label": "Treat small disruptions as normal",
+              "say": "small disruptions as normal"
+            }
+          ]
+        }
+      },
+      "source": "Sheffi, 2007"
+    },
+    {
+      "line": 36,
+      "keep": true,
+      "kicker": "Toyota",
+      "headline": "Any worker can stop the line"
+    },
+    {
+      "line": 37,
+      "keep": true,
+      "kicker": "UPS",
+      "headline": "Weather, traffic and breakdowns every day"
+    },
+    {
+      "line": 38,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Bad news has to travel fast, without blame"
+    },
+    {
+      "line": 39,
+      "kicker": "Why now",
+      "headline": "Twenty years of disruptions since publication",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Tested since 2005",
+          "items": [
+            {
+              "label": "Tsunami",
+              "say": "a tsunami"
+            },
+            {
+              "label": "Pandemic",
+              "say": "a pandemic"
+            },
+            {
+              "label": "Suez Canal blocked",
+              "say": "Suez Canal"
+            },
+            {
+              "label": "New tariffs",
+              "say": "new tariffs"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 40,
+      "kicker": "Still holds",
+      "headline": "Map, profile and flexibility still describe the problem"
+    },
+    {
+      "line": 41,
+      "kicker": "Dated",
+      "headline": "Early-2000s cases, pre-digital monitoring"
+    },
+    {
+      "line": 42,
+      "kicker": "Sheffi, 2015",
+      "headline": "A third dimension: detection lead time",
+      "sub": "The warning you get before an event hits",
+      "source": "MIT Sloan Management Review"
+    },
+    {
+      "line": 43,
+      "kicker": "Follow-ups",
+      "headline": "The Power of Resilience and The New (Ab)Normal"
+    },
+    {
+      "line": 44,
+      "kicker": "Reservation",
+      "headline": "Memorable stories, not data across many firms"
+    },
+    {
+      "line": 45,
+      "kicker": "For network designers",
+      "headline": "A counterweight to cost-only models"
+    },
+    {
+      "line": 46,
+      "kicker": "Who should read it",
+      "headline": "Planners, buyers, network designers, continuity owners",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "How to read it",
+          "items": [
+            {
+              "label": "Vulnerability chapters first",
+              "say": "chapters on vulnerability"
+            },
+            {
+              "label": "Then flexibility",
+              "say": "chapters on flexibility"
+            },
+            {
+              "label": "Skim the security chapters",
+              "say": "security chapters"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 49,
+      "keep": true,
+      "kicker": "Edition",
+      "headline": "MIT Press paperback, 2007",
+      "kpis": [
+        {
+          "value": 352,
+          "label": "pages"
+        }
+      ]
+    },
+    {
+      "line": 50,
+      "kicker": "Free talk",
+      "headline": "FEMA PrepTalk: Private Sector Resilience",
+      "sub": "Yossi Sheffi on why resilience is all in the supply chain"
+    },
+    {
+      "line": 51,
+      "kicker": "Also on the shelf",
+      "headline": "Two books that pair with today's",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Also on the shelf",
+          "items": [
+            {
+              "label": "The New (Ab)Normal",
+              "detail": "Yossi Sheffi, 2020",
+              "say": "The New Abnormal"
+            },
+            {
+              "label": "Operations Rules",
+              "detail": "David Simchi-Levi, 2010",
+              "say": "Operations Rules"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 53,
+      "keep": true,
+      "kicker": "Operations Rules",
+      "headline": "Flexibility as the key operations capability"
+    },
+    {
+      "line": 55,
+      "kicker": "Next Saturday",
+      "headline": "Thinking, Fast and Slow, by Daniel Kahneman"
+    }
+  ],
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Book of the week",
+        "title": "One chip fire, two phone makers",
+        "detail": "The Resilient Enterprise, by Yossi Sheffi"
+      }
+    },
+    {
+      "line": 0,
+      "at": "helped Nokia gain share",
+      "template": "takeaway",
+      "props": {
+        "kicker": "Albuquerque, 2000",
+        "text": "A short fire at a Philips chip plant hit Nokia and Ericsson"
+      }
+    },
+    {
+      "line": 1,
+      "template": "headline",
+      "props": {
+        "kicker": "Nokia",
+        "title": "Spotted it within days",
+        "detail": "and found other sources"
+      }
+    },
+    {
+      "line": 1,
+      "at": "Ericsson reacted later",
+      "template": "headline",
+      "props": {
+        "kicker": "Ericsson",
+        "title": "Reacted later, no backup",
+        "detail": "About 7 million phones short"
+      }
+    },
+    {
+      "line": 2,
+      "template": "list",
+      "props": {
+        "title": "Two defences",
+        "items": [
+          "Redundancy",
+          "Flexibility"
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "at": "Spare stock only pays",
+      "template": "takeaway",
+      "props": {
+        "kicker": "Redundancy",
+        "text": "Spare stock pays only in a crisis"
+      }
+    },
+    {
+      "line": 2,
+      "at": "pay every month",
+      "template": "takeaway",
+      "props": {
+        "kicker": "Flexibility",
+        "text": "Switchable plants and suppliers pay every month"
+      }
+    },
+    {
+      "line": 3,
+      "template": "takeaway",
+      "props": {
+        "kicker": "Vulnerability map",
+        "text": "Rank risks by consequence, not just likelihood"
+      }
+    },
+    {
+      "line": 4,
+      "template": "list",
+      "props": {
+        "title": "Read it if you",
+        "items": [
+          "Plan supply",
+          "Design networks",
+          "Own continuity"
+        ]
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "A book every Saturday",
+        "detail": "Apple Podcasts and Spotify"
+      }
+    }
+  ]
+}
