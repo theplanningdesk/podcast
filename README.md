@@ -1,6 +1,6 @@
 # The Planning Desk: engagement scorecard
 
-Updated 2026-12-05. Numbers refresh every morning; the full data is in the CSV files on this branch.
+Updated 2026-12-06. Numbers refresh every morning; the full data is in the CSV files on this branch.
 
 OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 
@@ -18,11 +18,11 @@ OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 | newsletter | last email recipients | 2 |
 | newsletter | last email unsubscriptions | 0 |
 | newsletter | subscribers | 2 |
-| podcast | github mp3 fetches all episodes | 1325 |
-| podcast | op3 downloads all episodes | 63 |
+| podcast | github mp3 fetches all episodes | 1392 |
+| podcast | op3 downloads all episodes | 64 |
 | youtube | subscribers | 6 |
-| youtube | total views | 718 |
-| youtube | videos | 52 |
+| youtube | total views | 729 |
+| youtube | videos | 53 |
 | spotify (typed in 2026-10-30) | followers | 1 |
 | spotify (typed in 2026-10-30) | plays | 8 |
 | linkedin (typed in 2026-10-30) | followers | 3 |
@@ -37,25 +37,26 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 
 | Date | Format | Episode | Podcast 7d | Raw | YouTube | Short | IG |
 |---|---|---|---|---|---|---|---|
-| 2026-12-05 | saturday | The Resilient Enterprise by Sheffi: Book Summary |  | 16 | 0 | 5 | 4 |
-| 2026-12-04 | daily | Manufacturing Footprint: Volvo's New Mexico Truck Plant |  | 25 |  | 7 | 10 |
-| 2026-12-03 | daily | Network Design: La-Z-Boy Folds 15 Sites Into 3 |  | 29 |  | 8 | 7 |
-| 2026-12-02 | daily | Ford Cologne: Car Assembly Ends After 100 Years |  | 31 |  | 2 | 23 |
-| 2026-12-01 | daily | Defence Supply Chain: Rheinmetall Builds F-35 Parts |  | 28 |  | 15 | 109 |
-| 2026-11-30 | daily | German Auto Suppliers: Business Slips to 1.6 |  | 33 |  | 1 |  |
-| 2026-11-29 | weekly | Supply Chain News, Week 48: Section 301 Tariffs, AI Agents, Defence Capacity |  | 39 | 11 |  |  |
-| 2026-11-28 | saturday | S&OP: The How-To Handbook by Wallace and Stahl: Book Summary |  | 42 | 2 | 6 | 9 |
-| 2026-11-27 | daily | Defence Supply Chain: Rheinmetall Breaks Ground in Kassel |  | 38 |  | 9 | 17 |
+| 2026-12-06 | weekly | Supply Chain News, Week 49: Ford Cologne, Defence Capacity, AI Agents |  | 19 | 1 |  |  |
+| 2026-12-05 | saturday | The Resilient Enterprise by Sheffi: Book Summary |  | 32 | 0 | 5 | 7 |
+| 2026-12-04 | daily | Manufacturing Footprint: Volvo's New Mexico Truck Plant |  | 32 |  | 8 | 10 |
+| 2026-12-03 | daily | Network Design: La-Z-Boy Folds 15 Sites Into 3 |  | 33 |  | 7 | 7 |
+| 2026-12-02 | daily | Ford Cologne: Car Assembly Ends After 100 Years |  | 34 |  | 2 | 23 |
+| 2026-12-01 | daily | Defence Supply Chain: Rheinmetall Builds F-35 Parts |  | 29 |  | 15 | 109 |
+| 2026-11-30 | daily | German Auto Suppliers: Business Slips to 1.6 |  | 34 |  | 1 |  |
+| 2026-11-29 | weekly | Supply Chain News, Week 48: Section 301 Tariffs, AI Agents, Defence Capacity |  | 40 | 11 |  |  |
+| 2026-11-28 | saturday | S&OP: The How-To Handbook by Wallace and Stahl: Book Summary |  | 43 | 2 | 7 | 9 |
+| 2026-11-27 | daily | Defence Supply Chain: Rheinmetall Breaks Ground in Kassel |  | 39 |  | 9 | 17 |
 | 2026-11-26 | daily | Capacity Planning: ams OSRAM Reserves Fab for Samsung |  | 37 |  | 1 | 32 |
 | 2026-11-25 | daily | Critical Raw Materials: German Industry Pools Buying |  | 41 |  | 10 | 1 |
 | 2026-11-24 | daily | Black Week Sweden: 34 Billion Kronor Tests Forecasts |  | 39 |  | 6 | 87 |
 | 2026-11-23 | daily | Swedish Sawmills: Closures Spread, More Expected |  | 39 |  | 17 | 20 |
 | 2026-11-22 | weekly | Supply Chain News, Week 47: Plant Closures, IG Metall Strikes, AI Capacity |  | 44 | 18 |  |  |
-| 2026-11-21 | saturday | Financial Intelligence by Berman and Knight: Book Summary |  | 41 | 13 | 9 | 76 |
+| 2026-11-21 | saturday | Financial Intelligence by Berman and Knight: Book Summary |  | 41 | 14 | 9 | 76 |
 | 2026-11-20 | daily | Production Planning: Jim Beam Idles Clermont |  | 37 |  | 14 | 28 |
 | 2026-11-19 | daily | Inventory Planning: Wrangler's Owner Restocks |  | 33 |  | 10 | 2 |
 | 2026-11-18 | daily | Network Design: Conagra Shuts a Missouri Plant |  | 32 |  | 6 | 17 |
-| 2026-11-17 | daily | Mars Kellanova: $1.4bn Into US Snack Plants |  | 37 |  | 20 | 62 |
+| 2026-11-17 | daily | Mars Kellanova: $1.4bn Into US Snack Plants |  | 37 |  | 21 | 62 |
 | 2026-11-16 | daily | Mercedes Plant Review: The Five-to-One Labour Gap |  | 35 |  | 13 | 122 |
 | 2026-11-15 | weekly | Supply Chain News, Week 46: Mercedes Plants, Cyberattacks, AI Optimisation | 10 | 36 | 20 |  |  |
 | 2026-11-14 | saturday | The Box by Levinson: Book Summary |  | 32 | 8 | 26 | 23 |
@@ -64,32 +65,32 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 | 2026-11-11 | daily | Cold Chain Cyberattacks: Danfoss Names Its Own |  | 29 |  | 25 | 110 |
 | 2026-11-10 | daily | Container Freight Rates: Fleet Heads for 50m TEU |  | 30 |  | 5 | 9 |
 | 2026-11-09 | daily | Rhine Low Water: Kaub Falls to 13 cm |  | 39 |  | 37 | 51 |
-| 2026-11-08 | weekly | Supply Chain News, Week 45: Suez Return, Schaeffler Cuts, Memory Chip Prices |  | 32 | 28 |  |  |
-| 2026-11-07 | saturday | The Signal and the Noise by Silver: Book Summary |  | 28 | 3 | 32 | 25 |
-| 2026-11-06 | daily | Suez Canal: Evergreen Returns, Lead Times Shift |  | 28 |  | 15 | 127 |
-| 2026-11-05 | daily | BMW Q3 Results: China Deliveries Drop a Quarter |  | 48 |  | 10 | 23 |
-| 2026-11-04 | daily | Warehouse Network Design: Hitachi Energy Goes Big |  | 28 |  | 39 | 8 |
-| 2026-11-03 | daily | Manufacturing PMI: Factories Start Stocking Up |  | 21 |  | 18 | 108 |
-| 2026-11-02 | daily | German Road Logistics: LIT Buys Duvenbeck |  | 29 |  | 47 | 18 |
-| 2026-11-01 | weekly | Supply Chain News, Week 44: AI Agents, Suez Freight Rates, Rhine Low Water |  | 27 | 16 |  |  |
-| 2026-10-31 | saturday | Book of the week: The Goal, Goldratt and Cox |  | 23 | 6 | 26 | 15 |
-| 2026-10-30 | daily | Fri 30 Oct: Robot Tariffs on Hold |  | 35 |  | 46 | 24 |
-| 2026-10-29 | daily | Thu 29 Oct: Lunar New Year Comes Early |  | 24 |  | 7 | 11 |
-| 2026-10-28 | daily | Wed 28 Oct: Audi Builds Past the Tariff |  | 19 |  | 8 | 24 |
-| 2026-10-27 | daily | Tue 27 Oct: Who Signs Off on AI |  | 19 |  | 8 | 128 |
-| 2026-10-26 | daily | Mon 26 Oct: Bring's New Border Hub |  | 24 |  | 14 | 90 |
+| 2026-11-08 | weekly | Supply Chain News, Week 45: Suez Return, Schaeffler Cuts, Memory Chip Prices |  | 32 | 29 |  |  |
+| 2026-11-07 | saturday | The Signal and the Noise by Silver: Book Summary |  | 29 | 3 | 32 | 25 |
+| 2026-11-06 | daily | Suez Canal: Evergreen Returns, Lead Times Shift |  | 29 |  | 15 | 127 |
+| 2026-11-05 | daily | BMW Q3 Results: China Deliveries Drop a Quarter |  | 49 |  | 10 | 23 |
+| 2026-11-04 | daily | Warehouse Network Design: Hitachi Energy Goes Big |  | 29 |  | 39 | 8 |
+| 2026-11-03 | daily | Manufacturing PMI: Factories Start Stocking Up |  | 22 |  | 18 | 108 |
+| 2026-11-02 | daily | German Road Logistics: LIT Buys Duvenbeck |  | 30 |  | 47 | 18 |
+| 2026-11-01 | weekly | Supply Chain News, Week 44: AI Agents, Suez Freight Rates, Rhine Low Water |  | 28 | 16 |  |  |
+| 2026-10-31 | saturday | Book of the week: The Goal, Goldratt and Cox |  | 24 | 6 | 27 | 15 |
+| 2026-10-30 | daily | Fri 30 Oct: Robot Tariffs on Hold |  | 36 |  | 46 | 24 |
+| 2026-10-29 | daily | Thu 29 Oct: Lunar New Year Comes Early |  | 25 |  | 7 | 11 |
+| 2026-10-28 | daily | Wed 28 Oct: Audi Builds Past the Tariff |  | 20 |  | 8 | 24 |
+| 2026-10-27 | daily | Tue 27 Oct: Who Signs Off on AI |  | 20 |  | 8 | 128 |
+| 2026-10-26 | daily | Mon 26 Oct: Bring's New Border Hub |  | 25 |  | 14 | 90 |
 | 2026-10-25 | weekly | Week 43: Low Water, Hot Chips, Working Agents |  | 1 | 30 |  |  |
 
 ## Top podcast episodes so far
 
-1. Manufacturing Footprint: Volvo's New Mexico Truck Plant (daily, Fri): 25
-2. BMW Q3 Results: China Deliveries Drop a Quarter (daily, Thu): 24
-3. Tue 27 Oct: Who Signs Off on AI (daily, Tue): 19
+1. BMW Q3 Results: China Deliveries Drop a Quarter (daily, Thu): 24
+2. Tue 27 Oct: Who Signs Off on AI (daily, Tue): 20
+3. Wed 28 Oct: Audi Builds Past the Tariff (daily, Wed): 20
 
 ## Source status
 
 - buttondown: ok
-- carried: ok: 69 numbers kept from the previous run where today's lookup came back empty
+- carried: ok: 75 numbers kept from the previous run where today's lookup came back empty
 - github: ok
 - instagram: ok
 - op3: ok
