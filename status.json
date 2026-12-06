@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-05T11:09:16.033120+00:00",
+ "fetched_at": "2026-12-06T04:58:56.940967+00:00",
  "window_days": 8,
- "sources_ok": 74,
+ "sources_ok": 75,
  "sources_total": 75,
  "sources": [
   {
@@ -21,7 +21,7 @@
    "method": "feed https://feeds.feedburner.com/scmr/latest",
    "items": 20,
    "error": null,
-   "raw_items": 22,
+   "raw_items": 21,
    "lane": "planning"
   },
   {
@@ -81,7 +81,7 @@
    "method": "feed https://scm.dk/feeds/articles",
    "items": 20,
    "error": null,
-   "raw_items": 42,
+   "raw_items": 41,
    "lane": "planning"
   },
   {
@@ -149,7 +149,7 @@
    "url": "https://www.di.se/rss",
    "ok": true,
    "method": "feed https://www.di.se/rss",
-   "items": 1,
+   "items": 2,
    "error": null,
    "raw_items": 20,
    "lane": "planning"
@@ -199,9 +199,9 @@
    "url": "https://www.supplychainshaman.com/",
    "ok": true,
    "method": "feed https://www.supplychainshaman.com/feed/",
-   "items": 1,
+   "items": 2,
    "error": null,
-   "raw_items": 1,
+   "raw_items": 2,
    "lane": "planning"
   },
   {
@@ -209,9 +209,9 @@
    "url": "https://news.sap.com/",
    "ok": true,
    "method": "feed https://news.sap.com/feed/",
-   "items": 8,
+   "items": 7,
    "error": null,
-   "raw_items": 8,
+   "raw_items": 7,
    "lane": "planning"
   },
   {
@@ -221,7 +221,7 @@
    "method": "feed https://techxplore.com/rss-feed/business-tech-news/",
    "items": 1,
    "error": null,
-   "raw_items": 16,
+   "raw_items": 17,
    "lane": "management"
   },
   {
@@ -247,10 +247,11 @@
   {
    "source": "idw-online (DACH research)",
    "url": "https://idw-online.de/de/pressreleasesrss",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP",
+   "ok": true,
+   "method": "feed https://idw-online.de/de/pressreleasesrss",
+   "items": 6,
+   "error": null,
+   "raw_items": 396,
    "lane": "management"
   },
   {
@@ -258,7 +259,7 @@
    "url": "https://www.klu.org/newsroom",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 5,
+   "items": 4,
    "error": null,
    "raw_items": 37,
    "lane": "management"
@@ -270,7 +271,7 @@
    "method": "feed https://theconversation.com/uk/business/articles.atom",
    "items": 1,
    "error": null,
-   "raw_items": 7,
+   "raw_items": 6,
    "lane": "management"
   },
   {
@@ -598,9 +599,9 @@
    "url": "https://mfn.se/all/a/upm-kymmene.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/upm-kymmene.rss",
-   "items": 3,
+   "items": 2,
    "error": null,
-   "raw_items": 5,
+   "raw_items": 3,
    "lane": "companies"
   },
   {

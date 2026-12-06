@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-05 11:09 UTC
-74 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2026-12-06 04:58 UTC
+75 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 147, freight 48, management 27, companies 22
+Items per lane: planning 148, freight 48, management 32, companies 21
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -12,6 +12,8 @@ Items per lane: planning 147, freight 48, management 27, companies 22
   UPS says that it's handling about 70% more packages this week than normal, driven by sales linked to Black Friday.
 - 2026-11-30 08:00 | Survey: Warehouses Look to Give AI More Autonomy in Coming Years | https://www.supplychainbrain.com/technology/artificial-intelligence/article/16542522/survey-warehouses-look-to-give-ai-more-autonomy-in-coming-years [planning terms]
   AI agents are making the most decisions without input from humans when it comes to inventory movements (51% of agentic use cases...
+- 2026-12-05 19:14 | U.S. Farm Income Drops Nearly 15% Despite Surging Government Payments | https://www.supplychainbrain.com/industries/food-beverage/article/16580117/us-farm-income-drops-nearly-15-despite-surging-government-payments
+  Poultry and egg producers are operating below the cost of production, USDA officials said.
 - 2026-12-04 19:20 | OECD: AI Borrowing, Iran War Put Global Economy at Growing Risk | https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16580013/oecd-ai-borrowing-iran-war-put-global-economy-at-growing-risk
   Growing debt issuance to finance AI-related investment and increased use of complex financing arrangements could amplify a potential...
 - 2026-12-04 14:35 | Two Insurance Mutuals to Merge, Widening Maritime Coverage | https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16579956/two-insurance-mutuals-to-merge-widening-maritime-coverage
@@ -44,8 +46,6 @@ Items per lane: planning 147, freight 48, management 27, companies 22
   U.S. consumers continue to increase spending despite economic strictures, according to figures from the NRF for the Thanksgiving...
 - 2026-12-02 08:00 | Nvidia to Supply Israel With 200K Advanced Chips | https://www.supplychainbrain.com/technology/artificial-intelligence/article/16579555/nvidia-to-supply-israel-with-200k-advanced-chips
   Nvidia plans to install its Blackwell and Rubin graphics processing unit chips in Israeli data centers that are set to come online...
-- 2026-12-02 08:00 | China Introduces New Export Controls for Advanced Robotics | https://www.supplychainbrain.com/technology/global-trade-management/article/16579539/china-introduces-new-export-controls-for-advanced-robotics
-  The export controls include four-legged robot dogs and wheel-legged robots that meet certain high-performance criteria.
 
 ## SCMR
 - 2026-12-04 14:48 | First Shift: Tariff proposals and freight costs reshape 2027 planning | https://www.scmr.com/article/first-shift-tariff-proposals-and-freight-costs-reshape-2027-planning [planning terms]
@@ -114,6 +114,8 @@ Items per lane: planning 147, freight 48, management 27, companies 22
 ## SDCExec
 - 2026-12-02 17:30 | The Procurement Blind Spot: How Disconnected Asset Information Quietly Increases Costs Across the Supply Chain | https://www.sdcexec.com/software-technology/ai-ar/article/22971978/naviam-the-procurement-blind-spot-how-disconnected-asset-information-quietly-increases-costs-across-the-supply-chain [planning terms]
   As infrastructure continues growing in complexity and organizations face more pressure to improve the operational resilience of...
+- 2026-12-05 17:30 | Building Interplanetary Supply Chains: America's Next Competitive Advantage | https://www.sdcexec.com/warehousing/robotics/article/22974001/logic-robotics-why-the-us-must-lead-the-new-era-of-autonomous-logistics
+  The nation that builds the first unified, autonomous logistics platform will set the rules for the next era of space and defense...
 - 2026-12-04 17:30 | Machine Vision Market Set to Boom: AI's Role in Expansion Through 2030 | https://www.sdcexec.com/software-technology/ai-ar/article/22972417/interact-analysis-machine-vision-market-set-to-boom-ais-role-in-expansion-through-2030
   AI is reshaping the economics of machine vision deployment, not simply improving inspection accuracy. Here's how.
 - 2026-12-03 17:30 | Why Sustainable Aviation Fuel Matters in Cold Chain Transportation | https://www.sdcexec.com/sustainability/fuel-efficiency/article/22971969/dhl-supply-chain-why-sustainable-aviation-fuel-matters-in-cold-chain-transportation
@@ -130,8 +132,6 @@ Items per lane: planning 147, freight 48, management 27, companies 22
   For warehouses that depend on many systems and types of equipment, a trusted data foundation is critical.
 - 2026-11-28 17:30 | The Hidden Cost of Poor Third-Party Compliance Management | https://www.sdcexec.com/sustainability/carbon-footprint/article/22977208/lrn-corporation-supplier-compliance-risk-protect-your-company-from-costly-failures
   Companies cannot control every decision a supplier makes, but they can establish how they will recognize and respond when practices...
-- 2026-11-27 17:30 | Beyond Dashboards: Making Fleet Data Actually Work for You | https://www.sdcexec.com/transportation/fleet-management/article/22976075/element-mobility-fleet-data-management-turn-data-into-action
-  The challenge begins with understanding which data matters, determining when and how it should trigger action, and making sure...
 
 ## Manufacturing Dive
 - 2026-12-04 17:30 | Manufacturing industry added 13K jobs in November | https://www.manufacturingdive.com/news/bls-manufacturing-employment-situation-november-jolts-october-2026/876348/
@@ -160,8 +160,8 @@ Items per lane: planning 147, freight 48, management 27, companies 22
   AI and planning technology are advancing quickly. Learn how S&OP leaders can redesign teams, processes, skills, and ownership to keep pace.
 
 ## Logistics Viewpoints
-- 2026-12-01 14:03 | Workday’s Agentic AI Roadmap Shows Why Context Matters More Than Agents | https://logisticsviewpoints.com/2026/12/01/workdays-agentic-ai-roadmap-shows-why-context-matters-more-than-agents/ [planning terms]
-  Workday’s AI announcements offer a lesson for logistics software: agents create dependable business value when they operate against authoritative context, governed tools and measurable outcomes. The post Workday’s Agentic AI Roadmap Shows Why Context Matters More Than Agents appeared first on Logistics Viewpoints .
+- 2026-12-05 15:29 | AWS Is Rebuilding Enterprise Computing for AI Agents. Supply Chain Software Is Next. | https://logisticsviewpoints.com/2026/12/05/aws-is-rebuilding-enterprise-computing-for-ai-agents-supply-chain-software-is-next/ [planning terms]
+  AWS re:Invent 2026 reveals how AI agents, DuckDB, knowledge graphs, and automated reasoning could reshape enterprise supply chain software. The post AWS Is Rebuilding Enterprise Computing for AI Agents. Supply Chain Software Is Next. appeared first on Logistics Viewpoints .
 - 2026-12-04 15:43 | DHL Supply Chain and GXO: Two Paths to the Adaptive Warehouse | https://logisticsviewpoints.com/2026/12/04/dhl-supply-chain-and-gxo-two-paths-to-the-adaptive-warehouse/
   Within ten days of each other this November, the two largest names in contract logistics made announcements about the future of the warehouse. On the surface, they sound alike. Both use the word “adaptive.” Both talk about robots, AI and people working together. Look more closely, though, and DHL Supply Chain and GXO are placing […] The post DHL Supply Chain and GXO: Two Paths to the Adaptive…
 - 2026-12-04 14:47 | Beyond the Chip: AI Compute Is Becoming a Strategic Supply Chain Resource | https://logisticsviewpoints.com/2026/12/04/beyond-the-chip-ai-compute-is-becoming-a-strategic-supply-chain-resource/
@@ -278,6 +278,8 @@ Items per lane: planning 147, freight 48, management 27, companies 22
 (nothing in the window)
 
 ## Dagens Industri
+- 2026-12-05 14:35 | Qatar pressas av Hormuzstörningar och försenade naturgasprojekt | https://www.di.se/nyheter/qatar-pressas-av-hormuzstorningar-och-forsenade-naturgasprojekt/
+  Störningarna i Hormuzsundet har blivit kostsamma för Qatar och även försenat delar av landets stora utbyggnad för att öka kapaciteten i landets naturgasverksamhet. Det uppger landets energiminister Saad Sherida Al Kaabi till CNBC.
 - 2026-12-05 08:00 | Cemvision bryter ny mark – prisas av Di | https://www.di.se/nyheter/cemvision-bryter-ny-mark-prisas-av-di/
   På Di:s konferens Hållbart Näringsliv i Stockholm tog Claes Kollberg emot utmärkelsen Årets Banbrytare 2026 i kategorin industriella banbrytare. Bakom priset ligger Cemvisions arbete med att utveckla en ny cementproduktion med lägre klimatutsläpp.
 
@@ -324,8 +326,10 @@ Items per lane: planning 147, freight 48, management 27, companies 22
   Resilience has become one of the most used words in logistics. It shows up in board presentations, risk reviews, and conference keynotes. The World Economic Forum now describes volatility as a structural condition that leaders must plan for. What is harder to find is a shipper that can say, with evidence, how resilient its freight ... Read more The post How Resilient Is Your Freight Network,…
 
 ## Supply Chain Shaman
+- 2026-12-05 18:06 | Building Resilience. Start with Dynamic Lead Time. Sync to Market Data. | https://www.supplychainshaman.com/building-resilience-start-with-dynamic-lead-time-sync-to-market-data/ [planning terms]
+  Most supply chains rely on outdated, static lead times in an increasingly variable world. Streaming market data and AI can continuously update lead times to improve replenishment, inventory, and service decisions. The opportunity is to connect real-world lead times to planning processes and build more resilient, responsive supply chains.
 - 2026-12-04 02:43 | Learning from Blue Yonder’s Failure | https://www.supplychainshaman.com/learning-from-blue-yonders-failure/
-  Blue Yonder, a company that calls itself the AI company for supply chain, recently announced Salil Joshi as interim Chief Executive Officer. Joshi has most recently served as Blue Yonder’s Chief Technology Officer, where he led the company’s technology vision and growth strategy across the digital supply chain. He replaces Duncan Angrove. Angrove left because […]
+  Blue Yonder, a company that calls itself the AI company for supply chain, recently announced Salil Joshi as interim Chief Executive Officer. Joshi has most recently served as Blue Yonder’s Chief Technology Officer, where he led the company’s technology vision and growth strategy across the digital supply chain. He replaces Duncan Angove. Angove left because […]
 
 ## SAP News
 - 2026-12-04 12:15 | RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP | https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/
@@ -342,8 +346,6 @@ Items per lane: planning 147, freight 48, management 27, companies 22
   When procurement moves at the speed of the solution, the whole sales motion changes.
 - 2026-11-30 05:15 | How SAP Is Helping Accelerate India’s Growth | https://news.sap.com/2026/11/how-sap-helps-accelerate-india-growth/
   SAP is deeply embedded in India’s economic modernization, powering critical industries, enabling cloud transformation, and helping organizations adopt AI at scale.
-- 2026-11-27 11:15 | Mastering CBAM Compliance: What SAP’s Latest Release Means for Declarants | https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/
-  Businesses have less than a year to ensure their often manual and fragmented compliance processes are ready.
 
 # Management, operations research and planning research sources
 
@@ -358,7 +360,18 @@ Items per lane: planning 147, freight 48, management 27, companies 22
 (nothing in the window)
 
 ## idw-online (DACH research)
-(failed: https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP)
+- 2026-12-04 14:38 | Methoden, Tools und Klimaschutzmaßnahmen entlang der landwirtschaftlichen Wertschöpfungskette | http://idw-online.de/de/news882129
+  Wie sich Klimaschutz in der Landwirtschaft voranbringen lässt, haben rund 60 Fachleute beim 4. Jahrestreffen des Experten-Netzwerks Treibhausgasbilanzierung und Klimaschutz in der Landwirtschaft (TheKLa) diskutiert. Das Treffen fand am 2. und 3. Dezember im Thünen-Forum in Braunschweig statt. Vertreten waren nahezu alle Bereiche der gesamten landwirtschaftlichen Liefer- und Wertschöpfungskette –…
+- 2026-12-01 10:42 | New Professorship for Sustainability Management at the University of Mannheim | http://idw-online.de/de/news881832
+  As part of the Wübben Stiftung Wissenschaft’s funding program Appointment Accelerator, Gökçe Esenduran, Ph.D., is moving from Purdue University in Indiana to the University of Mannheim. Starting in February 2027, she will join the Business School as a professor of sustainability management. Her research lies at the intersection of sustainability, supply chains, and policy design.
+- 2026-12-01 10:34 | Neue Professur für Nachhaltigkeitsmanagement an der Universität Mannheim | http://idw-online.de/de/news881828
+  Im Rahmen des Förderprogramms Appointment Accelerator der Wübben Stiftung Wissenschaft wechselt Gökçe Esenduran, Ph.D., von der Purdue University in Indiana an die Universität Mannheim. Ab Februar 2027 wird sie die Fakultät für Betriebswirtschaftslehre als Professorin für Nachhaltigkeitsmanagement verstärken. Ihre Forschung bewegt sich an der Schnittstelle von Nachhaltigkeit, Lieferketten und…
+- 2026-12-01 10:32 | AI Models for Crisis Management | http://idw-online.de/de/news881827
+  In civil defense, logistics must be planned, coordinated and executed under adverse conditions. In the Lokab project, Fraunhofer researchers are tackling the planning and coordination of logistics processes when infrastructure is severely impaired. They use reinforcement learning to develop automated response strategies.
+- 2026-12-01 10:29 | KI-Modelle zur Krisenbewältigung | http://idw-online.de/de/news881826
+  In der zivilen Verteidigung muss Logistik unter widrigen Bedingungen geplant, koordiniert und durchgeführt werden. Im Projekt Lokab adressieren Fraunhofer-Forschende die Planung und Koordination logistischer Prozesse bei stark beeinträchtigter Infrastruktur. Mithilfe von Reinforcement Learning erzeugen sie automatisierte Lösungsstrategien.
+- 2026-11-30 13:02 | HSBI-Projekt verbindet Aufwertung von Deadstock-Textilien mit Social Design und erschafft Bauchtaschen für Wohnungslose | http://idw-online.de/de/news881773
+  Deadstock („tote Lagerbestände“) sind ein weitestgehend unbekanntes Problem der globalen Textilindustrie: Millionen fertiger Textilien werden unverkauft und ungetragen zu Abfall. Ein künstlerisches Forschungsprojekt des Fachbereichs Gestaltung der Hochschule Bielefeld möchte nun nicht nur auf die Ressourcenverschwendung durch Deadstock aufmerksam machen, sondern bringt sogar eine lokale Idee für…
 
 ## KLU newsroom
 - 2026-12-04 14:34 | Mental Models in Finance: How We Make Sense of Complex Financial Markets | https://www.klu.org/article/mental-models-in-finance-how-we-make-sense-of-complex-financial-markets-1
@@ -369,8 +382,6 @@ Items per lane: planning 147, freight 48, management 27, companies 22
   Labor shortages, rising costs, AI: Hamburg’s businesses are under increasing pressure to adapt. In late November 2026, Scaleup Hamburg held its annual event at Kühne Logistics University (KLU), bringing together companies, startups, and innovation experts to discuss ways to drive innovation. The… Innovation without detours? Scaleup Hamburg, an initiative of Hamburg Invest, the city’s economic development agency, takes a venture clienting approach. The concept brings established companies…
 - 2026-11-30 10:17 | KLU Joins the European University Association | https://www.klu.org/article/klu-joins-the-european-university-association
   Kühne Logistics University (KLU) has been accepted into the European University Association (EUA). This way KLU is becoming part of a Europe-wide network of universities and higher education organizations. The EUA serves as the voice of Europe’s universities and represents the higher education and research sector at European level. Since 2001, the Brussels-based organization has connected university leaders and professionals, fostered exchange within the university community, and brought its…
-- 2026-11-27 11:48 | 10 Years, One Purpose: KLU Alumna Aida Nakyazze on Supply Chain and Social Impact | https://www.klu.org/article/10-years-one-purpose-klu-alumna-aida-nakyazze-on-supply-chain-and-social-impact
-  KLU can take you far! Discover the career paths and life choices of our KLU Alumni in our new Alumni series. Here, our alumni tell us more about their way after their studies at KLU – and how their time here influenced their future paths. Ten years after graduating from Kühne Logistics University… Name: Aida B. Nakyazze Chiazor ( LinkedIn ) Position, Company: Supply Chain Officer, World Food Programme (WFP) Degree program: Master of Science in Global Logistics, 2016 After completing my first…
 
 ## The Conversation (business)
 - 2026-11-30 13:34 | Carbon footprints go beyond food labels – cutting emissions needs to involve entire supply chains | https://theconversation.com/carbon-footprints-go-beyond-food-labels-cutting-emissions-needs-to-involve-entire-supply-chains-296875 [planning terms]
@@ -530,8 +541,6 @@ Items per lane: planning 147, freight 48, management 27, companies 22
   Highlights: collection losses, quality losses and the time needed to scale recycling capacity mean additional sustainable carbon is still needed.
 - 2026-12-02 07:30 | UPM-Kymmene Oyj: UPM again earns leadership-level scores across climate, forests and water in CDP assessment | https://mfn.se/cis/a/upm-kymmene/upm-kymmene-oyj-upm-again-earns-leadership-level-scores-across-climate-forests-and-water-in-cdp-assessment-a1f36a39
   Highlights: "We continue to advance our strategy through renewable feedstocks, resource efficiency, strong supply chains and future-focused sustainability targets that support business success, growth and a positive impact on societies," says Gabriele Wende, Director, Responsibility at UPM. Our sustainability impact therefore extends beyond the footprint of our own operations.
-- 2026-11-27 14:15 | Inside Information: European Commission's Directorate-General for Competition indicates UPM's proposed graphic paper Joint Venture with Sappi unlikely to proceed despite remedies | https://mfn.se/cis/a/upm-kymmene/inside-information-european-commissions-directorate-general-for-competition-indicates-upms-proposed-graphic-paper-joint-venture-with-sappi-unlikely-to-proceed-despite-remedies-a05cadb9
-  UPM-Kymmene Corporation Stock Exchange Release (Inside information) November 27, 2026 at 16:15 EET Inside Information: European Commission's Directorate-General for Competition indicates UPM's proposed graphic paper Joint Venture with Sappi unlikely to proceed despite remedies Following discussions with the European Commission's Directorate-General for Competition (DG COMP) this week and its…
 
 ## Stora Enso
 - 2026-12-03 10:45 | Stora Enso Oyj: Arvopaperimarkkinalain 9. luvun 10. pykälän mukainen ilmoitus omistusosuuden muutoksesta (2.12.2026) | https://mfn.se/cis/a/stora-enso/stora-enso-oyj-arvopaperimarkkinalain-9-luvun-10-pykalan-mukainen-ilmoitus-omistusosuuden-muutoksesta-2-12-2026-c80eadae
@@ -574,16 +583,16 @@ Items per lane: planning 147, freight 48, management 27, companies 22
   Uber Freight’s fourth-quarter market outlook forecasts higher truckload rates in 2027 as shippers could see shrinking capacity and rising operating costs. The post Uber Freight forecasts 12.5% jump in truckload contract rates in 2027 appeared first on FreightWaves .
 - 2026-12-03 12:30 | Optym pairs AI agents with its optimization engine as it pushes into truckload | https://www.freightwaves.com/news/optym-ai-agents-truckload-optimization [planning terms]
   Optym used its Convergence 2026 conference to explain how AI agents will work alongside the optimization engine behind its LTL and truckload software. The post Optym pairs AI agents with its optimization engine as it pushes into truckload appeared first on FreightWaves .
+- 2026-12-06 01:30 | Spot and rejection rate separation suggests shipper strategy shift | https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift
+  Spot and tender rejection rate divergence may reveal several several structural and short-term transportation market shifts. The post Spot and rejection rate separation suggests shipper strategy shift appeared first on FreightWaves .
+- 2026-12-05 13:00 | Samsara adds autonomous trucks to its safety and ELD tools | https://www.freightwaves.com/news/samsara-autonomous-trucks-eld
+  Samsara is extending its safety scoring and electronic logging tools to driverless trucks, starting with fleets running Aurora, Kodiak AI, and PlusAI systems. The post Samsara adds autonomous trucks to its safety and ELD tools appeared first on FreightWaves .
+- 2026-12-05 11:00 | Nebraska troopers find $119K in stolen copper inside semi with fake plates | https://www.freightwaves.com/news/nebraska-troopers-find-119k-in-stolen-copper-inside-semi-with-fake-plates
+  Troopers arrested two men on suspicion of receiving stolen property. The Mississippi Department of Public Safety assisted the investigation. The post Nebraska troopers find $119K in stolen copper inside semi with fake plates appeared first on FreightWaves .
 - 2026-12-05 00:30 | Broker transparency rule out of OMB review, heads toward release | https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release
   Whatever is in the final rule on broker transparency has cleared its last hurdle before being revealed to the industry that is awaiting a new and potentially enormously consequential legal standard. The process that has led to this point kicked off a little more than two years ago, with the Federal Motor Carrier Safety Administration […] The post Broker transparency rule out of OMB review, heads…
 - 2026-12-04 19:19 | Amazon prepares to launch drone delivery in Australia | https://www.freightwaves.com/news/amazon-prepares-to-launch-drone-delivery-in-australia
   Amazon’s drone delivery program is rapidly scaling up in 2026 and now the marketplace wants to introduce drone delivery in Australia. The post Amazon prepares to launch drone delivery in Australia appeared first on FreightWaves .
-- 2026-12-04 19:03 | ATA warns PRO Act threatens trucking’s independent contractor model | https://www.freightwaves.com/news/ata-warns-pro-act-threatens-truckings-independent-contractor-model
-  The American Trucking Associations is pushing back against proposed federal labor reforms that would tighten independent contractor classification standards and expand union organizing rights. The post ATA warns PRO Act threatens trucking’s independent contractor model appeared first on FreightWaves .
-- 2026-12-04 16:04 | Class 8 truck orders skyrocket 147% in November, hit four-year high | https://www.freightwaves.com/news/class-8-truck-orders-skyrocket-147-in-november-hit-four-year-high
-  North American Class 8 truck orders surged 240% from October and 147% year over year in November. The post Class 8 truck orders skyrocket 147% in November, hit four-year high appeared first on FreightWaves .
-- 2026-12-04 15:57 | Saia’s November tonnage result tempered by tough prior-year comp | https://www.freightwaves.com/news/saias-november-tonnage-result-tempered-by-tough-prior-year-comp
-  Saia’s November update pointed to a deceleration in tonnage growth from October, though the company faced a more challenging prior-year comparison. The post Saia’s November tonnage result tempered by tough prior-year comp appeared first on FreightWaves .
 
 ## Splash247
 - 2026-12-04 09:25 | Splash Crew latest: Freezing seafarers, $3.35 hourly wages and a captain turned entrepreneur | https://splash247.com/splash-crew-latest-freezing-seafarers-3-35-hourly-wages-and-a-captain-turned-entrepreneur/
@@ -675,8 +684,8 @@ Items per lane: planning 147, freight 48, management 27, companies 22
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 397.0 cm, measured 2026-12-05T12:00:00+01:00
-- KAUB (Rhine km 546.23): 96.0 cm, measured 2026-12-05T12:00:00+01:00
-- KÖLN (Rhine km 688.0): 168.0 cm, measured 2026-12-05T12:00:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 261.0 cm, measured 2026-12-05T12:00:00+01:00
-- EMMERICH (Rhine km 851.9): 106.0 cm, measured 2026-12-05T12:00:00+01:00
+- MAXAU (Rhine km 362.327): 380.0 cm, measured 2026-12-06T05:45:00+01:00
+- KAUB (Rhine km 546.23): 92.0 cm, measured 2026-12-06T05:45:00+01:00
+- KÖLN (Rhine km 688.0): 159.0 cm, measured 2026-12-06T05:45:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 254.0 cm, measured 2026-12-06T05:45:00+01:00
+- EMMERICH (Rhine km 851.9): 99.0 cm, measured 2026-12-06T05:45:00+01:00
