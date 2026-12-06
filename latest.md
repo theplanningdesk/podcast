@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-06 04:58 UTC
-75 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2026-12-06 10:50 UTC
+74 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 148, freight 48, management 32, companies 21
+Items per lane: planning 147, freight 48, management 27, companies 21
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -182,6 +182,8 @@ Items per lane: planning 148, freight 48, management 32, companies 21
   Walk into a modern distribution center and the machines grab your attention: shuttles moving through high-density storage racks, autonomous mobile robots weaving between pick stations, conveyors carrying totes to packing. But the system deciding what moves, where it goes and in what order is invisible. That system is software, and its job is changing quickly. […] The post The Changing Role of…
 
 ## SCM.dk
+- 2026-12-06 06:45 | Julemanden har købt én kane til det hele | https://www.scm.dk/julemanden-har-kobt-en-kane-til-det-hele
+  Anden låge i vores adventskalender ”Jul i produktionen”.
 - 2026-12-04 13:25 | Global CO2-afgift: USA truer søfartsnationer med sanktioner | https://www.scm.dk/global-co2-afgift-usa-truer-sofartsnationer-med-sanktioner
   USA skærper presset på de lande, der støtter en global CO2-afgift på skibsfarten. Store søfartsnationer risikerer ifølge amerikanske myndigheder økonomiske sanktioner i milliardklassen, hvis de bakker op om forslaget i FN's søfartsorganisation IMO.
 - 2026-12-04 13:24 | Flere skibe accepterer Irans betalingsordning i Hormuzstrædet | https://www.scm.dk/flere-skibe-accepterer-irans-betalingsordning-i-hormuzstraedet
@@ -220,8 +222,6 @@ Items per lane: planning 148, freight 48, management 32, companies 21
   Maersk og IKEA har indgået et samarbejde om at elektrificere transporten af omkring 10.000 containere årligt fra Barcelona Havn til IKEAs lager i Tarragona-området. Projektet kan reducere CO2-udledningen med op til 2.300 ton om året.
 - 2026-12-02 08:49 | Slip medarbejderne fri fra dødt arbejde | https://www.scm.dk/slip-medarbejderne-fri-fra-dodt-arbejde-1
   Se hvordan Priess flytter ressourcerne til mere værdiskabende opgaver ›
-- 2026-12-02 08:15 | Webinarer: Fra transportørskift til fragtfakturakontrol – seks idéer til logistikdriften i 2027 | https://www.scm.dk/fra-transportorskift-til-fragtfakturakontrol-seks-ideer-til-logistikdriften-i-2027
-  Hvordan omdirigerer du forsendelser, når en transportør ikke lever op til aftalen? Og hvordan opdager du, om et fragttillæg på fakturaen stemmer? I seks korte webinarer viser nShift, hvordan du håndterer den slags opgaver i praksis.
 
 ## SC Effect
 - no date | Ingrid develops AI agents that optimize e-commerce deliveries | https://sceffect.se/en/ingrid-utvecklar-ai-agenter-som-optimerar-e-handelsleveranser/ [planning terms]
@@ -278,10 +278,8 @@ Items per lane: planning 148, freight 48, management 32, companies 21
 (nothing in the window)
 
 ## Dagens Industri
-- 2026-12-05 14:35 | Qatar pressas av Hormuzstörningar och försenade naturgasprojekt | https://www.di.se/nyheter/qatar-pressas-av-hormuzstorningar-och-forsenade-naturgasprojekt/
-  Störningarna i Hormuzsundet har blivit kostsamma för Qatar och även försenat delar av landets stora utbyggnad för att öka kapaciteten i landets naturgasverksamhet. Det uppger landets energiminister Saad Sherida Al Kaabi till CNBC.
-- 2026-12-05 08:00 | Cemvision bryter ny mark – prisas av Di | https://www.di.se/nyheter/cemvision-bryter-ny-mark-prisas-av-di/
-  På Di:s konferens Hållbart Näringsliv i Stockholm tog Claes Kollberg emot utmärkelsen Årets Banbrytare 2026 i kategorin industriella banbrytare. Bakom priset ligger Cemvisions arbete med att utveckla en ny cementproduktion med lägre klimatutsläpp.
+- 2026-12-06 10:42 | Mercedes och facken överens om lönlöst arbete | https://www.di.se/nyheter/mercedes-och-facken-overens-om-lonlost-arbete/
+  Den tyska biltillverkaren Mercedes-Benz har kommit överens med facken om att de anställda ska jobba längre arbetsveckor utan ersättning. I gengäld stängs inga fabriker i landet.
 
 ## MIT Sloan Management Review
 (nothing in the window)
@@ -360,18 +358,7 @@ Items per lane: planning 148, freight 48, management 32, companies 21
 (nothing in the window)
 
 ## idw-online (DACH research)
-- 2026-12-04 14:38 | Methoden, Tools und Klimaschutzmaßnahmen entlang der landwirtschaftlichen Wertschöpfungskette | http://idw-online.de/de/news882129
-  Wie sich Klimaschutz in der Landwirtschaft voranbringen lässt, haben rund 60 Fachleute beim 4. Jahrestreffen des Experten-Netzwerks Treibhausgasbilanzierung und Klimaschutz in der Landwirtschaft (TheKLa) diskutiert. Das Treffen fand am 2. und 3. Dezember im Thünen-Forum in Braunschweig statt. Vertreten waren nahezu alle Bereiche der gesamten landwirtschaftlichen Liefer- und Wertschöpfungskette –…
-- 2026-12-01 10:42 | New Professorship for Sustainability Management at the University of Mannheim | http://idw-online.de/de/news881832
-  As part of the Wübben Stiftung Wissenschaft’s funding program Appointment Accelerator, Gökçe Esenduran, Ph.D., is moving from Purdue University in Indiana to the University of Mannheim. Starting in February 2027, she will join the Business School as a professor of sustainability management. Her research lies at the intersection of sustainability, supply chains, and policy design.
-- 2026-12-01 10:34 | Neue Professur für Nachhaltigkeitsmanagement an der Universität Mannheim | http://idw-online.de/de/news881828
-  Im Rahmen des Förderprogramms Appointment Accelerator der Wübben Stiftung Wissenschaft wechselt Gökçe Esenduran, Ph.D., von der Purdue University in Indiana an die Universität Mannheim. Ab Februar 2027 wird sie die Fakultät für Betriebswirtschaftslehre als Professorin für Nachhaltigkeitsmanagement verstärken. Ihre Forschung bewegt sich an der Schnittstelle von Nachhaltigkeit, Lieferketten und…
-- 2026-12-01 10:32 | AI Models for Crisis Management | http://idw-online.de/de/news881827
-  In civil defense, logistics must be planned, coordinated and executed under adverse conditions. In the Lokab project, Fraunhofer researchers are tackling the planning and coordination of logistics processes when infrastructure is severely impaired. They use reinforcement learning to develop automated response strategies.
-- 2026-12-01 10:29 | KI-Modelle zur Krisenbewältigung | http://idw-online.de/de/news881826
-  In der zivilen Verteidigung muss Logistik unter widrigen Bedingungen geplant, koordiniert und durchgeführt werden. Im Projekt Lokab adressieren Fraunhofer-Forschende die Planung und Koordination logistischer Prozesse bei stark beeinträchtigter Infrastruktur. Mithilfe von Reinforcement Learning erzeugen sie automatisierte Lösungsstrategien.
-- 2026-11-30 13:02 | HSBI-Projekt verbindet Aufwertung von Deadstock-Textilien mit Social Design und erschafft Bauchtaschen für Wohnungslose | http://idw-online.de/de/news881773
-  Deadstock („tote Lagerbestände“) sind ein weitestgehend unbekanntes Problem der globalen Textilindustrie: Millionen fertiger Textilien werden unverkauft und ungetragen zu Abfall. Ein künstlerisches Forschungsprojekt des Fachbereichs Gestaltung der Hochschule Bielefeld möchte nun nicht nur auf die Ressourcenverschwendung durch Deadstock aufmerksam machen, sondern bringt sogar eine lokale Idee für…
+(failed: https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP)
 
 ## KLU newsroom
 - 2026-12-04 14:34 | Mental Models in Finance: How We Make Sense of Complex Financial Markets | https://www.klu.org/article/mental-models-in-finance-how-we-make-sense-of-complex-financial-markets-1
@@ -420,7 +407,8 @@ Items per lane: planning 148, freight 48, management 32, companies 21
   In vielen Industrieunternehmen wird weniger als die Hälfte des Einkaufsvolumens aktiv gesteuert. Julia Schreitl, Managing Director von Interpath Österreich, sieht darin erhebliche Ergebnisreserven. Warum strategischer Einkauf weit über Preisverhandlungen hinausgeht und Unternehmen ihre Kostenstrukturen grundlegend hinterfragen müssen.
 
 ## Placera (Swedish business news)
-(nothing in the window)
+- 2026-12-06 05:50 | Inwido: Fönstret är fortfarande öppet | https://www.placera.se/analys/inwido-fonstret-ar-fortfarande-oppet-2026-12-06
+  Inwido Börskurs: 185,50 kr Antal aktier: 58,0 m Börsvärde: 10 754 Mkr Nettoskuld: 2 430 Mkr VD: Fredrik Meuller Ordförande: Per Bertland Inwido (185,50 kr) är en av Europas största tillverkare av fönster och dörrar. Elitfönster är ett av bolagets mer välkända varumärken för svenska konsumenter. Sedan starten 2004 har över 50 bolag förvärvats. Koncernen har nu över 30 fabriker och cirka 5400…
 
 ## Teknikföretagen
 - 2026-12-04 08:54 | Teknikföretagen: Tre krav på den nya regeringen | https://via.tt.se/pressmeddelande/4673583/teknikforetagen-tre-krav-pa-den-nya-regeringen?lang=sv
@@ -684,8 +672,8 @@ Items per lane: planning 148, freight 48, management 32, companies 21
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 380.0 cm, measured 2026-12-06T05:45:00+01:00
-- KAUB (Rhine km 546.23): 92.0 cm, measured 2026-12-06T05:45:00+01:00
-- KÖLN (Rhine km 688.0): 159.0 cm, measured 2026-12-06T05:45:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 254.0 cm, measured 2026-12-06T05:45:00+01:00
-- EMMERICH (Rhine km 851.9): 99.0 cm, measured 2026-12-06T05:45:00+01:00
+- MAXAU (Rhine km 362.327): 379.0 cm, measured 2026-12-06T11:45:00+01:00
+- KAUB (Rhine km 546.23): 88.0 cm, measured 2026-12-06T11:45:00+01:00
+- KÖLN (Rhine km 688.0): 158.0 cm, measured 2026-12-06T11:45:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 251.0 cm, measured 2026-12-06T11:45:00+01:00
+- EMMERICH (Rhine km 851.9): 97.0 cm, measured 2026-12-06T11:45:00+01:00

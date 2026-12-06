@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-06T04:58:56.940967+00:00",
+ "fetched_at": "2026-12-06T10:50:53.957466+00:00",
  "window_days": 8,
- "sources_ok": 75,
+ "sources_ok": 74,
  "sources_total": 75,
  "sources": [
   {
@@ -81,7 +81,7 @@
    "method": "feed https://scm.dk/feeds/articles",
    "items": 20,
    "error": null,
-   "raw_items": 41,
+   "raw_items": 42,
    "lane": "planning"
   },
   {
@@ -149,7 +149,7 @@
    "url": "https://www.di.se/rss",
    "ok": true,
    "method": "feed https://www.di.se/rss",
-   "items": 2,
+   "items": 1,
    "error": null,
    "raw_items": 20,
    "lane": "planning"
@@ -247,11 +247,10 @@
   {
    "source": "idw-online (DACH research)",
    "url": "https://idw-online.de/de/pressreleasesrss",
-   "ok": true,
-   "method": "feed https://idw-online.de/de/pressreleasesrss",
-   "items": 6,
-   "error": null,
-   "raw_items": 396,
+   "ok": false,
+   "method": null,
+   "items": 0,
+   "error": "https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP",
    "lane": "management"
   },
   {
@@ -309,8 +308,8 @@
    "url": "https://www.placera.se/artiklar/rss.xml",
    "ok": true,
    "method": "feed https://www.placera.se/artiklar/rss.xml",
-   "items": 0,
-   "error": "no matching posts in the window (normal for this source)",
+   "items": 1,
+   "error": null,
    "raw_items": 30,
    "lane": "management"
   },
