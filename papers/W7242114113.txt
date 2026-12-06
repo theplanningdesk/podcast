@@ -1,0 +1,1162 @@
+TITLE: A survey on AI for supply chain resilience
+AUTHORS: Dmitry Ivanov
+VENUE: Flexible Services and Manufacturing Journal (2026-12-02)
+DOI: https://doi.org/10.1007/s10696-026-09694-1
+LICENCE: cc-by
+LINK: https://doi.org/10.1007/s10696-026-09694-1
+
+Flexible Services and Manufacturing Journal
+https://doi.org/10.1007/s10696-026-09694-1
+A survey on AI for supply chain resilience
+Dmitry Ivanov1
+Received: 13 March 2026 / Accepted: 11 November 2026
+© The Author(s) 2026
+ Dmitry Ivanov
+divanov@hwr-berlin.de
+1 Department of Business Administration, Berlin School of Economics and Law, Badensche 
+Str. 50-51, 10825 Berlin, Germany
+Abstract
+The use of AI in supply chain resilience (SCR) is a topic of growing importance. 
+The first literature reviews in this area, published in 2022–2023, mostly focused 
+on revealing general positive relationships between AI and SCR. While these rela-
+tionships were empirically confirmed, there was little analysis at a more granular 
+level, differentiating specific AI types and SCR decisions. Rapid developments in 
+AI facilitated a new body of research in this area in 2024–2026. We survey how AI 
+can enhance SCR, taking a structured approach and considering specific AI meth-
+ods, SCR decisions, and management objectives. We contribute to the literature 
+by developing new taxonomies and granular categorizations, bridging AI methods 
+with SCR objectives and capabilities. In particular, our analysis shows a dominant 
+role of learning- and agent-based modeling in enhancing SCR through AI capabili-
+ties such as prediction, learning, and reasoning. Planning, forecasting, control, and 
+performance analysis are the main management objectives of using AI for SCR. 
+Over time, we observe a transition from learning-based predictions toward adapta-
+tion, visibility, and reasoning, using generative and agentic AI, as well as digital 
+twins. Finally, we delineate several research gaps. Monitoring, coordination, and 
+decision-making automation are becoming increasingly important in practice but 
+remain underrepresented in the research landscape. Moreover, the potential of agen-
+tic AI, generative AI, and digital twins for synchronization and creativity has not 
+been explored yet in detail.
+Keywords Artificial intelligence · Supply chain resilience · Literature review · 
+Digital twin · Agentic AI · Generative AI
+1 3
+D. Ivanov
+1 Introduction
+Supply chain resilience (SCR) has emerged as a critical capability for organiza-
+tions facing increasing disruptions caused by geopolitical tensions, pandemics, cli-
+mate events, and demand volatility (Ivanov 2025). Artificial intelligence (AI) has 
+increasingly been investigated as a technological enabler of SCR because of its abil-
+ity to process large datasets, detect patterns, support decision-making, and automate 
+responses to disruptions (AlMahri et al. 2026; Jackson et al. 2026). Recent literature 
+demonstrates a growing interest in applying various AI approaches such as agent-
+based modelling (ABM), machine learning (ML), deep learning (DL), reinforce-
+ment learning (RL), and digital twins to strengthen supply chain preparedness and 
+response capabilities (Ivanov and Dolgui 2021; Rolf et al. 2023; Ivanov 2023; Tan 
+and Matta 2023; Li et al. 2025b).
+AI applications to SCR have become a research area of growing importance. Sev-
+eral review studies have examined the relationship between AI and SCR (Naz et al. 
+2022; Kassa et al. 2023). These reviews established the growing relevance of AI 
+for resilience enhancement and documented a broad range of applications. How-
+ever, most studies treated AI as a homogeneous concept and paid limited attention 
+to differences among AI methodologies, resilience decision areas, and managerial 
+objectives.
+Since 2024, the AI landscape has evolved substantially through advances in gen-
+erative AI, agentic AI, foundation models, and digital twins (Lugaresi et al. 2023; 
+Dubey et al. 2024; Seyam et al. 2026; Ivanov 2026b; Tang 2026). Consequently, the 
+existing review literature no longer adequately captures the diversity of AI approaches 
+and their distinct contributions to resilience management. It remains unclear which 
+AI methods are applied to specific SCR problems, which resilience capabilities they 
+support, and how their roles differ across planning, forecasting, monitoring, control, 
+coordination, and adaptation activities.
+To address this gap, this study systematically reviews the literature on AI and SCR 
+with a particular focus on differentiating AI methodologies, resilience domains, and 
+managerial objectives. Rather than treating AI as a single category, we examine how 
+specific approaches such as ML, DL, RL, ABM, digital twins, generative AI, and 
+agentic AI contribute to distinct resilience capabilities.
+The contribution of our study is as follows. First, we develop a taxonomy link-
+ing AI methods to SCR capabilities and managerial objectives. Second, we provide 
+a fine-grained categorization of AI applications across different resilience domains. 
+Third, we identify emerging research directions associated with generative AI, agen-
+tic AI, and digital twins and highlights underexplored areas for future investigation.
+In particular, our findings indicate that learning-based and agent-based modeling 
+play a central role in strengthening SCR through AI capabilities such as prediction, 
+learning, and reasoning. The principal management objectives for employing AI in 
+SCR are planning, forecasting, control, and performance analysis. We identify a shift 
+over time from learning-based prediction toward adaptation, visibility, and reason-
+ing, facilitated by generative and agentic AI and digital twins. Several research gaps 
+remain. Monitoring, coordination, and automation are gaining importance but are 
+still underrepresented in current research. Additionally, the potential of agentic AI, 
+1 3
+A survey on AI for supply chain resilience
+generative AI, and digital twins for synchronization and creativity has yet to be thor-
+oughly investigated.
+Distinctively, we provide our analysis at a high granularity view going into each 
+of AI types rather than speaking about AI in general, as many studies do. We show 
+how each type of AI is connected to different SCR decisions, which AI capabilities 
+are used in SCR and viability, and what are primary objectives of using AI in SCR. 
+We show that AI usage can enhance both proactive and reactive SCR capabilities.
+The rest of this study is organized as follows. Section 2 describes the methodol-
+ogy. Literature analysis is presented in Sect. 3. Section 4 is devoted to some novel 
+classifications and categorizations. Future research areas are discussed in Sect. 5. 
+We conclude in Sect. 6 by summarizing main findings and outlining possible future 
+works.
+2 Methodology
+2.1 Automatic search
+We began our analysis by defining keywords for a bibliometric search to identify 
+publications on AI for SCR. Our search string was as follows:
+( TITLE ( “supply chain*” ) OR TITLE-ABS-KEY ( “supply network*” ) AND 
+TITLE ( “resilien*” ) OR TITLE ( “viab*” ) AND TITLE-ABS-KEY ( “artificial 
+intelligence” ) OR TITLE-ABS-KEY ( “machine learning” ) OR TITLE-ABS-
+KEY ( “reinforcement learning” ) OR TITLE-ABS-KEY ( “neural network*” ) OR 
+TITLE-ABS-KEY ( “agent*” ) OR TITLE-ABS-KEY ( “digital twin*” ) OR TITLE-
+ABS-KEY ( “deep learning” ) OR TITLE-ABS-KEY ( “computer vision” ) ) AND ( 
+LIMIT-TO ( SUBJAREA, “ENGI” ) OR LIMIT-TO ( SUBJAREA, “COMP” ) OR 
+LIMIT-TO ( SUBJAREA, “BUSI” ) OR LIMIT-TO ( SUBJAREA, “DECI” ) OR 
+LIMIT-TO ( SUBJAREA, “ECON” ) OR LIMIT-TO ( SUBJAREA, “SOCI” ) OR 
+LIMIT-TO ( SUBJAREA, “MATH” ) ).
+As a disclaimer, we focus our analysis on supply chains and not individual func-
+tions like procurement, which might require a more granular and extensive search. 
+We also stress that the purpose of the paper is not a structured literature review but a 
+conceptual setting of a research agenda derived through a sample (but not full cover-
+age) of related literature.
+A SCOPUS search was run on 21 February 2026, yielding 474 sources. The statis-
+tics on these sources are presented in Fig. 1.
+The statistics shown in Fig. 1 clearly show a growing number of publications on 
+AI in SCR, especially in 2024–2025. These numbers support our claims of neces-
+sity for this literature review. The initial list was then narrowed to 28 sources after 
+reading abstracts and excluding journals and conferences without a rigorous review 
+process (e.g., APC-based publishing models) and topic-wise irrelevant papers. Two 
+more papers were added after an additional, manual search (AlMahri et al. 2026; 
+Ashraf et al. 2026).
+1 3
+D. Ivanov
+Fig. 1 General statistics of the automated search
+ 
+2.2 Cluster visualization
+The second step was to perform a co-occurrence keyword analysis using the VOS 
+Viewer software. As indicated in Ivanov (2024a), “co-occurrence maps allow identi-
+fying the most frequent terms used in the literature and the resulting visualisation in 
+the form of clusters. [.] The co-occurrence analysis in VOS Viewer identifies relation-
+ships between different terms based on the frequency of appearance of items within 
+the same context. The co-occurrence–based visualisation map builds a community of 
+terms, i.e. a group of terms that cluster collectively in the text network.” The result 
+is shown in Fig. 2.
+Four main clusters can be observed in Fig. 2, i.e.:
+Learning-based methods (e.g., ML and DL) with relations to risk management 
+and forecasting (red cluster);
+Digital twins with relations to data analytics, visibility, automation, and transpar-
+ency (blue clusters);
+Agent-based methods with relations to complex networks, simulation, and uncer-
+tainty analysis (green clusters);
+Empirical studies with a focus on dynamic capabilities and digital transformation 
+(purple cluster).
+Based on these insights and existing AI and SCR classifications (e.g., Naz et al. 2022; 
+Jackson et al. 2024; Ivanov 2026b; Tang et al. 2025), we identified the structure of 
+our analysis and conceptualization as follows:
+1 3
+A survey on AI for supply chain resilience
+Fig. 2 Cluster visualization
+ 
+AI types (i.e., learning-based, agent-based, generative AI and digital twins).
+SCR decisions (e.g., disruption detection, recovery planning, resilient network 
+design, and resilience analysis).
+AI capabilities (i.e., prediction, reasoning, learning, adaptation, synchronization, 
+creativitiy).
+Objective of use of AI in SCR (i.e., automation, monitoring, forecasting, plan-
+ning, control, performance analysis).
+3 Literature analysis
+We begin this section with analysis of existing surveys and empirical studies on rela-
+tionships between AI and SCR. Subsequently, we elaborate on modeling approaches 
+following the analysis and conceptualization structure identified in Sect. 2.
+3.1 Surveys and empirical studies
+Wu et al. (2025a) analyse how digital technology and AI enhance SCR. They focus 
+on IoT (Internet-of-Things) and ML and conclude that they enhance SCR through 
+predictions (ML) and real-time monitoring (IoT). Dong et al. (2025) analyse how AI 
+1 3
+D. Ivanov
+can enhance SCR with a specific focus on geopolitical risks and economic mecha-
+nisms. AI and SCR are considered in general, without differentiating types of AI and 
+decisions in SCR. Naz et al. (2022), Dubey et al. (2023), and Lee and Behl (2024) 
+also confirm a strong relationship between AI and SCR.
+Ivanov (2026b) proposes a framework of agentic digital twins bridging model-
+based and AI-driven decision-making support for a new era of supply chain and 
+operations management. The ICARUS (interaction, creativity, adaptation, reasoning, 
+ubiquity, and synchronization) framework classifies different levels of AI usage in 
+digital twins and illustrates its application for SCR. The ICARUS framework defines 
+six dimensions of AI use in supply chain modeling as follows (Ivanov 2026b):
+Interaction AI agents and supply chain models interact with each other and make 
+decisions in an environment, including interactions with humans (e.g., human-AI 
+interfaces, digital twins, intelligent agents, generative AI, Metaverse).
+Creativity is the ability of improvisation (e.g., GenAI, simulation, prompt 
+engineering).
+Adaptation is the ability to learn, adapt, and improve supply chain models over 
+time based on new data and changing environments (sensors, IoT, smart products, 
+text analytics, intelligent agents, RL, generative AI).
+Reasoning is the ability to analyse, plan, and make decisions, predict, and detect 
+anomalies in supply chains (e.g., ML and natural language processing).
+Ubiquity – interoperability, real-time and ubiquitous access to connect models 
+with data (e.g., IoT, clouds, edge computing).
+Synchronization – ability to integrate real-time data into supply chain models and 
+orchestrate agent actions.
+Ivanov (2026a) presents a survey of system-cybernetic principles in SCR with a spe-
+cific focus on viability, AI, digital twins, and ecosystems. Kazancoglu et al. (2025) 
+analyse the role of emerging technologies for empowering resilience and transpar-
+ency in supply chains. The analysis is general analysis without differentiating AI 
+types and highlights the AI role in improving predictions and adaptation. Kassa et 
+al. (2023), Tang et al. (2025), Dabbous et al. (2026), Zamani et al. (2023), and Lu et 
+al. (2025 a) report the impact of AI on preparedness, response, and recovery, again, 
+considering AI in general without a deeper granularity regarding different methods. 
+Chowdhury et al. (2026) strength the role of sensing, interpretation, and response 
+ability.
+Generative AI plays an important role in SCR. Jackson et al. (2024); Wu et al. 
+(2025b); Boone et al. (2025) highlight role and potentials of GenAI for risk manage-
+ment and SCR. Yu et al. (2026) indicate that AI usage can enhance both proactive 
+and reactive SCR capabilities. Singh et al. (2025) identify planning, performance 
+analysis, monitoring, and forecasting as main objectives of using AI in SCR. Guo et 
+al. (2026) examine how GenAI adoption affects SCR. However, they consider GenAI 
+and SCR in general, without differentiating different decisions in SCR.
+Several studies considered AI through the lens of digital twins. Stadfeld et al. 
+(2025) conclude that digital twins enhance organizations to cope with SC disruptions 
+by providing real-time data, facilitating quick decision-making and enabling imme-
+1 3
+A survey on AI for supply chain resilience
+diate actions or responses. The findings highlight role of digital twins in facilitating 
+supply chain viability practices, enhancing visibility, adaptability and velocity. Iva-
+nov (2023) and Lyu et al. (2024) conclude that digital twins help improve visibility 
+which is crucial for SCR.
+Smyth et al. (2025) investigate how AI-powered information processing, com-
+bined with mindfulness and flexibility, can enhance SCR. They conclude that vis-
+ibility and flexibility play key roles in building resilient supply chains, boosting 
+long-term performance. Role of visibility is also highlighted in Kassa et al. (2023), 
+Mubarik (2026), and Singh et al. (2024). Rashid and Rasheed (2026) highlight the AI 
+role in fostering SCR as anticipatory adaptability. Ivanov 2024b); Zaoui et al. (2025) 
+stress that AI helps in improving supply chain adaptability.
+Analysis of survey and empirical studies allows for some generalizations. First, 
+main AI capabilities for SCR are prediction, reasoning, learning, adaptation, syn-
+chronization, and creativity (Jackson et al. 2026; Ivanov 2026b). Main AI methods 
+used for SCR are learning-based approaches (e.g., deep, machine, and reinforcement 
+learning), generative AI, agentic AI, ABM, and digital twins (Belhadi et al. 2022; Wu 
+et al. 2025b).
+3.2 Technical literature
+In Table 1, we summarize the analysis of 30 studies on AI for SCR identified through 
+the combined bibliometric search supplemented with expert analysis as described in 
+Sect. 2.1.
+The analysis of studies summarized in Table 1 reveals several dominant research 
+streams. These streams can be broadly grouped into three categories: (1) ABM 
+approaches emphasizing integrated preparedness and reaction, (2) learning-based 
+approaches focusing primarily on predictive capabilities, and (3) digital twin–based 
+approaches focusing on visibility and monitoring. While these streams provide 
+important contributions to SCR research, the literature also reveals important gaps 
+related to interaction, synchronization, creativity, automation, and the emerging role 
+of agentic and generative AI technologies.
+3.2.1 Agent-based modelling: integrating preparedness and reaction
+A substantial portion of the literature on AI for SCR uses agent-based modelling 
+(ABM) to analyze and simulate supply chain dynamics under disruption. ABM rep-
+resents supply chains as systems of interacting autonomous agents, such as suppliers, 
+manufacturers, distributors, and customers, allowing researchers to study complex 
+behaviors and emergent system outcomes under different disruption scenarios.
+One of the key characteristics of the ABM literature is its integrated view of resil-
+ience, combining both proactive preparedness and reactive response. Through simu-
+lation experiments, these studies typically explore how different resilience strategies 
+(e.g., redundancy, flexibility, sourcing diversification, or coordination mechanisms) 
+affect supply chain performance under disruptions. For example, ABM approaches 
+have been used to analyze ripple effects across supply networks, evaluate resilience 
+strategies under pandemic-related disruptions, and examine the impacts of adaptive 
+1 3
+D. Ivanov
+cooperation among supply chain actors (Lohmer et al. 2020; Rahman et al. 2024; Ren 
+et al. 2024; Zhu et al. 2024).
+Another important contribution of ABM studies lies in their ability to integrate 
+planning and control mechanisms, reflecting the adaptive nature of supply chains. 
+Rather than focusing solely on prediction or monitoring, ABM research typically 
+models the decision-making processes of supply chain actors, enabling the explo-
+ration of dynamic adaptation strategies such as inventory adjustments, supplier 
+switching, or production reallocation (Valipour et al. 2026; Lazebnik 2025). Such 
+approaches capture the interplay between operational planning and real-time control, 
+which is essential for resilience.
+ABM provides a natural framework for studying interactions among supply chain 
+actors and the resulting system-level behaviors. Earlier research demonstrated how 
+collaborative teaming and reconfiguration can enhance resilience in supply net-
+works (Reyes Levalle and Nof 2015), while more recent studies have extended these 
+insights by modeling more complex and interconnected supply networks (Correa-
+Martínez and Seck 2023). These simulation-based approaches enable experimenta-
+tion with various disruption scenarios and resilience strategies without interfering 
+with real-world operations.
+ABM studies provide valuable insights into the systemic nature of supply chain 
+disruptions and the adaptive mechanisms that enable resilience. By integrating pre-
+paredness, response, planning, and control within simulation environments, these 
+studies offer a comprehensive perspective on resilience management. However, most 
+ABM studies remain largely analytical or exploratory and are often applied in simu-
+lation environments rather than real-time operational settings.
+3.2.2 Learning-based approaches: emphasis on predictive capabilities
+Another dominant stream of research applies learning-based AI methods, ML, DL, 
+artificial neural networks (ANN), and RL to enhance SCR. These approaches lever-
+age large datasets and advanced algorithms to detect patterns, forecast disruptions, 
+and support data-driven decision-making.
+The majority of learning-based studies focus on predictive capabilities, particularly 
+forecasting risks, disruptions, and operational performance indicators. For instance, 
+ML and DL techniques have been applied to predict supply chain risks, supplier 
+performance, delivery reliability, and product availability under disruption scenarios 
+(Camur et al. 2024; Kang and Bhawna 2025; Zogaan et al. 2025). These predictive 
+models allow organizations to identify vulnerabilities and anticipate potential disrup-
+tions, thereby supporting proactive risk mitigation.
+In addition to risk prediction, learning-based approaches are also used for demand 
+forecasting and inventory management, which are key components of resilient sup-
+ply chain operations. Several studies demonstrate how ML algorithms can improve 
+inventory decisions, reduce distortions, and enhance service levels under uncertainty 
+(Jauhar et al. 2024, 2025). Similarly, predictive analytics has been applied to analyze 
+supplier lead times and transportation scheduling reliability, helping organizations 
+better anticipate supply disruptions and adjust planning decisions accordingly (Ala-
+oua and Mohammed 2026; Lu et al. 2026).
+1 3
+A survey on AI for supply chain resilience
+Authors AI type SCR decision Proactive 
+(P) versus 
+Reactive 
+(R)
+AI capabilities: Prediction, 
+learning, interaction, adap-
+tation, reasoning, creativity, 
+synchronization
+SCR capabilities
+(R-redundancy; 
+F-flexibility; 
+V-visibility)
+Objectives of AI use for SCR: 
+Automation; forecasting; plan-
+ning, control; monitoring, coor-
+dination, performance analysis
+AlMahri et al. 
+(2026)
+Agentic AI Disruption detection R Prediction, reasoning, 
+learning
+V Automation, monitoring
+Ashraf et al. (2026) Deep learning Disruption detection 
+and recovery planning
+R Adaptation, learning, 
+synchronization
+V Automation, monitoring, 
+control
+Lu et al. (2026) Deep learning Impact of schedule 
+reliabilty on SCR
+P Learning F Planning
+Alaoua and Moham-
+med (2026)
+IoT and Bayesian 
+learning
+Supplier lead time 
+prediction
+P Prediction V Performance analysis
+Vali-Siar et al. 
+(2026)
+Machine learning Resilient supply chain 
+design
+P Learning R, F Planning
+Sriprateep et al. 
+(2026)
+Deep Reinforcement 
+Learning and Gen-
+erative Adversarial 
+Learning
+Resilient supply chain 
+design
+P Learning R Planning
+Nie et al. (2026) Large Language Models 
+(LLM); Retrieval-
+Augmented Generation 
+(RAG)
+Inventory management R Reasoning
+Creativitiy
+V Automation
+Zogaan et al. (2025) Deep learning Risk prediction P Prediction R, F Forecasting
+Lv (2025) Dynamic hypergraph 
+theory and quantum 
+reinforcement learning
+Resilience 
+optimization;
+anomaly detection 
+system; identification 
+of systemic risks
+P Reasoning; prediction R, F Planning
+Ma et al. (2025) Deep reinforcement 
+learning
+Product design with 
+SCR
+P Prediction F Planning
+Kang and Brawna 
+(2025)
+Machine learning Supplier performance 
+analysis
+P Reasoning; prediction R Performance, forecasting
+Table 1 Analysis of studies on AI for SCR
+1 3
+D. Ivanov
+Authors AI type SCR decision Proactive 
+(P) versus 
+Reactive 
+(R)
+AI capabilities: Prediction, 
+learning, interaction, adap-
+tation, reasoning, creativity, 
+synchronization
+SCR capabilities
+(R-redundancy; 
+F-flexibility; 
+V-visibility)
+Objectives of AI use for SCR: 
+Automation; forecasting; plan-
+ning, control; monitoring, coor-
+dination, performance analysis
+Jauhar et al. (2025) Machine learning Inventory management P Prediction, learning R Forecasting
+Lazebnik (2025) Agent-based simulation Resilience analysis P Learning R, F Planning, performance
+Li et al. (2025a) Deep Learning, 
+Survival Analysis, and 
+Explainable Artificial 
+Intelligence
+Resilience analysis P Prediction, learning, 
+reasoning
+R, F,V Forecasting, planning, 
+performance
+Yilmaz et al. (2025) Machine learning Supply chain viability P Prediction R, F Planning, forecasting
+Bhat (2025) Artificial neural net-
+works (ANN)
+Supply chain viability P Prediction, reasoning V Performance, forecasting
+Malekzadeh et al. 
+(2025)
+Digital twin Resilience analysis, 
+stress testing
+R Adaptation, synchronization R Control, adaptation
+Samhouri et al. 
+(2025)
+ANN: adaptive neuro-
+fuzzy inference systems 
+(ANFIS)
+Resilience analysis P Prediction R Planning
+Ping (2025) Machine learning Supply chain design P Learning R Planing
+Valipour et al. 
+(2026)
+Agent-based modelling Inventory management P/R Learning, adaptation F Monitoring, control
+Ren et al. (2024) Agent-based modelling Ripple effect P/R Learning, adaptation, 
+reasoning
+F Planning, monitoring, control
+Camur et al. (2024) Machine learning On-time delivery 
+analysis
+P Prediction F Performance analysis
+Rahman et al. (2024) Agent-based modelling Panic-buying behavior 
+impacts on resilience
+P/R Learning, adaptation R, F Planning, control, coordination
+Zhu et al. (2024) Agent-based modelling Supply chain viability P/R Learning, adaptation F Coordination
+Jauhar et al. (2024) Machine learning Inventory management P Prediction R Planning
+Correa-Martinez and 
+Seck (2023)
+Agent-based modelling Sourcing strategies P/R Reasoning F Performance analysis
+Table 1 (continued)
+ 
+1 3
+A survey on AI for supply chain resilience
+Authors AI type SCR decision Proactive 
+(P) versus 
+Reactive 
+(R)
+AI capabilities: Prediction, 
+learning, interaction, adap-
+tation, reasoning, creativity, 
+synchronization
+SCR capabilities
+(R-redundancy; 
+F-flexibility; 
+V-visibility)
+Objectives of AI use for SCR: 
+Automation; forecasting; plan-
+ning, control; monitoring, coor-
+dination, performance analysis
+Ivanov (2023) Digital twin / ABM Resilience analysis P/R Prediction, reasoning V Performance analysis
+Ivanov and Gusikhin 
+(2026)
+Digital twin / Genera-
+tive AI
+Resilience analysis P/R Prediction, reasoning V Performance analysis
+Lohmer et al. (2020) Agent-based modelling Resilience analysis P Prediction R/F Performance analysis
+Reyes Levalle and 
+Nof (2015)
+Agent-based modelling Resilience analysis P Prediction R/F Performance analysis
+Table 1 (continued)
+ 
+1 3
+D. Ivanov
+Another group of studies explores optimization and design of resilient supply 
+chains using learning-based methods. RL and hybrid AI approaches have been used 
+to design resilient supply chain networks, optimize product design decisions under 
+uncertainty, and identify effective mitigation strategies for disruptions (Ma et al. 
+2025; Ping 2025; Sriprateep et al. 2026; Vali-Siar et al. 2026). These approaches 
+allow supply chains to learn optimal strategies from historical data and simulated 
+environments.
+Despite these advances, the literature suggests that learning-based AI research in 
+SCR remains largely focused on prediction and forecasting, rather than on interactive 
+decision-making or coordinated responses. While predictive insights are crucial for 
+preparedness, resilience also requires the ability to adapt dynamically during disrup-
+tions. However, many learning-based models operate as analytical tools rather than 
+integrated decision-support systems embedded in operational processes.
+3.2.3 Digital twins and data integration: enhancing visibility and monitoring
+A third important stream of literature focuses on the use of digital twins and data-
+driven simulation environments for SCR. Digital twins represent virtual replicas of 
+physical supply chains that integrate real-time data from operational systems, sen-
+sors, and information platforms (Ivanov and Gusikhin 2026).
+The primary contribution of digital twin research lies in improving visibility and 
+situational awareness across supply networks. By providing real-time insights into 
+supply chain states, digital twins enable organizations to monitor disruptions, analyze 
+system performance, and evaluate resilience strategies under various scenarios. For 
+instance, intelligent digital twin models have been proposed to perform stress testing 
+and evaluate resilience strategies under different disruption scenarios (Ivanov 2023; 
+Malekzadeh et al. 2025).
+Digital twins also facilitate data integration and scenario stress test simulation, 
+enabling organizations to evaluate alternative strategies without disrupting real oper-
+ations. Some studies combine digital twins with advanced AI techniques to support 
+disruption detection, monitoring, and recovery planning in cognitive supply chain 
+environments (Ashraf et al. 2026). Such approaches can integrate predictive models, 
+simulation engines, and operational data streams to support decision-making.
+More recently, research has begun to explore the integration of digital twins 
+with emerging AI technologies, including generative AI and large language mod-
+els (LLMs), to support strategic decision-making and scenario exploration in supply 
+chain resilience analysis (AlMahri et al. 2026; Nie et al. 2026). These developments 
+highlight the potential of digital twin platforms as central infrastructures for AI-
+enabled supply chain management.
+Nevertheless, the current digital twin literature tends to focus primarily on vis-
+ibility, monitoring, and performance analysis, rather than on fully automated deci-
+sion-making or autonomous coordination among supply chain actors. As a result, the 
+potential of digital twins as platforms for intelligent and adaptive resilience manage-
+ment remains only partially explored.
+1 3
+A survey on AI for supply chain resilience
+Table 2 AI types, SCR decisions, AI capabilities, and objectives of using AI for SCR
+AI type SCR decision AI capability Objective of AI usage Number 
+of papers
+Agentic AI Disruption detection Prediction
+Reasoning
+Learning
+Automation
+Monitoring
+1
+Deep 
+learning
+Disruption detection Recovery 
+planning
+Resilience analysis (2)
+Risk prediction
+Adaptation,
+Learning (4), 
+Synchronization
+Prediction (2)
+Reasoning
+Automation Monitoring
+Control
+Planning (2)
+Forecasting (2)
+Performance analysis
+5
+Reinforce-
+ment 
+learning
+Resilient supply chain design
+Anomaly detection
+Systemic risk identification
+Product design with supply 
+chain resilience
+Reasoning
+Prediction (2)
+Learning
+Monitoring
+Planning (2)
+3
+Machine 
+learning
+Resilient supply chain design (2)
+Supplier performance analysis 
+(2)
+Inventory management (2)
+Supply chain viability design
+Learning (3)
+Prediction (5)
+Reasoning
+Planning (4)
+Forecasting (3)
+Performance analysis (2)
+6
+Generative 
+AI
+Inventory management
+Disruption identification
+Reasoning
+Creativity
+Automation
+Monitoring
+2
+Agent-based 
+modeling
+Resilience analysis (4)
+Inventory management (2)
+Ripple effect analysis
+Panic-buying behavior impacts 
+on resilience
+Supply chain viability analysis
+Learning (5)
+Adaptation (4)
+Reasoning (2)
+Prediction (3)
+Planning (4)
+Performance analysis (6)
+Monitoring
+Control (3)
+Coordination
+Automation
+9
+Artificial 
+Neural 
+Networks
+Supply chain viability analysis
+Resilience analysis
+Prediction (2)
+Reasoning
+Performance analysis
+Forecasting
+Planning
+2
+Digital twin Disruption prediction
+Resilience analysis (3)
+Stress testing
+Adaptation
+Synchronization
+Prediction (2)
+Reasoning (2)
+Performance analysis (3)
+Automation (3)
+Control
+4
+4 Categorizations and classifications
+In this section, we systemize the findings of the literature review to develop some 
+novel categorizations and classifications. In particular, in Table 2, we provide a sum-
+mary of AI types, SCR decisions, AI capabilities, and objectives of using AI for SCR 
+based on literature analyses in Table 1.
+Analysis of Table 2 indicates that learning- and agent-based modeling play a dom-
+inant role in enhancing SCR through AI capabilities such as prediction, learning, 
+and reasoning. Planning, forecasting, control, and performance analysis constitute 
+the primary management objectives for employing AI in SCR. Over time, there has 
+been a shift from learning-based predictions toward adaptation, visibility, and reason-
+ing, facilitated by generative and agentic AI and digital twins. Several research gaps 
+remain. Monitoring, coordination, and automation are increasingly important but are 
+still underrepresented in the current research landscape. Furthermore, the potential of 
+1 3
+D. Ivanov
+Fig. 3 AI types and SCR decisions
+ 
+agentic AI, generative AI, and digital twins for synchronization and creativity has not 
+yet been fully explored.
+Figures 3, 4 and 5 provide classifications based on Table 2 at a more granular level.
+4.1 AI types and SCR decisions
+Figure 3 illustrates the relationships between different AI types and SCR decision 
+domains.
+The thickness of the connecting lines indicates the intensity of research activ-
+ity linking specific AI approaches to particular SCR decisions. Figure 3 shows that 
+ML, DL, and ABM dominate current research, as reflected by the thick connections 
+between these AI approaches and several SCR decisions such as resilient supply chain 
+design, resilience analysis, inventory management, and risk prediction. Learning-
+based approaches are particularly prominent in decisions related to risk prediction, 
+supplier performance analysis, and inventory management, highlighting the role of 
+data-driven analytics in forecasting disruptions and improving operational planning. 
+Similarly, ABM exhibits strong connections with resilience analysis and systemic 
+disruption studies, reflecting its ability to model complex system interactions, ripple 
+effects, and behavioral dynamics across supply networks.
+RL appears primarily linked to supply chain design and optimization problems, 
+including resilient network design and product design under disruption scenarios 
+(Rolf et al. 2023). While these connections demonstrate the capability of RL to sup-
+port adaptive optimization, the limited number of links indicates that its application 
+in operational SCR decisions remains relatively underexplored.
+1 3
+A survey on AI for supply chain resilience
+Fig. 4 AI types and capabilities
+ 
+Fig. 5 AI types and SCR management objectives
+ 
+1 3
+D. Ivanov
+More importantly, several thin or missing connections reveal emerging research 
+gaps. For example, agentic AI and generative AI show only a few connections to SCR 
+decision domains, primarily disruption detection and inventory management. Given 
+their capabilities for autonomous reasoning and creative problem generation, these 
+technologies could potentially support a broader range of SCR decisions, including 
+disruption recovery planning, network reconfiguration, and coordination across sup-
+ply chain actors. Similarly, digital twin approaches appear mainly associated with 
+resilience analysis and disruption prediction, suggesting that their potential for sup-
+porting operational decisions such as inventory management, sourcing strategies, or 
+supplier selection has not yet been fully exploited.
+Our analysis highlights that current research tends to concentrate on predictive 
+and analytical decision problems, while AI-enabled decision support for coordinated 
+recovery and adaptive response remains underdeveloped. Future research could 
+therefore expand the use of emerging AI technologies, particularly agentic AI and 
+generative AI, to support a wider spectrum of SCR decision-making tasks.
+4.2 AI types and capabilities
+Figure 4 maps the relationships between AI technologies and their underlying capa-
+bilities relevant to SCR, including prediction, learning, reasoning, adaptation, syn-
+chronization, and creativity.
+Our analysis reveals that prediction and learning represent the most extensively 
+studied capabilities, as indicated by thick connections between these capabilities and 
+ML, Dl, and ANN. This dominance reflects the strong focus of existing SCR research 
+on predictive analytics, where AI models are primarily used to forecast disruptions, 
+estimate supply chain risks, and analyze performance indicators.
+ABM also shows strong connections with learning and adaptation, highlighting its 
+role in simulating adaptive behaviors and decision-making processes among supply 
+chain actors. Through these capabilities, ABM supports the analysis of how supply 
+chains dynamically adjust to disruptions and how resilience strategies influence sys-
+tem performance.
+Digital twins appear linked mainly with adaptation, synchronization, prediction, 
+and reasoning, reflecting their function as real-time digital representations of supply 
+chains that integrate data streams and enable system monitoring. However, the rela-
+tively limited number of connections suggests that digital twin research still empha-
+sizes system visibility rather than fully autonomous or intelligent decision-making 
+capabilities.
+More strikingly, several capabilities remain weakly represented across AI 
+approaches. In particular, synchronization, creativity, and advanced reasoning capa-
+bilities are connected to only a few AI types, primarily digital twins, generative AI, 
+and agentic AI. These thin connections reveal significant gaps in the literature (Dol-
+gui et al. 2026). Synchronization capabilities are essential for coordinating decisions 
+across supply chain actors and operational processes, yet only a few studies address 
+this dimension. Similarly, creative problem-solving represented by generative AI 
+capabilities has received very limited attention in SCR research, despite its potential 
+1 3
+A survey on AI for supply chain resilience
+to generate alternative resilience strategies, supply chain configurations, or recovery 
+plans (Simchi-Levi et al. 2025).
+The limited presence of agentic AI capabilities, such as autonomous reasoning and 
+decision-making, further underscores the early stage of research in this area. As sup-
+ply chains become more complex and dynamic, the ability of AI systems to interact, 
+coordinate, and autonomously adapt will become increasingly important (Yang et al. 
+2026).
+We highlight a clear imbalance in the current research landscape related to differ-
+ent AI capabilities used for SCR. While predictive and learning capabilities are well 
+established, higher-level cognitive and collaborative capabilities of AI remain largely 
+unexplored, presenting promising directions for future research.
+4.3 AI types and SCR management objectives
+Figure 5 presents the relationships between AI technologies and the managerial 
+objectives associated with SCR, including planning, forecasting, monitoring, control, 
+coordination, automation, and performance analysis.
+The thickness of the links reveals that planning, forecasting, and performance 
+analysis dominate the current research landscape, particularly in studies using ML, 
+DL, and ABM. Learning-based approaches show strong connections to forecasting 
+and planning, reflecting their use in predicting demand, disruptions, and operational 
+performance indicators. These insights enable managers to improve decision-mak-
+ing in areas such as inventory planning, supplier evaluation, and resilient network 
+design. ABM exhibits strong links to performance analysis and planning, as simula-
+tion experiments are widely used to evaluate the effectiveness of resilience strategies 
+under different disruption scenarios.
+Digital twins also demonstrate connections with automation, control, and perfor-
+mance analysis, highlighting their potential as operational platforms that combine 
+real-time monitoring with decision-support capabilities. However, these connections 
+remain relatively limited in number compared to predictive analytics applications.
+Several important management objectives remain weakly represented, indicating 
+potential research gaps. In particular, coordination and automation show relatively 
+thin connections across AI technologies, even though these capabilities are criti-
+cal for effective disruption response in complex supply networks. Resilient supply 
+chains require coordinated actions among suppliers, manufacturers, logistics provid-
+ers, and distributors, yet only a small number of studies address how AI can support 
+such coordination mechanisms.
+Similarly, automation in resilience management remains underexplored. While 
+some recent research investigates automated disruption detection and monitoring, 
+most AI applications still function primarily as decision-support tools rather than 
+autonomous systems capable of executing resilience strategies (Ivanov 2026d). 
+Emerging technologies such as agentic AI and generative AI could significantly 
+enhance automation and decision autonomy, enabling supply chains to detect disrup-
+tions, generate response strategies, and implement adaptive actions with minimal 
+human intervention.
+1 3
+D. Ivanov
+In summary, our analysis indicates that current research emphasizes analytical 
+support for planning and forecasting, while operational objectives such as coordi-
+nation, automation, and real-time control remain insufficiently studied. Addressing 
+these gaps will be essential for advancing AI-enabled SCR toward more integrated 
+and autonomous management systems.
+5 Future topics and challenges
+Despite the growing body of literature on AI for SCR, several important research 
+gaps remain. Our review reveals a clear imbalance in the current research land-
+scape. Most studies focus on prediction, forecasting, resilience analysis, and plan-
+ning through learning-based AI and ABM. In contrast, coordination, synchronization, 
+automation, reasoning, and creativity remain comparatively underexplored. Future 
+research should therefore move beyond predictive analytics and investigate how dif-
+ferent AI paradigms can be integrated to support end-to-end resilience management 
+across supply networks.
+First, interaction and coordination among AI systems and supply chain actors 
+remain insufficiently studied. While many existing contributions analyse isolated 
+decision problems such as inventory management, supplier evaluation, disruption 
+prediction, or network design, resilience in practice depends on coordinated decision-
+making across multiple organizations and functions. Future research should inves-
+tigate how learning-based AI can support collaborative planning and information 
+sharing among supply chain partners. For example, federated learning approaches 
+could enable organizations to jointly develop predictive models without exposing 
+sensitive data, while multi-agent systems could facilitate distributed decision-making 
+during disruptions. ABM provides a natural framework for studying such interac-
+tions, but stronger integration between simulation environments and operational AI 
+systems is still needed.
+Second, synchronization across supply chain processes represents an important 
+research opportunity. Most AI applications operate at a single decision level, such as 
+demand forecasting, supplier risk assessment, or inventory control. However, resil-
+ience often requires synchronized decisions across procurement, production, logis-
+tics, inventory management, and distribution. Learning-based AI can contribute by 
+continuously updating forecasts, disruption probabilities, and risk assessments across 
+interconnected planning levels. At the same time, digital twins can provide real-time 
+representations of supply chain states and facilitate the synchronization of decisions 
+across functions. Future studies should examine how predictive, optimization, and 
+simulation models can be integrated into unified decision-support architectures capa-
+ble of supporting resilience across the entire supply chain.
+Third, creativity and strategic problem-solving capabilities of AI remain largely 
+unexplored in SCR research. Most existing studies emphasize prediction and opti-
+mization, whereas relatively little attention has been devoted to the generation of 
+novel resilience strategies, recovery plans, and supply chain configurations. Recent 
+advances in generative AI offer promising opportunities in this regard. LLMs, 
+retrieval-augmented generation (RAG), and generative agents can process large vol-
+1 3
+A survey on AI for supply chain resilience
+umes of structured and unstructured information, identify emerging disruption sig-
+nals, and generate alternative response scenarios. Future research should investigate 
+how generative AI can complement traditional analytical approaches by supporting 
+scenario generation, stress testing, resilience strategy development, and exploration 
+of alternative network configurations under uncertainty.
+Fourth, automation and adaptive decision-making remain underdeveloped areas. 
+Although several studies investigate automated disruption monitoring and adaptive 
+control mechanisms, most AI applications continue to function primarily as decision-
+support tools. Learning-based AI offers significant opportunities to strengthen adap-
+tive resilience through continuous learning from operational data. RL, in particular, 
+could support dynamic policy adaptation by continuously improving inventory, 
+sourcing, and recovery decisions based on observed disruption outcomes. Future 
+research should explore different levels of decision autonomy, ranging from human-
+in-the-loop decision support to semi-autonomous and autonomous resilience man-
+agement systems.
+Fifth, the role of emerging AI technologies such as agentic AI, edge AI, and 
+advanced digital twins remains at an early stage of development in SCR research 
+(Ivanov 2026f). The literature reviewed in this study contains only a limited number 
+of applications of these technologies, suggesting that the field is still exploratory. 
+Their greatest potential may lie in complementing rather than replacing existing 
+learning-based approaches. While ML and DL provide strong predictive capabili-
+ties, generative AI can support reasoning, explanation, and scenario generation, and 
+agentic AI can facilitate coordination and execution of actions across distributed 
+decision environments. Future research should therefore focus on understanding how 
+these technologies can be combined to support both proactive and reactive resilience 
+capabilities.
+More broadly, model-based and data-driven approaches are increasingly con-
+verging (Ivanov 2026c; Spanaki et al. 2025; Qarqash et al. 2026). Traditional opti-
+mization, simulation, and analytical models remain highly effective for structured 
+decision problems, while learning-based AI provides adaptive predictive capabili-
+ties and generative AI introduces new opportunities for reasoning, explanation, and 
+human-AI interaction. Digital twins can serve as integration platforms that connect 
+these complementary capabilities through real-time data, simulation models, and 
+advanced analytics. Their value for SCR lies not merely in improving visibility but in 
+enabling faster transitions from disruption detection to informed action.
+A particularly promising avenue for future research is the development of inte-
+grated resilience intelligence systems that combine learning-based AI, generative 
+AI, simulation, optimization, and digital twins (Kovalenko et al. 2022; Dolgui et 
+al. 2026; Ivanov 2026e). Learning-based models can continuously detect risks and 
+update forecasts, generative AI can formulate alternative response strategies and 
+explain trade-offs, while simulation and optimization models can evaluate the opera-
+tional feasibility of proposed actions. Such integrated systems could provide manag-
+ers with dynamic, explainable, and adaptive decision support throughout disruption 
+preparation, response, recovery, and adaptation processes.
+1 3
+D. Ivanov
+6 Conclusion
+The literature on AI for SCR has expanded rapidly in recent years, reflecting the 
+growing importance of technological solutions for managing disruptions. Three main 
+research streams have been identified in our analysis. ABM studies provide a holis-
+tic perspective by integrating preparedness and response mechanisms and combin-
+ing planning with adaptive control. Learning-based approaches primarily contribute 
+predictive capabilities that support risk forecasting and proactive decision-making. 
+Digital twin–based approaches enhance supply chain visibility and enable scenario-
+based resilience analysis. Moreover, in contrast to the previous studies, we observed 
+a trend of a growing interest to generative and agentic AI.
+We identified taxonomies of AI methods with regards to their relationships with 
+SCR decisions and performance analysis. In particular, we examined how AI can 
+enhance SCR through a structured analysis that considers specific AI techniques, 
+SCR decision domains, and managerial objectives. The analysis reveals that learn-
+ing-based approaches and agent-based modelling play a dominant role in supporting 
+SCR, particularly through AI capabilities such as prediction, learning, and reason-
+ing. Planning, forecasting, control, and performance analysis emerge as the primary 
+managerial objectives for deploying AI in resilience-related supply chain activities.
+While these AI approaches provide valuable insights, the current literature remains 
+fragmented and focused on specific capabilities rather than integrated resilience man-
+agement. Future research should therefore explore how different AI technologies can 
+be combined to support coordinated, adaptive, and autonomous resilience strategies 
+across supply networks. In particular, emerging technologies such as agentic AI and 
+generative AI offer promising opportunities to advance the next generation of resil-
+ient and viable supply chains.
+At the same time, the literature indicates an evolving trajectory in the application 
+of AI to SCR. While earlier studies predominantly relied on predictive models based 
+on ML and related techniques, more recent research increasingly emphasizes capa-
+bilities such as adaptation, visibility, and reasoning. These developments are sup-
+ported by emerging technologies, including digital twins, generative AI, and agentic 
+AI systems.
+Despite these advances, several important research gaps remain. In particular, 
+monitoring, coordination, and automation are still relatively underrepresented in the 
+current research landscape. Furthermore, the potential of emerging AI paradigms, 
+especially agentic AI, generative AI, and digital twins, to support advanced capabili-
+ties such as synchronization and creative problem-solving in resilient supply chains 
+has not yet been explored in depth.
+Further extensions of our survey are possible in multiple areas. We focused our 
+analysis on supply chain and not individual functions like procurement, which might 
+require a more granular and extensive search in future studies. Other categorizations 
+and innovative classification can be proposed based on case studies from industry. 
+For example, new types of AI such as Edge AI can be included in the future studies.
+AI does not only create new chances for enhancing SCR through improved pre-
+diction, adaptation, visibility, automation, and decision support, but also new risks. 
+The transformative impact of AI on SCR is likely to be substantial if technological 
+1 3
+A survey on AI for supply chain resilience
+progress continues at the pace observed over the past five years. However, this trajec-
+tory is not guaranteed. Future developments may be constrained by factors such as 
+increasing cybersecurity threats, shortages of critical resources including energy and 
+water required for large-scale AI infrastructures, regulatory interventions, or shifts in 
+political and societal attitudes toward AI adoption.
+From a resilience perspective, AI represents both a capability enhancer and a 
+potential source of risk. Although AI opens new possibilities for model development, 
+optimization, simulation, digital twins, and intelligent decision support, organizations 
+must address challenges related to data quality and availability, reasoning reliability, 
+model bias, hallucinations, and inconsistent outputs. Such issues may compromise 
+decision quality during disruption situations when timely and accurate responses are 
+most critical. Similarly, high computational and energy requirements can create new 
+dependencies and potential bottlenecks that affect the viability of AI-enabled supply 
+chain systems.
+Additional concerns include cybersecurity vulnerabilities, confidentiality and 
+intellectual property risks, ethical and legal issues, and increasing regulatory require-
+ments. As SCR management becomes more dependent on AI-driven monitoring, 
+forecasting, and control mechanisms, failures or manipulations of AI systems may 
+themselves become sources of disruption. Consequently, future research should not 
+only investigate how AI can enhance resilience but also how resilient, trustworthy, 
+and secure AI-enabled supply chains can be designed and governed.
+Funding Open Access funding enabled and organized by Projekt DEAL.
+Data availability No data was used in this study.
+Declarations
+Conflict of interest No conflict of interest has to be declared.
+Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, 
+which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long 
+as you give appropriate credit to the original author(s) and the source, provide a link to the Creative 
+Commons licence, and indicate if changes were made. The images or other third party material in this 
+article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line 
+to the material. If material is not included in the article’s Creative Commons licence and your intended use 
+is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission 
+directly from the copyright holder. To view a copy of this licence, visit h t t p : / / c r e a t i v e c o m m o n s . o r g / l i c e n 
+s e s / b y / 4 . 0 / . 
+References
+Alaoua A, Mohammed M (2026) A Bayesian learning approach for predictive resilience in engineer-to-
+order supply chains. Supply Chain Anal 13:100190
+AlMahri S, Xu L, Brintrup A (2026) Automating supply chain disruption monitoring via an agentic AI 
+approach. https://doi.org/10.48550/arXiv.2601.09680. arXiv
+Ashraf M, Ali I, Eltawil A (2026) A hybrid deep learning-based approach for disruption detection and 
+recovery planning in a prototype cognitive digital supply chain twin. Expert Syst Appl 27:129531
+1 3
+D. Ivanov
+Belhadi A, Kamble SS, Fosso-Wamba S, Queiroz MM (2022) Building supply-chain resilience: an artifi-
+cial intelligence-based technique and decision-making framework. Int J Prod Res 60(14):4487–4507
+Bhat SA, Aljuneidi T (2025) Viable intertwined supply network: modelling and dynamic analysis using 
+artificial neural networks. Appl Soft Comput 168:112503
+Boone T, Fahimnia B, Ganeshan R, Herold DM, Sanders NR (2025) Generative AI: opportunities, chal-
+lenges, and research directions for supply chain resilience. Transp Res E 199:104135
+Camur MC, Ravi SK, Saleh S (2024) Enhancing supply chain resilience: a machine learning approach for 
+predicting product availability dates under disruption. Expert Syst Appl 247:123226
+Correa-Martínez YC, Seck M (2023) A generic representation of supply network resilience using simula-
+tion based experimentation. J Simul 17(3):326–359
+Dabbous A, Merhej Sayegh M, Barakat A, K., Veglianti E (2026) Corporate artificial intelligence readi-
+ness and its contribution to supply chain resilience: insights from complexity theory. Int J Prod Res 
+64(6):2331–2353
+Dolgui A, Ivanov D, Kovalenko I, Nair A, Sethi S (2026) Control theory and artificial intelligence integra-
+tion in manufacturing and supply chain management: conceptual synthesis and perspectives. Annu 
+Rev Control 62:101073
+Dong F, Zhao X, Mangla SK, Song M (2025) Enhanced supply chain resilience under geopolitical risks: 
+The role of artificial intelligence. Transp Res E: Logist Transp Rev 202:104300
+Dubey R, Bryde DJ, Dwivedi YK, Graham G, Foropon C (2022) Impact of artificial intelligence-driven 
+big data analytics culture on agility and resilience in humanitarian supply chain: A practice-based 
+view. Int J Prod Econ 250:108618
+Dubey R, Bryde DJ, Dwivedi YK, Graham G, Foropon C, Papadopoulos T (2023) Dynamic digital capa-
+bilities and supply chain resilience: the role of government effectiveness. Int J Prod Econ 258:108790
+Dubey R, Gunasekaran A, Papadopoulos T (2024) Benchmarking operations and supply chain manage-
+ment practices using Generative AI: towards a theoretical framework. Transp Res E 189:103689
+Guo J, Jia F, Chen L (2026) How generative AI adoption affects supply chain resilience: an operations and 
+supply chain management perspective. Technol Forecast Soc Chang 224:124446
+Ivanov D (2023) Intelligent digital twin (iDT) for supply chain stress-testing, resilience, and viability. Int 
+J Prod Econ 263:108938
+Ivanov D (2024a) Transformation of supply chain resilience research through the COVID-19 pandemic. 
+Int J Prod Res 62(23):8217–8238
+Ivanov D (2024b) Digital supply chain management and technology to enhance resilience by build-
+ing and using end-to-end visibility during the COVID-19 pandemic. IEEE Trans Eng Manage 
+71:10485–10495
+Ivanov D (2025) Introduction to supply chain resilience and viability. Springer, Cham
+Ivanov D (2026a) A survey of system-cybernetic principles in supply chain resilience: viability, artificial 
+intelligence, digital twins, and ecosystems. Int J Syst Sci 57(4):1012–1027
+Ivanov D (2026b) Agentic digital twins: bridging model-based and AI-driven decision-making support for 
+a new era of supply chain and operations management. Int J Prod Res 64(15):6574–6590
+Ivanov D (2026c) Toward industry 6.0: the ecosystem age, superintelligence, viability, and OR-AI sym-
+biosis. Computers Oper Res 194:107563
+Ivanov D (2026d) Agent-based, immune system-inspired supply chain automation for disruption manage-
+ment. Computers Ind Eng 222:112379
+Ivanov D (2026e) A generalized concept of a decision-support system for responses to tariff-induced 
+uncertainty and disruptions. Ann Oper Res. https://doi.org/10.1007/s10479-026-07303-w
+Ivanov D (2026) Impacts of Edge AI / Agentic AI on Supply Chain Management and Operations Research. 
+International Transactions in Operational Research. https://doi.org/10.1111/itor.70281
+Ivanov D, Dolgui A (2021) A digital supply chain twin for managing the disruption risks and resilience in 
+the era of Industry 4.0. Prod Plann Control 32(9):775–788
+Ivanov D, Gusikhin O (2026) Supply chain digital twin design and implementation at scale: A case study 
+at the Ford Motor Company and generalizations. Omega 139:103447
+Jackson I, Ivanov D, Dolgui A, Namdar J (2024) Generative artificial intelligence in supply chain and 
+operations management: a capability-based framework for analysis and implementation. Int J Prod 
+Res 62(17):6120–6145
+Jackson I, Jesús Saénz M, Ivanov D, Ma BJ (2026) Supply chain mapping through retrieval-augmented 
+generation: applications to the electronics industry. J Oper Res Soc 77(7):1798–1818
+1 3
+A survey on AI for supply chain resilience
+Jauhar SK, Jani SM, Kamble SS, Pratap S, Belhadi A, Gupta S (2024) How to use no-code artificial intel-
+ligence to predict and minimize the inventory distortions for resilient supply chains. Int J Prod Res 
+62(15):5510–5534
+Jauhar SK, Harinath S, Krishnaswamy V, Paul SK (2025) Explainable artificial intelligence to improve 
+the resilience of perishable product supply chains by leveraging customer characteristics. Ann Oper 
+Res 354(1):103–142
+Kang PS, Bhawna B (2025) Enhancing supply chain resilience through supervised machine learning: 
+supplier performance analysis and risk profiling for a multi-class classification problem. Bus Process 
+Manage J 31(7):2825–2848
+Kassa A, Kitaw D, Stache U, Beshah B, Degefu G (2023) Artificial intelligence techniques for enhanc-
+ing supply chain resilience: a systematic literature review, holistic framework, and future research. 
+Computers Industrial Eng 186:109714
+Kazancoglu Y, Kumar Mangla S, Luthra S, Agarwal MR (2025) Role of emerging technologies for 
+empowering resilience and transparency in supply chains. Ann Oper Res 353(3):977–1018
+Kovalenko et al (2022) Toward an automated learning control architecture for cyber-physical manufactur-
+ing systems. IEEE Access 10:38755–38773
+Lazebnik T (2025) Evaluating supply chain resilience during pandemic using agent-based simulation. 
+Physica A 674:130780
+Le TT, Behl A (2024) Linking artificial intelligence and supply chain resilience: roles of dynamic capabili-
+ties mediator and open innovation moderator. IEEE Trans Eng Manage 71:8577–8590
+Li J, Yi M, Sun Q (2025a) Artificial intelligence and supply chain risk: mediating effects of supply chain 
+efficiency and resilience. Int Rev Financial Anal 108:104700
+Li X, Krivtsov V, Pan C, Nassehi A, Gao RX, Ivanov D (2025b) End-to-end supply chain resilience man-
+agement using deep learning, survival analysis, and explainable artificial intelligence. Int J Prod Res 
+63(3):1174–1202
+Lohmer J, Bugert N, Lasch R (2020) Analysis of resilience strategies and ripple effect in blockchain-
+coordinated supply chains: an agent-based simulation study. Int J Prod Econ 228:107882
+Lu X, Chiang C-Y, Wu F, Xu X (2025) Whose AI matters? Examining the bilateral effects of AI capability 
+orientation on supply chain resilience. Int J Oper Prod Manage 45(8):1549–1577
+Lu S, Song Y, Kong M, Hu C, Fathollahi-Fard AM, Dulebenets MA (2026) Multi-driver transportation 
+scheduling for improving supply chain resilience. Omega 140:103461
+Lugaresi G, Gangemi S, Gazzoni G, Matta A (2023) Online validation of digital twins for manufacturing 
+systems. Comput Ind 150:103942
+Lv B (2025) Supply chain resilience modeling based on dynamic hypergraph and quantum reinforcement 
+learning for low-altitude-ground networks. Transp Res E 204:104458
+Lyu Z, Qiao L, Mardani A, Lv H (2024) Digital twins on the resilience of supply chain under COVID-19 
+pandemic. iEEE Trans Eng Manage 71:10522–10533
+Ma Y, Xia X, Liu P, Zhang C (2025) Bilevel joint optimization for product design changes with a resilient 
+supply chain based on deep reinforcement learning. Int J Prod Econ 290:109791
+MacCarthy B, Ivanov D (eds) The digital supply chain. Elsevier, Amsterdam
+Malekzadeh M, Torabi SA, Sheikhalishahi M (2025) A supply chain digital twin for resilience analysis 
+under immediate and long-term disruptions: a case study in plastic parts’ manufacturing. Int J Prod 
+Res 63(24):10445–10467
+Mubarik M, Mačiukaite-Žviniene S (2026) Technology or innovation alone is not enough: a SEM-fsQCA 
+based study on intelligent automation driven supply chain resilience. J Innov Knowl 13:100930
+Naz F, Kumar A, Majumdar A, Agrawal R (2022) Is artificial intelligence an enabler of supply chain 
+resiliency post COVID-19? An exploratory state-of-the-art review for future research. Oper Manage 
+Res 15(1–2):378–398
+Nie W, Li F, Tsolakis N, Kumar M (2026) Integrating digitally enhanced data extraction and simulation 
+modelling for AI-driven supply Chain resilience: an operational research framework for strategic 
+stockpiling of critical minerals. J Oper Res Soc 77(7):1770–1797
+Ping H (2025) A hybrid machine learning and whale optimization algorithm for designing resilient and 
+robust meat supply chains under uncertainty. Ann Oper Res. h t t p s : / / d o i . o r g / 1 0 . 1 0 0 7 / s 1 0 4 7 9 - 0 2 5 - 0 6 
+9 1 4 - z 
+Qarqash S, Putintseva A, Gruchmann T, Ivanov D (2026) Generative AI in supply chains: a qualita-tive 
+study on decision-making and human-AI collaboration. Prod Plann Control. h t t p s : / / d o i . o r g / 1 0 . 1 0 8 0 
+/ 0 9 5 3 7 2 8 7 . 2 0 2 6 . 2 7 3 3 6 9 8 
+1 3
+D. Ivanov
+Rahman T, Paul SK, Agarwal R, Shukla N, Taghikhah F (2024) A viable supply chain model for manag-
+ing panic-buying related challenges: lessons learned from the COVID-19 pandemic. Int J Prod Res 
+62(10):3415–3434
+Rashid A, Rasheed R (2026) Supply chain cognitive resilience through AI-powered risk mitigation and 
+autonomous resilience. Supply Chain Manage 31(2):222–237
+Ren H, Wang C, Mu D, Lim MK, Yue X, Hu X, Peng R, Tsao Y-C (2024) Resilience strategies in an 
+intertwined supply network: mitigating the vulnerability under disruption ripple effects. Int J Prod 
+Econ 278:109419
+Reyes Levalle R, Nof SY (2015) Resilience by teaming in supply network formation and re-configuration. 
+Int J Prod Econ 160:80–93
+Rolf B, Jackson I, Müller M, Lang S, Reggelin T, Ivanov D (2023) A review on reinforcement learning 
+algorithms and applications in supply chain management. Int J Prod Res 61(20):7151–7179
+Samhouri M, Abualeenein M, Al-Sheikh M (2025) Mitigating disruptions in transportation and 
+logistics through adaptive neuro-fuzzy inference-based supply chain resilience. IEEE Access 
+13:160646–160663
+Seyam A, Barachi E, Zhang MEI, Du C, Shen B, J., Mathew S, S.S (2026) Enhancing resilience and 
+reducing waste in food supply chains: a systematic review and future directions leveraging emerging 
+technologies. Int J Logistics Res Appl 29(2):141–175
+Simchi-Levi D, Dai T, Menache I, Wu MX (2025) Democratizing optimization with generative AI. h t t p s : / 
+/ s s r n . c o m / a b s t r a c t = 5 5 1 1 2 1 8 ( a c c e s s e d . Accessed 1 Mar 2026
+Singh RK, Modgil S, Shore A (2024) Building artificial intelligence enabled resilient supply chain: a 
+multi-method approach. J Enterp Inform Manage 37(2):414–436
+Singh D, Sharma A, Singh RK, Rana PS (2025) Artificial intelligence enabled supply chain resilience: 
+insights from FMCG industry. J Global Oper Strategic Sourc 18(2):414–441
+Smyth C, Scott M, Fosso-Wamba S, Dennehy D (2025) Creating agri-food supply chain resilience using 
+AI-enabled Information processing: identifying the mediating role of organisational mindfulness and 
+flexibility. Enterp Inform Syst 19(11):2534401
+Spanaki K, Dennehy D, Papadopoulos T, Dubey R (2025) Data-driven digital transformation in operations 
+and supply chain management. Int J Prod Econ 284:109599
+Sriprateep K, Pitakaso R, Khonjun S, Enkvetchakul P, Jirasirilerd G, Gonwirat S (2026) Sustainable and 
+resilient semiconductor supply chain optimization via hybrid deep reinforcement and generative 
+learning. Computers Ind Eng 211:111583
+Stadtfeld GM, Lienemann R, Gruchmann T (2025) An analysis of digital twin technologies enhancing sup-
+ply chain viability: empirical evidence from multiple cases. Prod Plann Control 36(13):1792–1808
+Tan B, Matta A (2023) The digital twin synchronization problem: framework, formulations, and analysis. 
+IISE Trans 56(6):652–665
+Tang CS (2026) Managing supply chain risks in the AI Era. In: Cohen MC, Dai T (eds) AI in supply chains. 
+Springer, Cham, pp 13–20
+Tang H, Wu K, Zhou J (2025) Smarter supply chains, stronger resilience? The impact of AI on preparation, 
+response, and recovery. Econ Lett 254:112488
+Vali-Siar MM, Tikani H, Demir E, Shamstabar Y (2026) Resilient supply chain network design under 
+super-disruption considering inter-arrival time dependency: a new data-driven stochastic optimiza-
+tion approach. Transp Res E 207:104615
+Valipour M, Mafakheri F, Wang C (2026) An adaptive simulation-based inventory optimisation approach 
+to enhancing biomass supply chain resilience: a case study of remote communities. Int J Prod Res 
+64(9):3352–3384
+Wu H, Li G, Zheng H (2025a) How does digital intelligence technology enhance supply chain resilience? 
+Sustainable framework and agenda. Ann Oper Res 355(1):901–923
+Wu H, Li G, Ivanov D (2025b) The transformative power of generative AI for supply chain management: 
+theoretical framework and agenda. Front Eng Manage 12:425–433
+Yang L, Choi TM, Shi X, Leung EKH (2026) Mitigating systemic shocks: AI-augmented forecasting in 
+quick response fashion supply chains. IISE Trans. https: //d oi. or g/10 .1080/24 7258 54.20 26.2682931
+Yılmaz ÖF, Guan Y, Gürsoy Yılmaz BG, Yeni FB, Özçelik G (2025) A comprehensive methodology com-
+bining machine learning and unified robust stochastic programming for medical supply chain viabil-
+ity. Omega 133:103264
+Yu R, Liu F, Cheng TCE, Xu X (2026) AI-Blockchain synergy for resilient agricultural supply chains: an 
+evolutionary game analysis. Int J Prod Res 64(8):3244–3270
+1 3
+A survey on AI for supply chain resilience
+Zamani ED, Smyth C, Gupta S, Dennehy D (2023) Artificial intelligence and big data analytics for supply 
+chain resilience: a systematic literature review. Ann Oper Res 327(2):605–632
+Zaoui S, Foguem C, Tchuente D, Kamsu-Foguem B (2025) The application of artificial intelligence tech-
+nologies in the resilience and the viability of supply chains: a systematic literature review. Prod Plann 
+Control 36(16):2429–2446
+Zheng G, Ivanov D, Brintrup A (2025) An adaptive federated learning system for information sharing in 
+supply chains. Int J Prod Res 63(11):3938–3960
+Zhu A, Han Y, Liu H (2024) Effects of adaptive cooperation among heterogeneous manufacturers on sup-
+ply chain viability under fluctuating demand in post-COVID-19 era: an agent-based simulation. Int 
+J Prod Res 62(4):1162–1188
+Zogaan WA, Ajabnoor N, Salamai AA (2025) Leveraging deep learning for risk prediction and resilience 
+in supply chains: insights from critical industries. J Big Data 12(1):94
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps 
+and institutional affiliations.
+Dmitry Ivanov is a professor of supply chain and operations management and director of the Digital-AI 
+Supply Chain Lab at Berlin School of Economics and Law. His publication list includes around 530 publi-
+cations, including over 230 papers in international academic journals and leading textbooks Global Supply 
+Chain and Operations Management, Introduction to Supply Chain Resilience, Introduction to Operations 
+and Supply Chain Simulation with AnyLogic, Introduction to Digital Twins and AI, and Introduction to 
+Supply Chain Analytics. Author of “The Viable Supply Chain” book. His main research interests and 
+results span resilience, viability and ripple effect in supply chains, risk analytics, and digital twins. Author 
+of the Viable Supply Chain Model and founder of the ripple effect research in supply chains. Principal 
+investigator in several projects about supply chain digital twins and resilience, e.g., EU Horizon and DFG. 
+He is a recipient of IFAC Outstanding Service Award (2026), IISE Transactions Best Paper Award 2021, 
+Best Paper and Most Cited Paper Awards of International Journal of Production Research (2018–2026), 
+OMEGA Best Paper Award 2022, Annual Reviewer Award of International Journal of Production Eco-
+nomics (2020), Clarivate Highly Cited Researcher Award (2021–2026). Ranked #1 in the “Top Scientists 
+in Business and Management in Germany, Austria, and Switzerland” ranking in 2024 published in the 
+Wirtschaftswoche. Ranked #1 in Operations Research in Standford-Elsevier 2% Top Scientists List (2022–
+2026). In 2024–2026, ScholarGPS ranked Dr. Ivanov a Highly Ranked Scholar #1 in Supply Chain. Listed 
+among Top 100 scientists in Berlin by the capital’s newspaper “Tagesspiegel” in 2025. In 2025 and 2026, 
+Clarivate recognized him as one of 10 researchers across all disciplines and continents for “their excep-
+tional research and how their work is addressing real-world challenges and delivering societal impact”. 
+Editor-in-Chief of the IJISM, editor in AOR, and associate editor of the IJPR, ITOR, and IJSS. Chairman 
+of IFAC CC 5 “Cyber-Physical Manufacturing Enterprise”.

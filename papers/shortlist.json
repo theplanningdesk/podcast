@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-29",
- "since": "2026-09-15",
+ "generated": "2026-12-06",
+ "since": "2026-09-22",
  "lanes": {
-  "Journals": 239,
+  "Journals": 263,
   "arXiv": 400
  },
  "papers": [
@@ -132,45 +132,45 @@
    "text_file": "papers/W7216198559.txt"
   },
   {
-   "openalex": "W7224456260",
-   "doi": "https://doi.org/10.1080/00207543.2026.2752510",
-   "title": "Energy- and labour-aware scheduling under uncertainty: a decomposition framework for stochastic batch-processing systems",
-   "date": "2026-10-28",
+   "openalex": "W7242075954",
+   "doi": "https://doi.org/10.1016/j.ejor.2026.11.033",
+   "title": "Integrated sampling and scheduling decisions on unrelated parallel measurement tools for risk minimization",
+   "date": "2026-12-01",
    "type": "article",
-   "venue": "International Journal of Production Research",
-   "publisher": "Taylor & Francis",
+   "venue": "European Journal of Operational Research",
+   "publisher": "Elsevier BV",
    "authors": [
-    "Balwin Bokor",
-    "Roland Braune",
-    "Klaus Altendorfer",
-    "Ştefan Wagner"
+    "Mathis Martin",
+    "Stéphane Dauzère‐Pérès",
+    "Claude Yugma",
+    "Cheng‐Hung Wu"
    ],
    "institutions": [
-    "University of Applied Sciences Upper Austria",
-    "University of Vienna"
+    "Mines Saint-Étienne",
+    "BI Norwegian Business School",
+    "National Taiwan University"
    ],
    "countries": [
-    "AT"
+    "FR",
+    "NO",
+    "TW"
    ],
    "licence": "cc-by",
-   "landing": "https://doi.org/10.1080/00207543.2026.2752510",
-   "pdfs": [
-    "https://www.tandfonline.com/doi/pdf/10.1080/00207543.2026.2752510?needAccess=true"
-   ],
+   "landing": "https://doi.org/10.1016/j.ejor.2026.11.033",
+   "pdfs": [],
    "cited_by": 0,
    "language": "en",
-   "abstract": "Motivated by the energy-intensive heat-treatment operations of a European lead-acid battery manufacturer, this study addresses energy- and labour-aware scheduling for a stochastic batch-processing system with waiting-time constraints and programme-compatibility requirements. We formalise the problem as a two-level optimisation decomposed into five sub-decisions and design a generic scheduling framework spanning from simple Rule-Based Heuristics (RH) to rules automatically synthesised by Genetic Programming (GP) for a single sub-decision. All approaches are evaluated in an agent-based discrete-event simulation mirroring the company's production. Optimising all five sub-decisions using handcrafted rules (Best RH) significantly reduces costs by 40.8% at low and 85.4% at high utilisation over Current Practice, with substantially improved solution robustness. Substituting a single sub-decision with GP-evolved rules reveals both what evolved rules achieve alone and what potential handcrafted rules leave. At high utilisation, it yields a significant 41.9% cost reduction over Current Practice, whereas on the already optimised Best RH the cost gain is marginal and non-significant – but robustness still improves markedly, a critical advantage in stochastic environments. The central contribution is methodological: partitioning the problem by decision structure rather than machine structure reduces complexity enough for handcrafted rules to remain competitive with evolved ones.",
+   "abstract": "In this paper, we investigate the problem of sampling and scheduling lots on parallel measurement tools to minimize the risk, modeled as a submodular objective function, associated to processing lots on a defective production machine. Sampling and measuring a lot help to guarantee that the production machines on which the lot has been processed are not defective until the lot was processed. The goal is to maximize the information obtained when measuring lots as early as possible, thereby reducing the risk level in the factory as quickly as possible. Mandatory lots, i.e. that must be measured, are differentiated from non-mandatory lots. The problem is first modeled as an integer linear program with time-indexed variables, where mandatory lots must be sequenced before non-mandatory ones. A column generation approach is then proposed, where the pricing problem is solved using dynamic programming and heuristics. Finally, numerical results comparing the performance of a commercial solver with the column generation approach on real-world industrial instances and on semi-industrial instances from semiconductor manufacturing are discussed.",
    "lanes": [
     "Production planning and scheduling"
    ],
-   "score": 7.7,
+   "score": 7.4,
    "why": [
-    "Nordic/DACH authors (AT)",
+    "Nordic/DACH authors (NO)",
     "established journal",
-    "practice signals: manufacturer",
-    "reports a quantified result"
+    "practice signals: industrial, real-world"
    ],
-   "text_file": "papers/W7224456260.txt"
+   "text_file": ""
   },
   {
    "openalex": "W7225561281",
@@ -213,6 +213,43 @@
     "practice signals: field, real-world"
    ],
    "text_file": "papers/W7225561281.txt"
+  },
+  {
+   "openalex": "W7242114113",
+   "doi": "https://doi.org/10.1007/s10696-026-09694-1",
+   "title": "A survey on AI for supply chain resilience",
+   "date": "2026-12-02",
+   "type": "article",
+   "venue": "Flexible Services and Manufacturing Journal",
+   "publisher": "Springer Science+Business Media",
+   "authors": [
+    "Dmitry Ivanov"
+   ],
+   "institutions": [
+    "Berlin School of Economics and Law"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "licence": "cc-by",
+   "landing": "https://doi.org/10.1007/s10696-026-09694-1",
+   "pdfs": [
+    "https://link.springer.com/content/pdf/10.1007/s10696-026-09694-1.pdf"
+   ],
+   "cited_by": 0,
+   "language": "en",
+   "abstract": "The use of AI in supply chain resilience (SCR) is a topic of growing importance. The first literature reviews in this area, published in 2022–2023, mostly focused on revealing general positive relationships between AI and SCR. While these relationships were empirically confirmed, there was little analysis at a more granular level, differentiating specific AI types and SCR decisions. Rapid developments in AI facilitated a new body of research in this area in 2024–2026. We survey how AI can enhance SCR, taking a structured approach and considering specific AI methods, SCR decisions, and management objectives. We contribute to the literature by developing new taxonomies and granular categorizations, bridging AI methods with SCR objectives and capabilities. In particular, our analysis shows a dominant role of learning- and agent-based modeling in enhancing SCR through AI capabilities such as prediction, learning, and reasoning. Planning, forecasting, control, and performance analysis are the main management objectives of using AI for SCR. Over time, we observe a transition from learning-based predictions toward adaptation, visibility, and reasoning, using generative and agentic AI, as well as digital twins. Finally, we delineate several research gaps. Monitoring, coordination, and decision-making automation are becoming increasingly important in practice but remain underrepresented in the research landscape. Moreover, the potential of agentic AI, generative AI, and digital twins for synchronization and creativity has not been explored yet in detail.",
+   "lanes": [
+    "Forecasting",
+    "Resilience and risk"
+   ],
+   "score": 7.2,
+   "why": [
+    "Nordic/DACH authors (DE)",
+    "established journal",
+    "practice signals: empirical"
+   ],
+   "text_file": "papers/W7242114113.txt"
   },
   {
    "openalex": "W7222029693",
@@ -301,49 +338,6 @@
     "reports a quantified result"
    ],
    "text_file": "papers/W7235254880.txt"
-  },
-  {
-   "openalex": "W7213316681",
-   "doi": "https://doi.org/10.1080/01605682.2026.2730524",
-   "title": "Adaptive disaster relief logistics under uncertainty: a hybrid robust–fuzzy two‑stage mathematical model with inter‑regional sharing",
-   "date": "2026-09-15",
-   "type": "article",
-   "venue": "Journal of the Operational Research Society",
-   "publisher": "Taylor & Francis",
-   "authors": [
-    "Ahmad Attar",
-    "Peiman Ghasemi",
-    "Seckin Ozkul",
-    "Okechukwu Okorie",
-    "Lina Zhang"
-   ],
-   "institutions": [
-    "University of Exeter",
-    "University of Vienna",
-    "University of South Florida",
-    "University of Manchester"
-   ],
-   "countries": [
-    "AT",
-    "GB",
-    "US"
-   ],
-   "licence": "cc-by",
-   "landing": "https://research.manchester.ac.uk/en/publications/6178fc60-c569-490a-8185-a919c1df31e8",
-   "pdfs": [],
-   "cited_by": 0,
-   "language": "en",
-   "abstract": "Disaster relief logistics presents major challenges. Uncertain demand, scarce resources, disrupted transportation networks, and rapidly evolving conditions make equitable and timely distribution extremely difficult. This paper proposes a hybrid robust-fuzzy two-stage programming framework for the procurement, allocation, and inventory management of essential relief commodities. A rolling horizon approach continuously updates decisions using real-time demand and inventory data, enhancing adaptability and responsiveness. The study makes three key contributions. First, it develops a hybrid robust-fuzzy approach that simultaneously addresses imprecision, incomplete data, and evolving multi-period demand, advancing beyond traditional deterministic and stochastic models. Second, it incorporates coordinated inter-regional sharing and dynamic transshipment of surplus supplies, improving efficiency in humanitarian logistics. Third, it validates the integrated rolling horizon and robust-fuzzy framework through an earthquake case study in Iran, where mountainous terrain and damaged roads intensify mobility challenges. Results show significant reductions in shortages and total cost compared to deterministic and traditional robust approaches. These findings offer actionable insights for policymakers and humanitarian organisations seeking adaptive disaster response systems.",
-   "lanes": [
-    "Inventory"
-   ],
-   "score": 6.7,
-   "why": [
-    "Nordic/DACH authors (AT)",
-    "established journal",
-    "practice signals: case study"
-   ],
-   "text_file": ""
   },
   {
    "openalex": "W7235710078",
@@ -715,6 +709,49 @@
    "text_file": ""
   },
   {
+   "openalex": "W7130682280",
+   "doi": "https://doi.org/10.1029/2026ms005830",
+   "title": "Distillation and Interpretability of Ensemble Forecasts of ENSO Phase Using Entropic Learning",
+   "date": "2026-12-01",
+   "type": "preprint",
+   "venue": "Journal of Advances in Modeling Earth Systems",
+   "publisher": "Wiley",
+   "authors": [
+    "Michael Groom",
+    "Davide Bassetti",
+    "Illia Horenko",
+    "T. Okane"
+   ],
+   "institutions": [
+    "Commonwealth Scientific and Industrial Research Organisation",
+    "CSIRO Environment",
+    "University of Kaiserslautern",
+    "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau"
+   ],
+   "countries": [
+    "AU",
+    "DE"
+   ],
+   "licence": "cc-by-nc",
+   "landing": "https://doi.org/10.1029/2026ms005830",
+   "pdfs": [
+    "https://arxiv.org/pdf/2602.16857"
+   ],
+   "cited_by": 0,
+   "language": "en",
+   "abstract": "This paper introduces a distillation framework for an ensemble of entropy‐optimal Sparse Probabilistic Approximation (eSPA) models, trained exclusively on satellite‐era observational and reanalysis data to predict ENSO phase up to 24 months in advance. Individual eSPA models are interpretable by construction, learning a sparse feature importance vector and a small set of cluster centroids when fitted. Ensembles of them yield state‐of‐the‐art forecast skill, but forfeit some of that interpretability. Our contribution is to compress the ensemble into a compact set of “distilled” models by aggregating the internal states of only those members that predict correctly. This yields one tractable model per lead time that preserves forecast performance while enabling diagnostics that are impractical on the full ensemble. An analysis of the persistence of the distilled “superclusters” and their cross‐lead consistency shows that the discretized system captures the spatiotemporal evolution of ENSO, even though a separate model is fitted at each lead; the resulting pathways are reconstructed statistically rather than integrated forward in time. The effective dimension of the feature importance vectors shows that the input complexity required for correct phase prediction peaks when forecasts must cross the boreal spring predictability barrier. Spatial importance maps are introduced to identify where predictive information resides in each field, and recover known physical precursors at certain lead times. Case studies show how fields reconstructed from distilled centroids trace the evolution from extratropical and inter‐basin precursors to the mature ENSO state. Overall, distillation enables rigorous investigation of long‐range ENSO predictability, complementing real‐time operational forecasts.",
+   "lanes": [
+    "Forecasting"
+   ],
+   "score": 4.7,
+   "why": [
+    "Nordic/DACH authors (DE)",
+    "preprint, not peer-reviewed",
+    "practice signals: field"
+   ],
+   "text_file": ""
+  },
+  {
    "openalex": "W7225386966",
    "doi": "https://doi.org/10.1016/j.sca.2026.100252",
    "title": "A robust fuzzy optimization framework for circular supply chain network design under uncertainty",
@@ -839,40 +876,40 @@
    "text_file": ""
   },
   {
-   "openalex": "W7213360476",
-   "doi": "https://doi.org/10.1016/j.sca.2026.100243",
-   "title": "A stochastic decision analytics framework for hydrogen refueling infrastructure planning in sustainable freight supply chains",
-   "date": "2026-09-16",
+   "openalex": "W7220403394",
+   "doi": "https://doi.org/10.1080/00207543.2026.2739601",
+   "title": "A credibility-governed information layer for multi-vendor sourcing under information asymmetry",
+   "date": "2026-10-05",
    "type": "article",
-   "venue": "Supply Chain Analytics",
-   "publisher": "Elsevier BV",
+   "venue": "International Journal of Production Research",
+   "publisher": "Taylor & Francis",
    "authors": [
-    "Zahra Zare",
-    "Mümtaz Karataş"
+    "Emma Salatiello",
+    "Francesca Papa",
+    "Silvestro Vespoli",
+    "Andrea Grassi"
    ],
    "institutions": [
-    "Wright State University",
-    "Bahçeşehir University"
+    "University of Naples Federico II"
    ],
    "countries": [
-    "TR",
-    "US"
+    "IT"
    ],
    "licence": "cc-by",
-   "landing": "https://doi.org/10.1016/j.sca.2026.100243",
+   "landing": "https://doi.org/10.1080/00207543.2026.2739601",
    "pdfs": [
-    "https://www.sciencedirect.com/science/article/pii/S294986352600052X/pdf"
+    "https://www.tandfonline.com/doi/pdf/10.1080/00207543.2026.2739601?needAccess=true"
    ],
    "cited_by": 0,
    "language": "en",
-   "abstract": "The transition toward low-carbon freight transportation requires coordinated planning of hydrogen production, refueling infrastructure, and freight-service operations under substantial technological, economic, and policy uncertainty. In this study, we develop a risk-averse, multi-period stochastic mixed-integer linear programming framework for planning hydrogen refueling infrastructure along freight corridors. Our proposed model jointly determines station-opening schedules, capacity investments, hydrogen production and supply by technology, hydrogen freight adoption, diesel fallback, and emission-policy compliance. We utilize the Conditional Value-at-Risk (CVaR) approach to limit exposure to unfavorable high-cost scenarios involving uncertain freight demand, hydrogen availability, operating costs, and carbon-policy conditions. We demonstrate the applicability of the proposed framework on a U.S. Midwest freight-corridor case study. The optimal base-case solution opens 9 of 12 candidate stations and increases hydrogen adoption in the Base scenario from 12.7% in 2026 to 87.3% in 2035. Annual Base-scenario emissions decrease from 90.4 to 37.1 kt CO 2 e, representing a 58.9% reduction. Compared with the risk-neutral solution, the CVaR-based plan increases the number of opened stations from 8 to 9 and reduces the high-cost tail exposure by $19.3 million. Our sensitivity analysis further shows that clean hydrogen availability and early investment flexibility have stronger effects on emission compliance and tail-risk reduction than carbon pricing alone. We believe that our findings provide guidance and decision support for policymakers, infrastructure developers, hydrogen suppliers, and freight carriers seeking to coordinate resilient and lower-carbon freight-corridor investments.",
+   "abstract": "A system-level planner in multi-vendor sourcing must jointly determine demand allocation and replenishment lot sizes from cost reports that may be noisy, biased, or persistently distorted, making report quality an operational planning input. This paper develops a credibility-governed information layer between report submission and the planning decision. Decoupled two-dimensional Kalman filters estimate latent cost parameters and reporting biases; standardised one-step-ahead innovations generate reliability measures that accumulate into persistent credibility; and credibility regulates both the observation noise on incoming reports and the fusion that supplies one planning signal per actor. A pre-specified simulation campaign compares it with complete-information, raw-report, exponential-smoothing, and state-space benchmarks. Under systematic distortion the layer recovers 81.7%–82.2% of the raw-report cost gap in the two scenarios satisfying the pre-specified materiality rule and 74.8%–84.2% across all four, with all eight planned contrasts surviving Holm correction. Under clean but noisy reporting the one-sided upper bound on the cost excess over complete information is 0.050%, below the pre-specified non-inferiority margin of 0.1%. Operating downstream of contracting, the layer designs no transfers: incentive compatibility and truthful reporting in equilibrium belong to the instruments it sits behind, and the contribution here is operational and architectural. Charging platform and verification costs to it in full leaves a mean net advantage of 0.690 cost units per period on the 20-replication reference base, positive in 65% of replications. A stress test in which distortion responds to the credibility state locates the outer edge of the operating envelope, where the ordering against the state-space benchmark reverses: the layer belongs where distortion is material, verification frequent and precise, and audit capacity indexed to the reporting channels.",
    "lanes": [
-    "Resilience and risk"
+    "Inventory",
+    "Production planning and scheduling"
    ],
-   "score": 4.7,
+   "score": 4.5,
    "why": [
     "established journal",
-    "practice signals: case study",
     "reports a quantified result"
    ],
    "text_file": ""
@@ -977,7 +1014,7 @@
     "https://www.sciencedirect.com/science/article/pii/S2949863526000634/pdf",
     "https://unige.iris.cineca.it/bitstream/11567/1327518/1/1-s2.0-S2949863526000634-main.pdf"
    ],
-   "cited_by": 0,
+   "cited_by": 1,
    "language": "en",
    "abstract": "The increasing complexity, uncertainty, and interconnectedness of industrial operations and supply chains have created a need for decision-support approaches capable of combining predictive intelligence with dynamic system analysis. This systematic review investigates how Artificial Intelligence (AI) and Modeling and Simulation (M&S) are being integrated to support operational decision-making in industrial and supply-chain environments. A PRISMA-guided literature review was conducted using Scopus for the 2022-2026 period, followed by bibliometric analysis and full-text screening of studies addressing practical industrial applications. The analysis identifies five major research streams: machine learning for predictive modeling, AI-enabled supply-chain optimization, AI-Internet of Things integration, Digital Twins for smart manufacturing, and decision-making for sustainability and resilience. Across these domains, AI is increasingly used for prediction, anomaly detection, scheduling, optimization, and adaptive control, while M&S provides scenario evaluation, uncertainty representation, and a controlled environment for testing decisions. However, the reviewed literature remains fragmented: most studies integrate only two of the relevant technological layers, while fully integrated architectures combining AI, simulation, Digital Twins, and operational decision support remain scarce. The review therefore proposes a four-dimensional integration taxonomy based on methodological core, integration maturity, intelligence and autonomy, and operational scope. The findings highlight the need for stronger validation, explainability, human oversight, cybersecurity, lifecycle cost assessment, and energy-aware design before highly autonomous industrial decision-support systems can be deployed reliably at scale.",
    "lanes": [
@@ -985,43 +1022,7 @@
     "Resilience and risk",
     "AI in planning"
    ],
-   "score": 4.2,
-   "why": [
-    "established journal",
-    "practice signals: industrial"
-   ],
-   "text_file": ""
-  },
-  {
-   "openalex": "W7235845239",
-   "doi": "https://doi.org/10.1016/j.cie.2026.112520",
-   "title": "Graph-based attack-path identification for smart and resilient additive manufacturing supply chains",
-   "date": "2026-11-18",
-   "type": "article",
-   "venue": "Computers & Industrial Engineering",
-   "publisher": "Elsevier BV",
-   "authors": [
-    "Mahender Kumar",
-    "Gregory Epiphaniou",
-    "Carsten R. Maple"
-   ],
-   "institutions": [
-    "University of Warwick"
-   ],
-   "countries": [
-    "GB"
-   ],
-   "licence": "cc-by",
-   "landing": "https://doi.org/10.1016/j.cie.2026.112520",
-   "pdfs": [],
-   "cited_by": 0,
-   "language": "en",
-   "abstract": "Additive manufacturing (AM) supply chains are increasingly cyber–physical, data-driven, and interconnected. While this integration enables smart and sustainable operations, it also enlarges the attack surface: subtle compromises to CAD files, firmware, build parameters, or cloud workflows can cascade into quality losses, scrap, unplanned downtime, and supplier disruption that traditional point monitoring struggles to anticipate. We present metA4API , a decision-support framework that leverages meta-path and meta-graph analysis over a Threat Intelligence Knowledge Graph (TIKG) to model, detect, and prioritise multi-stage cyber attack routes across AM supply chains. Heterogeneous entities (e.g., threat actors, vulnerabilities, files, devices, platforms, and attack methods) are unified in an industrial knowledge graph; a novel Meta-Graph instance-based Threat Similarity (MeGiTS) measure captures higher-order dependencies and feeds a MeGiTS-weighted graph convolutional network (GCN) to learn risk patterns that are both accurate and explainable. Outputs are ranked using eigenvector centrality to focus analysts on high-impact attack paths and associated Indicators of Compromise (IOCs), supporting actionable decisions such as inspection gating, maintenance scheduling, supplier quarantine, and production rescheduling. Evaluation on the curated AM-focused CTI corpus indicates that metA4API improves Macro-F1 and Micro-F1 over the selected CTI extraction and graph-learning baselines under the reported evaluation setting, while providing interpretable graph-based evidence for analyst validation. By connecting cyber detections to operational decision points, the framework offers a decision-support basis for identifying cyber–physical attack paths that may contribute to disruption, scrap, rework, and recovery delays when not mitigated.",
-   "lanes": [
-    "Production planning and scheduling",
-    "Resilience and risk"
-   ],
-   "score": 4.2,
+   "score": 4.3,
    "why": [
     "established journal",
     "practice signals: industrial"
