@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-06T10:50:53.957466+00:00",
+ "fetched_at": "2026-12-06T13:59:45.997770+00:00",
  "window_days": 8,
- "sources_ok": 74,
+ "sources_ok": 75,
  "sources_total": 75,
  "items": [
   {
@@ -1306,16 +1306,6 @@
   },
   {
    "source": "arXiv (planning and OR preprints)",
-   "title": "When later capacity losses require more inventory: a three-period classification with two-point demand",
-   "link": "https://arxiv.org/abs/2611.38771v1",
-   "published": "2026-11-28T12:08:43+00:00",
-   "summary": "An earlier production-capacity loss can raise optimized inventory costs while requiring less initial stock than an equally large later loss. For a three-period backlogged inventory model with two-point demand and baseline future capacities $(η,2η)$, we identify six explicit cost thresholds that characterize the optimal target sets for every demand probability and positive cost ratio. In both open regions that violate the temporal-ordering conjecture of Jakšič et al., we prove that the earlier loss has strictly higher optimized cost. A separate convex-operator argument establishes a general one-coordinate sensitivity bound, independently of the conjecture, and the classification attains the bound in both temporal directions. Strict reversals persist under small continuous demand perturbations. In a fixed-loss information experiment, imposing the conjectured ordering eliminates the entire value of advance loss-location information in the reversal regions.",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": true
-  },
-  {
-   "source": "arXiv (planning and OR preprints)",
    "title": "Facility location problem with soft uniform capacities on paths and trees",
    "link": "https://arxiv.org/abs/2612.03327v1",
    "published": "2026-12-02T07:37:24+00:00",
@@ -1480,6 +1470,66 @@
    "link": "https://techxplore.com/news/2026-11-openai-countersues-apple-dispute-secrets.html",
    "published": "2026-11-30T10:00:24+00:00",
    "summary": "OpenAI countersued Apple on Friday, alleging that the iPhone maker engaged in the same kind of trade secret theft it accused the ChatGPT provider of this summer. OpenAI alleged that Apple was stealing trade secrets through a former employee and pressuring shared suppliers to hamper OpenAI's entry into the market for connected devices.",
+   "via": "feed",
+   "lane": "management",
+   "planning_terms": false
+  },
+  {
+   "source": "idw-online (DACH research)",
+   "title": "Methoden, Tools und Klimaschutzmaßnahmen entlang der landwirtschaftlichen Wertschöpfungskette",
+   "link": "http://idw-online.de/de/news882129",
+   "published": "2026-12-04T14:38:00+00:00",
+   "summary": "Wie sich Klimaschutz in der Landwirtschaft voranbringen lässt, haben rund 60 Fachleute beim 4. Jahrestreffen des Experten-Netzwerks Treibhausgasbilanzierung und Klimaschutz in der Landwirtschaft (TheKLa) diskutiert. Das Treffen fand am 2. und 3. Dezember im Thünen-Forum in Braunschweig statt. Vertreten waren nahezu alle Bereiche der gesamten landwirtschaftlichen Liefer- und Wertschöpfungskette –…",
+   "via": "feed",
+   "lane": "management",
+   "planning_terms": false
+  },
+  {
+   "source": "idw-online (DACH research)",
+   "title": "New Professorship for Sustainability Management at the University of Mannheim",
+   "link": "http://idw-online.de/de/news881832",
+   "published": "2026-12-01T10:42:00+00:00",
+   "summary": "As part of the Wübben Stiftung Wissenschaft’s funding program Appointment Accelerator, Gökçe Esenduran, Ph.D., is moving from Purdue University in Indiana to the University of Mannheim. Starting in February 2027, she will join the Business School as a professor of sustainability management. Her research lies at the intersection of sustainability, supply chains, and policy design.",
+   "via": "feed",
+   "lane": "management",
+   "planning_terms": false
+  },
+  {
+   "source": "idw-online (DACH research)",
+   "title": "Neue Professur für Nachhaltigkeitsmanagement an der Universität Mannheim",
+   "link": "http://idw-online.de/de/news881828",
+   "published": "2026-12-01T10:34:00+00:00",
+   "summary": "Im Rahmen des Förderprogramms Appointment Accelerator der Wübben Stiftung Wissenschaft wechselt Gökçe Esenduran, Ph.D., von der Purdue University in Indiana an die Universität Mannheim. Ab Februar 2027 wird sie die Fakultät für Betriebswirtschaftslehre als Professorin für Nachhaltigkeitsmanagement verstärken. Ihre Forschung bewegt sich an der Schnittstelle von Nachhaltigkeit, Lieferketten und…",
+   "via": "feed",
+   "lane": "management",
+   "planning_terms": false
+  },
+  {
+   "source": "idw-online (DACH research)",
+   "title": "AI Models for Crisis Management",
+   "link": "http://idw-online.de/de/news881827",
+   "published": "2026-12-01T10:32:00+00:00",
+   "summary": "In civil defense, logistics must be planned, coordinated and executed under adverse conditions. In the Lokab project, Fraunhofer researchers are tackling the planning and coordination of logistics processes when infrastructure is severely impaired. They use reinforcement learning to develop automated response strategies.",
+   "via": "feed",
+   "lane": "management",
+   "planning_terms": false
+  },
+  {
+   "source": "idw-online (DACH research)",
+   "title": "KI-Modelle zur Krisenbewältigung",
+   "link": "http://idw-online.de/de/news881826",
+   "published": "2026-12-01T10:29:00+00:00",
+   "summary": "In der zivilen Verteidigung muss Logistik unter widrigen Bedingungen geplant, koordiniert und durchgeführt werden. Im Projekt Lokab adressieren Fraunhofer-Forschende die Planung und Koordination logistischer Prozesse bei stark beeinträchtigter Infrastruktur. Mithilfe von Reinforcement Learning erzeugen sie automatisierte Lösungsstrategien.",
+   "via": "feed",
+   "lane": "management",
+   "planning_terms": false
+  },
+  {
+   "source": "idw-online (DACH research)",
+   "title": "HSBI-Projekt verbindet Aufwertung von Deadstock-Textilien mit Social Design und erschafft Bauchtaschen für Wohnungslose",
+   "link": "http://idw-online.de/de/news881773",
+   "published": "2026-11-30T13:02:00+00:00",
+   "summary": "Deadstock („tote Lagerbestände“) sind ein weitestgehend unbekanntes Problem der globalen Textilindustrie: Millionen fertiger Textilien werden unverkauft und ungetragen zu Abfall. Ein künstlerisches Forschungsprojekt des Fachbereichs Gestaltung der Hochschule Bielefeld möchte nun nicht nur auf die Ressourcenverschwendung durch Deadstock aufmerksam machen, sondern bringt sogar eine lokale Idee für…",
    "via": "feed",
    "lane": "management",
    "planning_terms": false
@@ -2051,6 +2101,16 @@
   },
   {
    "source": "FreightWaves",
+   "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
+   "link": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways",
+   "published": "2026-12-06T12:00:00+00:00",
+   "summary": "Texas A&M researcher proposes binational customs agency to streamline truck inspections, share data and strengthen North American trade. The post Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways appeared first on FreightWaves .",
+   "via": "feed",
+   "lane": "freight",
+   "planning_terms": false
+  },
+  {
+   "source": "FreightWaves",
    "title": "Spot and rejection rate separation suggests shipper strategy shift",
    "link": "https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift",
    "published": "2026-12-06T01:30:00+00:00",
@@ -2090,11 +2150,11 @@
    "planning_terms": false
   },
   {
-   "source": "FreightWaves",
-   "title": "Amazon prepares to launch drone delivery in Australia",
-   "link": "https://www.freightwaves.com/news/amazon-prepares-to-launch-drone-delivery-in-australia",
-   "published": "2026-12-04T19:19:14+00:00",
-   "summary": "Amazon’s drone delivery program is rapidly scaling up in 2026 and now the marketplace wants to introduce drone delivery in Australia. The post Amazon prepares to launch drone delivery in Australia appeared first on FreightWaves .",
+   "source": "Splash247",
+   "title": "Your 2028 newbuilds will start their loan life without a known IMO carbon price",
+   "link": "https://splash247.com/your-2028-newbuilds-will-start-their-loan-life-without-a-known-imo-carbon-price/",
+   "published": "2026-12-06T12:41:32+00:00",
+   "summary": "The IMO’s new timetable pushes compliance to 2030 and reopens the price. For lenders that is not a delay. It changes what a credit committee can know. Argyris Zafeiropoulos from Athens-based Resilience & Compliance Advisory explains. On Friday the IMO’s Marine Environment Protection Committee closed without adopting the Net-Zero Framework. Delegates head into 2027 with …",
    "via": "feed",
    "lane": "freight",
    "planning_terms": false
@@ -2135,16 +2195,6 @@
    "link": "https://splash247.com/un-chief-warns-shipping-insecurity-risks-fuelling-further-global-conflict/",
    "published": "2026-12-04T07:15:33+00:00",
    "summary": "The growing threats to merchant shipping took centre stage at the United Nations Security Council yesterday, with UN secretary-general António Guterres warning that disruption to maritime trade risks sowing the seeds of further conflict around the world. The high-level debate, convened by Liberia and chaired by its president, Joseph Nyuma Boakai, focused on protecting civilian …",
-   "via": "feed",
-   "lane": "freight",
-   "planning_terms": false
-  },
-  {
-   "source": "Splash247",
-   "title": "Splash Wrap: Another year of uncertainty beckons",
-   "link": "https://splash247.com/splash-wrap-another-year-of-uncertainty-beckons/",
-   "published": "2026-12-04T07:00:10+00:00",
-   "summary": "Shipping looks set to enter 2027 with precious little clarity over either its trading routes or its future fuels. Acrimony at the International Maritime Organization’s (IMO) headquarters in London this week saw accusations of an “oil mafia” holding up shipping’s decarbonisation legislation, with the adoption of the Net-Zero Framework delayed yet again. The wars in …",
    "via": "feed",
    "lane": "freight",
    "planning_terms": false
@@ -2464,17 +2514,17 @@
   {
    "gauge": "MAXAU",
    "km": 362.327,
-   "level_cm": 379.0,
+   "level_cm": 378.0,
    "trend": null,
-   "measured_at": "2026-12-06T11:45:00+01:00",
+   "measured_at": "2026-12-06T14:45:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "KAUB",
    "km": 546.23,
-   "level_cm": 88.0,
+   "level_cm": 87.0,
    "trend": null,
-   "measured_at": "2026-12-06T11:45:00+01:00",
+   "measured_at": "2026-12-06T14:45:00+01:00",
    "unit": "cm"
   },
   {
@@ -2482,7 +2532,7 @@
    "km": 688.0,
    "level_cm": 158.0,
    "trend": null,
-   "measured_at": "2026-12-06T11:45:00+01:00",
+   "measured_at": "2026-12-06T14:45:00+01:00",
    "unit": "cm"
   },
   {
@@ -2490,15 +2540,15 @@
    "km": 780.8,
    "level_cm": 251.0,
    "trend": null,
-   "measured_at": "2026-12-06T11:45:00+01:00",
+   "measured_at": "2026-12-06T14:45:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "EMMERICH",
    "km": 851.9,
-   "level_cm": 97.0,
+   "level_cm": 96.0,
    "trend": null,
-   "measured_at": "2026-12-06T11:45:00+01:00",
+   "measured_at": "2026-12-06T14:45:00+01:00",
    "unit": "cm"
   }
  ]
