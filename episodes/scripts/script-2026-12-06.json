@@ -1,0 +1,720 @@
+{
+  "show": "The Planning Desk",
+  "episode_title": "Ford Cologne, Defence Capacity, AI Agents",
+  "week": "2026-W49",
+  "run_date": "2026-12-06",
+  "brief_file": "news-brief-2026-12-06.md",
+  "target_runtime_sec": 900,
+  "word_count": 2587,
+  "hosts": {
+    "F": {
+      "name": "Anna",
+      "voice": "female, senior news anchor, calm, quick, warm"
+    },
+    "M": {
+      "name": "Erik",
+      "voice": "male, senior news anchor, calm, quick, dry"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 10
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-W49-01",
+        "2026-W49-T1"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Ford will stop building cars in Cologne in June 2028, and that date now sits in the plan of every supplier around the plant."
+        },
+        {
+          "speaker": "M",
+          "text": "It was one of six footprint calls this week that came with a deadline. This is The Planning Desk, the week in review."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-W49-T1",
+        "2026-W49-T2",
+        "2026-W49-T3",
+        "2026-W49-T4"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, this is The Planning Desk and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic. Our first thread is companies putting dates on factory exits and openings, and the second is Germany's defence build-out booking plants and suppliers."
+        },
+        {
+          "speaker": "M",
+          "text": "The third is A I agents, where the question moved from what they can do to who signs off. And the U S tariff notices are now formal, with a stress case on top."
+        }
+      ]
+    },
+    {
+      "id": "week_threads",
+      "type": "speech",
+      "items": [
+        "2026-W49-T1",
+        "2026-W49-01",
+        "2026-W49-21",
+        "2026-W49-05",
+        "2026-W49-04",
+        "2026-W49-09",
+        "2026-W49-02",
+        "2026-W49-T2",
+        "2026-W49-07",
+        "2026-W49-29",
+        "2026-W49-08",
+        "2026-W49-06",
+        "2026-W49-T3",
+        "2026-W49-15",
+        "2026-W49-17",
+        "2026-W49-18",
+        "2026-W49-12",
+        "2026-W49-T4",
+        "2026-W49-30"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "First thread, footprints with dates attached. Ford confirmed on Tuesday that car assembly in Cologne ends in June 2028, with about two thousand three hundred jobs affected."
+        },
+        {
+          "speaker": "M",
+          "text": "Component making stays on the site, and by Wednesday IG Metall was demanding replacement production from 2028. Suppliers get about eighteen months to re-plan, and the end state isn't settled yet."
+        },
+        {
+          "speaker": "F",
+          "text": "Also on Tuesday, Volvo cut a hundred twenty-seven of a hundred eighty jobs at Designwerk, its Swiss electric-truck unit, to put all its electric trucks on one platform."
+        },
+        {
+          "speaker": "M",
+          "text": "On Wednesday three more dates landed. Dole closes two California plants in March, La-Z-Boy aims to finish folding fifteen distribution sites into three hubs in fiscal 2028, and Lyko stops making hair care in Gothenburg."
+        },
+        {
+          "speaker": "F",
+          "text": "And on Thursday Volvo opened its seven point two billion kronor truck plant in Monterrey, Mexico, and called it a resilience move for its North American footprint."
+        },
+        {
+          "speaker": "M",
+          "text": "Every one of these decisions comes with a date. That hands suppliers, carriers and planners downstream a fixed deadline to move volumes, tooling and flows against."
+        },
+        {
+          "speaker": "F",
+          "text": "Second thread, Germany's defence build-out is booking plants, people and suppliers. Rheinmetall finished its first F-35 centre fuselage in Weeze, at a plant that cost two hundred million euros."
+        },
+        {
+          "speaker": "M",
+          "text": "Carlyle agreed to buy Stahlkontor, a tier-one defence and aerospace supplier in Hagen, to expand its capacity. Safran is putting fifty million euros and about two hundred jobs into a new site in Ludwigsburg from early 2028."
+        },
+        {
+          "speaker": "F",
+          "text": "And KNDS set about three hundred million euros for its Munich-Allach plant by 2029, with more than a thousand jobs planned. That follows last week's Hensoldt Theon line in Wetzlar and Rheinmetall's Kassel hub."
+        },
+        {
+          "speaker": "M",
+          "text": "These programmes are buying machining, electronics and skilled labour years ahead in Bavaria, Baden-Württemberg and North Rhine-Westphalia. Civil manufacturers that share those suppliers should check their 2027 to 2029 allocations now."
+        },
+        {
+          "speaker": "F",
+          "text": "Third thread, A I agents and who signs off. Gartner found only twenty-three percent of procurement chiefs see very high value from A I on purchasing costs, against thirty-four percent on staff productivity."
+        },
+        {
+          "speaker": "M",
+          "text": "A I is saving time faster than money, so sourcing teams should measure agents on price and terms, not hours. Two pieces from A R C and Supply Chain Management Review argued for risk-based review, named decision owners and a baseline finance accepts."
+        },
+        {
+          "speaker": "F",
+          "text": "Then a preprint put ordering agents built on large language models, or L L Ms, into a simulated beer game with a typhoon warning. They ordered up to about four times the extra stock of a benchmark chain and pushed cost up. Erik has the detail on the A I desk."
+        },
+        {
+          "speaker": "M",
+          "text": "The evidence this week says agents need limits, owners and outcome tests before they touch replenishment, because left alone they can turn a warning into a bullwhip."
+        },
+        {
+          "speaker": "F",
+          "text": "Last thread, the Section three oh one tariffs went from proposal to formal notice. On Wednesday the U S Trade Representative released fourteen notices, and they were published in the Federal Register on Thursday."
+        },
+        {
+          "speaker": "M",
+          "text": "For the E U the main proposal is fifteen percent, with an alternative of up to twenty if consultations fail. Switzerland faces up to fifteen percent, with the same alternative."
+        },
+        {
+          "speaker": "F",
+          "text": "Comments are still due on the fifth of January and hearings start on the twenty-fifth, with no effective date set."
+        },
+        {
+          "speaker": "M",
+          "text": "Fifteen percent is now the base case and twenty the stress case for E U and Swiss exporters, so January's sales and operations planning, or S and OP, should carry both."
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "type": "speech",
+      "items": [
+        "2026-W49-03",
+        "2026-W49-04",
+        "2026-W49-02",
+        "2026-W49-11",
+        "2026-W49-10"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "On the planning desk, a follow-up that a listener on Instagram asked us for, Black Week in Sweden. Svensk Handel had forecast thirty-four billion kronor of goods sales, and hadn't published its own outcome by Saturday."
+        },
+        {
+          "speaker": "M",
+          "text": "Payment provider Kustom counted about three point two million online purchases over Black Week. Their value came to about two point nine billion kronor."
+        },
+        {
+          "speaker": "F",
+          "text": "Value rose almost four percent on last year, while the number of purchases barely grew. And the busiest day was Sunday, with about fourteen percent more purchases than Black Friday."
+        },
+        {
+          "speaker": "M",
+          "text": "Svea Bank even saw Black Friday turnover fall about four percent. In Norway, Posten Bring handled five percent more parcels than last year, and Helthjem logged a record of about nine hundred thousand orders."
+        },
+        {
+          "speaker": "F",
+          "text": "These are checkouts and parcels, not total goods sales, so they can't confirm or refute the forecast. What they do show is demand sliding from Friday to Sunday."
+        },
+        {
+          "speaker": "M",
+          "text": "Planners who logged forecast error on top sellers should check day-level timing as much as totals, and watch returns and markdowns through mid-December before setting the January buy."
+        },
+        {
+          "speaker": "F",
+          "text": "La-Z-Boy now has an end date for its distribution overhaul. The U S furniture maker is folding fifteen distribution sites into three central hubs, due to open by April, and aims to finish in fiscal 2028."
+        },
+        {
+          "speaker": "M",
+          "text": "Fifteen nodes down to three trades delivery distance for pooled stock and fewer handling points. Nordic retailers face the same choice between one central warehouse and regional distribution centres."
+        },
+        {
+          "speaker": "F",
+          "text": "Back to Volvo's plant in Monterrey. The company says it adds capacity for the growth plans of Volvo Trucks and Mack Trucks in North America, and for Mack sales in Latin America."
+        },
+        {
+          "speaker": "M",
+          "text": "A second assembly country for the same brands lets Volvo shift volume between the U S and Mexico as tariffs and demand move. Nordic manufacturers are weighing the same dual footprint for their own U S business."
+        },
+        {
+          "speaker": "F",
+          "text": "Johnson and Johnson plans eight hundred fifty million dollars of new manufacturing in California and Puerto Rico, Manufacturing Dive reports. It's part of a wider pledge of fifty-five billion dollars for U S production, research and technology."
+        },
+        {
+          "speaker": "M",
+          "text": "Pharma keeps moving production into the U S under tariff pressure. European contract manufacturers and ingredient suppliers should expect some U S-bound volume to move onshore."
+        },
+        {
+          "speaker": "F",
+          "text": "And U S warehouse club BJ's started the first wave of a grocery range reset, dropping redundant items and adding growing lines like protein-rich snacks."
+        },
+        {
+          "speaker": "M",
+          "text": "Cutting the long tail to fund growth lines is the cheapest way to lift forecast accuracy, and it frees shelf and warehouse space as well."
+        }
+      ]
+    },
+    {
+      "id": "ai_tech",
+      "type": "speech",
+      "items": [
+        "2026-W49-12",
+        "2026-W49-13",
+        "2026-W49-14",
+        "2026-W49-19",
+        "2026-W49-16"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "On the A I desk, the typhoon preprint in full. Researchers ran L L M agents as the ordering agents in a four-tier beer game with an import port, while a typhoon warning was revised as the storm came closer."
+        },
+        {
+          "speaker": "F",
+          "text": "What did they compare against?"
+        },
+        {
+          "speaker": "M",
+          "text": "An order-up-to policy and a rule estimated from human players. The L L M agents ordered up to about four times as many extra units as a benchmark chain buffered to the expected shortage."
+        },
+        {
+          "speaker": "F",
+          "text": "Most stocked up even at the retailer and wholesaler, which the port doesn't supply directly. The warning raised cost for every L L M chain and lowered it for the best benchmark, and it's a preprint, not yet peer reviewed."
+        },
+        {
+          "speaker": "M",
+          "text": "An agent that panics on a probabilistic alert recreates the bullwhip. Any agent placing orders needs a buffer rule it can't override on its own."
+        },
+        {
+          "speaker": "F",
+          "text": "Better news from scheduling. A preprint called PACT trains one reinforcement learning policy that copes with time lags, sequence-dependent setups, machine downtime and release dates, in all sixteen combinations."
+        },
+        {
+          "speaker": "M",
+          "text": "It came within one percent of specialist policies on fourteen combinations, four of them unseen in training. In a simulated modular construction factory, its makespans were about four percent shorter than the best dispatching rule."
+        },
+        {
+          "speaker": "F",
+          "text": "Learned schedulers usually need retraining whenever a plant adds a setup rule or a maintenance window. One policy that survives those changes is what makes them usable on a real shop floor."
+        },
+        {
+          "speaker": "M",
+          "text": "At its big cloud conference, Amazon Web Services, or A W S, said customers of its Bedrock AgentCore service deployed twice as many agents in the third quarter as in the previous three quarters combined."
+        },
+        {
+          "speaker": "F",
+          "text": "It also launched A W S Context, which maps how a company's data connects, including business terms and rules. And it previewed Greenlight, which turns plain-language rules into fixed rules for agents."
+        },
+        {
+          "speaker": "M",
+          "text": "Rules engines and data maps are the cloud's answer to the oversight problem. Planning teams will need their own business rules written down before any of it helps."
+        },
+        {
+          "speaker": "F",
+          "text": "One more preprint, SupplyChain JEPA, a world model pretrained on operational data and simulators. It beat a conventional baseline on demand recovery under stockouts, early shipment-risk ranking and the choice of a replenishment plan."
+        },
+        {
+          "speaker": "M",
+          "text": "The abstract gives no effect sizes, so treat it as a direction. Models that learn from censored demand go after the planner's oldest problem, sales history that hides lost sales."
+        },
+        {
+          "speaker": "F",
+          "text": "Supply Chain Management Review also sketched where this goes, with agents acting first and planners supervising from on the loop. The planner's job shifts from running the cycle to setting the limits the agents work within."
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "type": "speech",
+      "items": [
+        "2026-W49-21",
+        "2026-W49-24",
+        "2026-W49-25",
+        "2026-W49-28"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "In management and operations, more on Designwerk. Development stops in Winterthur, future trucks will be built on a Volvo platform, and the roughly fifty remaining staff are offered jobs at Volvo Trucks."
+        },
+        {
+          "speaker": "M",
+          "text": "Suppliers to the Designwerk variants should expect their part numbers to be phased into the parts list of Volvo's common platform."
+        },
+        {
+          "speaker": "F",
+          "text": "German auto electronics supplier InTiCa Systems decided on Monday to apply for insolvency proceedings. It reported a loss equal to half its share capital and withdrew its 2026 forecast, with no word on its plants."
+        },
+        {
+          "speaker": "M",
+          "text": "A listed auto supplier filing in the same week as Ford's Cologne exit says the DACH supplier base is under strain. Single-sourced auto components need an exposure check now."
+        },
+        {
+          "speaker": "F",
+          "text": "Germany's chambers of commerce, the D I H K, heard from more than two thousand three hundred industrial firms in their location survey. They rate the policy conditions critically, with bureaucracy, energy costs and permits the biggest problems."
+        },
+        {
+          "speaker": "M",
+          "text": "Energy cost is the line network designers will feel most, in the plant-level cost models for DACH sites."
+        },
+        {
+          "speaker": "F",
+          "text": "And a study by I W Consult for the electrical industry association Z V E I sees the sector's copper need up about three hundred ninety percent by 2035, in its growth scenario."
+        },
+        {
+          "speaker": "M",
+          "text": "Lithium rises about three hundred sixty percent, driven by grids, electric cars and industrial A I. The study warns that concentrated supply chains put security of supply at risk."
+        },
+        {
+          "speaker": "F",
+          "text": "A demand curve that steep on concentrated supply argues for long-term contracts and second sources now, before component lead times start to show it."
+        }
+      ]
+    },
+    {
+      "id": "nordics_dach",
+      "type": "speech",
+      "items": [
+        "2026-W49-26",
+        "2026-W49-27",
+        "2026-W49-09",
+        "2026-W49-20"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "Over to the Nordics and DACH. Husqvarna has given notice covering a thousand white-collar jobs, the company told Jönköpings-Posten. The savings are global, but most of the roles are in Sweden."
+        },
+        {
+          "speaker": "F",
+          "text": "There's no savings figure or timeline yet. Cuts this size usually merge planning, sourcing and support across divisions, so watch for a more central supply chain planning team."
+        },
+        {
+          "speaker": "M",
+          "text": "Orkla set its targets for 2027 to 2030 at its capital markets day on Tuesday. They include eight to ten percent yearly growth in underlying operating profit, and a three-point rise in return on capital employed."
+        },
+        {
+          "speaker": "F",
+          "text": "Orkla sees room to raise volumes and improve the cost base across its ten portfolio companies, but gives no savings or plant figures. Return on capital is a capital target, so expect a push on inventory, plant use and capital spending, rather than price alone."
+        },
+        {
+          "speaker": "M",
+          "text": "Lyko is closing the hair-care plant in Gothenburg that came with Grazette, which it bought in 2021, and giving notice to thirty-one staff. The beauty retailer says it's part of a review begun in January to cut complexity and lift profitability."
+        },
+        {
+          "speaker": "F",
+          "text": "A retailer leaving manufacturing swaps plant scheduling for supplier lead times and minimum order quantities in its private-label plan, and that changes how far ahead it has to commit."
+        },
+        {
+          "speaker": "M",
+          "text": "And Fraunhofer researchers in the Lokab project are using reinforcement learning to plan civil-defence logistics when infrastructure is badly damaged. There are no results yet."
+        },
+        {
+          "speaker": "F",
+          "text": "Replanning on a broken network is where A I planners get tested outside steady-state data, so it's one to follow into next year."
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "type": "speech",
+      "items": [
+        "2026-W49-V1",
+        "2026-W49-V2",
+        "2026-W49-T3",
+        "2026-W49-12"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Two expert voices this week, both on the agents thread. Adrian Gonzalez of Talking Logistics wrote on his blog last Monday that companies are starting to deploy several A I agents across systems, business processes and trading partners."
+        },
+        {
+          "speaker": "M",
+          "text": "He frames the next problem as coordination, getting those agents to work together across systems and partners while keeping the right oversight and control."
+        },
+        {
+          "speaker": "F",
+          "text": "The beer-game preprint makes the same point from the other side, agents need limits and owners before they touch replenishment."
+        },
+        {
+          "speaker": "M",
+          "text": "Lora Cecere of Supply Chain Insights wrote on her Supply Chain Shaman blog on Saturday that most supply chains still rely on outdated, static lead times in an increasingly variable world."
+        },
+        {
+          "speaker": "F",
+          "text": "She argues that streaming market data and A I can update lead times continuously, to improve replenishment, inventory and service decisions."
+        },
+        {
+          "speaker": "M",
+          "text": "She sees the opportunity in connecting real-world lead times to the planning process, for supply chains that are more resilient and quicker to respond."
+        },
+        {
+          "speaker": "F",
+          "text": "Lead times are the input every replenishment rule rests on, agent or not, so that's a sensible place to start before any agent goes live."
+        }
+      ]
+    },
+    {
+      "id": "week_ahead",
+      "type": "speech",
+      "items": [
+        "2026-W49-F1",
+        "2026-W49-F2",
+        "2026-W49-F3",
+        "2026-W49-31",
+        "2026-W49-E1",
+        "2026-W49-E2",
+        "2026-W49-30"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Here's the week ahead, starting with the freight desk. The Rhine at Kaub dropped to ninety-two centimetres on Sunday morning, and it's closing in on the level a full channel needs."
+        },
+        {
+          "speaker": "M",
+          "text": "Drewry's Shanghai to Rotterdam rate jumped fifteen percent in a week after the December rate hikes stuck. And only six percent of Asia to Europe sea shipments arrived on time the week before."
+        },
+        {
+          "speaker": "F",
+          "text": "One more item sits at the edge of the network plan. Sweden's grid operator Svenska kraftnät is pausing new connection decisions for large power users for seven months, Dagens Industri reports."
+        },
+        {
+          "speaker": "M",
+          "text": "Projects equal to Sweden's entire power demand are already waiting in line, and the agency wants to favour applicants who build their own fossil-free power."
+        },
+        {
+          "speaker": "F",
+          "text": "Grid access is now a site-selection constraint in Sweden. Any new or electrified site in the network plan needs its connection date checked before its build date."
+        },
+        {
+          "speaker": "M",
+          "text": "On the calendar, the B M E meets in Kassel on Tuesday and Wednesday for its defence network event, on scaling Bundeswehr procurement."
+        },
+        {
+          "speaker": "F",
+          "text": "That's the buyer side of our defence thread, and the demand behind the Weeze, Ludwigsburg and Allach moves we covered earlier."
+        },
+        {
+          "speaker": "M",
+          "text": "From the fifth of January, non-U S importers of record, or their brokers, must be validated in a U S customs anti-terrorism programme."
+        },
+        {
+          "speaker": "F",
+          "text": "Nordic and DACH exporters shipping to the U S as non-resident importers have about four weeks to get that done. The same day, comments close on the Section three oh one tariff notices."
+        },
+        {
+          "speaker": "M",
+          "text": "The one thing to watch is that fifth of January. Tariff scenarios and customs paperwork both need finishing before the holidays, not after them."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-W49-T1",
+        "2026-W49-T3"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the week in review on The Planning Desk. The daily briefing is back tomorrow morning, and the next weekly review comes next Sunday."
+        },
+        {
+          "speaker": "M",
+          "text": "Put a date on your own footprint plan, and give every agent an owner. We'll see you tomorrow morning."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 10
+    }
+  ],
+  "linkedin": {
+    "page_post": "Ford ends car assembly in Cologne in June 2028, giving its suppliers about 18 months to re-plan volumes and tooling.\n\nIt was one of six footprint decisions this week that came with a date. Volvo Group cut 127 of 180 jobs at Designwerk to move to one e-truck platform and opened its Monterrey plant, and La-Z-Boy set fiscal 2028 to fold 15 distribution sites into three hubs. Each date is a re-planning deadline downstream.\n\nGermany's defence build-out kept booking capacity, with Rheinmetall in Weeze, Safran in Ludwigsburg, KNDS in Munich-Allach and Carlyle buying supplier Stahlkontor. Civil manufacturers that share machining and electronics suppliers should check their 2027 to 2029 allocations now.\n\nOn AI agents, Gartner found only 23% of procurement chiefs see very high AI value on purchasing costs, and a preprint showed LLM ordering agents over-reacting to a typhoon warning with up to four times the extra stock. Agents need limits, owners and outcome tests before they touch replenishment.\n\nWho in your team owns the buffer rule an ordering agent is not allowed to override?\n\nWatch or listen: The Planning Desk, the week in review every Sunday.\n\n#supplychain #networkdesign #aiagents",
+    "tags": [
+      "Gartner",
+      "Volvo Group",
+      "Rheinmetall"
+    ]
+  },
+  "newsletter": {
+    "subject": "Ford Cologne Exit, Defence Capacity and Who Signs Off on AI Agents",
+    "body_md": "Six companies put dates on footprint changes this week, from Ford in Cologne to Volvo in Monterrey. Meanwhile Germany's defence build-out kept booking plants and suppliers, and the AI agent debate turned to who signs off.\n\n**Footprints with dates attached**\nFord confirmed that [car assembly in Cologne ends in June 2028](https://www.produktion.de/wirtschaft/ford-stellt-autoproduktion-in-koeln-2028-ein-2300-jobs-betroffen/2777258), with about 2,300 jobs affected and components staying on site; [IG Metall now wants replacement production](https://www.autohaus.de/nachrichten/autohandel/nach-aus-fuer-koelner-ford-werk-gewerkschaft-fordert-ersatzproduktion-3944670). Volvo [cut 127 of 180 jobs at Designwerk](https://www.electrive.com/2026/12/01/volvo-subsidiary-designwerk-cuts-two-thirds-of-its-workforce/) to move to one e-truck platform and [opened its Monterrey plant](https://mfn.se/cis/a/volvo/ab-volvo-volvo-group-inaugurates-new-north-american-heavy-duty-truck-plant-in-monterrey-d4b91e44). La-Z-Boy set fiscal 2028 to [fold 15 distribution sites into three hubs](https://www.supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/). Each date is a deadline for suppliers and planners downstream.\n\n**Germany's defence build-out books capacity**\nRheinmetall's [Weeze plant finished its first F-35 centre fuselage](https://www.produktion.de/wirtschaft/f-35-hightech-fertigung-aus-300000-einzelteilen/2776315), Safran is [investing €50m in Ludwigsburg](https://www.produktion.de/ruestung-aerospace/safran-investiert-50-millionen-eur-in-ludwigsburg/2777588) and KNDS about [€300m in Munich-Allach](https://www.produktion.de/ruestung-aerospace/knds-baut-standort-allach-aus-rund-300-millionen-euro-fuer-erweiterung-und-modernisierung-in-muenchen/2778545). Civil manufacturers sharing machining and electronics suppliers should check 2027 to 2029 allocations now.\n\n**AI agents need limits and owners**\nA [Gartner survey](https://www.dcvelocity.com/finance-strategy/procurement/gartner-survey-finds-low-value-of-ai-in-procurement) finds only 23% of procurement chiefs see very high AI value on purchasing costs, against 34% on productivity. A [preprint](https://arxiv.org/abs/2611.39259v1) had LLM ordering agents over-react to a typhoon warning, ordering up to about four times the extra stock of a benchmark chain and raising cost. Any agent placing orders needs a buffer rule it can't override on its own.\n\n**Section 301: a base case and a stress case**\nThe US released [formal Section 301 notices](https://kpmg.com/us/en/taxnewsflash/news/2026/12/ustr-section-301-structural-excess-capacity-tariffs.html): 15% for the EU, up to 20% if consultations fail, and the same range for Switzerland. Comments are due 5 January and hearings start 25 January. January S&OP should carry both rates.\n\n**Black Week, followed up**\nA listener asked how Black Week landed. Payment provider Kustom saw [online purchase value up 3.8% but volume up only 0.7%](https://www.ehandel.se/sondagen-slog-black-friday-e-handel-for-287-miljarder-kronor), with Sunday busier than Black Friday. Check day-level timing, returns and markdowns before setting the January buy.\n\nNext week: the BME defence network meeting in Kassel on 8 and 9 December, and the 5 January deadline for both US customs validation and Section 301 comments."
+  },
+  "show_notes": {
+    "summary": "Ford Cologne plant closure: car assembly ends in June 2028, one of six footprint decisions this week that came with a date. Germany's defence build-out books plants and suppliers, AI agents need limits and owners, and US Section 301 notices set 15% for the EU with 20% as the stress case. Plus a Black Week follow-up, expert views from Adrian Gonzalez and Lora Cecere, and the week ahead.",
+    "sources": [
+      {
+        "title": "produktion.de: Ford stellt Autoproduktion in Köln 2028 ein",
+        "url": "https://www.produktion.de/wirtschaft/ford-stellt-autoproduktion-in-koeln-2028-ein-2300-jobs-betroffen/2777258"
+      },
+      {
+        "title": "SupplyChainBrain: Ford to end vehicle production in Germany",
+        "url": "https://www.supplychainbrain.com/industries/automotive/article/16579520/ford-to-end-vehicle-production-in-germany"
+      },
+      {
+        "title": "Autohaus: Gewerkschaft fordert Ersatzproduktion für Kölner Ford-Werk",
+        "url": "https://www.autohaus.de/nachrichten/autohandel/nach-aus-fuer-koelner-ford-werk-gewerkschaft-fordert-ersatzproduktion-3944670"
+      },
+      {
+        "title": "electrive.com: Volvo subsidiary Designwerk cuts two thirds of its workforce",
+        "url": "https://www.electrive.com/2026/12/01/volvo-subsidiary-designwerk-cuts-two-thirds-of-its-workforce/"
+      },
+      {
+        "title": "VerkehrsRundschau: Designwerk streicht zwei Drittel der Arbeitsplätze",
+        "url": "https://www.verkehrsrundschau.de/nachrichten/nfz-fuhrpark/designwerk-streicht-zwei-drittel-der-arbeitsplaetze-3944225"
+      },
+      {
+        "title": "Supply Chain Dive: Dole Packaged Foods to close plants to streamline supply chain",
+        "url": "https://www.supplychaindive.com/news/dole-packaged-foods-to-close-plants-to-streamline-supply-chain/875932/"
+      },
+      {
+        "title": "Supply Chain Dive: La-Z-Boy targets fiscal 2028 finish for distribution overhaul",
+        "url": "https://www.supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/"
+      },
+      {
+        "title": "Dagens Logistik: Lyko köpte fabriken, nu läggs den ner",
+        "url": "https://dagenslogistik.se/lyko-kopte-fabriken-nu-laggs-den-ner/"
+      },
+      {
+        "title": "Dagens Handel: Lyko varslar 31 anställda, lägger ner produktion",
+        "url": "https://www.dagenshandel.se/article/view/1259814/lyko_varslar_31_anstallda_lagger_ner_produktion"
+      },
+      {
+        "title": "AB Volvo: Volvo Group inaugurates new North American heavy-duty truck plant in Monterrey",
+        "url": "https://mfn.se/cis/a/volvo/ab-volvo-volvo-group-inaugurates-new-north-american-heavy-duty-truck-plant-in-monterrey-d4b91e44"
+      },
+      {
+        "title": "Dagens Industri: AB Volvo inviger nya jättefabriken",
+        "url": "https://www.di.se/live/ab-volvo-inviger-nya-jattefabriken/"
+      },
+      {
+        "title": "produktion.de: F-35 Hightech-Fertigung aus 300.000 Einzelteilen",
+        "url": "https://www.produktion.de/wirtschaft/f-35-hightech-fertigung-aus-300000-einzelteilen/2776315"
+      },
+      {
+        "title": "produktion.de: Carlyle übernimmt Stahlkontor",
+        "url": "https://www.produktion.de/ruestung-aerospace/carlyle-uebernimmt-stahlkontor-weichenstellung-fuer-kapazitaetsausbau-und-wachstum/2776762"
+      },
+      {
+        "title": "produktion.de: Safran investiert 50 Millionen Euro in Ludwigsburg",
+        "url": "https://www.produktion.de/ruestung-aerospace/safran-investiert-50-millionen-eur-in-ludwigsburg/2777588"
+      },
+      {
+        "title": "produktion.de: KNDS baut Standort Allach aus",
+        "url": "https://www.produktion.de/ruestung-aerospace/knds-baut-standort-allach-aus-rund-300-millionen-euro-fuer-erweiterung-und-modernisierung-in-muenchen/2778545"
+      },
+      {
+        "title": "DC Velocity: Gartner survey finds low value of AI in procurement",
+        "url": "https://www.dcvelocity.com/finance-strategy/procurement/gartner-survey-finds-low-value-of-ai-in-procurement"
+      },
+      {
+        "title": "Logistics Viewpoints: When AI agents run the supply chain, what should humans review?",
+        "url": "https://logisticsviewpoints.com/2026/12/01/when-ai-agents-run-the-supply-chain-what-should-humans-review/"
+      },
+      {
+        "title": "Supply Chain Management Review: Manufacturing AI pilots, scale-up and funding",
+        "url": "https://www.scmr.com/article/manufacturing-ai-pilots-scale-up-funding"
+      },
+      {
+        "title": "arXiv 2611.39259: LLM ordering agents and imperfect typhoon warnings",
+        "url": "https://arxiv.org/abs/2611.39259v1"
+      },
+      {
+        "title": "KPMG TaxNewsFlash: USTR Section 301 structural excess capacity tariffs",
+        "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/ustr-section-301-structural-excess-capacity-tariffs.html"
+      },
+      {
+        "title": "Federal Register: Section 301 notice for the EU, 3 December 2026",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24543.pdf"
+      },
+      {
+        "title": "Ehandel.se: Söndagen slog Black Friday, e-handel för 2,87 miljarder kronor",
+        "url": "https://www.ehandel.se/sondagen-slog-black-friday-e-handel-for-287-miljarder-kronor"
+      },
+      {
+        "title": "Svensk Handel via TT: Black Week väntas omsätta 34 miljarder",
+        "url": "https://via.tt.se/pressmeddelande/4650155/black-week-vantas-omsatta-34-miljarder-prisfusk-ar-usel-affarsstrategi?lang=sv"
+      },
+      {
+        "title": "Svensk Handel via TT: Dämpad framtidstro inför julhandeln",
+        "url": "https://via.tt.se/pressmeddelande/4657340/dampad-framtidstro-infor-julhandeln?lang=sv"
+      },
+      {
+        "title": "MT Logistikk: Pakkerush etter Black Week, fulle hentesteder",
+        "url": "https://www.mtlogistikk.no/helthjem-netthandel-posten-bring/pakkerush-etter-black-week-fulle-hentesteder/1374504"
+      },
+      {
+        "title": "Manufacturing Dive: J&J invests $850M to expand manufacturing in California and Puerto Rico",
+        "url": "https://www.manufacturingdive.com/news/jj-invests-850m-to-expand-manufacturing-in-california-puerto-rico/876251/"
+      },
+      {
+        "title": "Supply Chain Dive: BJ's launches first wave of SKU reset",
+        "url": "https://www.supplychaindive.com/news/bjs-launches-first-wave-of-sku-reset/875522/"
+      },
+      {
+        "title": "arXiv 2612.05285: PACT, one learned scheduling policy across timing rules",
+        "url": "https://arxiv.org/abs/2612.05285v1"
+      },
+      {
+        "title": "About Amazon: AWS re:Invent 2026 AI news and updates",
+        "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates?nc2=h_dsc_ex_s1"
+      },
+      {
+        "title": "Logistics Viewpoints: AWS is rebuilding enterprise computing for AI agents",
+        "url": "https://logisticsviewpoints.com/2026/12/05/aws-is-rebuilding-enterprise-computing-for-ai-agents-supply-chain-software-is-next/"
+      },
+      {
+        "title": "arXiv 2611.40608: SupplyChain-JEPA, a pretrained world model for supply chain decisions",
+        "url": "https://arxiv.org/abs/2611.40608v1"
+      },
+      {
+        "title": "Supply Chain Management Review: From human-in-the-loop to human-on-the-loop",
+        "url": "https://www.scmr.com/article/human-in-the-loop-to-human-on-the-loop-an-ai-agent-architecture-for-proactive-planning-dec"
+      },
+      {
+        "title": "finanznachrichten: InTiCa Systems SE beschließt Insolvenzantrag",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70258149-eqs-adhoc-intica-systems-se-intica-systems-se-beschliesst-antrag-auf-eroeffnung-eines-insolvenzverfahrens-verlust-in-hoehe-der-haelfte-des-grundkapita-022.htm"
+      },
+      {
+        "title": "produktion.de: Industriestandort Deutschland, was Firmen jetzt fordern",
+        "url": "https://www.produktion.de/wirtschaft/industriestandort-deutschland-was-firmen-jetzt-fordern/2777006"
+      },
+      {
+        "title": "produktion.de: Rohstoffbedarf der Elektroindustrie steigt bis 2035 drastisch",
+        "url": "https://www.produktion.de/wirtschaft/rohstoffbedarf-der-elektroindustrie-steigt-bis-2035-drastisch-lieferketten-bleiben-konzentriert/2778393"
+      },
+      {
+        "title": "Placera: Husqvarna varslar 1 000 personer",
+        "url": "https://www.placera.se/nyheter/husqvarna-varslar-1000-personer-2026-12-03"
+      },
+      {
+        "title": "Inderes: Orkla sets strategic priorities and financial targets for 2027-2030",
+        "url": "https://www.inderes.fi/en/releases/orkla-sets-strategic-priorities-and-financial-targets-for-2027-2030"
+      },
+      {
+        "title": "idw-online: Fraunhofer Lokab project",
+        "url": "http://idw-online.de/de/news881827"
+      },
+      {
+        "title": "Talking Logistics: The next challenge in agentic AI, coordination and control",
+        "url": "https://talkinglogistics.com/2026/11/30/the-next-challenge-in-agentic-ai-coordination-and-control/"
+      },
+      {
+        "title": "Supply Chain Shaman: Building resilience, start with dynamic lead time sync to market data",
+        "url": "https://www.supplychainshaman.com/building-resilience-start-with-dynamic-lead-time-sync-to-market-data/"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "The Loadstar: Shippers should brace for spot rate hikes and tighter space pre-Christmas",
+        "url": "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/"
+      },
+      {
+        "title": "The Loadstar: Ocean freight reliability on major east-west trades worsens",
+        "url": "https://theloadstar.com/ocean-freight-reliability-on-major-east-west-trades-worsens/"
+      },
+      {
+        "title": "Dagens Industri: SvK bromsar datacenter, ger förtur åt de som bygger egen el",
+        "url": "https://www.di.se/nyheter/skv-bromsar-datacenter-ger-fortur-at-de-som-bygger-egen-el/"
+      },
+      {
+        "title": "BME: Countdown läuft für das 2. BME-Netzwerktreffen Defence",
+        "url": "https://www.bme.de/news/countdown-laeuft-fuer-das-2-bme-netzwerktreffen-defence/"
+      },
+      {
+        "title": "Supply Chain Dive: CBP preps new rules for foreign businesses to import goods in 2027",
+        "url": "https://www.supplychaindive.com/news/cbp-preps-new-rules-for-foreign-businesses-to-import-goods-in-2027/876048/"
+      }
+    ]
+  }
+}

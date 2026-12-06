@@ -1,0 +1,1478 @@
+{
+  "stem": "2026-12-06",
+  "cues": [
+    {
+      "line": 0,
+      "kicker": "Cologne, Germany",
+      "headline": "Ford ends car assembly in Cologne in June 2028",
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 3,
+          "points": [
+            {
+              "name": "Cologne-Niehl",
+              "lat": 50.99,
+              "lon": 6.96,
+              "alert": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "produktion.de"
+    },
+    {
+      "line": 2,
+      "kicker": "The Planning Desk",
+      "headline": "The week in review, week 49",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Footprints with dates",
+              "detail": "Ford, Volvo, Dole, La-Z-Boy, Lyko",
+              "say": "dates on factory exits"
+            },
+            {
+              "label": "Defence capacity in Germany",
+              "detail": "Plants, people and suppliers",
+              "say": "defence build-out"
+            },
+            {
+              "label": "AI agents: who signs off",
+              "detail": "Limits, owners, outcome tests",
+              "say": "A I agents, where"
+            },
+            {
+              "label": "Section 301 notices",
+              "detail": "15% base, 20% stress case",
+              "say": "U S tariff notices"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 4,
+      "keep": true,
+      "kicker": "Made with AI",
+      "headline": "AI agents gather the news, and the voices are synthetic"
+    },
+    {
+      "line": 5,
+      "keep": true,
+      "kicker": "Threads three and four",
+      "headline": "AI agents and the US tariff notices"
+    },
+    {
+      "line": 6,
+      "kicker": "Cologne, Germany",
+      "headline": "Ford's Cologne car assembly ends in June 2028",
+      "kpis": [
+        {
+          "value": 2300,
+          "prefix": "about ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "jobs affected",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "1 Dec",
+              "detail": "Ford sets Cologne assembly exit for June 2028",
+              "say": "Ford confirmed on Tuesday"
+            },
+            {
+              "label": "1 Dec",
+              "detail": "Volvo cuts 127 of 180 jobs at Designwerk",
+              "say": "Also on Tuesday"
+            },
+            {
+              "label": "2 Dec",
+              "detail": "Dole, La-Z-Boy and Lyko set dates",
+              "say": "three more dates landed"
+            },
+            {
+              "label": "3 Dec",
+              "detail": "Volvo opens its Monterrey truck plant",
+              "say": "Volvo opened"
+            }
+          ]
+        }
+      },
+      "source": "produktion.de"
+    },
+    {
+      "line": 7,
+      "keep": true,
+      "kicker": "IG Metall",
+      "headline": "Components stay, and the union wants new work from 2028",
+      "kpis": [
+        {
+          "value": 18,
+          "prefix": "about ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "months for suppliers to re-plan"
+        }
+      ],
+      "source": "Autohaus"
+    },
+    {
+      "line": 8,
+      "keep": true,
+      "kicker": "Winterthur, Switzerland",
+      "headline": "Volvo puts all its electric trucks on one platform",
+      "kpis": [
+        {
+          "value": 127,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "of 180 Designwerk jobs cut",
+          "accent": true
+        }
+      ],
+      "source": "electrive.com"
+    },
+    {
+      "line": 9,
+      "keep": true,
+      "kicker": "Dole, La-Z-Boy, Lyko",
+      "headline": "Three more footprint dates in one day",
+      "sub": "Dole closes two California plants in March. Lyko stops making hair care in Gothenburg.",
+      "kpis": [
+        {
+          "value": 15,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "La-Z-Boy distribution sites"
+        },
+        {
+          "value": 3,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "hubs by fiscal 2028",
+          "accent": true
+        }
+      ],
+      "source": "Supply Chain Dive"
+    },
+    {
+      "line": 10,
+      "keep": true,
+      "kicker": "Monterrey, Mexico",
+      "headline": "Volvo opens a 7.2 billion kronor truck plant",
+      "kpis": [
+        {
+          "value": 7.2,
+          "prefix": "",
+          "suffix": " bn SEK",
+          "decimals": 1,
+          "label": "investment"
+        }
+      ],
+      "source": "Dagens Industri"
+    },
+    {
+      "line": 11,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Every date is a deadline to re-plan volumes, tooling and flows"
+    },
+    {
+      "line": 12,
+      "kicker": "Weeze, Germany",
+      "headline": "Rheinmetall's Weeze plant delivers its first F-35 fuselage",
+      "kpis": [
+        {
+          "value": 200,
+          "prefix": "€",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "Weeze plant cost"
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 2,
+          "points": [
+            {
+              "name": "Weeze",
+              "lat": 51.63,
+              "lon": 6.2,
+              "alert": true
+            },
+            {
+              "name": "Hagen",
+              "lat": 51.36,
+              "lon": 7.47
+            },
+            {
+              "name": "Wetzlar",
+              "lat": 50.56,
+              "lon": 8.5,
+              "muted": true
+            },
+            {
+              "name": "Kassel",
+              "lat": 51.32,
+              "lon": 9.5,
+              "muted": true
+            },
+            {
+              "name": "Ludwigsburg",
+              "lat": 48.9,
+              "lon": 9.19
+            },
+            {
+              "name": "Munich-Allach",
+              "lat": 48.19,
+              "lon": 11.46
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "produktion.de"
+    },
+    {
+      "line": 13,
+      "keep": true,
+      "kicker": "Hagen and Ludwigsburg",
+      "headline": "Carlyle buys Stahlkontor, Safran builds in Ludwigsburg",
+      "kpis": [
+        {
+          "value": 50,
+          "prefix": "€",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "Safran Ludwigsburg site"
+        },
+        {
+          "value": 200,
+          "prefix": "about ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "jobs from early 2028"
+        }
+      ],
+      "source": "produktion.de"
+    },
+    {
+      "line": 14,
+      "keep": true,
+      "kicker": "Munich-Allach",
+      "headline": "KNDS puts about €300m into Allach by 2029",
+      "kpis": [
+        {
+          "value": 300,
+          "prefix": "about €",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "KNDS Allach expansion"
+        },
+        {
+          "value": 1000,
+          "prefix": "over ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "jobs planned"
+        }
+      ],
+      "source": "produktion.de"
+    },
+    {
+      "line": 15,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Check your 2027 to 2029 supplier allocations now",
+      "sub": "Machining, electronics and skilled labour are being booked years ahead in Bavaria, Baden-Württemberg and NRW."
+    },
+    {
+      "line": 16,
+      "kicker": "Gartner survey",
+      "headline": "AI saves procurement time faster than money",
+      "kpis": [
+        {
+          "value": 23,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "CPOs: very high value on costs",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Procurement chiefs reporting very high AI value, %",
+          "items": [
+            {
+              "label": "Purchasing costs",
+              "value": 23,
+              "highlight": true
+            },
+            {
+              "label": "Staff productivity",
+              "value": 34
+            }
+          ],
+          "suffix": "%"
+        }
+      },
+      "source": "Gartner via DC Velocity"
+    },
+    {
+      "line": 17,
+      "keep": true,
+      "kicker": "For sourcing teams",
+      "headline": "Measure agents on price and terms, not hours"
+    },
+    {
+      "line": 17,
+      "at": "Two pieces from",
+      "kicker": "ARC and SCMR",
+      "headline": "Review by risk, name owners, agree a baseline with finance",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Risk-based review",
+              "say": "risk-based review"
+            },
+            {
+              "label": "Named decision owners",
+              "say": "named decision owners"
+            },
+            {
+              "label": "Baseline finance accepts",
+              "say": "a baseline finance accepts"
+            }
+          ]
+        }
+      },
+      "source": "Logistics Viewpoints, SCMR"
+    },
+    {
+      "line": 18,
+      "kicker": "arXiv preprint",
+      "headline": "LLM ordering agents over-react to a typhoon warning",
+      "kpis": [
+        {
+          "value": 4,
+          "prefix": "up to ",
+          "suffix": "x",
+          "decimals": 0,
+          "label": "extra stock vs benchmark chain",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Extra units ordered, benchmark = 1",
+          "items": [
+            {
+              "label": "Benchmark chain",
+              "value": 1
+            },
+            {
+              "label": "LLM agents, up to",
+              "value": 4,
+              "highlight": true
+            }
+          ],
+          "suffix": "x"
+        }
+      },
+      "source": "arXiv 2611.39259"
+    },
+    {
+      "line": 19,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Limits, owners and outcome tests before agents touch orders"
+    },
+    {
+      "line": 20,
+      "kicker": "Washington, US",
+      "headline": "Section 301 tariffs move from proposal to formal notice",
+      "kpis": [
+        {
+          "value": 14,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "formal notices released"
+        }
+      ],
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "2 Dec",
+              "detail": "USTR releases 14 notices",
+              "say": "released fourteen notices"
+            },
+            {
+              "label": "3 Dec",
+              "detail": "Published in the Federal Register",
+              "say": "Federal Register"
+            },
+            {
+              "label": "5 Jan",
+              "detail": "Comments due",
+              "say": "fifth of January"
+            },
+            {
+              "label": "25 Jan",
+              "detail": "Hearings begin",
+              "say": "twenty-fifth"
+            }
+          ]
+        }
+      },
+      "source": "KPMG"
+    },
+    {
+      "line": 21,
+      "keep": true,
+      "kicker": "EU and Switzerland",
+      "headline": "15% is the main proposal, up to 20% if consultations fail",
+      "kpis": [
+        {
+          "value": 15,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "EU main proposal"
+        },
+        {
+          "value": 20,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "alternative, up to",
+          "accent": true
+        }
+      ],
+      "source": "KPMG"
+    },
+    {
+      "line": 23,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "January S&OP should carry both 15% and 20%"
+    },
+    {
+      "line": 24,
+      "kicker": "Black Week, Sweden",
+      "headline": "A listener asked: how did Black Week land?",
+      "sub": "Svensk Handel had not published its own outcome by Saturday.",
+      "kpis": [
+        {
+          "value": 34,
+          "prefix": "",
+          "suffix": " bn SEK",
+          "decimals": 0,
+          "label": "Svensk Handel forecast"
+        }
+      ],
+      "source": "Svensk Handel"
+    },
+    {
+      "line": 25,
+      "kicker": "Kustom payment data",
+      "headline": "About 3.2 million online purchases over Black Week",
+      "kpis": [
+        {
+          "value": 3.2,
+          "prefix": "about ",
+          "suffix": "m",
+          "decimals": 1,
+          "label": "online purchases"
+        },
+        {
+          "value": 2.9,
+          "prefix": "about ",
+          "suffix": " bn SEK",
+          "decimals": 1,
+          "label": "value"
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Online purchases, Black Friday = 100",
+          "items": [
+            {
+              "label": "Black Friday",
+              "value": 100
+            },
+            {
+              "label": "Sunday",
+              "value": 114,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "Kustom via Ehandel.se"
+    },
+    {
+      "line": 26,
+      "keep": true,
+      "kicker": "Kustom payment data",
+      "headline": "Value up, volume flat, and Sunday beat Black Friday",
+      "kpis": [
+        {
+          "value": 4,
+          "prefix": "almost +",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "value vs last year"
+        },
+        {
+          "value": 14,
+          "prefix": "+",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "Sunday purchases vs Black Friday",
+          "accent": true
+        }
+      ],
+      "source": "Kustom via Ehandel.se"
+    },
+    {
+      "line": 27,
+      "keep": true,
+      "kicker": "Svea Bank and Norway",
+      "headline": "Black Friday turnover fell, Norway's parcels rose",
+      "kpis": [
+        {
+          "value": 4,
+          "prefix": "about -",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "Svea Bank Black Friday turnover",
+          "accent": true
+        },
+        {
+          "value": 5,
+          "prefix": "+",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "Posten Bring parcels"
+        }
+      ],
+      "source": "Ehandel.se, MT Logistikk"
+    },
+    {
+      "line": 28,
+      "keep": true,
+      "kicker": "Read with care",
+      "headline": "Checkouts and parcels can't settle the 34 billion forecast"
+    },
+    {
+      "line": 29,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Check day-level timing, returns and markdowns before January"
+    },
+    {
+      "line": 30,
+      "kicker": "La-Z-Boy, US",
+      "headline": "15 distribution sites become 3 hubs by fiscal 2028",
+      "kpis": [
+        {
+          "value": 15,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "distribution sites today"
+        },
+        {
+          "value": 3,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "central hubs",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Distribution sites",
+          "items": [
+            {
+              "label": "Before",
+              "value": 15
+            },
+            {
+              "label": "After",
+              "value": 3,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "Supply Chain Dive"
+    },
+    {
+      "line": 31,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Pooled stock and fewer handling points, longer delivery distance"
+    },
+    {
+      "line": 32,
+      "kicker": "Monterrey, Mexico",
+      "headline": "Volvo's new truck plant serves North and Latin America",
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 10,
+          "points": [
+            {
+              "name": "Monterrey",
+              "lat": 25.69,
+              "lon": -100.32,
+              "alert": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "AB Volvo"
+    },
+    {
+      "line": 33,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "A second assembly country lets volume follow tariffs and demand"
+    },
+    {
+      "line": 34,
+      "kicker": "Johnson & Johnson",
+      "headline": "$850m for new plants in California and Puerto Rico",
+      "kpis": [
+        {
+          "value": 850,
+          "prefix": "$",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "new manufacturing"
+        },
+        {
+          "value": 55,
+          "prefix": "$",
+          "suffix": "bn",
+          "decimals": 0,
+          "label": "US production pledge"
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 6,
+          "points": [
+            {
+              "name": "California",
+              "lat": 36.78,
+              "lon": -119.42
+            },
+            {
+              "name": "Puerto Rico",
+              "lat": 18.22,
+              "lon": -66.59,
+              "alert": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "Manufacturing Dive"
+    },
+    {
+      "line": 35,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Expect some US-bound pharma volume to move onshore"
+    },
+    {
+      "line": 36,
+      "kicker": "BJ's Wholesale Club",
+      "headline": "BJ's starts the first wave of a grocery range reset",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Drop redundant grocery items",
+              "say": "dropping redundant items"
+            },
+            {
+              "label": "Add growing lines",
+              "say": "adding growing lines"
+            },
+            {
+              "label": "Protein-rich snacks",
+              "say": "protein-rich snacks"
+            }
+          ]
+        }
+      },
+      "source": "Supply Chain Dive"
+    },
+    {
+      "line": 37,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Cut the long tail to fund growth lines"
+    },
+    {
+      "line": 38,
+      "kicker": "arXiv preprint",
+      "headline": "LLM agents run a beer game under a typhoon warning",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "Import port",
+              "say": "import port"
+            },
+            {
+              "label": "Typhoon warning",
+              "say": "typhoon warning was revised"
+            },
+            {
+              "label": "Storm comes closer",
+              "say": "storm came closer"
+            }
+          ]
+        }
+      },
+      "source": "arXiv 2611.39259"
+    },
+    {
+      "line": 40,
+      "kicker": "Against two benchmarks",
+      "headline": "Up to 4x the extra stock of a buffered benchmark chain",
+      "kpis": [
+        {
+          "value": 4,
+          "prefix": "up to ",
+          "suffix": "x",
+          "decimals": 0,
+          "label": "extra units vs benchmark",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Extra units ordered, benchmark = 1",
+          "items": [
+            {
+              "label": "Benchmark chain",
+              "value": 1
+            },
+            {
+              "label": "LLM agents, up to",
+              "value": 4,
+              "highlight": true
+            }
+          ],
+          "suffix": "x"
+        }
+      },
+      "source": "arXiv 2611.39259"
+    },
+    {
+      "line": 41,
+      "keep": true,
+      "kicker": "Not peer reviewed",
+      "headline": "Stockpiling even where the port doesn't deliver, and higher cost"
+    },
+    {
+      "line": 42,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Give ordering agents a buffer rule they can't override"
+    },
+    {
+      "line": 43,
+      "kicker": "arXiv preprint, PACT",
+      "headline": "One learned scheduler for 16 rule combinations",
+      "kpis": [
+        {
+          "value": 16,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "rule combinations covered"
+        }
+      ],
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Minimum time lags",
+              "say": "time lags"
+            },
+            {
+              "label": "Sequence-dependent setups",
+              "say": "sequence-dependent setups"
+            },
+            {
+              "label": "Machine downtime",
+              "say": "machine downtime"
+            },
+            {
+              "label": "Release dates",
+              "say": "release dates"
+            }
+          ]
+        }
+      },
+      "source": "arXiv 2612.05285"
+    },
+    {
+      "line": 44,
+      "kicker": "Modular construction factory",
+      "headline": "About 4% shorter makespans than the best dispatching rule",
+      "kpis": [
+        {
+          "value": 1,
+          "prefix": "within ",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "of specialists on 14 combinations"
+        },
+        {
+          "value": 4,
+          "prefix": "about -",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "makespan vs best dispatching rule",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Makespan, best dispatching rule = 100",
+          "items": [
+            {
+              "label": "Best dispatching rule",
+              "value": 100
+            },
+            {
+              "label": "PACT",
+              "value": 96,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "arXiv 2612.05285"
+    },
+    {
+      "line": 45,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "No retraining when the plant adds a setup rule"
+    },
+    {
+      "line": 46,
+      "kicker": "Amazon Web Services",
+      "headline": "AgentCore agent deployments doubled in Q3, AWS says",
+      "kpis": [
+        {
+          "value": 2,
+          "prefix": "",
+          "suffix": "x",
+          "decimals": 0,
+          "label": "Q3 agents vs prior three quarters",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Agents deployed, prior three quarters = 1",
+          "items": [
+            {
+              "label": "Prior three quarters",
+              "value": 1
+            },
+            {
+              "label": "Q3 2026",
+              "value": 2,
+              "highlight": true
+            }
+          ],
+          "suffix": "x"
+        }
+      },
+      "source": "About Amazon"
+    },
+    {
+      "line": 47,
+      "kicker": "AWS launches",
+      "headline": "A data map and a rules layer for agents",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "AWS Context",
+              "detail": "Maps how company data connects",
+              "say": "A W S Context"
+            },
+            {
+              "label": "Greenlight, preview",
+              "detail": "Plain-language rules become fixed rules",
+              "say": "Greenlight"
+            }
+          ]
+        }
+      },
+      "source": "About Amazon"
+    },
+    {
+      "line": 48,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Write your business rules down first"
+    },
+    {
+      "line": 49,
+      "kicker": "arXiv preprint",
+      "headline": "A pretrained world model for supply chain decisions",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Demand recovery under stockouts",
+              "say": "demand recovery under stockouts"
+            },
+            {
+              "label": "Early shipment-risk ranking",
+              "say": "early shipment-risk ranking"
+            },
+            {
+              "label": "Choosing a replenishment plan",
+              "say": "replenishment plan"
+            }
+          ]
+        }
+      },
+      "source": "arXiv 2611.40608"
+    },
+    {
+      "line": 50,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Learning from censored demand, the lost-sales problem",
+      "sub": "The abstract gives no effect sizes."
+    },
+    {
+      "line": 51,
+      "kicker": "Supply Chain Management Review",
+      "headline": "From human-in-the-loop to human-on-the-loop",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "Agents act first",
+              "say": "agents acting first"
+            },
+            {
+              "label": "Planners supervise",
+              "say": "planners supervising"
+            },
+            {
+              "label": "Planners set the limits",
+              "say": "setting the limits"
+            }
+          ]
+        }
+      },
+      "source": "SCMR"
+    },
+    {
+      "line": 52,
+      "kicker": "Winterthur, Switzerland",
+      "headline": "Designwerk development stops, trucks move to a Volvo platform",
+      "kpis": [
+        {
+          "value": 127,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "of 180 jobs cut",
+          "accent": true
+        },
+        {
+          "value": 50,
+          "prefix": "about ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "staff offered Volvo Trucks jobs"
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Designwerk jobs",
+          "items": [
+            {
+              "label": "Before",
+              "value": 180
+            },
+            {
+              "label": "Cut",
+              "value": 127,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "electrive.com"
+    },
+    {
+      "line": 53,
+      "keep": true,
+      "kicker": "For suppliers",
+      "headline": "Designwerk part numbers move onto Volvo's common parts list"
+    },
+    {
+      "line": 54,
+      "kicker": "InTiCa Systems, Germany",
+      "headline": "Auto electronics supplier InTiCa files for insolvency",
+      "sub": "Loss equal to half its share capital, 2026 forecast withdrawn, no word on its plants.",
+      "kpis": [
+        {
+          "value": 50,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "of share capital lost",
+          "accent": true
+        }
+      ],
+      "source": "InTiCa Systems"
+    },
+    {
+      "line": 55,
+      "kicker": "For planners",
+      "headline": "Check exposure on single-sourced auto components now"
+    },
+    {
+      "line": 56,
+      "kicker": "DIHK location survey",
+      "headline": "More than 2,300 German industrial firms rate the location critically",
+      "kpis": [
+        {
+          "value": 2300,
+          "prefix": "over ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "industrial firms surveyed"
+        }
+      ],
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Bureaucracy",
+              "say": "bureaucracy"
+            },
+            {
+              "label": "Energy costs",
+              "say": "energy costs"
+            },
+            {
+              "label": "Permits",
+              "say": "permits"
+            }
+          ]
+        }
+      },
+      "source": "produktion.de"
+    },
+    {
+      "line": 57,
+      "keep": true,
+      "kicker": "For network designers",
+      "headline": "Energy cost is the line plant cost models feel most"
+    },
+    {
+      "line": 58,
+      "kicker": "ZVEI study by IW Consult",
+      "headline": "Electrical industry copper need up about 390% by 2035",
+      "kpis": [
+        {
+          "value": 390,
+          "prefix": "+",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "copper need by 2035 vs 2024",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Growth in need by 2035 vs 2024, growth scenario, %",
+          "items": [
+            {
+              "label": "Copper",
+              "value": 390,
+              "highlight": true
+            },
+            {
+              "label": "Lithium",
+              "value": 360
+            }
+          ],
+          "suffix": "%"
+        }
+      },
+      "source": "ZVEI / IW Consult"
+    },
+    {
+      "line": 59,
+      "keep": true,
+      "kicker": "Concentrated supply",
+      "headline": "Lithium up about 360%, and supply chains are concentrated",
+      "kpis": [
+        {
+          "value": 360,
+          "prefix": "+",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "lithium need by 2035"
+        }
+      ]
+    },
+    {
+      "line": 60,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Long-term contracts and second sources, before lead times move"
+    },
+    {
+      "line": 61,
+      "kicker": "Husqvarna, Sweden",
+      "headline": "Husqvarna gives notice covering 1,000 white-collar jobs",
+      "sub": "Savings are global, but most roles are in Sweden. No savings figure or timeline yet.",
+      "kpis": [
+        {
+          "value": 1000,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "salaried roles under notice",
+          "accent": true
+        }
+      ],
+      "source": "Jönköpings-Posten via Placera"
+    },
+    {
+      "line": 62,
+      "kicker": "For planners",
+      "headline": "Watch for a more central supply chain planning team"
+    },
+    {
+      "line": 63,
+      "kicker": "Orkla, Norway",
+      "headline": "Orkla sets its 2027 to 2030 targets",
+      "kpis": [
+        {
+          "value": 3,
+          "prefix": "+",
+          "suffix": " pts",
+          "decimals": 0,
+          "label": "return on capital employed",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "8 to 10% yearly profit growth",
+              "say": "eight to ten percent"
+            },
+            {
+              "label": "+3 points return on capital employed",
+              "say": "three-point rise"
+            }
+          ]
+        }
+      },
+      "source": "Orkla"
+    },
+    {
+      "line": 64,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "A capital target means pressure on inventory, plants and capex",
+      "sub": "Ten portfolio companies, no savings or plant figures given."
+    },
+    {
+      "line": 65,
+      "kicker": "Gothenburg, Sweden",
+      "headline": "Lyko closes the hair-care plant it bought in 2021",
+      "kpis": [
+        {
+          "value": 31,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "staff given notice"
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 3,
+          "points": [
+            {
+              "name": "Gothenburg",
+              "lat": 57.71,
+              "lon": 11.97,
+              "alert": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "Dagens Logistik"
+    },
+    {
+      "line": 66,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "From plant scheduling to supplier lead times and MOQs"
+    },
+    {
+      "line": 67,
+      "kicker": "Fraunhofer, Lokab project",
+      "headline": "Reinforcement learning to plan logistics on a broken network",
+      "sub": "Civil-defence logistics when infrastructure is badly damaged. No results yet.",
+      "source": "Fraunhofer"
+    },
+    {
+      "line": 69,
+      "visual": {
+        "template": "voice",
+        "props": {
+          "name": "Adrian Gonzalez",
+          "role": "Talking Logistics",
+          "where": "Blog, 30 November",
+          "text": "As companies deploy several AI agents across systems, processes and partners, the next challenge is coordinating them and keeping control."
+        }
+      }
+    },
+    {
+      "line": 70,
+      "keep": true,
+      "kicker": "Agentic AI",
+      "headline": "The next hurdle is coordination, oversight and control"
+    },
+    {
+      "line": 72,
+      "visual": {
+        "template": "voice",
+        "props": {
+          "name": "Lora Cecere",
+          "role": "Supply Chain Insights",
+          "where": "Supply Chain Shaman blog, 5 December",
+          "text": "Most supply chains rely on outdated, static lead times. Streaming market data and AI can update them continuously."
+        }
+      }
+    },
+    {
+      "line": 74,
+      "keep": true,
+      "kicker": "Dynamic lead times",
+      "headline": "Connect real-world lead times to the planning process"
+    },
+    {
+      "line": 75,
+      "kicker": "For planners",
+      "headline": "Fix the lead-time input before any agent goes live"
+    },
+    {
+      "line": 76,
+      "kicker": "Freight desk",
+      "headline": "Rhine low, Asia rates up, ships late",
+      "kpis": [
+        {
+          "value": 92,
+          "prefix": "",
+          "suffix": " cm",
+          "decimals": 0,
+          "label": "Rhine at Kaub, 6 Dec",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Rhine at Kaub 92 cm",
+              "say": "ninety-two centimetres"
+            },
+            {
+              "label": "Shanghai-Rotterdam +15% in a week",
+              "say": "fifteen percent"
+            },
+            {
+              "label": "6% of Asia-Europe shipments on time",
+              "say": "six percent"
+            }
+          ]
+        }
+      },
+      "source": "Pegelonline, Drewry, WiseTech"
+    },
+    {
+      "line": 77,
+      "keep": true,
+      "kicker": "Freight desk",
+      "headline": "Rates jump and reliability slides on Asia-Europe",
+      "kpis": [
+        {
+          "value": 15,
+          "prefix": "+",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "Shanghai-Rotterdam, week on week"
+        },
+        {
+          "value": 6,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "Asia-Europe shipments on time",
+          "accent": true
+        }
+      ],
+      "source": "The Loadstar"
+    },
+    {
+      "line": 78,
+      "kicker": "Svenska kraftnät, Sweden",
+      "headline": "Seven-month pause on big grid connections",
+      "kpis": [
+        {
+          "value": 7,
+          "prefix": "",
+          "suffix": " months",
+          "decimals": 0,
+          "label": "pause on new decisions",
+          "accent": true
+        }
+      ],
+      "source": "Dagens Industri"
+    },
+    {
+      "line": 79,
+      "kicker": "Svenska kraftnät, Sweden",
+      "headline": "The queue already equals Sweden's entire power demand",
+      "sub": "Priority for applicants who build their own fossil-free power."
+    },
+    {
+      "line": 80,
+      "kicker": "For planners",
+      "headline": "Check the grid connection date before the build date"
+    },
+    {
+      "line": 81,
+      "kicker": "Kassel, Germany",
+      "headline": "BME defence network meeting, 8 and 9 December",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "8-9 Dec",
+              "detail": "BME Netzwerktreffen Defence, Kassel",
+              "say": "Tuesday and Wednesday"
+            },
+            {
+              "label": "5 Jan",
+              "detail": "US customs validation for non-US importers",
+              "say": "fifth of January"
+            },
+            {
+              "label": "5 Jan",
+              "detail": "Section 301 comments close",
+              "say": "comments close"
+            }
+          ]
+        }
+      },
+      "source": "BME"
+    },
+    {
+      "line": 83,
+      "keep": true,
+      "kicker": "US Customs and Border Protection",
+      "headline": "Non-US importers of record must be validated from 5 January",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "line": 84,
+      "keep": true,
+      "kicker": "Nordic and DACH exporters",
+      "headline": "About four weeks to get validated",
+      "kpis": [
+        {
+          "value": 4,
+          "prefix": "about ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "weeks to the deadline",
+          "accent": true
+        }
+      ]
+    },
+    {
+      "line": 85,
+      "keep": true,
+      "kicker": "One thing to watch",
+      "headline": "5 January, tariff scenarios and customs paperwork"
+    },
+    {
+      "line": 86,
+      "kicker": "The Planning Desk",
+      "headline": "Daily briefing back tomorrow, weekly review next Sunday"
+    }
+  ]
+}
