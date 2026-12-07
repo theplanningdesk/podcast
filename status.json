@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-07T03:13:01.224184+00:00",
+ "fetched_at": "2026-12-07T12:03:29.189610+00:00",
  "window_days": 8,
- "sources_ok": 71,
+ "sources_ok": 74,
  "sources_total": 75,
  "sources": [
   {
@@ -11,7 +11,7 @@
    "method": "feed https://www.supplychainbrain.com/rss/articles",
    "items": 20,
    "error": null,
-   "raw_items": 36,
+   "raw_items": 38,
    "lane": "planning"
   },
   {
@@ -29,7 +29,7 @@
    "url": "https://www.supplychaindive.com/feeds/news/",
    "ok": true,
    "method": "feed https://www.supplychaindive.com/feeds/news/",
-   "items": 10,
+   "items": 9,
    "error": null,
    "raw_items": 10,
    "lane": "planning"
@@ -49,7 +49,7 @@
    "url": "https://www.manufacturingdive.com/feeds/news/",
    "ok": true,
    "method": "feed https://www.manufacturingdive.com/feeds/news/",
-   "items": 10,
+   "items": 9,
    "error": null,
    "raw_items": 10,
    "lane": "planning"
@@ -81,7 +81,7 @@
    "method": "feed https://scm.dk/feeds/articles",
    "items": 20,
    "error": null,
-   "raw_items": 42,
+   "raw_items": 50,
    "lane": "planning"
   },
   {
@@ -109,7 +109,7 @@
    "url": "https://www.bme.de/news/",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 4,
+   "items": 5,
    "error": null,
    "raw_items": 24,
    "lane": "planning"
@@ -126,20 +126,22 @@
   },
   {
    "source": "produktion.de",
-   "url": "https://www.produktion.de/rss",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://www.produktion.de/rss: no feed and no article links; https://www.produktion.de/rss: HTTPError; https://www.produktion.de/: no feed and no article links",
+   "url": "https://www.produktion.de/",
+   "ok": true,
+   "method": "page links (articles opened for dates)",
+   "items": 6,
+   "error": null,
+   "raw_items": 31,
    "lane": "planning"
   },
   {
    "source": "Ny Teknik",
-   "url": "https://www.nyteknik.se/rss",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://www.nyteknik.se/rss: no feed and no article links; https://www.nyteknik.se/: no feed and no article links",
+   "url": "https://www.nyteknik.se/",
+   "ok": true,
+   "method": "page links (articles opened for dates)",
+   "items": 3,
+   "error": null,
+   "raw_items": 40,
    "lane": "planning"
   },
   {
@@ -165,11 +167,10 @@
   {
    "source": "arXiv (planning and OR preprints)",
    "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22supply%20chain%22%20OR%20ti%3Ainventory%20OR%20ti%3A%22lot%20sizing%22%20OR%20ti%3A%22production%20planning%22%20OR%20ti%3A%22production%20scheduling%22%20OR%20ti%3A%22demand%20forecasting%22%20OR%20ti%3A%22sales%20and%20operations%22%20OR%20ti%3A%22job%20shop%22%20OR%20ti%3A%22network%20design%22%20OR%20ti%3A%22facility%20location%22%20OR%20ti%3Areplenishment%20OR%20ti%3Anewsvendor%20OR%20ti%3A%22safety%20stock%22%20OR%20ti%3A%22capacity%20planning%22%20OR%20ti%3A%22multi-echelon%22%20OR%20ti%3Aprocurement%29%20AND%20%28cat%3Amath.OC%20OR%20cat%3Acs.AI%20OR%20cat%3Acs.LG%20OR%20cat%3Acs.MA%20OR%20cat%3Astat.ML%20OR%20cat%3Astat.AP%20OR%20cat%3Aecon.GN%20OR%20cat%3Aecon.EM%20OR%20cat%3Aeess.SY%20OR%20cat%3Aq-fin.RM%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
-   "ok": true,
-   "method": "feed https://export.arxiv.org/api/query?search_query=%28ti%3A%22supply%20chain%22%20OR%20ti%3Ainventory%20OR%20ti%3A%22lot%20sizing%22%20OR%20ti%3A%22production%20planning%22%20OR%20ti%3A%22production%20scheduling%22%20OR%20ti%3A%22demand%20forecasting%22%20OR%20ti%3A%22sales%20and%20operations%22%20OR%20ti%3A%22job%20shop%22%20OR%20ti%3A%22network%20design%22%20OR%20ti%3A%22facility%20location%22%20OR%20ti%3Areplenishment%20OR%20ti%3Anewsvendor%20OR%20ti%3A%22safety%20stock%22%20OR%20ti%3A%22capacity%20planning%22%20OR%20ti%3A%22multi-echelon%22%20OR%20ti%3Aprocurement%29%20AND%20%28cat%3Amath.OC%20OR%20cat%3Acs.AI%20OR%20cat%3Acs.LG%20OR%20cat%3Acs.MA%20OR%20cat%3Astat.ML%20OR%20cat%3Astat.AP%20OR%20cat%3Aecon.GN%20OR%20cat%3Aecon.EM%20OR%20cat%3Aeess.SY%20OR%20cat%3Aq-fin.RM%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
-   "items": 10,
-   "error": null,
-   "raw_items": 10,
+   "ok": false,
+   "method": null,
+   "items": 0,
+   "error": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22supply%20chain%22%20OR%20ti%3Ainventory%20OR%20ti%3A%22lot%20sizing%22%20OR%20ti%3A%22production%20planning%22%20OR%20ti%3A%22production%20sc",
    "lane": "planning"
   },
   {
@@ -187,9 +188,9 @@
    "url": "https://talkinglogistics.com/",
    "ok": true,
    "method": "feed https://talkinglogistics.com/feed/",
-   "items": 3,
+   "items": 4,
    "error": null,
-   "raw_items": 3,
+   "raw_items": 4,
    "lane": "planning"
   },
   {
@@ -207,9 +208,9 @@
    "url": "https://news.sap.com/",
    "ok": true,
    "method": "feed https://news.sap.com/feed/",
-   "items": 7,
+   "items": 9,
    "error": null,
-   "raw_items": 7,
+   "raw_items": 9,
    "lane": "planning"
   },
   {
@@ -219,7 +220,7 @@
    "method": "feed https://techxplore.com/rss-feed/business-tech-news/",
    "items": 1,
    "error": null,
-   "raw_items": 17,
+   "raw_items": 18,
    "lane": "management"
   },
   {
@@ -245,10 +246,11 @@
   {
    "source": "idw-online (DACH research)",
    "url": "https://idw-online.de/de/pressreleasesrss",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP",
+   "ok": true,
+   "method": "feed https://idw-online.de/de/pressreleasesrss",
+   "items": 6,
+   "error": null,
+   "raw_items": 405,
    "lane": "management"
   },
   {
@@ -268,7 +270,7 @@
    "method": "feed https://theconversation.com/uk/business/articles.atom",
    "items": 1,
    "error": null,
-   "raw_items": 6,
+   "raw_items": 7,
    "lane": "management"
   },
   {
@@ -316,9 +318,9 @@
    "url": "https://via.tt.se/rss/releases/latest?publisherId=2732851",
    "ok": true,
    "method": "feed https://via.tt.se/rss/releases/latest?publisherId=2732851",
-   "items": 2,
+   "items": 3,
    "error": null,
-   "raw_items": 2,
+   "raw_items": 3,
    "lane": "management"
   },
   {
@@ -346,7 +348,7 @@
    "url": "https://www.finanznachrichten.de/rss-aktien-adhoc/",
    "ok": true,
    "method": "feed https://www.finanznachrichten.de/rss-aktien-adhoc/",
-   "items": 2,
+   "items": 1,
    "error": null,
    "raw_items": 20,
    "lane": "management"
@@ -448,7 +450,7 @@
    "method": "feed https://mfn.se/all/a/essity.rss",
    "items": 2,
    "error": null,
-   "raw_items": 6,
+   "raw_items": 8,
    "lane": "companies"
   },
   {
@@ -496,9 +498,9 @@
    "url": "https://mfn.se/all/a/trelleborg.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/trelleborg.rss",
-   "items": 1,
+   "items": 2,
    "error": null,
-   "raw_items": 4,
+   "raw_items": 6,
    "lane": "companies"
   },
   {
@@ -734,10 +736,11 @@
   {
    "source": "MT Logistikk",
    "url": "https://www.mtlogistikk.no/",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://www.mtlogistikk.no/: no feed and no article links",
+   "ok": true,
+   "method": "page links (articles opened for dates)",
+   "items": 5,
+   "error": null,
+   "raw_items": 40,
    "lane": "freight"
   },
   {
