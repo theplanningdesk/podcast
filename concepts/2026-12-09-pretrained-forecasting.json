@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-09",
+  "publish_local": "12:00",
+  "topic": "AI forecasting",
+  "kicker": "Research",
+  "series": "Research",
+  "viz": "paper",
+  "source": {
+    "cite": "Spoek, Ben Hicham, Derzsi, Althaus, Mitsos & Müller (2026). Systematic evaluation of TabPFN-TS and Chronos-2 for zero-shot heat load forecasting in district heating networks. arXiv preprint. Open access, CC BY-NC-ND.",
+    "card": "Spoek et al. (2026), arXiv. Open access, CC BY-NC-ND. Preprint, not yet peer-reviewed.",
+    "title": "Systematic evaluation of TabPFN-TS and Chronos-2 for zero-shot heat load forecasting in district heating networks",
+    "authors": [
+      "Ben Spoek",
+      "Karim K. Ben Hicham",
+      "Kai Derzsi",
+      "Philipp Althaus",
+      "Alexander Mitsos",
+      "Dirk Müller"
+    ],
+    "institutions": [
+      "RWTH Aachen University"
+    ],
+    "venue": "arXiv preprint (OpenAlex also lists an Energy and AI DOI, 10.1016/j.egyai.2026.100942; peer-review status not confirmed)",
+    "year": 2026,
+    "doi": "https://arxiv.org/abs/2608.20024",
+    "openalex": "W7170159066",
+    "licence": "cc-by-nc-nd",
+    "fulltext": "arXiv v2 (6 Oct 2026), saved full text papers/W7170159066.txt on the sources branch (theplanningdesk/podcast)",
+    "checked": [
+      "Munich network: small, expanding mixed-use district, 11 buildings, demand growing: Section 4, Section 4.1",
+      "31 KSWIN drift detections in 2024 (65 in 2021): Table 1",
+      "Two pretrained models (Chronos-2, TabPFN-TS) used with no task-specific weight training; 12-week rolling context, ambient temperature as covariate: Section 3.1, Section 5.1, Abstract",
+      "13 benchmark models (AutoGluon suite incl. naive, statistical, tree, neural), trained on 2023, evaluated on 2024 day-ahead: Section 3.1, Section 4.2, Table 6",
+      "Munich 2024 CVRMSE: Chronos-2 12.48%, TabPFN-TS 13.07%, best benchmark TFT 14.61%, Naive 23.66%: Table 6",
+      "Munich 2024 MAE: Chronos-2 85.4 kW, TabPFN-TS 90.3 kW, TFT 102.1 kW, Naive 172.1 kW: Table 6",
+      "Flensburg transfer: Chronos-2 and TabPFN-TS still top two (9.82%, 10.37%): Table 6, Section 5.3",
+      "Eight trained models fitted on 2020: static mean CVRMSE 20.69% in 2024, 16.89% with retraining after each detected drift, -18.4%; relative gain 4.4%, 9.9%, 13.9%, 18.4% for 2021-2024: Table 7",
+      "Pretrained models stay ahead with and without retraining; 2024 gap to static mean 8.21 pp for Chronos-2 (20.69 - 8.21 = 12.48, our arithmetic, matches Table 6); gap to retrained 3.66-4.54 pp: Section 5.6",
+      "Retraining the model suite took 179.72 s per refit on average (about 3 minutes, our rounding): Section 5.6",
+      "12-week context gave lowest hourly CVRMSE; one year of context did not improve: Section 5.1, Section 7",
+      "Main benchmark assumes perfect weather (realized temperatures); with ECMWF hindcasts CVRMSE rose 7.4% (TabPFN-TS) and 10.1% (Chronos-2): Section 3.1, Table 8, Section 5.7",
+      "Limits: both networks in Germany; generalisation not established: Section 6.1",
+      "Rounded in text: 12.48 -> 12.5, 13.07 -> 13.1, 14.61 -> 14.6, 20.69 -> 20.7, 16.89 -> 16.9, 7.4/10.1 -> 7 to 10% (our rounding)",
+      "No implementation by the network operators is reported; results are retrospective benchmarks"
+    ]
+  },
+  "acts": [
+    {
+      "start": 0,
+      "head": "This network's demand pattern keeps shifting.",
+      "sub": "A small district heating network in Munich keeps adding buildings. A change detector flagged 31 shifts in its load pattern in 2024 alone."
+    },
+    {
+      "start": 210,
+      "head": "Models trained once go stale.",
+      "sub": "Eight models fitted on 2020 data averaged 20.7% day-ahead error by 2024. Retraining after every detected shift got them to 16.9%."
+    },
+    {
+      "start": 420,
+      "head": "Pretrained models did better with no training.",
+      "sub": "Two ready-made forecasting models read only the last 12 weeks. Their 2024 error: 12.5% and 13.1%, against 14.6% for the best of 13 benchmark models."
+    },
+    {
+      "start": 630,
+      "head": "The test assumed perfect weather forecasts.",
+      "sub": "With real temperature forecasts, error rose 7 to 10%. A full year of history did no better than 12 weeks. Both test networks are in Germany."
+    }
+  ],
+  "endStart": 810,
+  "total": 900,
+  "endTitle": "Pretrained beats retrained",
+  "endTag": "12.5% day-ahead error with no training, vs 14.6% for the best trained model, given perfect weather.",
+  "footnote": "Source: Spoek et al. (2026), arXiv preprint, Tables 6 and 7, Munich network, 2024.",
+  "cta": "New research explainer every Wednesday · Paper link in the post",
+  "goodFrom": 434,
+  "kpis": [
+    {
+      "label": "Day-ahead error, % of mean load",
+      "decimals": 1,
+      "suffix": "%",
+      "steps": [
+        [
+          40,
+          20.69
+        ],
+        [
+          220,
+          16.89
+        ],
+        [
+          434,
+          12.48
+        ]
+      ]
+    },
+    {
+      "label": "Avg hourly miss, kW",
+      "decimals": 1,
+      "suffix": " kW",
+      "steps": [
+        [
+          40,
+          102.1
+        ],
+        [
+          434,
+          85.4
+        ]
+      ]
+    }
+  ],
+  "model": {
+    "flow": {
+      "title": "How the pretrained forecast runs",
+      "steps": [
+        "Last 12 weeks of hourly load",
+        "Add the temperature outlook",
+        "Pretrained model, no training",
+        "New 24-hour forecast each day"
+      ],
+      "reveal": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "lit": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    "compare": {
+      "title": "Day-ahead error, Munich 2024, %",
+      "rightTitle": "Avg hourly miss, kW",
+      "decimals": 1,
+      "rightDecimals": 1,
+      "unit": "%",
+      "rightUnit": " kW",
+      "rightWorse": false,
+      "best": 3,
+      "rows": [
+        {
+          "label": "Repeat the last reading",
+          "value": 23.66,
+          "right": 172.1,
+          "act": 0
+        },
+        {
+          "label": "Best of 13 benchmark models",
+          "value": 14.61,
+          "right": 102.1,
+          "act": 1
+        },
+        {
+          "label": "TabPFN-TS, no training",
+          "value": 13.07,
+          "right": 90.3,
+          "act": 2
+        },
+        {
+          "label": "Chronos-2, no training",
+          "value": 12.48,
+          "right": 85.4,
+          "act": 2
+        }
+      ]
+    },
+    "trend": {
+      "title": "Error cut by retraining stale models, %",
+      "x": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "y": [
+        4.4,
+        9.9,
+        13.9,
+        18.4
+      ],
+      "xTitle": "Year",
+      "decimals": 1,
+      "act": 1
+    }
+  },
+  "post": {
+    "linkedin": "Two ready-made forecasting models, never trained on this data, beat 13 benchmark models on day-ahead demand in a new study: 12.5% error against 14.6% for the best trained one.\n\nNew open-access research from authors at RWTH Aachen University tests two pretrained models (Chronos-2 and TabPFN-TS) on heat demand in two German district heating networks, Munich and Flensburg. Preprint, not yet peer-reviewed.\n\nThe Munich network keeps adding buildings, so its demand pattern drifts. Models fitted once on 2020 data averaged 20.7% error by 2024. Retraining after every detected shift brought that to 16.9%. The pretrained models read only the last 12 weeks, with no training, and stayed ahead of the retrained ones every year.\n\nThe limits: the main test fed in actual temperatures, like a perfect weather forecast. With real forecasts, error rose 7 to 10%. Both networks are in Germany.\n\nHow much of your forecasting effort goes into retraining models that a pretrained one might match?\n\nPaper link in the first comment. A new research explainer every Wednesday.\n\nFull show: The Planning Desk, supply chain news every weekday on Apple Podcasts and Spotify.\n\n#demandplanning #forecasting #AI #supplychain",
+    "comment_paper": "Paper (open access): Spoek, Ben Hicham, Derzsi, Althaus, Mitsos & Müller (2026). Systematic evaluation of TabPFN-TS and Chronos-2 for zero-shot heat load forecasting in district heating networks. arXiv preprint. https://arxiv.org/abs/2608.20024 Preprint, not yet peer-reviewed.",
+    "short_title": "12.5% Error With No Training: Pretrained Forecasts | Research",
+    "short_caption": "Two pretrained forecasting models with no training hit 12.5% and 13.1% day-ahead error on a German heat network, ahead of 13 benchmark models. Spoek et al. (2026), arXiv preprint, not yet peer-reviewed. AI-generated explainer.",
+    "hashtags": [
+      "demandplanning",
+      "forecasting",
+      "AI",
+      "supplychain"
+    ],
+    "tags": [
+      "RWTH Aachen University"
+    ]
+  }
+}
