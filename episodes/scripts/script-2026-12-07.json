@@ -1,0 +1,280 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "Network Design: J&J Snack Foods Fights Freight Costs",
+  "week": "2026-W50",
+  "run_date": "2026-12-07",
+  "brief_file": "news-brief-daily-2026-12-07.md",
+  "target_runtime_sec": 268,
+  "word_count": 775,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-12-07-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "A snack maker just watched freight swallow almost thirteen percent of its sales, and it's fixing that in the network, not in the freight tender."
+        },
+        {
+          "speaker": "M",
+          "text": "J and J Snack Foods is moving production closer to its customers. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-12-07-01",
+        "2026-12-07-02",
+        "2026-12-07-03"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, it's Monday the seventh of December, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "Today, a snack maker redraws its network to beat freight costs, half of Germany's electronics makers are short of parts, and Bridgestone gets out of textiles."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2026-12-07-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "J and J Snack Foods, a U S snack maker, saw distribution costs jump about twenty-two percent in the quarter to the twenty-sixth of September, Supply Chain Dive reports."
+        },
+        {
+          "speaker": "M",
+          "text": "That's fifty-one million dollars, or twelve point six percent of sales, up from ten point three a year earlier. And diesel was running above six dollars a gallon."
+        },
+        {
+          "speaker": "F",
+          "text": "Its answer is mostly network design. It reconfigured pallet sizes to cut the number of trucks, moved a small share of product to rail, and shifted production closer to customers."
+        },
+        {
+          "speaker": "M",
+          "text": "That means fuller loads on shorter hauls, and when freight takes this big a bite of sales, that's where the money sits, more than in the next freight tender."
+        },
+        {
+          "speaker": "F",
+          "text": "It fits a pattern at the company. Its Project Apollo programme started with manufacturing consolidation, and it reached twenty-five million dollars of annual savings in fiscal twenty twenty-six."
+        },
+        {
+          "speaker": "M",
+          "text": "For fiscal twenty twenty-seven it targets another two million dollars in distribution savings and three million in manufacturing, according to the company."
+        },
+        {
+          "speaker": "F",
+          "text": "If freight is past ten percent of your sales, ask which plant serves which customer and how full each truck leaves, before you go back to the carriers for a better rate."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2026-12-07-02",
+        "2026-12-07-03",
+        "2026-12-07-05",
+        "2026-12-07-04",
+        "2026-12-07-06",
+        "2026-12-07-F1",
+        "2026-12-07-F2"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "Over to Germany, where the ifo institute's November survey shows almost half of makers of data processing equipment, electronics and optical products short of materials. The share rose to forty-nine and a half percent, from about forty-one and a half in October."
+        },
+        {
+          "speaker": "F",
+          "text": "Across German industry as a whole, the share actually fell, to about fourteen percent. Ifo links the jump in electronics to A I investment, as data centre build-outs soak up components and strain production capacity."
+        },
+        {
+          "speaker": "M",
+          "text": "Companies also report growing delivery problems, especially for circuit boards. So the headline number says easing, while electronics says the opposite."
+        },
+        {
+          "speaker": "F",
+          "text": "Check circuit board and component lead times in your twenty twenty-seven supply plans now, rather than reading the falling headline as an all-clear."
+        },
+        {
+          "speaker": "M",
+          "text": "Bridgestone Americas is closing its Firestone Fibers and Textiles business, including two plants in North Carolina, with operations ending by mid twenty twenty-seven, Textile World reports. About a hundred and sixty-five jobs are affected."
+        },
+        {
+          "speaker": "F",
+          "text": "Bridgestone says it wants to focus on its core tyre business, but it hasn't said where its tyre fabrics will come from. A captive input becomes a bought-in one, so its sourcing team has to qualify outside fabric suppliers before mid twenty twenty-seven."
+        },
+        {
+          "speaker": "M",
+          "text": "On the A I desk, a new preprint takes a gentler route to machine learning in demand planning. Its add-on takes the forecast a team already has and refines it with neural layers that adjust volumes and limit how far it strays from the original."
+        },
+        {
+          "speaker": "F",
+          "text": "On nine datasets the authors report statistically significant cuts in forecast error, though results varied by demand pattern and the abstract gives no effect sizes. It's a preprint, so it isn't peer-reviewed yet."
+        },
+        {
+          "speaker": "M",
+          "text": "Refining the forecast your team already trusts is an easier route into a working demand process than replacing it."
+        },
+        {
+          "speaker": "F",
+          "text": "Also on A I, Jim Frazer of ARC Advisory Group wrote on Logistics Viewpoints that Jensen Huang's testimony to Congress points to a new job for supply chain executives, managing the computing their A I operations depend on."
+        },
+        {
+          "speaker": "M",
+          "text": "As planning moves onto A I agents, map the availability and cost of compute the way you would map a single-sourced component."
+        },
+        {
+          "speaker": "F",
+          "text": "Over the weekend, Splash247 reported that Transnet Port Terminals has declared force majeure after a cyberattack in South Africa. Malicious software was found on Friday, the terminal operating system is isolated, and Durban, Cape Town, Ngqura and Port Elizabeth are affected."
+        },
+        {
+          "speaker": "M",
+          "text": "There's no restart date and no second report yet, so if you ship to or from southern Africa, expect delays this month and check your stock cover on those lanes."
+        },
+        {
+          "speaker": "F",
+          "text": "On the freight desk, the Rhine at Kaub is down to eighty-nine centimetres, still just above what barges need for a full channel, and intra-Asia container rates rose for a fourth week as shippers stock up before Chinese New Year."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-12-07-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Monday."
+        },
+        {
+          "speaker": "M",
+          "text": "We're back tomorrow morning."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "Electronics Shortages Hit Half of German Makers",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "Almost half of Germany's electronics makers are now short of materials."
+      },
+      {
+        "speaker": "M",
+        "text": "In ifo's November survey, forty-nine and a half percent of German makers of electronics, computers and optical products reported shortages, up from about forty-one and a half in October."
+      },
+      {
+        "speaker": "F",
+        "text": "Across German industry the share fell, to about fourteen percent, so the squeeze is concentrated in electronics."
+      },
+      {
+        "speaker": "M",
+        "text": "Ifo links it to A I investment, as data centre build-outs soak up electronic components, and companies report growing delivery problems for circuit boards."
+      },
+      {
+        "speaker": "F",
+        "text": "If your products use electronics, check circuit board and component lead times in your twenty twenty-seven supply plans now."
+      },
+      {
+        "speaker": "M",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "Electronics shortages in Germany: 49.5% of electronics makers reported material shortages in ifo's November survey, up from 41.5% in October, as AI data centres soak up components. Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "procurement",
+      "electronics",
+      "semiconductors"
+    ]
+  },
+  "linkedin": {
+    "page_post": "Freight took 12.6% of J&J Snack Foods' sales last quarter, and its fix starts with which plant serves which customer.\n\nJ&J Snack Foods saw distribution costs rise 21.6% in the quarter to 26 September, to 51.3 million dollars, Supply Chain Dive reports. It changed pallet sizes to cut truck counts, moved some volume to rail and shifted production closer to customers.\n\nWhen freight takes this big a share of sales, the network holds more savings than the next tender. Map which site serves which customer, and how full each truck leaves.\n\nAlso on today's desk:\nifo finds almost half of German electronics makers report material shortages, linked to AI data centres soaking up components.\nBridgestone is closing its Firestone textiles business and two North Carolina plants by mid-2027.\n\nWhich of your customers would you serve from a different plant if freight passed 10% of sales?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #networkdesign #freight",
+    "tags": [
+      "J&J Snack Foods",
+      "Supply Chain Dive",
+      "ifo"
+    ]
+  },
+  "show_notes": {
+    "summary": "Network design: J&J Snack Foods moves production closer to customers after distribution costs rose 21.6% to 12.6% of sales. Also: ifo finds almost half of German electronics makers short of materials as AI data centres absorb components, Bridgestone exits textiles, a preprint on refining existing forecasts, ARC on compute as a supply chain resource, the Transnet cyberattack and the freight desk.",
+    "sources": [
+      {
+        "title": "Supply Chain Dive: J&J Snack Foods tackles rising freight costs with leaner shipping",
+        "url": "https://www.supplychaindive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876202/"
+      },
+      {
+        "title": "Logistik Heute: Material shortage, AI investments burden electrical industry (ifo)",
+        "url": "https://logistik-heute.de/en/news/material-shortage-investments-artificial-intelligence-burden-electrical-industry-296059.html"
+      },
+      {
+        "title": "Textile World: Bridgestone announces closure of Firestone Fibers & Textiles business",
+        "url": "https://www.textileworld.com/textile-world/2026/12/bridgestone-announces-closure-of-firestone-fibers-and-textiles-business/"
+      },
+      {
+        "title": "arXiv: Double Conditioning Architecture for refining demand forecasts (preprint 2612.04348)",
+        "url": "https://arxiv.org/abs/2612.04348v1"
+      },
+      {
+        "title": "Logistics Viewpoints: Beyond the chip, AI compute is becoming a strategic supply chain resource",
+        "url": "https://logisticsviewpoints.com/2026/12/04/beyond-the-chip-ai-compute-is-becoming-a-strategic-supply-chain-resource/"
+      },
+      {
+        "title": "Splash247: Transnet declares force majeure after cyberattack hits five terminals",
+        "url": "https://splash247.com/transnet-declares-force-majeure-after-cyberattack-hits-five-terminals/"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "The Loadstar: Congestion bites but early Lunar New Year boosts intra-Asia box rates",
+        "url": "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/"
+      }
+    ]
+  }
+}

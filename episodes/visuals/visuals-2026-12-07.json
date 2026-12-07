@@ -1,0 +1,119 @@
+{
+  "stem": "2026-12-07",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "ifo survey, November",
+        "title": "Half of German electronics makers short of parts"
+      }
+    },
+    {
+      "line": 0,
+      "at": "short of materials",
+      "template": "route",
+      "props": {
+        "kicker": "Germany",
+        "title": "Electronics makers hit hardest",
+        "points": [
+          {
+            "name": "Germany",
+            "lat": 51.2,
+            "lon": 10.4,
+            "alert": true
+          }
+        ],
+        "pad": 4
+      }
+    },
+    {
+      "line": 1,
+      "template": "stat",
+      "props": {
+        "kicker": "Electronics makers",
+        "value": 49.5,
+        "label": "percent short of materials",
+        "source": "ifo"
+      }
+    },
+    {
+      "line": 1,
+      "at": "up from about forty-one and a half",
+      "template": "bars",
+      "props": {
+        "title": "Short of materials, percent",
+        "items": [
+          {
+            "label": "October",
+            "value": 41.5
+          },
+          {
+            "label": "November",
+            "value": 49.5,
+            "highlight": true
+          }
+        ],
+        "decimals": 1
+      }
+    },
+    {
+      "line": 2,
+      "template": "stat",
+      "props": {
+        "kicker": "All German industry",
+        "value": 14,
+        "label": "percent short of materials",
+        "source": "ifo"
+      }
+    },
+    {
+      "line": 2,
+      "at": "concentrated in electronics",
+      "template": "headline",
+      "props": {
+        "kicker": "The pattern",
+        "title": "Easing overall, worse in electronics"
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "The cause, says ifo",
+        "title": "AI data centres soak up components"
+      }
+    },
+    {
+      "line": 3,
+      "at": "delivery problems",
+      "template": "list",
+      "props": {
+        "kicker": "Delivery problems",
+        "items": [
+          {
+            "label": "Circuit boards",
+            "say": "circuit boards"
+          }
+        ]
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Check board and component lead times in 2027 plans"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
