@@ -1,0 +1,108 @@
+{
+  "stem": "2026-12-08",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Mercedes-Benz, Germany",
+        "title": "Every German plant stays open"
+      }
+    },
+    {
+      "line": 0,
+      "at": "staff pay in hours",
+      "template": "route",
+      "props": {
+        "kicker": "Germany",
+        "title": "All German sites kept",
+        "points": [
+          {
+            "name": "Germany",
+            "lat": 51.2,
+            "lon": 10.4,
+            "alert": true
+          }
+        ],
+        "pad": 4
+      }
+    },
+    {
+      "line": 1,
+      "template": "stat",
+      "props": {
+        "kicker": "The trade-off",
+        "value": 2.5,
+        "label": "extra hours a week, unpaid",
+        "source": "ZDF"
+      }
+    },
+    {
+      "line": 1,
+      "at": "annual bonus",
+      "template": "headline",
+      "props": {
+        "kicker": "Also in the deal",
+        "title": "Annual bonus cut back from next year"
+      }
+    },
+    {
+      "line": 2,
+      "template": "stat",
+      "props": {
+        "kicker": "In return",
+        "value": 7,
+        "label": "billion euros plus, into German plants",
+        "source": "ZDF"
+      }
+    },
+    {
+      "line": 2,
+      "at": "twenty thirty-one",
+      "template": "headline",
+      "props": {
+        "kicker": "Runs until",
+        "title": "End of 2031 at the latest"
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "Mid-November",
+        "title": "Investment stopped, two closures on the table"
+      }
+    },
+    {
+      "line": 3,
+      "at": "still have to approve",
+      "template": "list",
+      "props": {
+        "kicker": "Still to come",
+        "items": [
+          {
+            "label": "Approval, both sides",
+            "say": "Both sides still have to approve"
+          }
+        ]
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For suppliers",
+        "text": "German volumes plannable to 2031, if plants hit cost targets"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}

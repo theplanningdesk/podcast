@@ -1,0 +1,305 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "Manufacturing Footprint: Mercedes Keeps All German Plants",
+  "week": "2026-W50",
+  "run_date": "2026-12-08",
+  "brief_file": "news-brief-daily-2026-12-08.md",
+  "target_runtime_sec": 279,
+  "word_count": 806,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-12-08-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Mercedes-Benz will keep every German plant open, and the price is two and a half extra hours of work a week, unpaid."
+        },
+        {
+          "speaker": "M",
+          "text": "Suppliers can plan German volumes out to twenty thirty-one again, with conditions. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-12-08-01",
+        "2026-12-08-02",
+        "2026-12-08-03"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, it's Tuesday the eighth of December, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "Today, Mercedes trades longer hours for its German plants, two thirds of German machine builders look abroad, and a cyberattack stops a battery giant."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2026-12-08-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Mercedes-Benz and its employee representatives agreed on Saturday that all German production sites stay open, ZDF reports. The company will invest more than seven billion euros in its German assembly and component plants."
+        },
+        {
+          "speaker": "M",
+          "text": "In return, staff work two and a half hours more a week without extra pay, and an annual bonus payment is cut back from next year. The measures run until the end of twenty thirty-one at the latest."
+        },
+        {
+          "speaker": "F",
+          "text": "Remember where this stood a few weeks ago. In mid-November Mercedes stopped all new investment in German sites, and its production chief put the closure of two German plants on the table."
+        },
+        {
+          "speaker": "M",
+          "text": "The threat of two closures has turned into a deal on cost per hour, and the footprint stays as it is."
+        },
+        {
+          "speaker": "F",
+          "text": "There is a catch, though. Both sides' governing bodies still have to approve it, and the plants have to hit cost targets set against Eastern Europe."
+        },
+        {
+          "speaker": "M",
+          "text": "For suppliers, plan German volumes out to twenty thirty-one again, but keep one scenario where a plant misses its cost target and the volume moves."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2026-12-08-02",
+        "2026-12-08-04",
+        "2026-12-08-05",
+        "2026-12-08-06",
+        "2026-12-08-03",
+        "2026-12-08-07",
+        "2026-12-08-F1",
+        "2026-12-08-F3"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "Staying in Germany, the engineering association V D M A used its annual press conference to warn that high costs, bureaucracy and missing reforms are pushing machine builders abroad, even with a better outlook for twenty twenty-seven."
+        },
+        {
+          "speaker": "F",
+          "text": "About sixty-five percent of the companies it surveyed plan to raise investment outside Europe next year, and only about twenty percent are adding capacity in Germany."
+        },
+        {
+          "speaker": "M",
+          "text": "If you buy German machinery or components, expect more of that supply to ship from the same brands' plants in the U S and Asia."
+        },
+        {
+          "speaker": "F",
+          "text": "Aumovio, the auto supplier spun off from Continental, shows what that looks like. It plans to invest about one hundred and eighty million euros over three years in a new plant near Gurgaon in India, for brake systems and sensors."
+        },
+        {
+          "speaker": "M",
+          "text": "Construction starts in twenty twenty-seven, with production targeted by twenty thirty and up to about eight hundred jobs. New capacity goes where the growth market is, not where the headquarters is."
+        },
+        {
+          "speaker": "F",
+          "text": "Plant engineering group Dürr cut its order intake forecast for this year to between three point four and three point nine billion euros, down from three point eight to four point two."
+        },
+        {
+          "speaker": "M",
+          "text": "The cause is extra operating costs at its automation subsidiary BBS Automation, found when it re-checked running customer projects under its efficiency programme."
+        },
+        {
+          "speaker": "F",
+          "text": "Re-costing live projects tends to find overruns first, so if you're waiting on an automation line from a troubled integrator, check the project milestones now."
+        },
+        {
+          "speaker": "M",
+          "text": "On the A I desk, S and P Global's 451 Research finds industrial robotics and automation took more than eighty-six percent of tracked manufacturing technology deal capital so far this year, up from about thirty-eight percent in twenty twenty-four."
+        },
+        {
+          "speaker": "F",
+          "text": "The biggest raise was twelve billion dollars for Project Prometheus, which is backed by Jeff Bezos. Deal values climbed sharply, though the number of deals hasn't yet passed earlier full-year levels."
+        },
+        {
+          "speaker": "M",
+          "text": "The money is going into physical A I on the shop floor far faster than into planning software, so expect new automated capacity whose real throughput your models don't know yet."
+        },
+        {
+          "speaker": "F",
+          "text": "A cyberattack has stopped production at LG Energy Solution, one of the world's largest makers of electric vehicle batteries, at all its sites worldwide. It found the attack early on Sunday and shut down network systems to stop it spreading."
+        },
+        {
+          "speaker": "M",
+          "text": "There's no restart date yet. If you're single-sourced on its cells, check your battery stock cover in days, not weeks, and ask whether a second qualified source can take volume."
+        },
+        {
+          "speaker": "F",
+          "text": "In Rotterdam, a fire on a high-pressure hydrogen pipeline in the Maasvlakte area made emergency services cordon it off on Monday, because of the risk of an explosion. Several terminals couldn't be reached, and truck and rail freight to the area was restricted."
+        },
+        {
+          "speaker": "M",
+          "text": "There's no reopening time, so if you have containers due at Maasvlakte this week, plan for a day or two of slip on European inbound and check cover on fast movers."
+        },
+        {
+          "speaker": "F",
+          "text": "On the freight desk, the Rhine at Kaub fell to eighty-two centimetres, just above the level barges need for a full channel, and air freight spot rates rose eleven percent in November as A I infrastructure demand keeps transpacific capacity tight."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-12-08-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Tuesday."
+        },
+        {
+          "speaker": "M",
+          "text": "We're back tomorrow morning."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "Mercedes Keeps German Plants Open for Longer Hours",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "Mercedes keeps every German plant open, and staff pay in hours."
+      },
+      {
+        "speaker": "M",
+        "text": "Under Saturday's deal, employees work two and a half hours more a week without extra pay, and an annual bonus is cut back from next year."
+      },
+      {
+        "speaker": "F",
+        "text": "In return, Mercedes invests more than seven billion euros in its German assembly and component plants, and the deal runs until the end of twenty thirty-one at the latest."
+      },
+      {
+        "speaker": "M",
+        "text": "In mid-November, Mercedes had stopped all new investment in Germany, and two plant closures were on the table. Both sides still have to approve the deal."
+      },
+      {
+        "speaker": "F",
+        "text": "For suppliers, German volumes are plannable to twenty thirty-one again, as long as the plants hit their cost targets."
+      },
+      {
+        "speaker": "M",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "Mercedes-Benz keeps all its German plants open: staff work 2.5 hours more a week without extra pay, in return for more than 7 billion euros of investment, with the deal running to 2031. Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "manufacturing",
+      "automotive",
+      "germany"
+    ]
+  },
+  "linkedin": {
+    "page_post": "Mercedes-Benz keeps all German plants open, so suppliers can plan German volumes to 2031 again.\n\nUnder a deal agreed on Saturday, staff work 2.5 hours more a week without extra pay and an annual bonus is cut back, in return for more than 7 billion euros of investment in German plants, ZDF reports. In mid-November two plant closures were on the table. Both sides still have to approve it.\n\nFor suppliers the footprint looks settled to 2031, on condition the plants hit cost targets set against Eastern Europe. Keep a scenario where a plant misses and volume moves.\n\nAlso on today's desk:\nVDMA says about 65% of German machine builders plan to raise investment outside Europe in 2027.\nS&P Global finds robotics and automation took more than 86% of manufacturing tech deal capital this year.\n\nWhich customer plant would you stress-test first if its cost targets tightened?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #manufacturing #automotive",
+    "tags": [
+      "Mercedes-Benz",
+      "VDMA",
+      "S&P Global"
+    ]
+  },
+  "show_notes": {
+    "summary": "Manufacturing footprint: Mercedes-Benz keeps all German plants open for 2.5 unpaid extra hours a week and over 7 billion euros of investment. Also: VDMA says 65% of German machine builders will invest more outside Europe, Aumovio plans a plant in India, Dürr cuts its order forecast, S&P Global on the physical AI funding surge, the LG Energy Solution cyberattack, the Rotterdam pipeline fire and the freight desk.",
+    "sources": [
+      {
+        "title": "ZDFheute: Einigung im Tarifstreit, Mercedes-Werke bleiben erhalten",
+        "url": "https://www.zdfheute.de/wirtschaft/unternehmen/einigung-tarifstreik-mercedes-werke-erhalten-100.html"
+      },
+      {
+        "title": "Ny Teknik: Mercedes räddar tyska fabriker, anställda får jobba mer utan extra lön",
+        "url": "https://www.nyteknik.se/fordon/mercedes-raeddar-tyska-fabriker-anstaellda-far-jobba-mer-utan-extra-loen/4520182"
+      },
+      {
+        "title": "produktion.de: Maschinenbau, Reformstau gefährdet Standort Deutschland (VDMA)",
+        "url": "https://www.produktion.de/wirtschaft/maschinenbau-reformstau-gefaehrdet-standort-deutschland/2779561"
+      },
+      {
+        "title": "produktion.de: Aumovio plant neues Werk nahe Gurgaon für Bremssysteme und Sensoren",
+        "url": "https://www.produktion.de/wirtschaft/aumovio-plant-neues-werk-nahe-gurgaon-fuer-bremssysteme-sensoren-und-bis-zu-800-jobs/2779685"
+      },
+      {
+        "title": "Dürr AG: EQS ad hoc, forecast for order intake and EBIT margin 2026 and 2030 targets adjusted",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70326151-eqs-adhoc-duerr-aktiengesellschaft-prognose-fuer-auftragseingang-und-ebit-marge-2026-sowie-mittelfristziele-fuer-2030-angepasst-022.htm"
+      },
+      {
+        "title": "Manufacturing Dive: Physical AI funding surge in 2026",
+        "url": "https://www.manufacturingdive.com/news/physical-ai-funding-surge-2026-bezos-prometheus-startup/876554/"
+      },
+      {
+        "title": "S&P Global 451 Research: Manufacturing technology investment enters a new cycle as physical AI reshapes funding and M&A",
+        "url": "https://www.spglobal.com/energy/en/technology-ai-research-insights/blogs/manufacturing-technology-investment-enters-a-new-cycle-as-physical-ai-reshapes-funding-and-m-and-a"
+      },
+      {
+        "title": "produktion.de: Cyberangriff legt weltweite Batterieproduktion von LG Energy Solution lahm",
+        "url": "https://www.produktion.de/wirtschaft/cyberangriff-legt-weltweite-batterieproduktion-von-lg-energy-solution-lahm/2779572"
+      },
+      {
+        "title": "Ny Teknik: Cyberattack mot batterijätte stoppar produktionen globalt",
+        "url": "https://www.nyteknik.se/energi/cyberattack-mot-batterijaette-stoppar-produktionen-globalt/4520122"
+      },
+      {
+        "title": "VerkehrsRundschau: Hafen Rotterdam, Wasserstoff-Pipeline brennt",
+        "url": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/hafen-rotterdam-wasserstoff-pipeline-brennt-3948145"
+      },
+      {
+        "title": "SupplyChainBrain: Pipeline leak, fire close parts of Rotterdam port",
+        "url": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16580439/pipeline-leak-fire-close-parts-of-rotterdam-port"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "The Loadstar: Hi-tech still soaking up airfreight capacity (WorldACD)",
+        "url": "https://theloadstar.com/hi-tech-still-soaking-up-airfreight-capacity-ahead-of-supply-demand-imbalance/"
+      }
+    ]
+  }
+}
