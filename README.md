@@ -1,6 +1,6 @@
 # The Planning Desk: engagement scorecard
 
-Updated 2026-12-07. Numbers refresh every morning; the full data is in the CSV files on this branch.
+Updated 2026-12-08. Numbers refresh every morning; the full data is in the CSV files on this branch.
 
 OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 
@@ -9,7 +9,7 @@ OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 | Channel | Metric | Now |
 |---|---|---|
 | instagram | followers | 5 |
-| instagram | posts | 41 |
+| instagram | posts | 42 |
 | newsletter | last email | Ford Cologne Exit, Defence Capacity and Who Signs Off on AI Agents |
 | newsletter | last email clicks | 1 |
 | newsletter | last email deliveries | 2 |
@@ -18,11 +18,11 @@ OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 | newsletter | last email recipients | 2 |
 | newsletter | last email unsubscriptions | 0 |
 | newsletter | subscribers | 2 |
-| podcast | github mp3 fetches all episodes | 1439 |
-| podcast | op3 downloads all episodes | 64 |
+| podcast | github mp3 fetches all episodes | 1491 |
+| podcast | op3 downloads all episodes | 58 |
 | youtube | subscribers | 6 |
-| youtube | total views | 740 |
-| youtube | videos | 54 |
+| youtube | total views | 754 |
+| youtube | videos | 55 |
 | spotify (typed in 2026-10-30) | followers | 1 |
 | spotify (typed in 2026-10-30) | plays | 8 |
 | linkedin (typed in 2026-10-30) | followers | 3 |
@@ -37,20 +37,21 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 
 | Date | Format | Episode | Podcast 7d | Raw | YouTube | Short | IG |
 |---|---|---|---|---|---|---|---|
-| 2026-12-07 | daily | Network Design: J&J Snack Foods Fights Freight Costs |  | 15 |  | 6 | 5 |
-| 2026-12-06 | weekly | Supply Chain News, Week 49: Ford Cologne, Defence Capacity, AI Agents |  | 32 | 4 |  |  |
-| 2026-12-05 | saturday | The Resilient Enterprise by Sheffi: Book Summary |  | 37 | 0 | 5 | 7 |
-| 2026-12-04 | daily | Manufacturing Footprint: Volvo's New Mexico Truck Plant |  | 35 |  | 8 | 10 |
-| 2026-12-03 | daily | Network Design: La-Z-Boy Folds 15 Sites Into 3 |  | 35 |  | 7 | 7 |
-| 2026-12-02 | daily | Ford Cologne: Car Assembly Ends After 100 Years |  | 36 |  | 2 | 23 |
-| 2026-12-01 | daily | Defence Supply Chain: Rheinmetall Builds F-35 Parts |  | 31 |  | 17 | 109 |
-| 2026-11-30 | daily | German Auto Suppliers: Business Slips to 1.6 |  | 36 |  | 2 |  |
+| 2026-12-08 | daily | Manufacturing Footprint: Mercedes Keeps All German Plants |  | 17 |  | 6 | 10 |
+| 2026-12-07 | daily | Network Design: J&J Snack Foods Fights Freight Costs |  | 29 |  | 8 | 11 |
+| 2026-12-06 | weekly | Supply Chain News, Week 49: Ford Cologne, Defence Capacity, AI Agents |  | 39 | 4 |  |  |
+| 2026-12-05 | saturday | The Resilient Enterprise by Sheffi: Book Summary |  | 39 | 0 | 5 | 8 |
+| 2026-12-04 | daily | Manufacturing Footprint: Volvo's New Mexico Truck Plant |  | 37 |  | 14 | 13 |
+| 2026-12-03 | daily | Network Design: La-Z-Boy Folds 15 Sites Into 3 |  | 37 |  | 7 | 7 |
+| 2026-12-02 | daily | Ford Cologne: Car Assembly Ends After 100 Years |  | 38 |  | 2 | 23 |
+| 2026-12-01 | daily | Defence Supply Chain: Rheinmetall Builds F-35 Parts |  | 33 |  | 17 | 109 |
+| 2026-11-30 | daily | German Auto Suppliers: Business Slips to 1.6 |  | 38 |  | 2 |  |
 | 2026-11-29 | weekly | Supply Chain News, Week 48: Section 301 Tariffs, AI Agents, Defence Capacity |  | 41 | 11 |  |  |
-| 2026-11-28 | saturday | S&OP: The How-To Handbook by Wallace and Stahl: Book Summary |  | 44 | 2 | 7 | 9 |
+| 2026-11-28 | saturday | S&OP: The How-To Handbook by Wallace and Stahl: Book Summary |  | 44 | 3 | 7 | 9 |
 | 2026-11-27 | daily | Defence Supply Chain: Rheinmetall Breaks Ground in Kassel |  | 40 |  | 9 | 17 |
 | 2026-11-26 | daily | Capacity Planning: ams OSRAM Reserves Fab for Samsung |  | 37 |  | 1 | 32 |
 | 2026-11-25 | daily | Critical Raw Materials: German Industry Pools Buying |  | 41 |  | 10 | 1 |
-| 2026-11-24 | daily | Black Week Sweden: 34 Billion Kronor Tests Forecasts |  | 39 |  | 6 | 87 |
+| 2026-11-24 | daily | Black Week Sweden: 34 Billion Kronor Tests Forecasts |  | 39 |  | 6 | 89 |
 | 2026-11-23 | daily | Swedish Sawmills: Closures Spread, More Expected |  | 39 |  | 18 | 20 |
 | 2026-11-22 | weekly | Supply Chain News, Week 47: Plant Closures, IG Metall Strikes, AI Capacity |  | 44 | 18 |  |  |
 | 2026-11-21 | saturday | Financial Intelligence by Berman and Knight: Book Summary |  | 41 | 14 | 9 | 76 |
@@ -60,17 +61,17 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 | 2026-11-17 | daily | Mars Kellanova: $1.4bn Into US Snack Plants |  | 37 |  | 21 | 62 |
 | 2026-11-16 | daily | Mercedes Plant Review: The Five-to-One Labour Gap |  | 35 |  | 13 | 122 |
 | 2026-11-15 | weekly | Supply Chain News, Week 46: Mercedes Plants, Cyberattacks, AI Optimisation | 10 | 36 | 20 |  |  |
-| 2026-11-14 | saturday | The Box by Levinson: Book Summary |  | 32 | 8 | 26 | 23 |
+| 2026-11-14 | saturday | The Box by Levinson: Book Summary |  | 32 | 9 | 26 | 23 |
 | 2026-11-13 | daily | EV Battery Sourcing: BMW Goes Local for Local | 18 | 39 |  | 19 | 9 |
 | 2026-11-12 | daily | Manufacturing Footprint: Deere Closes Two Iowa Plants |  | 38 |  | 6 | 6 |
 | 2026-11-11 | daily | Cold Chain Cyberattacks: Danfoss Names Its Own |  | 29 |  | 25 | 110 |
 | 2026-11-10 | daily | Container Freight Rates: Fleet Heads for 50m TEU |  | 30 |  | 5 | 9 |
-| 2026-11-09 | daily | Rhine Low Water: Kaub Falls to 13 cm |  | 39 |  | 37 | 51 |
-| 2026-11-08 | weekly | Supply Chain News, Week 45: Suez Return, Schaeffler Cuts, Memory Chip Prices |  | 32 | 29 |  |  |
+| 2026-11-09 | daily | Rhine Low Water: Kaub Falls to 13 cm |  | 40 |  | 37 | 51 |
+| 2026-11-08 | weekly | Supply Chain News, Week 45: Suez Return, Schaeffler Cuts, Memory Chip Prices |  | 33 | 29 |  |  |
 | 2026-11-07 | saturday | The Signal and the Noise by Silver: Book Summary |  | 29 | 3 | 32 | 25 |
 | 2026-11-06 | daily | Suez Canal: Evergreen Returns, Lead Times Shift |  | 29 |  | 15 | 127 |
 | 2026-11-05 | daily | BMW Q3 Results: China Deliveries Drop a Quarter |  | 49 |  | 10 | 23 |
-| 2026-11-04 | daily | Warehouse Network Design: Hitachi Energy Goes Big |  | 29 |  | 43 | 8 |
+| 2026-11-04 | daily | Warehouse Network Design: Hitachi Energy Goes Big |  | 29 |  | 45 | 8 |
 | 2026-11-03 | daily | Manufacturing PMI: Factories Start Stocking Up |  | 22 |  | 19 | 108 |
 | 2026-11-02 | daily | German Road Logistics: LIT Buys Duvenbeck |  | 30 |  | 47 | 18 |
 | 2026-11-01 | weekly | Supply Chain News, Week 44: AI Agents, Suez Freight Rates, Rhine Low Water |  | 28 | 16 |  |  |
@@ -91,7 +92,7 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 ## Source status
 
 - buttondown: ok
-- carried: ok: 78 numbers kept from the previous run where today's lookup came back empty
+- carried: ok: 80 numbers kept from the previous run where today's lookup came back empty
 - github: ok
 - instagram: ok
 - op3: ok
