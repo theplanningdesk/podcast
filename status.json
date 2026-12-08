@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-08T03:12:57.533040+00:00",
+ "fetched_at": "2026-12-08T13:40:00.468270+00:00",
  "window_days": 8,
- "sources_ok": 74,
+ "sources_ok": 75,
  "sources_total": 75,
  "sources": [
   {
@@ -109,7 +109,7 @@
    "url": "https://www.bme.de/news/",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 6,
+   "items": 7,
    "error": null,
    "raw_items": 24,
    "lane": "planning"
@@ -129,7 +129,7 @@
    "url": "https://www.produktion.de/",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 6,
+   "items": 4,
    "error": null,
    "raw_items": 31,
    "lane": "planning"
@@ -149,8 +149,8 @@
    "url": "https://www.di.se/rss",
    "ok": true,
    "method": "feed https://www.di.se/rss",
-   "items": 0,
-   "error": "no matching posts in the window (normal for this source)",
+   "items": 1,
+   "error": null,
    "raw_items": 20,
    "lane": "planning"
   },
@@ -169,9 +169,9 @@
    "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22supply%20chain%22%20OR%20ti%3Ainventory%20OR%20ti%3A%22lot%20sizing%22%20OR%20ti%3A%22production%20planning%22%20OR%20ti%3A%22production%20scheduling%22%20OR%20ti%3A%22demand%20forecasting%22%20OR%20ti%3A%22sales%20and%20operations%22%20OR%20ti%3A%22job%20shop%22%20OR%20ti%3A%22network%20design%22%20OR%20ti%3A%22facility%20location%22%20OR%20ti%3Areplenishment%20OR%20ti%3Anewsvendor%20OR%20ti%3A%22safety%20stock%22%20OR%20ti%3A%22capacity%20planning%22%20OR%20ti%3A%22multi-echelon%22%20OR%20ti%3Aprocurement%29%20AND%20%28cat%3Amath.OC%20OR%20cat%3Acs.AI%20OR%20cat%3Acs.LG%20OR%20cat%3Acs.MA%20OR%20cat%3Astat.ML%20OR%20cat%3Astat.AP%20OR%20cat%3Aecon.GN%20OR%20cat%3Aecon.EM%20OR%20cat%3Aeess.SY%20OR%20cat%3Aq-fin.RM%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
    "ok": true,
    "method": "feed https://export.arxiv.org/api/query?search_query=%28ti%3A%22supply%20chain%22%20OR%20ti%3Ainventory%20OR%20ti%3A%22lot%20sizing%22%20OR%20ti%3A%22production%20planning%22%20OR%20ti%3A%22production%20scheduling%22%20OR%20ti%3A%22demand%20forecasting%22%20OR%20ti%3A%22sales%20and%20operations%22%20OR%20ti%3A%22job%20shop%22%20OR%20ti%3A%22network%20design%22%20OR%20ti%3A%22facility%20location%22%20OR%20ti%3Areplenishment%20OR%20ti%3Anewsvendor%20OR%20ti%3A%22safety%20stock%22%20OR%20ti%3A%22capacity%20planning%22%20OR%20ti%3A%22multi-echelon%22%20OR%20ti%3Aprocurement%29%20AND%20%28cat%3Amath.OC%20OR%20cat%3Acs.AI%20OR%20cat%3Acs.LG%20OR%20cat%3Acs.MA%20OR%20cat%3Astat.ML%20OR%20cat%3Astat.AP%20OR%20cat%3Aecon.GN%20OR%20cat%3Aecon.EM%20OR%20cat%3Aeess.SY%20OR%20cat%3Aq-fin.RM%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
-   "items": 11,
+   "items": 13,
    "error": null,
-   "raw_items": 11,
+   "raw_items": 14,
    "lane": "planning"
   },
   {
@@ -189,9 +189,9 @@
    "url": "https://talkinglogistics.com/",
    "ok": true,
    "method": "feed https://talkinglogistics.com/feed/",
-   "items": 4,
+   "items": 3,
    "error": null,
-   "raw_items": 4,
+   "raw_items": 3,
    "lane": "planning"
   },
   {
@@ -219,9 +219,9 @@
    "url": "https://techxplore.com/rss-feed/business-tech-news/",
    "ok": true,
    "method": "feed https://techxplore.com/rss-feed/business-tech-news/",
-   "items": 1,
-   "error": null,
-   "raw_items": 19,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
+   "raw_items": 18,
    "lane": "management"
   },
   {
@@ -247,10 +247,11 @@
   {
    "source": "idw-online (DACH research)",
    "url": "https://idw-online.de/de/pressreleasesrss",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP",
+   "ok": true,
+   "method": "feed https://idw-online.de/de/pressreleasesrss",
+   "items": 1,
+   "error": null,
+   "raw_items": 409,
    "lane": "management"
   },
   {
@@ -258,7 +259,7 @@
    "url": "https://www.klu.org/newsroom",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 4,
+   "items": 3,
    "error": null,
    "raw_items": 37,
    "lane": "management"
@@ -268,9 +269,9 @@
    "url": "https://theconversation.com/uk/business/articles.atom",
    "ok": true,
    "method": "feed https://theconversation.com/uk/business/articles.atom",
-   "items": 1,
-   "error": null,
-   "raw_items": 7,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
+   "raw_items": 6,
    "lane": "management"
   },
   {
@@ -280,7 +281,7 @@
    "method": "feed https://www.consultancy.eu/rss/consultancy_rssfeed.xml",
    "items": 2,
    "error": null,
-   "raw_items": 18,
+   "raw_items": 12,
    "lane": "management"
   },
   {
@@ -288,8 +289,8 @@
    "url": "https://www.cfodive.com/feeds/news/",
    "ok": true,
    "method": "feed https://www.cfodive.com/feeds/news/",
-   "items": 1,
-   "error": null,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
    "raw_items": 10,
    "lane": "management"
   },
@@ -338,8 +339,8 @@
    "url": "https://www.sttinfo.fi/rss/releases/latest",
    "ok": true,
    "method": "feed https://www.sttinfo.fi/rss/releases/latest",
-   "items": 0,
-   "error": "no matching posts in the window (normal for this source)",
+   "items": 1,
+   "error": null,
    "raw_items": 25,
    "lane": "management"
   },
@@ -348,7 +349,7 @@
    "url": "https://www.finanznachrichten.de/rss-aktien-adhoc/",
    "ok": true,
    "method": "feed https://www.finanznachrichten.de/rss-aktien-adhoc/",
-   "items": 2,
+   "items": 3,
    "error": null,
    "raw_items": 20,
    "lane": "management"
@@ -378,9 +379,9 @@
    "url": "https://mfn.se/all/a/sandvik.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/sandvik.rss",
-   "items": 0,
-   "error": "no releases in the window (normal off-season)",
-   "raw_items": 0,
+   "items": 1,
+   "error": null,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -408,9 +409,9 @@
    "url": "https://mfn.se/all/a/volvo.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/volvo.rss",
-   "items": 2,
+   "items": 1,
    "error": null,
-   "raw_items": 4,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -448,9 +449,9 @@
    "url": "https://mfn.se/all/a/essity.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/essity.rss",
-   "items": 2,
+   "items": 1,
    "error": null,
-   "raw_items": 8,
+   "raw_items": 4,
    "lane": "companies"
   },
   {
@@ -458,9 +459,9 @@
    "url": "https://mfn.se/all/a/getinge.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/getinge.rss",
-   "items": 0,
-   "error": "no releases in the window (normal off-season)",
-   "raw_items": 0,
+   "items": 1,
+   "error": null,
+   "raw_items": 1,
    "lane": "companies"
   },
   {
@@ -468,8 +469,8 @@
    "url": "https://mfn.se/all/a/boliden.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/boliden.rss",
-   "items": 0,
-   "error": "no releases in the window (normal off-season)",
+   "items": 1,
+   "error": null,
    "raw_items": 2,
    "lane": "companies"
   },
@@ -508,9 +509,9 @@
    "url": "https://mfn.se/all/a/sca.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/sca.rss",
-   "items": 2,
+   "items": 1,
    "error": null,
-   "raw_items": 4,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -658,7 +659,7 @@
    "url": "https://www.freightwaves.com/news",
    "ok": true,
    "method": "feed https://www.freightwaves.com/news/feed/",
-   "items": 6,
+   "items": 7,
    "error": null,
    "raw_items": 50,
    "lane": "freight"
@@ -708,7 +709,7 @@
    "url": "https://www.verkehrsrundschau.de/nachrichten",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 6,
+   "items": 5,
    "error": null,
    "raw_items": 40,
    "lane": "freight"
