@@ -1,0 +1,120 @@
+{
+  "stem": "2026-12-09",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "stat",
+      "props": {
+        "kicker": "Thule shuts its Connecticut plant",
+        "value": 50,
+        "label": "million kronor saved a year",
+        "source": "Thule Group"
+      }
+    },
+    {
+      "line": 1,
+      "template": "route",
+      "props": {
+        "kicker": "Seymour, Connecticut",
+        "title": "Site closes end of 2027",
+        "points": [
+          {
+            "name": "Seymour",
+            "lat": 41.4,
+            "lon": -73.08,
+            "alert": true
+          }
+        ],
+        "pad": 4
+      }
+    },
+    {
+      "line": 1,
+      "at": "consolidate its North American manufacturing",
+      "template": "headline",
+      "props": {
+        "kicker": "North America",
+        "title": "Fewer plants for the same market",
+        "detail": "Thule consolidates its manufacturing footprint"
+      }
+    },
+    {
+      "line": 2,
+      "template": "stat",
+      "props": {
+        "kicker": "Capital released",
+        "value": 100,
+        "label": "million kronor freed up",
+        "source": "Thule Group"
+      }
+    },
+    {
+      "line": 2,
+      "at": "One-off costs",
+      "template": "bars",
+      "props": {
+        "kicker": "One-off costs",
+        "title": "About SEK 120m, million kronor",
+        "items": [
+          {
+            "label": "Restructuring cash",
+            "value": 60
+          },
+          {
+            "label": "Write-downs",
+            "value": 60,
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "Thule's reason",
+        "title": "New tech platforms enable the move"
+      }
+    },
+    {
+      "line": 3,
+      "at": "stepping up growth investment",
+      "template": "list",
+      "props": {
+        "kicker": "At the same time",
+        "items": [
+          {
+            "label": "Growth investment up",
+            "say": "stepping up growth investment"
+          }
+        ]
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Shared platforms let fewer plants carry the same volume"
+      }
+    },
+    {
+      "line": 4,
+      "at": "transition stock",
+      "template": "headline",
+      "props": {
+        "kicker": "Don't forget",
+        "title": "Transition stock needs a plan too"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
