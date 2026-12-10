@@ -1,0 +1,110 @@
+{
+  "stem": "2026-12-10",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "SSAB, Luleå",
+        "title": "SSAB halts its new Luleå mill, third time"
+      }
+    },
+    {
+      "line": 1,
+      "template": "route",
+      "props": {
+        "kicker": "Luleå, Sweden",
+        "title": "Main site stopped until further notice",
+        "points": [
+          {
+            "name": "Luleå",
+            "lat": 65.58,
+            "lon": 22.15,
+            "alert": true
+          }
+        ],
+        "pad": 4
+      }
+    },
+    {
+      "line": 1,
+      "at": "contractor staff sought medical care",
+      "template": "headline",
+      "props": {
+        "kicker": "Over the weekend",
+        "title": "Contractor staff sought medical care"
+      }
+    },
+    {
+      "line": 2,
+      "template": "list",
+      "props": {
+        "kicker": "Third stop in 2026",
+        "items": [
+          {
+            "label": "Apr to May pause",
+            "say": "a pause from April to late May"
+          },
+          {
+            "label": "June partial stop",
+            "say": "a partial stop in June"
+          }
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "at": "Existing steel production",
+      "template": "headline",
+      "props": {
+        "kicker": "Meanwhile",
+        "title": "Existing Luleå production runs as normal"
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "Timeline review",
+        "title": "Whole project timeline under review"
+      }
+    },
+    {
+      "line": 3,
+      "at": "twenty-eighth of January",
+      "template": "stat",
+      "props": {
+        "kicker": "Verdict due",
+        "value": 28,
+        "label": "January, with the year-end report",
+        "source": "SSAB"
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Treat the fossil-free steel start date as open"
+      }
+    },
+    {
+      "line": 4,
+      "at": "keep conventional grades",
+      "template": "headline",
+      "props": {
+        "kicker": "Plan B",
+        "title": "Keep conventional grades in 2027 and 2028 plans"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}

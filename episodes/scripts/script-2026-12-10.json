@@ -1,0 +1,288 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "Fossil-Free Steel: SSAB Luleå Timeline Under Review",
+  "week": "2026-W50",
+  "run_date": "2026-12-10",
+  "brief_file": "news-brief-daily-2026-12-10.md",
+  "target_runtime_sec": 290,
+  "word_count": 769,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-12-10-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "SSAB has stopped work on its new Luleå steel mill again, for the third time this year."
+        },
+        {
+          "speaker": "M",
+          "text": "And this time the whole timeline is under review, with a verdict due in late January. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-12-10-01",
+        "2026-12-10-06",
+        "2026-12-10-04"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, it's Thursday the tenth of December, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "On the desk, SSAB puts its Luleå timeline back on the table, Brussels takes aim at single-supplier dependencies, and a cheaper way to test reorder rules before they cost you money."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2026-12-10-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "SSAB has halted work on the main construction site of its new steel mill in Luleå, until further notice. Several contractor staff sought medical care over the weekend."
+        },
+        {
+          "speaker": "M",
+          "text": "The company has seen low nitrogen dioxide readings on site since late November, below exposure limits, and it says no link to the symptoms has been established."
+        },
+        {
+          "speaker": "F",
+          "text": "This is the third stop this year. Work paused from the third of April to the twenty-seventh of May, and there was a partial stop on the twenty-ninth of June."
+        },
+        {
+          "speaker": "M",
+          "text": "And this time SSAB goes further. It will review the whole project timeline and present the result, with any consequences, in its year-end report on the twenty-eighth of January."
+        },
+        {
+          "speaker": "F",
+          "text": "Existing steel production in Luleå carries on as normal, so current deliveries keep flowing. What's at risk is the new mill, and the fossil-free steel that buyers have planned around."
+        },
+        {
+          "speaker": "M",
+          "text": "So if you've written fossil-free steel from Luleå into product launches or sourcing plans, treat the start date as open until late January."
+        },
+        {
+          "speaker": "F",
+          "text": "And keep conventional grades in your twenty twenty-seven and twenty twenty-eight volume plans, so a slipped date means switching grades rather than running short."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2026-12-10-02",
+        "2026-12-10-04",
+        "2026-12-10-03",
+        "2026-12-10-05",
+        "2026-12-10-06",
+        "2026-12-10-F1",
+        "2026-12-10-F2",
+        "2026-12-10-F3"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "Over in the US, outdoor products maker American Outdoor Brands now builds tariff costs into the price of new products from the start. Chief executive Brian Murphy says that takes cost pressure off its suppliers and gives the company more freedom in where it sources."
+        },
+        {
+          "speaker": "F",
+          "text": "That turns the sourcing country back into a planning choice, instead of a fixed cost you fight over with every supplier, and it's how dual sourcing stays affordable."
+        },
+        {
+          "speaker": "M",
+          "text": "On the research desk, a new preprint on arXiv looks at how inventory teams tune reorder policies. Normally you only learn what a new rule costs by running it, and you pay for it when it's worse."
+        },
+        {
+          "speaker": "F",
+          "text": "The authors replay each candidate in an offline simulator built from observed demand and lead times, with no fitted distribution. For a classic reorder point and order-up-to policy, they prove it converges faster than testing live."
+        },
+        {
+          "speaker": "M",
+          "text": "It isn't peer reviewed yet, and the abstract gives no percentages. Still, most planning teams already hold the history they need to replay a new safety stock rule before it touches a real warehouse."
+        },
+        {
+          "speaker": "F",
+          "text": "The O E C D expects global foreign direct investment to fall sixteen percent this year, according to a report covered by Nyhetsbyrån Direkt. Investment in electric vehicle factories drops by three quarters, and semiconductors go the other way, up thirty-five percent."
+        },
+        {
+          "speaker": "M",
+          "text": "New cross-border capacity is going into chips and batteries, away from car assembly. If you plan in the car supply chain, expect a thinner plant pipeline for twenty twenty-seven than the announcements of two years ago suggested."
+        },
+        {
+          "speaker": "F",
+          "text": "In software, SAP says its data migration tool built with Palantir is now generally available. That's about a quarter later than the third quarter date SAP gave in May, and the company has given no figures for time or cost saved."
+        },
+        {
+          "speaker": "M",
+          "text": "Migrations to SAP Cloud E R P are where planning master data gets cleaned or broken. Put your item, lead time and bill of materials checks into the migration plan, rather than waiting for go-live."
+        },
+        {
+          "speaker": "F",
+          "text": "In Brussels, the European Commission has adopted its DiversifyEU package. It gives the Commission new tools against high-risk dependence on a single supplier, from tariff rate quotas to pooled buying, and lets anti-dumping duties apply up to two months earlier."
+        },
+        {
+          "speaker": "M",
+          "text": "Permanent magnets, inverters, lithium batteries, port cranes and semiconductors are named as areas that need faster diversification. Parliament and Council still have to agree, but if you have a single Chinese supplier for magnets, inverters or battery cells, map that dependency now."
+        },
+        {
+          "speaker": "F",
+          "text": "On the freight desk, the Rhine at Kaub is back up to eighty-four centimetres, enough for a full channel again. Asia to Europe capacity is up about ten percent on last year, and transpacific rates could bounce as an early Lunar New Year leaves less time to build stock."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-12-10-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Thursday."
+        },
+        {
+          "speaker": "M",
+          "text": "We're back tomorrow morning."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "SSAB Luleå Steel Mill Halted for Third Time in 2026",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "SSAB halts its new Luleå steel mill for the third time."
+      },
+      {
+        "speaker": "M",
+        "text": "Work on the main construction site has stopped until further notice, after several contractor staff sought medical care over the weekend."
+      },
+      {
+        "speaker": "F",
+        "text": "It follows a pause from April to late May and a partial stop in June. Existing steel production in Luleå carries on as normal."
+      },
+      {
+        "speaker": "M",
+        "text": "SSAB will now review the whole project timeline, and give the result with its year-end report on the twenty-eighth of January."
+      },
+      {
+        "speaker": "F",
+        "text": "For planners counting on fossil-free steel from Luleå, treat the start date as open, and keep conventional grades in your twenty twenty-seven and twenty twenty-eight plans."
+      },
+      {
+        "speaker": "M",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "SSAB has stopped work on its new Luleå steel mill for the third time in 2026 and will report on the project timeline on 28 January 2027. Planners counting on fossil-free steel from Luleå should keep conventional grades in their 2027 and 2028 plans. Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "procurement",
+      "steel",
+      "greensteel",
+      "sweden"
+    ]
+  },
+  "linkedin": {
+    "page_post": "SSAB halted its new Luleå mill for the third time this year, leaving fossil-free steel start dates open.\n\nSSAB has stopped work on the Luleå construction site until further notice after several contractor staff sought medical care. It is the third stop in 2026, and SSAB will present a review of the timeline with its year-end report on 28 January.\n\nIf fossil-free steel from Luleå is in your product or sourcing plans, treat the start date as open until then and keep conventional grades in your 2027 and 2028 volume plans.\n\nAlso on today's desk:\nThe EU proposed DiversifyEU, with new powers against single-supplier dependencies in magnets, inverters and battery cells.\nA new preprint tests reorder rules offline on your own demand and lead-time history before they go live.\n\nWhich of your 2027 volume plans depend on a supplier's new plant starting on time?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #procurement #steel",
+    "tags": [
+      "SSAB"
+    ]
+  },
+  "show_notes": {
+    "summary": "Fossil-free steel: SSAB halts work on its new Luleå mill for the third time this year and puts the project timeline under review. Also: American Outdoor Brands prices tariffs into new products, an arXiv preprint on testing reorder rules offline, OECD investment figures, SAP's Palantir-built migration tool reaching general availability, the EU's DiversifyEU package and the freight desk.",
+    "sources": [
+      {
+        "title": "SSAB (via Inderes): SSAB pauses work at the construction site in Luleå",
+        "url": "https://www.inderes.fi/en/releases/ssab-pauses-work-at-the-construction-site-in-lulea"
+      },
+      {
+        "title": "Daily Northern: SSAB halts Luleå steelworks construction again after workers fall ill",
+        "url": "https://www.dailynorthern.com/42123/ssab-halts-lulea-steelworks-construction-again-after-workers-fall-ill/"
+      },
+      {
+        "title": "Supply Chain Dive: American Outdoor Brands prices tariffs into new products",
+        "url": "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/"
+      },
+      {
+        "title": "arXiv 2612.09479: Offline simulation for tuning replenishment policies (preprint)",
+        "url": "https://arxiv.org/abs/2612.09479v1"
+      },
+      {
+        "title": "Placera / Nyhetsbyrån Direkt: Globala direktinvesteringar väntas minska med 16% i år",
+        "url": "https://www.placera.se/nyheter/globala-direktinvesteringar-vantas-minska-med-16-i-ar-2026-12-08"
+      },
+      {
+        "title": "SAP News: SAP Data Migration Acceleration by Palantir generally available",
+        "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/"
+      },
+      {
+        "title": "SAP News: background, 12 May 2026",
+        "url": "https://news.sap.com/?p=242258"
+      },
+      {
+        "title": "EUobserver: New plan to end supply chain reliance on China will not cause trade war, says EU",
+        "url": "https://euobserver.com/254872/new-plan-to-end-supply-chain-reliance-on-china-will-not-cause-trade-war-says-eu/"
+      },
+      {
+        "title": "Edge Consultancy: EU proposes provisional trade duties two months earlier, DiversifyEU",
+        "url": "https://edgeconsultancykw.com/eu-proposes-provisional-trade-duties-two-months-earlier-diversifyeu/"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "The Loadstar: Carriers pour in capacity as Asia-Europe container trade increases",
+        "url": "https://theloadstar.com/carriers-pour-in-capacity-as-asia-europe-container-trade-increases/"
+      },
+      {
+        "title": "Supply Chain Dive: Transpacific ocean rates could rebound as Lunar New Year nears",
+        "url": "https://www.supplychaindive.com/news/transpacific-ocean-rates-could-rebound-as-lunar-new-year-nears/876708/"
+      }
+    ]
+  }
+}
