@@ -1,0 +1,139 @@
+{
+  "stem": "2026-12-11",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Texas pilot",
+        "title": "PepsiCo pulls the plug on shared distribution"
+      }
+    },
+    {
+      "line": 1,
+      "template": "route",
+      "props": {
+        "kicker": "Pilot region",
+        "title": "One distribution model, two businesses",
+        "points": [
+          {
+            "name": "Texas",
+            "lat": 31.0,
+            "lon": -99.0,
+            "alert": true
+          }
+        ],
+        "pad": 8
+      }
+    },
+    {
+      "line": 1,
+      "at": "food and beverage",
+      "template": "list",
+      "props": {
+        "kicker": "Combined in the pilot",
+        "items": [
+          {
+            "label": "Food business",
+            "say": "food"
+          },
+          {
+            "label": "Beverage business",
+            "say": "beverage"
+          }
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "template": "headline",
+      "props": {
+        "kicker": "PepsiCo North America CEO",
+        "title": "Complexity outweighed the benefits",
+        "detail": "Ram Krishnan on the Texas pilot"
+      }
+    },
+    {
+      "line": 2,
+      "at": "strain on resources",
+      "template": "list",
+      "props": {
+        "kicker": "Outweighed the benefits",
+        "items": [
+          {
+            "label": "Complexity",
+            "say": "complexity"
+          },
+          {
+            "label": "Strain on resources",
+            "say": "strain on resources"
+          }
+        ]
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "North America",
+        "title": "Plan to combine supply chains on ice"
+      }
+    },
+    {
+      "line": 4,
+      "template": "list",
+      "props": {
+        "kicker": "Hard to coordinate",
+        "items": [
+          {
+            "label": "Order profiles",
+            "say": "order profiles"
+          },
+          {
+            "label": "Shelf lives",
+            "say": "shelf lives"
+          },
+          {
+            "label": "Delivery rhythms",
+            "say": "delivery rhythms"
+          }
+        ]
+      }
+    },
+    {
+      "line": 4,
+      "at": "eat the savings",
+      "template": "takeaway",
+      "props": {
+        "kicker": "The catch",
+        "text": "Coordination can eat the savings"
+      }
+    },
+    {
+      "line": 5,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Test a network merger on one region first"
+      }
+    },
+    {
+      "line": 5,
+      "at": "coordination work",
+      "template": "headline",
+      "props": {
+        "kicker": "Before you redraw the map",
+        "title": "Count the coordination work"
+      }
+    },
+    {
+      "line": 6,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
