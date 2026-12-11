@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-11T03:13:02.676378+00:00",
+ "fetched_at": "2026-12-11T18:39:24.911242+00:00",
  "window_days": 8,
- "sources_ok": 74,
+ "sources_ok": 72,
  "sources_total": 75,
  "sources": [
   {
@@ -57,11 +57,10 @@
   {
    "source": "demand-planning.com (IBF)",
    "url": "https://demand-planning.com/feed/",
-   "ok": true,
-   "method": "feed https://demand-planning.com/feed/",
+   "ok": false,
+   "method": null,
    "items": 0,
-   "error": null,
-   "raw_items": 0,
+   "error": "https://demand-planning.com/feed/: no feed and no article links; https://demand-planning.com/: no feed and no article links",
    "lane": "planning"
   },
   {
@@ -81,7 +80,7 @@
    "method": "feed https://scm.dk/feeds/articles",
    "items": 20,
    "error": null,
-   "raw_items": 44,
+   "raw_items": 41,
    "lane": "planning"
   },
   {
@@ -109,7 +108,7 @@
    "url": "https://www.bme.de/news/",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 7,
+   "items": 11,
    "error": null,
    "raw_items": 24,
    "lane": "planning"
@@ -119,9 +118,9 @@
    "url": "https://www.bvl.de/",
    "ok": true,
    "method": "feed https://www.bvl.de/presse/rss/bvl-news",
-   "items": 1,
+   "items": 0,
    "error": null,
-   "raw_items": 1,
+   "raw_items": 0,
    "lane": "planning"
   },
   {
@@ -129,7 +128,7 @@
    "url": "https://www.produktion.de/",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 4,
+   "items": 5,
    "error": null,
    "raw_items": 31,
    "lane": "planning"
@@ -149,7 +148,7 @@
    "url": "https://www.di.se/rss",
    "ok": true,
    "method": "feed https://www.di.se/rss",
-   "items": 1,
+   "items": 2,
    "error": null,
    "raw_items": 20,
    "lane": "planning"
@@ -181,7 +180,7 @@
    "method": "feed https://developer.nvidia.com/blog/feed/",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 12,
+   "raw_items": 9,
    "lane": "planning"
   },
   {
@@ -189,9 +188,9 @@
    "url": "https://talkinglogistics.com/",
    "ok": true,
    "method": "feed https://talkinglogistics.com/feed/",
-   "items": 3,
+   "items": 4,
    "error": null,
-   "raw_items": 3,
+   "raw_items": 4,
    "lane": "planning"
   },
   {
@@ -209,9 +208,9 @@
    "url": "https://news.sap.com/",
    "ok": true,
    "method": "feed https://news.sap.com/feed/",
-   "items": 14,
+   "items": 13,
    "error": null,
-   "raw_items": 14,
+   "raw_items": 13,
    "lane": "planning"
   },
   {
@@ -229,8 +228,8 @@
    "url": "https://techxplore.com/rss-feed/",
    "ok": true,
    "method": "feed https://techxplore.com/rss-feed/",
-   "items": 0,
-   "error": "no matching posts in the window (normal for this source)",
+   "items": 1,
+   "error": null,
    "raw_items": 30,
    "lane": "management"
   },
@@ -270,7 +269,7 @@
    "method": "feed https://theconversation.com/uk/business/articles.atom",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 5,
+   "raw_items": 6,
    "lane": "management"
   },
   {
@@ -300,7 +299,7 @@
    "method": "feed https://industriemagazin.at/rss.xml",
    "items": 6,
    "error": null,
-   "raw_items": 18,
+   "raw_items": 17,
    "lane": "management"
   },
   {
@@ -308,8 +307,8 @@
    "url": "https://www.placera.se/artiklar/rss.xml",
    "ok": true,
    "method": "feed https://www.placera.se/artiklar/rss.xml",
-   "items": 0,
-   "error": "no matching posts in the window (normal for this source)",
+   "items": 2,
+   "error": null,
    "raw_items": 30,
    "lane": "management"
   },
@@ -318,9 +317,9 @@
    "url": "https://via.tt.se/rss/releases/latest?publisherId=2732851",
    "ok": true,
    "method": "feed https://via.tt.se/rss/releases/latest?publisherId=2732851",
-   "items": 3,
+   "items": 2,
    "error": null,
-   "raw_items": 3,
+   "raw_items": 2,
    "lane": "management"
   },
   {
@@ -328,9 +327,9 @@
    "url": "https://mfn.se/all/a/swedbank.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/swedbank.rss",
-   "items": 1,
-   "error": null,
-   "raw_items": 1,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
+   "raw_items": 0,
    "lane": "management"
   },
   {
@@ -348,7 +347,7 @@
    "url": "https://www.finanznachrichten.de/rss-aktien-adhoc/",
    "ok": true,
    "method": "feed https://www.finanznachrichten.de/rss-aktien-adhoc/",
-   "items": 5,
+   "items": 6,
    "error": null,
    "raw_items": 20,
    "lane": "management"
@@ -408,9 +407,9 @@
    "url": "https://mfn.se/all/a/volvo.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/volvo.rss",
-   "items": 1,
-   "error": null,
-   "raw_items": 2,
+   "items": 0,
+   "error": "no releases in the window (normal off-season)",
+   "raw_items": 0,
    "lane": "companies"
   },
   {
@@ -508,9 +507,9 @@
    "url": "https://mfn.se/all/a/sca.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/sca.rss",
-   "items": 2,
+   "items": 1,
    "error": null,
-   "raw_items": 4,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -548,9 +547,9 @@
    "url": "https://mfn.se/all/a/axfood.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/axfood.rss",
-   "items": 0,
-   "error": "no releases in the window (normal off-season)",
-   "raw_items": 0,
+   "items": 1,
+   "error": null,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -608,9 +607,9 @@
    "url": "https://mfn.se/all/a/stora-enso.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/stora-enso.rss",
-   "items": 2,
+   "items": 1,
    "error": null,
-   "raw_items": 4,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -618,9 +617,9 @@
    "url": "https://mfn.se/all/a/orkla.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/orkla.rss",
-   "items": 2,
+   "items": 1,
    "error": null,
-   "raw_items": 3,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -666,11 +665,10 @@
   {
    "source": "Splash247",
    "url": "https://splash247.com/",
-   "ok": true,
-   "method": "feed https://splash247.com/feed/",
-   "items": 5,
-   "error": null,
-   "raw_items": 10,
+   "ok": false,
+   "method": null,
+   "items": 0,
+   "error": "https://splash247.com/rss: HTTPError; https://splash247.com/: no feed and no article links",
    "lane": "freight"
   },
   {
@@ -718,9 +716,9 @@
    "url": "https://www.logistik-journal.de/",
    "ok": true,
    "method": "feed https://www.logistik-journal.de/feed/",
-   "items": 4,
+   "items": 1,
    "error": null,
-   "raw_items": 4,
+   "raw_items": 1,
    "lane": "freight"
   },
   {
