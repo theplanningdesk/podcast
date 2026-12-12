@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-11 18:39 UTC
-72 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2026-12-12 17:18 UTC
+75 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 153, freight 41, management 27, companies 13
+Items per lane: planning 140, freight 46, management 28, companies 13
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -14,8 +14,10 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   The advantage goes to shippers who act on what their data shows, catching the cost before it compounds and the opportunity before...
 - 2026-12-08 08:00 | How Mobility Data Can Inform Supply Chain Planning | https://www.supplychainbrain.com/blogs/think-tank/article/16425333/how-mobility-data-can-inform-supply-chain-planning [planning terms]
   Mobility data is a powerful complement to more traditional economic and enterprise metrics.
-- 2026-12-04 08:00 | Why Holiday Inventory Planning Doesn't End at Christmas | https://www.supplychainbrain.com/industries/retail/article/16424575/why-holiday-inventory-planning-doesnt-end-at-christmas [planning terms]
-  With the season tilting later each year, the risk window has moved past Christmas, and the plan has to move with it.
+- 2026-12-12 07:53 | U.S. Lawmakers Blast Nvidia Despite Its New Move to Fight Chip Smuggling | https://www.supplychainbrain.com/industries/high-tech-electronics/article/16581242/us-lawmakers-blast-nvidia-despite-its-new-move-to-fight-chip-smuggling
+  Huang announced the company would retain ownership of its prized AI chips even after they were shipped to some of its foreign...
+- 2026-12-11 22:11 | Congress Almost Banned Mercedes-Benz over China Ties. Here's How | https://www.supplychainbrain.com/industries/automotive/article/16581264/congress-almost-banned-mercedesbenz-over-china-ties-heres-how
+  It's already difficult for U.S. drivers to buy Chinese cars because they are required to go through a lengthy customs process...
 - 2026-12-11 16:57 | Report: 'Super' El Niño Shows How Climate Will Shape the Future of Trade | https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16581212/report-super-el-nio-shows-how-climate-will-shape-the-future-of-trade
   Climate shocks will increasingly create second-order effects, including food insecurity and civil unrest, that will cascade through...
 - 2026-12-11 14:21 | OpenAI Sets up First Mainland China Subsidiary | https://www.supplychainbrain.com/technology/artificial-intelligence/article/16581178/openai-sets-up-first-mainland-china-subsidiary
@@ -44,8 +46,6 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   The U.S. Department of Energy estimates that there are at least 95,000 metric tons of spent nuclear fuel across 79 sites in 30...
 - 2026-12-09 19:21 | FMCSA Seeks to Combat Trucking Fraud with Increased Freight Broker Transparency | https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16580863/fmcsa-seeks-to-combat-trucking-fraud-with-increased-freight-broker-transparency
   The U.S. DoT says the proposed new rule strengthens broker accountability and levels the playing field for American truckers.
-- 2026-12-09 18:13 | Immigration Restrictions, Retirement Are Shrinking U.S. Workforce | https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16580830/immigration-restrictions-retirement-are-shrinking-us-workforce
-  If sustained, a drop in the workforce would have far-reaching consequences for the economy, businesses and the future of the country...
 
 ## SCMR
 - 2026-12-10 15:27 | First Shift: EU sourcing rules and U.S. import pressure ramps up | https://www.scmr.com/article/first-shift-eu-sourcing-rules-and-u.s-import-pressure-ramps-up [planning terms]
@@ -56,12 +56,6 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   Interact Analysis expects FCC restrictions on foreign-produced advanced robotic devices to reshape mobile robot sourcing, with implications for the batteries and chargers that support warehouse fleets.
 - 2026-12-08 13:38 | The supply chain doesn’t clock out at 5 p.m. | https://www.scmr.com/article/ai-supply-chain-planning-after-hours [planning terms]
   Gautam H. Kamdar proposes an always-on AI planning assistant that monitors disruptions, coordinates across functions, and takes routine actions within limits set by human planners.
-- 2026-12-04 14:48 | First Shift: Tariff proposals and freight costs reshape 2027 planning | https://www.scmr.com/article/first-shift-tariff-proposals-and-freight-costs-reshape-2027-planning [planning terms]
-  New tariff exposure and a double-digit truckload-rate forecast lead a briefing on manufacturing, sourcing, and carrier safety.
-- 2026-12-03 19:21 | How procurement teams are managing Tier 2 suppliers to lower costs and improve resilience | https://www.scmr.com/article/how-procurement-teams-are-managing-tier-2-suppliers-to-lower-costs-and-improve-resilience-dec [planning terms]
-  As tariffs, volatility, and compressed launch cycles expose the limits of Tier 1 oversight, procurement leaders are leveraging AI-driven Tier 2 visibility to cut upstream costs, reduce hidden risk, and strengthen resilience.
-- 2026-12-03 19:17 | From human-in-the-loop to human-on-the-loop: An AI agent architecture for proactive planning | https://www.scmr.com/article/human-in-the-loop-to-human-on-the-loop-an-ai-agent-architecture-for-proactive-planning-dec [planning terms]
-  Supply chain planning tools are not new. Most organizations today rely on established systems for demand planning, supply planning, inventory optimization, and network design. These tools are typically operated in a human-in-the-loop model: planners run scheduled processes (weekly, monthly, or quarterly), review outputs, interpret exceptions, share with multiple silos, and decide on corrective…
 - 2026-12-11 15:37 | Six contract terms to negotiate before the next chip allocation | https://www.scmr.com/article/industrial-automation-contracts-chip-shortage
   As semiconductor supply lead times grow longer, there are six contract terms that can help manufacturers protect capital projects when chip suppliers ration supply.
 - 2026-12-11 14:46 | First Shift: Trade relief meets new cyber and logistics pressure | https://www.scmr.com/article/first-shift-trade-relief-meets-new-cyber-and-logistics-pressure
@@ -80,16 +74,10 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   A study of 220 UK organizations links AI adoption to better supply chain visibility and identifies supplier integration as a step toward stronger organizational performance.
 - 2026-12-07 15:24 | First Shift: Tight capacity and rising costs | https://www.scmr.com/article/first-shift-tight-capacity-and-rising-costs
   A near-record logistics index and new cargo-theft recommendations lead a briefing on maritime disruption, fleet investment, carrier diversification, and AI readiness.
-- 2026-12-04 15:23 | When better supply chain data leads to better decisions | https://www.scmr.com/article/supply-chain-analytics-better-decisions
-  Supply chain analytics creates value when teams can act on a warning in time, follow through on the decision, and measure the result against their existing process.
-- 2026-12-03 19:43 | NextGen 2026: NextGen brings supply chain transformation into focus | https://www.scmr.com/article/nextgen-2026-nextgen-brings-supply-chain-transformation-into-focus
-  Leaders gathered in Nashville to examine how AI, automation, and workforce development translate into better decisions and stronger operations.
-- 2026-12-03 19:34 | Don’t pave the cow paths | https://www.scmr.com/article/dont-pave-the-cow-paths
-  The next competitive advantage in supply chain planning won’t come from automating yesterday’s processes, but from rethinking how decisions are made and business value is created.
-- 2026-12-03 19:22 | Looking back, moving forward | https://www.scmr.com/article/looking-back-moving-forward-dec
-  Our standout articles from 2026 offer practical lessons for the year ahead, connecting resilience, AI and organizational readiness with five predictions for 2027.
 
 ## Supply Chain Dive
+- 2026-12-11 20:12 | Gofo restricts heavier package entry amid peak season volume surge | https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/
+  Shippers should "make every effort to route" affected parcels to other carriers during the holiday stretch, per a customer communication.
 - 2026-12-11 17:30 | BMW to pay almost $24M for tariff evasion allegations | https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/
   The auto manufacturer allegedly skipped Section 301 duties by misidentifying the country of origin for roof rails used for its X7 SUV, according to the DOJ.
 - 2026-12-11 15:00 | Amazon expands coverage of same-day delivery with fresh groceries | https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/
@@ -108,8 +96,6 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   The retailer was forced to handle freight for stores after the end of a service agreement, compounding other logistics hurdles.
 - 2026-12-09 17:19 | Transpacific ocean rates could rebound as Lunar New Year nears | https://www.supplychaindive.com/news/transpacific-ocean-rates-could-rebound-as-lunar-new-year-nears/876708/
   Due to the holiday’s early start in 2027, shippers will have less time to build critical buffer stock, potentially leading to demand and rate increases.
-- 2026-12-09 15:00 | San Pedro Bay ports launch new truck voucher program | https://www.supplychaindive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876810/
-  The incentive replaces a similar framework and reduces the costs of battery-electric and hydrogen fuel cell vehicles.
 
 ## SDCExec
 - 2026-12-11 17:30 | Balancing Net-Zero Goals and Grid Capacity: A Roadmap for Terminal Energy Diversification | https://www.sdcexec.com/sustainability/fuel-efficiency/article/22974017/propane-education-research-council-perc-balancing-netzero-goals-and-grid-capacity-a-roadmap-for-terminal-energy-diversification
@@ -126,7 +112,7 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   The future of supply chain cybersecurity will not be defined by preventing every attack. Here's why.
 - 2026-12-07 11:00 | Saddle Creek Logistics' Nicole Lee Talks Fast-Growing Subscription Fulfillment: Women in Supply Chain Forum™ Award | https://www.sdcexec.com/transportation/3pl-4pl/article/22974221/saddle-creek-logistics-services-saddle-creek-logistics-nicole-lee-talks-fastgrowing-subscription-fulfillment-women-in-supply-chain-forum-award
   Nicole Lee, senior director, client success, Saddle Creek Logistics Services, was named a recipient of this year's Women in Supply...
-- 2026-12-07 07:00 | AI-Powered Innovation: Meet This Year's Top Tech Startups | https://www.sdcexec.com/transportation/3pl-4pl/article/22975939/top-supply-chain-startups-using-ai-automation
+- 2026-12-07 07:00 | AI-Powered Innovation: Meet This Year's Top Tech Startups | https://www.sdcexec.com/software-technology/ai-ar/article/22975939/top-supply-chain-startups-using-ai-automation
   This award spotlights top software and technology startups in the supply chain and logistics space.
 - 2026-12-06 17:30 | How AI-Powered Item-Level Tracking Transforms Logistics | https://www.sdcexec.com/software-technology/emerging-technologies/article/22979121/reelables-give-cargo-a-voice-realtime-supply-chain-visibility
   The next evolution of Industry 4.0 is about giving cargo a voice. Here's how.
@@ -135,7 +121,7 @@ Items per lane: planning 153, freight 41, management 27, companies 13
 
 ## Manufacturing Dive
 - 2026-12-11 16:56 | FY 2027 NDAA restricts exports of advanced semiconductors | https://www.manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996/
-  In the wake of the Nvidia scandal, both the House and the Senate versions of the National Defense Authorization Act have identical language to limit chip sales to China and other countries of concern.
+  Both the House and the Senate versions of the National Defense Authorization Act have identical language to limit chip sales to China and other countries of concern in the wake of the Nvidia scandal.
 - 2026-12-11 16:48 | Raytheon boosts radar production; General Matter adds uranium facility | https://www.manufacturingdive.com/news/raytheon-general-matter-uranium-expansion-bassett-mechanical-ses-radix/877079/
   Additionally, Bassett Mechanical, Stored Energy Systems and Radix Wire & Cable announced manufacturing expansions.
 - 2026-12-10 17:08 | Metals are the new fuel, Phoenix Tailings CEO says | https://www.manufacturingdive.com/news/phoenix-tailings-ceo-nick-myers-rare-earth-metals-st-george-mining-brazil/876577/
@@ -156,11 +142,13 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   Rising raw material costs ranked as manufacturers’ top business challenge, the National Association of Manufacturers said in its latest outlook survey.
 
 ## demand-planning.com (IBF)
-(failed: https://demand-planning.com/feed/: no feed and no article links; https://demand-planning.com/: no feed and no article links)
+(nothing in the window)
 
 ## Logistics Viewpoints
 - 2026-12-09 20:00 | Supply Chain Planning Has a Hidden Cost: Changing the Plan | https://logisticsviewpoints.com/2026/12/09/supply-chain-planning-has-a-hidden-cost-changing-the-plan/ [planning terms]
   A mathematically superior plan can destroy value when it ignores the commitments, disruption and organizational effort required to implement it. The post Supply Chain Planning Has a Hidden Cost: Changing the Plan appeared first on Logistics Viewpoints .
+- 2026-12-11 20:00 | Your Enterprise Software Knows What Happened. Does It Know When the Information Was True? | https://logisticsviewpoints.com/2026/12/11/your-enterprise-software-knows-what-happened-does-it-know-when-the-information-was-true/
+  As operational applications consume increasingly continuous information, the ability to distinguish event time, reporting time and decision time becomes an essential enterprise capability. The post Your Enterprise Software Knows What Happened. Does It Know When the Information Was True? appeared first on Logistics Viewpoints .
 - 2026-12-11 16:00 | The Warehouse Automation Metric That Matters: Orders Recovered Before the Cutoff | https://logisticsviewpoints.com/2026/12/11/the-warehouse-automation-metric-that-matters-orders-recovered-before-the-cutoff/
   Automation investments should be evaluated by their ability to recover from operational variability, not merely by their peak throughput under favorable conditions. The post The Warehouse Automation Metric That Matters: Orders Recovered Before the Cutoff appeared first on Logistics Viewpoints .
 - 2026-12-10 20:00 | How Next-Generation Aircraft Could Reshape Aerospace Supply Chains and Transportation Economics | https://logisticsviewpoints.com/2026/12/10/how-next-generation-aircraft-could-reshape-aerospace-supply-chains-and-transportation-economics/
@@ -177,8 +165,6 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   Satellite connectivity may close logistics visibility gaps, but buyers should measure the cost of an actionable operational event. The post Starlink’s Mobile Ambitions Could Reshape Supply Chain Connectivity appeared first on Logistics Viewpoints .
 - 2026-12-08 16:00 | When Innovation Outruns Infrastructure: AI and the Compression of Industrial Time | https://logisticsviewpoints.com/2026/12/08/when-innovation-outruns-infrastructure-ai-and-the-compression-of-industrial-time/
   Artificial intelligence is accelerating scientific discovery, engineering design and commercial innovation. The emerging competitive advantage may belong to enterprises capable of translating digital discoveries into physical economic outcomes. The post When Innovation Outruns Infrastructure: AI and the Compression of Industrial Time appeared first on Logistics Viewpoints .
-- 2026-12-07 15:34 | 2026 TMS MarketMap: Your Vendor Shortlist May Be Wrong | https://logisticsviewpoints.com/2026/12/07/2026-tms-marketmap-your-vendor-shortlist-may-be-wrong/
-  The TMS market includes suppliers with very different capabilities, architectures, and deployment strengths. Yet many organizations begin their evaluations with familiar names rather than operational requirements. Jim Frazer examines why that approach can eliminate strong candidates before the first demonstration. The post 2026 TMS MarketMap: Your Vendor Shortlist May Be Wrong appeared first on…
 
 ## SCM.dk
 - 2026-12-11 11:00 | Acodyne vinder AI-pris for udvikling af elektrisk fragtfly | https://www.scm.dk/acodyne-vinder-ai-pris-for-udvikling-af-elektrisk-fragtfly
@@ -256,8 +242,6 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   Von Indien über Portugal bis zum Westbalkan: Die kostenfreie Webinar-Reihe „Sourcing-Spotlights“ des BME bietet Einkaufsmanagern 2026/2027 Einblicke in regionale Lieferantennetzwerke und Marktpotenziale und optimiert die internationalen Sourcing-Möglichkeiten für Global Player und KMU. Welche internationalen Beschaffungsmärkte bieten dem industriellen Einkauf große Potenziale? Wo finden sich interessante Lieferantennetzwerke und welche regionalen Besonderheiten gilt es zu beachten? Antworten…
 - 2026-12-06 00:00 | 06.12.2026 Global Sourcing Forum in München stärkt internationales Netzwerk Am 2. März 2027 veranstaltet der BME als Partner der IHK für München und Oberbayern erstmals ein Global Sourcing Forum in der bayrischen Hauptstadt. Einkaufsverantwortliche können im Rahmen des Events in der IHK München… | https://www.bme.de/news/global-sourcing-forum-in-muenchen-staerkt-internationales-netzwerk/ [planning terms]
   Am 2. März 2027 veranstaltet der BME als Partner der IHK für München und Oberbayern erstmals ein Global Sourcing Forum in der bayrischen Hauptstadt. Einkaufsverantwortliche können im Rahmen des Events in der IHK München globale Risiken einordnen, persönliche Kontakte knüpfen und sich zu den… Wie halten Unternehmen ihre Lieferketten stabil, wenn geopolitische Spannungen, Handelskonflikte, regulatorische Anforderungen und Cyberrisiken die internationale Beschaffung erschweren? Der BME und die…
-- 2026-12-04 00:00 | 04.12.2026 Gemeinsam stärker im Einkauf: Entdecken Sie die Benefits Ihrer BME-Mitgliedschaft! Vernetzen, Wissen teilen, internationale Beschaffungsmärkte erschließen und von praxisnahen Services profitieren: Die BME-Mitgliedschaft bietet vielfältige Mehrwerte für den beruflichen Alltag. Kennen Sie… | https://www.bme.de/news/gemeinsam-staerker-im-einkauf-entdecken-sie-die-benefits-ihrer-bme-mitgliedschaft-/ [planning terms]
-  Gemeinsam stärker im Einkauf: Entdecken Sie die Benefits Ihrer BME-Mitgliedschaft! Wer sich im Einkauf weiterentwickeln, neue Perspektiven gewinnen und Herausforderungen gemeinsam mit anderen Einkaufsprofis angehen möchte, findet beim BME vielfältige Möglichkeiten. Rund 13.000 Mitglieder aus unterschiedlichsten Branchen und Unternehmensgrößen bilden eine starke Community, die vom fachlichen Austausch, von aktuellen Informationen und konkreter Unterstützung profitiert. Ob vor Ort, digital oder…
 - 2026-12-11 00:00 | 11.12.2026 Mit der AHK und dem BME ins Silicon Valley: KI und Innovation für die Supply Chain Vom 7. bis 11. Juni 2027 veranstaltet die AHK San Francisco ein exklusives Innovationsprogramm im Silicon Valley. Der BME unterstützt die Initiative als Partner. Zwölf Mitglieder der Geschäftsleitung und… | https://www.bme.de/news/mit-der-ahk-und-dem-bme-ins-silicon-valley-ki-und-innovation-fuer-die-supply-chain/
   Vom 7. bis 11. Juni 2027 veranstaltet die AHK San Francisco ein exklusives Innovationsprogramm im Silicon Valley. Der BME unterstützt die Initiative als Partner. Zwölf Mitglieder der Geschäftsleitung und Führungskräfte deutscher Mittelstandsunternehmen erhalten dabei Einblicke in zukunftsweisende… Künstliche Intelligenz verändert grundlegend, wie Unternehmen planen, einkaufen und Waren transportieren. Im Silicon Valley entstehen Innovationen, die auch die Zukunft von Einkauf und Supply Chain…
 - 2026-12-11 00:00 | 11.12.2026 EUDR: Anwendungsbeginn rückt näher Betroffene Unternehmen befinden sich in der letzten Vorbereitungsphase auf die EU-Entwaldungsverordnung (EUDR). Dabei gilt es, interne Prozesse zu überprüfen, sich im EU-Informationssystem TRACES zu registrieren und die Abgabe der erforderlichen… | https://www.bme.de/news/eudr-anwendungsbeginn-rueckt-naeher/
@@ -268,8 +252,6 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   Künstliche Intelligenz (KI) hat zunehmend Einfluss auf die Art und Weise, wie Einkaufsteams agieren und funktionieren. Über Chancen und Herausforderungen beim KI-Einsatz spricht Isabel Poppek, Gründerin und CEO der Alpas GmbH, Berlin, im Interview. Isabel Poppek: Die größte Chance liegt darin, repetitive Aufgaben wie Recherche und Datenaufbereitung an KI abzugeben und Entscheidungen auf eine solide Datenbasis zu stellen. Der Einkäufer konzentriert sich wieder auf seinen Kern: entscheiden und…
 - 2026-12-07 00:00 | 07.12.2026 BME rmr: Ein Blick hinter die Kulissen einer Frankfurter Hotellegende 150 Jahre Geschichte, Fünf-Sterne-Komfort und spannende Einblicke in die Welt des Hotelmanagements und -einkaufs: Bei einer exklusiven Führung durch den Frankfurter Hof entdeckten die Teilnehmer des BME rmr ein Haus,… | https://www.bme.de/news/bme-rmr-ein-blick-hinter-die-kulissen-einer-frankfurter-hotellegende/
   150 Jahre Geschichte, Fünf-Sterne-Komfort und spannende Einblicke in die Welt des Hotelmanagements und -einkaufs: Bei einer exklusiven Führung durch den Frankfurter Hof entdeckten die Teilnehmer des BME rmr ein Haus, in dem große Tradition auf moderne Gastlichkeit trifft. Dieses Haus bietet atemberaubende Geschichte und moderne Gastlichkeit: Der Frankfurter Hof am Kaiserplatz eröffnete 1876 als Grandhotel, zu seinen Pächtern zählte schon der berühmte Schweizer Hotelier César Ritz. Heute, 150…
-- 2026-12-04 00:00 | 04.12.2026 BME-Region Sachsen-Anhalt: Austausch zu wirtschaftspolitischen Themen Beim Einkäufer-Stammtisch unter dem Motto „Wirtschaft trifft Politik“ standen die Wettbewerbsfähigkeit deutscher Unternehmen, die Energieversorgung sowie Möglichkeiten zum Bürokratieabbau im Mittelpunkt. | https://www.bme.de/news/bme-region-sachsen-anhalt-austausch-zu-wirtschaftspolitischen-themen/
-  Beim Einkäufer-Stammtisch unter dem Motto „Wirtschaft trifft Politik“ standen die Wettbewerbsfähigkeit deutscher Unternehmen, die Energieversorgung sowie Möglichkeiten zum Bürokratieabbau im Mittelpunkt. Wie wirken sich politische Rahmenbedingungen auf die wirtschaftliche Entwicklung mittelständischer Unternehmen aus? Und welche Maßnahmen sind geplant, um Planungs- und Genehmigungsverfahren zu vereinfachen? Mit diesen Fragen beschäftigte sich die BME-Region Sachsen-Anhalt bei ihrem…
 
 ## BVL
 (nothing in the window)
@@ -290,10 +272,8 @@ Items per lane: planning 153, freight 41, management 27, companies 13
 (nothing in the window)
 
 ## Dagens Industri
-- 2026-12-11 15:29 | Evolution prioriterar återköp enligt nytt ramverk | https://www.di.se/live/evolution-prioriterar-aterkop-enligt-nytt-ramverk/
-  Livekasinounderleverantören kommer framöver att prioritera aktieåterköp i stället för utdelningar, framgår av ett reviderat kapitalallokeringsramverk.
-- 2026-12-11 13:56 | Ringhals 4 uppges återstarta tidigare än planerat | https://www.di.se/live/ringhals-4-uppges-aterstarta-tidigare-an-planerat/
-  Ringhals kärnkraftsreaktor 4 väntas återstarta på lördag kväll den 12 december, två dagar tidigare än planerat. Normal produktion beräknas nås på måndag morgon. Det rapporterar SVT med hänvisning till Ringhals.
+- 2026-12-12 16:33 | 1 600 skadade i serbisk explosion – minst elva döda | https://www.di.se/nyheter/1-600-skadade-i-serbisk-explosion-minst-elva-doda/
+  Över 1 600 personer har skadats efter att en kedjereaktion av explosioner inträffat vid en fabrik som tillverkar sprängämnen utanför Serbiens huvudstad Belgrad. Minst elva personer har bekräftats döda, uppger serbiska myndigheter. Serbien utlyser tre dagar av landssorg.
 
 ## MIT Sloan Management Review
 (nothing in the window)
@@ -322,14 +302,10 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   As we approach the new year, shippers are facing a familiar set of challenges: rising transportation costs, changing freight market conditions, and continued uncertainty about what lies ahead. But advances in AI and other technologies are also creating new opportunities to improve transportation operations and performance. So, what should shippers be doing differently to prepare ... Read more…
 - 2026-12-07 12:00 | Transportation Strategies for 2027: Private Fleets, Dedicated Services, and Beyond | https://talkinglogistics.com/2026/12/07/transportation-strategies-for-2027-private-fleets-dedicated-services-and-beyond/
   As shippers look ahead to 2027, they face a number of transportation challenges, including controlling costs, securing capacity, and meeting customer service expectations. For companies operating private fleets, there are also the challenges of managing drivers, equipment, and day-to-day operations. What role can dedicated transportation services play in addressing these challenges? And how can…
-- 2026-12-04 15:10 | Above the Fold: Supply Chain Logistics News (December 4, 2026) | https://talkinglogistics.com/2026/12/04/above-the-fold-supply-chain-logistics-news-december-4-2026/
-  They don’t make things like they used to. As I get older, I find myself saying this more and more. Like this week, when I went to the basement to fetch our 14-year-old microwave because the barely six-year-old one in our kitchen died. “GE, we bring good things to life” — except it’s a short ... Read more The post Above the Fold: Supply Chain Logistics News (December 4, 2026) appeared first on…
 
 ## Supply Chain Shaman
 - 2026-12-05 18:06 | Building Resilience. Start with Dynamic Lead Time. Sync to Market Data. | https://www.supplychainshaman.com/building-resilience-start-with-dynamic-lead-time-sync-to-market-data/ [planning terms]
   Most supply chains rely on outdated, static lead times in an increasingly variable world. Streaming market data and AI can continuously update lead times to improve replenishment, inventory, and service decisions. The opportunity is to connect real-world lead times to planning processes and build more resilient, responsive supply chains.
-- 2026-12-04 02:43 | Learning from Blue Yonder’s Failure | https://www.supplychainshaman.com/learning-from-blue-yonders-failure/
-  Blue Yonder, a company that calls itself the AI company for supply chain, recently announced Salil Joshi as interim Chief Executive Officer. Joshi has most recently served as Blue Yonder’s Chief Technology Officer, where he led the company’s technology vision and growth strategy across the digital supply chain. He replaces Duncan Angove. Angove left because […]
 
 ## SAP News
 - 2026-12-09 12:15 | Promocean Puts AI to Work on Procurement with SAP Business AI | https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/ [planning terms]
@@ -356,8 +332,6 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   WALLDORF — Changes within Global Finance and Administration will be effective February 2027.
 - 2026-12-07 05:15 | Helping Build India’s Future with Inclusive Social Impact Investments | https://news.sap.com/2026/12/build-india-future-inclusive-social-impact-investments/
   SAP’s Social Responsibility, Inclusion, & Communities (SRI&C) investments in India focus on technology, entrepreneurship, and skills that help drive inclusive growth at scale.
-- 2026-12-04 12:15 | RK Rose+Krieger Breaks the Product Lifecycle Mold with SAP Cloud ERP | https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/
-  The German precision engineering specialist is working to connect engineering, production, and purchasing across sites and throughout the product lifecycle.
 
 # Management, operations research and planning research sources
 
@@ -373,7 +347,14 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   Logistics costs remain elevated even as the holiday inventory buildup winds down, with the warehousing price index climbing to its highest reading since summer 2022, according to researchers at Florida Atlantic University and four other schools.
 
 ## idw-online (DACH research)
-(failed: https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP)
+- 2026-12-11 11:35 | In Zeiten der Paketflut: Forscher suchen nach passenden Versandkartons für eine effiziente Logistik | http://idw-online.de/de/news882602
+  Wie müssen Versandkartons im Onlinehandel gestaltet sein, damit möglichst wenig Luft transportiert wird und Lieferfahrzeuge trotzdem schnell und platzsparend beladen werden können? Dieser Frage gehen Forschende der Universität Augsburg und der Katholischen Universität Eichstätt-Ingolstadt in einem von der Deutschen Forschungsgemeinschaft (DFG) geförderten Projekt nach.
+- 2026-12-10 09:44 | Die Zukunft der KI-Robotik für die Logistik entsteht in Dortmund | http://idw-online.de/de/news882435
+  Mit KIRO.NRW entsteht in Dortmund eine durchgängige Forschungs- und Testlandschaft für KI-basierte Robotik in Produktion und Logistik. Die Technische Universität Dortmund und das Fraunhofer-Institut für Materialfluss und Logistik IML verbinden Labore, Forschungshallen, Campusflächen, Outdoor-Testfelder und mobile Erprobungsumgebungen. So sollen intelligente Robotersysteme für die Logistik unter…
+- 2026-12-09 07:11 | Digital Product Passports for the Food Industry: DiPP Research Project Draws to a Successful Close | http://idw-online.de/de/news882304
+  After three and a half years of research, the DiPP project (Digital Product Passport for Reliable Information Exchange in the Supply Chain) draws to a successful close. Together with industry partners, the Interconnected Automation Systems research group at inIT, OWL University of Applied Sciences and Arts, developed practical and scalable solutions for Digital Product Passports in the food…
+- 2026-12-09 07:08 | Digitaler Produktpass für die Lebensmittelindustrie: Forschungsprojekt DiPP zieht positive Abschlussbilanz | http://idw-online.de/de/news882303
+  Nach dreieinhalb Jahren Forschungsarbeit zieht das Projekt DiPP (Digitaler Produktpass für zuverlässigen Informationsaustausch in der Supply Chain) eine positive Bilanz. Die Arbeitsgruppe Vernetzte Automatisierungssysteme des inIT der Technischen Hochschule Ostwestfalen-Lippe entwickelte gemeinsam mit Industriepartnern praxisnahe und skalierbare Lösungen für den Einsatz Digitaler Produktpässe in…
 
 ## KLU newsroom
 - 2026-12-11 10:51 | Kühne Logistics University Launches Two New Master’s Programs in 2027 | https://www.klu.org/article/kuehne-logistics-university-launches-two-new-masters-programs-in-2027
@@ -384,8 +365,6 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   From smarter fleet management to AI-supported decision-making: Professor Kai Hoberg demonstrates how collaborative research can deliver tangible benefits for businesses. For his work bridging academia and industry, Kühne Logistics University (KLU) honored him with the 2026 KLU Dissemination Beyond… How can scientific research help companies tackle real-world challenges? Kai Hoberg, Professor of Supply Chain and Operations Strategy at KLU , has made this question central to his work. His…
 - 2026-12-08 15:24 | Harvard Business Impact: Article by KLU President Andreas Kaplan Among the Top 10 | https://www.klu.org/article/harvard-business-impact-article-by-klu-president-andreas-kaplan-among-the-top-10
   The article “Universities Must Measure Skills – or Get Left Behind” by KLU President Professor Andreas Kaplan ranks among the ten most-read articles of 2026 published by Harvard Business Impact Education, an international provider of teaching and learning resources for management and higher… In his article, Andreas Kaplan explores how universities need to rethink education in the age of artificial intelligence. He explains why universities must systematically develop, assess, and certify…
-- 2026-12-04 14:34 | Mental Models in Finance: How We Make Sense of Complex Financial Markets | https://www.klu.org/article/mental-models-in-finance-how-we-make-sense-of-complex-financial-markets-1
-  Why do investors struggle to make rational decisions, and how do simplified perceptions of reality shape financial markets? In his inaugural lecture at KLU on November 30, Prof. Dr. Marten Laudi, Assistant Professor of Finance, explored these questions and offered insights into his research at the… Friends, family, colleagues, and members of the KLU community gathered to mark Laudi’s official welcome to the university. Prof. Dr. Marianne Jahre, Dean of Research, opened the ceremony, describing…
 
 ## The Conversation (business)
 (nothing in the window)
@@ -410,10 +389,6 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   Mit 300 Shuttles auf 30 Ebenen hat RS Components sein Logistikzentrum in Bad Hersfeld auf Wachstum ausgerichtet. Die automatisierte Anlage von Dematic übernimmt mittlerweile 95 Prozent der Bestellpositionen und erspart den Mitarbeitenden täglich rund 14.000 Kommissionierwege.
 - 2026-12-09 17:02 | Batteriespeicher boomen: Warum die Logistik zum teuren Problem der Energiewende wird | https://industriemagazin.at/automobil/batteriespeicher-boom-lithium-ionen-batterien-transport/
   Batteriespeicher werden immer günstiger – doch ihre Lagerung wird aufwendiger und teurer. Lithium-Ionen-Batterien gelten als Gefahrgut, herkömmliche Lagerhallen stoßen an ihre Grenzen. In Oberösterreich hat SKE deshalb ein 20.000 Quadratmeter großes Speziallager errichtet. Doch der Branche steht noch eine weitere Aufgabe bevor: die Rücknahme all jener Batterien, die heute installiert werden.
-- 2026-12-04 10:46 | Europas Logistik-Start-ups: Was ihre Technologien wirklich können | https://industriemagazin.at/logistik/europa-logistik-startups-2026/
-  165 Millionen Dollar für einen Lagerrobotik-Spezialisten, bis zu 50 Robotersysteme für Zalando und ein Salzburger Start-up, das noch vor seinem ersten operativen Kundeneinsatz steht: Europas junge Logistikunternehmen befinden sich in höchst unterschiedlichen Entwicklungsphasen. Neun Unternehmen im Praxischeck.
-- 2026-12-04 10:08 | Wirtschaftsstandort mit Zukunft | https://industriemagazin.at/artikel/wirtschaftsstandort-mit-zukunft/
-  Fürnitz wächst zum starken Wirtschafts- und Logistikstandort. Die Brau Union setzt mit einer Millioneninvestition ein klares Signal.
 
 ## Placera (Swedish business news)
 - 2026-12-11 07:05 | Saab får miljardorder från BAE Systems | https://www.placera.se/nyheter/saab-far-miljardorder-fran-bae-systems-2026-12-11
@@ -424,13 +399,13 @@ Items per lane: planning 153, freight 41, management 27, companies 13
 ## Teknikföretagen
 - 2026-12-07 09:39 | Teknikföretagen förstärker närvaron i Göteborg | https://via.tt.se/pressmeddelande/4676317/teknikforetagen-forstarker-narvaron-i-goteborg?lang=sv
   Teknikföretagen förvärvar egen fastighet i Göteborg. I en tid när svensk industri möter allt hårdare global konkurrens väljer Teknikföretagen att förstärka sin närvaro i en av Nordens viktigaste industriregioner. Syftet är att få ett än mer ändamålsenligt kontor för vår rådgivning i region Väst, men också bygga en än tydligare samlingsplats för Västsveriges teknikindustri.
-- 2026-12-04 08:54 | Teknikföretagen: Tre krav på den nya regeringen | https://via.tt.se/pressmeddelande/4673583/teknikforetagen-tre-krav-pa-den-nya-regeringen?lang=sv
-  Idag presenterade Ulf Kristersson Sveriges nya regering. Teknikföretagens vd Pia Sandvik kommenterar regeringsbildningen och riktar tre tydliga krav till regeringen, i syfte att värna konkurrenskraften för svensk teknikindustri.
 
 ## Swedbank PMI
 (nothing in the window)
 
 ## STT Info (Finnish releases)
+- 2026-12-12 05:04 | Kokoomuksen Satonen: Lännen keskinäinen tullisota pelaa Kiinan pussiin | https://www.sttinfo.fi/tiedote/72585510/kokoomuksen-satonen-lannen-keskinainen-tullisota-pelaa-kiinan-pussiin?lang=fi
+  Kokoomuksen kansanedustaja Arto Satonen vaatii Eurooppaa ja Yhdysvaltoja yhdistämään voimansa vastatakseen Kiinan kasvavaan talousmahtiin. Kiina tuottaa jo kolmanneksen maailman teollisuuden arvonlisästä, enemmän kuin EU ja Yhdysvallat yhteensä.
 - 2026-12-11 17:21 | Pääomasijoittajat ry: Tesin sijoitustoiminnan ennakoitavuus on turvattava | https://www.sttinfo.fi/tiedote/72585260/paaomasijoittajat-ry-tesin-sijoitustoiminnan-ennakoitavuus-on-turvattava?lang=fi
   Pääomasijoitustoimialalla on herännyt vakava huoli valtion pääomasijoitusyhtiö Tesin (Suomen Teollisuussijoitus Oy) sijoitusstrategian jatkuvuudesta. Pääomasijoittajat ry pitää tärkeänä, että Tesi jatkaa toimintaansa talouspoliittisessa ministerivaliokunnassa käsitellyn sijoitusstrategian mukaisesti. Tesin toiminnan on jatkossakin perustuttava markkinaehtoisuuteen, pitkäjänteisyyteen ja…
 
@@ -443,8 +418,8 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   EQS-Ad-hoc: FORTEC Elektronik Aktiengesellschaft / Schlagwort(e): Prognose / Gesamtjahr FORTEC Elektronik Aktiengesellschaft: Anpassung der Prognose für das Konzern-EBIT für das Geschäftsjahr 2026/2027 11.12.2026 / 11:35 CET/CEST Veröffentlichung einer Insiderinformation nach Artikel 17 der Verordnung (EU) Nr. 596/2014, übermittelt durch EQS News - ein Service der EQS Group . Für den Inhalt der Mitteilung ist der Emittent / Herausgeber verantwortlich. FORTEC Elektronik Aktiengesellschaft:…
 - 2026-12-10 11:39 | EQS-Adhoc: HMS Bergbau AG: HMS Bergbau passt Prognose für Geschäftsjahr 2026 an | https://www.finanznachrichten.de/nachrichten-2026-12/70354020-eqs-adhoc-hms-bergbau-ag-hms-bergbau-passt-prognose-fuer-geschaeftsjahr-2026-an-022.htm [planning terms]
   EQS-Ad-hoc: HMS Bergbau AG / Schlagwort(e): Prognose / Gesamtjahr HMS Bergbau AG: HMS Bergbau passt Prognose für Geschäftsjahr 2026 an 10.12.2026 / 12:36 CET/CEST Veröffentlichung einer Insiderinformation nach Artikel 17 der Verordnung (EU) Nr. 596/2014, übermittelt durch EQS News - ein Service der EQS Group . Für den Inhalt der Mitteilung ist der Emittent / Herausgeber verantwortlich. Veröffentlichung von Insiderinformationen nach Artikel 17 der Verordnung (EU) Nr. 596/2014 Berlin, 10.…
-- 2026-12-09 17:57 | EQS-Adhoc: LAIQON AG: Die LAIQON AG hebt Guidance 2026 auf und informiert über fortgeschrittene Gespräche mit strategischen Investoren über eine Beteiligung an der LAIQON AG | https://www.finanznachrichten.de/nachrichten-2026-12/70346706-eqs-adhoc-laiqon-ag-die-laiqon-ag-hebt-guidance-2026-auf-und-informiert-ueber-fortgeschrittene-gespraeche-mit-strategischen-investoren-ueber-eine-betei-022.htm [planning terms]
-  EQS-Ad-hoc: LAIQON AG / Schlagwort(e): Prognose / Gesamtjahr Die LAIQON AG hebt Guidance 2026 auf und informiert über fortgeschrittene Gespräche mit strategischen Investoren über eine Beteiligung an der LAIQON AG 09.12.2026 / 18:53 CET/CEST Veröffentlichung einer Insiderinformation nach Artikel 17 der Verordnung (EU) Nr. 596/2014, übermittelt durch EQS News - ein Service der EQS Group . Für den Inhalt der Mitteilung ist der Emittent / Herausgeber verantwortlich. Veröffentlichung einer…
+- 2026-12-11 22:33 | EQS-Adhoc: LM PAY S.A.: LM PAY veröffentlicht vorläufige Neunmonatsergebnisse 2026: EBIT steigt, Umsatz leicht rückläufig, Nettoverlust | https://www.finanznachrichten.de/nachrichten-2026-12/70369919-eqs-adhoc-lm-pay-s-a-lm-pay-veroeffentlicht-vorlaeufige-neunmonatsergebnisse-2026-ebit-steigt-umsatz-leicht-ruecklaeufig-nettoverlust-022.htm
+  EQS-Ad-hoc: LM PAY S.A. / Schlagwort(e): Geschäftszahlen / Quartal LM PAY S.A. veröffentlicht vorläufige Neunmonatsergebnisse 2026: EBIT steigt, Umsatz leicht rückläufig, Nettoverlust 11.12.2026 / 23:31 CET/CEST Veröffentlichung einer Insiderinformation nach Artikel 17 der Verordnung (EU) Nr. 596/2014, übermittelt durch EQS News - ein Service der EQS Group . Für den Inhalt der Mitteilung ist der Emittent / Herausgeber verantwortlich. LM PAY S.A. veröffentlicht vorläufige Neunmonatsergebnisse…
 - 2026-12-11 10:03 | EQS-Adhoc: Finexity AG: FINEXITY Group unterzeichnet Letter of Intent zur Übernahme von Investorenbasis, Vertriebsnetzwerk und Emissionen der Achtstein Invest AG | https://www.finanznachrichten.de/nachrichten-2026-12/70363962-eqs-adhoc-finexity-ag-finexity-group-unterzeichnet-letter-of-intent-zur-uebernahme-von-investorenbasis-vertriebsnetzwerk-und-emissionen-der-achtstei-022.htm
   Highlights: Im Rahmen eines Asset Deals übernimmt die Finexity Group gegen einen symbolischen Kaufpreis von einem Euro die Investorenbasis, das Vertriebsnetzwerk sowie laufende Finanzierungsprojekte.
 
@@ -571,21 +546,32 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   The National Retail Federation has raised its import forecast and now expects record volumes for November and December and a stronger start to 2027. The post Retailers raise cargo import forecast, December to be busiest on record appeared first on FreightWaves .
 - 2026-12-09 16:09 | Carriers move planners’ tribal knowledge into AI software | https://www.freightwaves.com/news/market-express-fraley-schilling-ai-load-planning [planning terms]
   Planners at Market Express can now cover a colleague's board at lunch because Optym Truckload stores driver preferences that once lived only in one planner's head, James Trendell said. The post Carriers move planners’ tribal knowledge into AI software appeared first on FreightWaves .
+- 2026-12-11 21:15 | FMCSA loses again on withholding federal funding over non-domiciled dispute | https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute
+  The Federal Motor Carrier Safety Administration (FMCSA), for the second time in four weeks, has seen one knock-on effect of its tighter regulations for non-domiciled CDLs overturned by an appellate court. Much as the Second Circuit Court of Appeals did last month in a case involving FMCSA’s reduction in New York’s federal highway funds over […] The post FMCSA loses again on withholding federal…
+- 2026-12-11 21:03 | Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests | https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-regulator-sets-timeline-for-54-condition-requests
+  The Surface Transportation Board accepted dozens of responsive applications seeking conditions on the proposed Union Pacific–Norfolk Southern rail merger. The post Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests appeared first on FreightWaves .
+- 2026-12-11 19:31 | DHL discloses system hacked by outside party | https://www.freightwaves.com/news/dhl-discloses-system-hacked-by-outside-party
+  DHL Group is the latest logistics company to report a cyber incident. The post DHL discloses system hacked by outside party appeared first on FreightWaves .
 - 2026-12-11 15:48 | Passport Global to acquire UK e-commerce shipper with parent company help | https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help
   Cross-border B2C logistics companies are combining to gain better economics and expand their geographic footprint in a competitive market, as Global-e’s latest acquisition shows. The post Passport Global to acquire UK e-commerce shipper with parent company help appeared first on FreightWaves .
 - 2026-12-11 15:45 | US-Mexico trade surges 33% to record $103.7B in October | https://www.freightwaves.com/news/us-mexico-trade-surges-33-to-record-103-7b-in-october
   Mexico ranked as the United States' top trading partner in October, with bilateral commerce topping $103 billion. The post US-Mexico trade surges 33% to record $103.7B in October appeared first on FreightWaves .
-- 2026-12-11 15:30 | Global container volumes hit record 17.89M TEUs in October, up 5.5% for the year | https://www.freightwaves.com/news/global-container-volumes-hit-record-17-89m-teus-in-october-up-5-5-for-the-year
-  Global container liftings reached 17.89 million TEUs in October, a new monthly record, while ocean rates remain highly elevated. The post Global container volumes hit record 17.89M TEUs in October, up 5.5% for the year appeared first on FreightWaves .
-- 2026-12-11 14:53 | Rail volumes climb 7.7% in Week 48, led by double-digit intermodal growth | https://www.freightwaves.com/news/rail-volumes-climb-7-7-in-week-48-led-by-double-digit-intermodal-growth
-  U.S. rail traffic rose 7.7% year over year for the latest week, powered by higher intermodal units and carloads. The post Rail volumes climb 7.7% in Week 48, led by double-digit intermodal growth appeared first on FreightWaves .
-- 2026-12-11 14:15 | ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay | https://www.freightwaves.com/news/ilwu-local-26-watchmen-ratify-new-contract-at-la-long-beach-ports-with-reported-198k-average-pay
-  ILWU Local 26 members ratify a new contract with the Pacific Maritime Association, which closes a dispute that threatened cargo at the nation's busiest port complex. The post ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay appeared first on FreightWaves .
 
 ## Splash247
-(failed: https://splash247.com/rss: HTTPError; https://splash247.com/: no feed and no article links)
+- 2026-12-11 10:03 | Taiwan’s CMT doubles down on newcastlemaxes | https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/
+  Taiwanese dry bulk owner Chinese Maritime Transport (CMT) has returned to CSSC Qingdao Beihai Shipbuilding with an order for four newcastlemaxes worth up to $326m. The Taipei-listed company disclosed in four separate regulatory filings that its board had approved the construction of four 210,000 dwt bulkers at between $78.5m and $81.5m apiece. The contracts, worth …
+- 2026-12-11 09:16 | Splash Ports latest: Europe prepares for military mobilisation | https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation/
+  Europe’s ports are being drawn deeper into the continent’s military planning, Vietnam is advancing one of the world’s most ambitious container terminal developments, and Spain’s dockworking community has been rocked by a major corruption investigation – three of the leading stories over at Splash Ports today. European Union lawmakers have reached a provisional agreement on …
+- 2026-12-11 09:00 | Viridien strikes seismic data deal with Ghana | https://splash247.com/viridien-strikes-seismic-data-deal-with-ghana/
+  French geoscience specialist Viridien has signed a multi-client collaboration agreement with Ghana’s Petroleum Commission to expand subsurface data coverage and support exploration across the country’s four sedimentary basins. The agreement establishes a framework for seismic data acquisition, subsurface imaging, and analysis covering the producing offshore Tano Basin, the less-explored Saltpond…
+- 2026-12-11 08:03 | Japanese consortium strikes deal to buy BW Epic Kosan | https://splash247.com/japanese-consortium-strikes-deal-to-buy-bw-epic-kosan/
+  Japanese trading house Itochu is leading a four-company consortium taking over Singapore-based gas carrier giant BW Epic Kosan from shareholders including Andreas Sohmen-Pao’s BW Group and Denmark’s J. Lauritzen. Itochu has teamed up with Iino Lines, Tokyo Century and Shoei Kisen Kaisha to acquire the entire share capital of the world’s largest small gas carrier …
+- 2026-12-11 07:38 | Putin threatens to take maritime war global | https://splash247.com/putin-threatens-to-take-maritime-war-global/
+  Russian president Vladimir Putin has threatened to extend the maritime war with Ukraine across the globe, warning that Moscow could retaliate against shipping as far away as the Far East. Speaking at his annual televised press conference yesterday, Putin warned of retaliatory action should attacks on Russian shipping outside the Black Sea continue. “We will …
 
 ## DC Velocity
+- 2026-12-11 20:37 | Report: Disruption drives demand for visibility | https://www.dcvelocity.com/editorial/featured/report-disruption-drives-demand-for-visibility
+  Real-time visibility is the top priority for freight businesses looking to adopt artificial intelligence (AI), but many lack the systems needed to deliver it—with nearly half still managing freight on spreadsheets. That’s according to a recent survey from transportation management system (TMS) provider M2X Group , which offers its cloud-native solution to customers in Australia, New Zealand,…
 - 2026-12-11 16:01 | RobCo survey finds automation is becoming the business default | https://www.dcvelocity.com/material-handling/robotics/robco-survey-finds-automation-is-becoming-the-business-default
   A survey of 400 automation decision-makers in the United States by the robotics-as-a-service provider RobCo has found that 51% of respondents say that their company’s physical processes are mostly or fully automated. Even more (56%) say their back-office tasks are mostly or fully automated. Based on the survey results, which were compiled for the RobCo Automation Readiness Index 2026 , the…
 - 2026-12-10 19:35 | Import volumes continue to climb | https://www.dcvelocity.com/transportation/maritime-ocean/ports/import-volumes-continue-to-climb
@@ -594,8 +580,6 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   The finalists of the International Intralogistics and Forklift Truck of the Year (IFOY) Award 2027 have been selected. The IFOY Award is one of the most highly regarded technology awards in intralogistics worldwide. Its value goes far beyond a winner’s trophy, as products and customer solutions that reach the finals undergo a multi-stage audit that certifies innovation, performance, and customer…
 - 2026-12-10 18:38 | JAC Forklift USA Appoints Industry Veteran Loren Swakow as President of Dealer & Business Development | https://www.dcvelocity.com/industry-press-room/jac-forklift-usa-appoints-industry-veteran-loren-swakow-as-president-of-dealer-business-development
   Carlstadt, New Jersey – November 17, 2026: JAC Forklift USA is pleased to announce the appointment of Loren Swakow as President of Dealer & Business Development. A respected industry veteran with nearly five decades of experience in material handling equipment sales, distribution, and executive leadership, Swakow brings an extensive background in dealer network development and business growth to…
-- 2026-12-10 17:30 | Heat waves could cost facilities $305B in 2027 | https://www.dcvelocity.com/editorial/featured/heat-waves-could-cost-facilities-305b-in-2027
-  Heat waves could cost facilities around the world $305 billion in lost revenue next year, even with air conditioning, insulation, and cool roofs already in place. That’s according to a report from climate risk and analytics software provider Risilience, which released its Business Adaptation for Climate Change report this week. The report comes amid a strengthening super El Niño climate pattern…
 
 ## Sea-Intelligence
 - 2026-12-09 12:18 | East-West Capacity Breaks Historical Ceilings | https://www.sea-intelligence.com/press-room/428-east-west-capacity-breaks-historical-ceilings
@@ -615,7 +599,7 @@ Items per lane: planning 153, freight 41, management 27, companies 13
 
 ## VerkehrsRundschau
 - 2026-12-11 09:00 | Logistik-Ausblick 2027: Kleine Lichtblicke | https://www.verkehrsrundschau.de/nachrichten/transport-logistik/kleine-lichtblicke-3944416 [planning terms]
-  Prognosen sagen für 2027 nur ein mageres Prozent Wachstum vorher. Doch in manchen Bereichen ist auch mehr möglich, meinen Profis aus Transport und Logistik. Wo die Chancen im kommenden Jahr liegen. Das Wachstum bleibt 2027 bescheiden, verteilt sich aber sehr unterschiedlich. Logistiker sehen Potenzial in Kontraktlogistik, Hafenhinterland- und Osteuropaverkehren, spezialisierten Transportlösungen sowie neuen Geschäften durch KI. Ob bei Menschenrechten oder Umweltstandards – das…
+  Prognosen sagen für 2027 nur ein mageres Prozent Wachstum vorher. Doch in manchen Bereichen ist auch mehr möglich, meinen Profis aus Transport und Logistik. Wo die Chancen im kommenden Jahr liegen. Das Wachstum bleibt 2027 bescheiden, verteilt sich aber sehr unterschiedlich. Logistiker sehen Potenzial in Kontraktlogistik, Hafenhinterland- und Osteuropaverkehren, spezialisierten Transportlösungen sowie neuen Geschäften durch KI. Hier finden Sie weitere Informationen zur Mitgliederversammlung…
 - 2026-12-11 14:24 | AMÖ: Neuer Aufsichtsrat und Abschied vom Vorstand 11.12.2026, 14:24 Uhr | https://www.verkehrsrundschau.de/nachrichten/transport-logistik/amoe-neuer-aufsichtsrat-und-abschied-vom-vorstand-3955719
   Der Möbelspeditionsverband AMÖ hat einen neuen Aufsichtsrat gewählt. Lukas Brüggemann übernimmt den Vorsitz. Auch Vorstand Andreas Eichinger scheidet aus. Beim Bundesverband Möbelspedition und Logistik (AMÖ) gibt es Veränderungen in der Führung. Die Delegiertenversammlung hat Lukas Brüggemann zum neuen Aufsichtsratsvorsitzenden gewählt. Seine Stellvertreterin wird Martina Kohlhepp. Gleichzeitig endet die Amtszeit des bisherigen hauptamtlichen Vorstands Andreas Eichinger. Der Aufsichtsrat…
 - 2026-12-11 13:48 | Spritpreisdeckel kommt: 12-Uhr-Regel soll fallen 11.12.2026, 13:48 Uhr | https://www.verkehrsrundschau.de/nachrichten/recht-geld/spritpreisdeckel-kommt-12-uhr-regel-soll-fallen-3955703
@@ -644,8 +628,8 @@ Items per lane: planning 153, freight 41, management 27, companies 13
   Den 1 januari 2027 tillträder Peter Ericson som ny vd för Volvo Lastvagnar Sverige och Volvo Truck Center. Peter har 33 års erfarenhet från koncernen och kommer närmast från vd-rollen på Volvo Lastvagnar i Danmark. Han efterträder Stefan Strand som går vidare till Borås Bil Personbil.
 
 ## MT Logistikk
-- 2026-12-11 11:54 | Skal gjøre vareforsyningen mindre sårbar | https://www.mtlogistikk.no/eu-eos-forsyningskjeder/skal-gjore-vareforsyningen-mindre-sarbar/1378507
-  EU-kommisjonen foreslår nye grep for å redusere avhengigheten av enkeltleverandører. Havnekraner og batterier er blant områdene som skal vurderes nærmere. Det hjelper lite å ønske seg flere leverandører hvis alternativene enten ikke finnes eller er for dyre. Med pakken DiversifyEU vil EU-kommisjonen gjøre noe med begge deler. Forslagene ble lagt frem 9. desember. At Europa ønsker å redusere sårbare avhengigheter, er gammelt nytt. Det interessante for vareeierne er hvilke virkemidler…
+- 2026-12-11 23:14 | Helgebrief uke 50: Hvor avhengige tør vi være? | https://www.mtlogistikk.no/helgebrief-kronikk-ukerapport/helgebrief-uke-50-hvor-avhengige-tor-vi-vaere/1378548
+  Budsjettavtalen gir tungtransporten nye muligheter. Samtidig viser ukas saker fra Telemark, EU og Ukraina hvorfor flere leverandører og alternative transportveier kan være verdt å betale for. Det måtte en dramatisk helg og forhandlinger gjennom natten til. Mandag morgen landet budsjettpartnerne en avtale med tre milliarder kroner ekstra til elektriske lastebiler og anleggsmaskiner , sammenlignet med regjeringens opprinnelige forslag. Grønt Landtransportprogram jubler . Enova skal også vurdere…
 - 2026-12-09 08:16 | Abax satser på sporing av returemballasje | https://www.mtlogistikk.no/abax-eu-regelverk-returemballasje/abax-satser-pa-sporing-av-returemballasje/1376767
   Teknologiselskapet Abax integrerer nye sensorer i sin plattform for å møte EUs kommende emballasjekrav. Løsningen skal gjøre det billigere å spore paller og kasser. I første kvartal neste år slipper Abax nye sporingstjenester for logistikkaktører. Løsningene utvikles i samarbeid med teknologileverandøren Sensize, ifølge en pressemelding. Ambisjonen er å forenkle dokumentasjonen som kreves under EUs nye regelverk for emballasje og emballasjeavfall. Fra 2030 strammer unionen inn kravene til…
 - 2026-12-09 08:09 | Trapper opp integreringen av Frigoscandia | https://www.mtlogistikk.no/dachser-frigoscandia-temperaturkontrollert-transport/trapper-opp-integreringen-av-frigoscandia/1376699
@@ -657,8 +641,8 @@ Items per lane: planning 153, freight 41, management 27, companies 13
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 524.0 cm, measured 2026-12-11T19:30:00+01:00
-- KAUB (Rhine km 546.23): 106.0 cm, measured 2026-12-11T19:30:00+01:00
-- KÖLN (Rhine km 688.0): 178.0 cm, measured 2026-12-11T19:30:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 265.0 cm, measured 2026-12-11T19:30:00+01:00
-- EMMERICH (Rhine km 851.9): 92.0 cm, measured 2026-12-11T19:30:00+01:00
+- MAXAU (Rhine km 362.327): 540.0 cm, measured 2026-12-12T18:15:00+01:00
+- KAUB (Rhine km 546.23): 141.0 cm, measured 2026-12-12T18:15:00+01:00
+- KÖLN (Rhine km 688.0): 205.0 cm, measured 2026-12-12T18:15:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 290.0 cm, measured 2026-12-12T18:15:00+01:00
+- EMMERICH (Rhine km 851.9): 115.0 cm, measured 2026-12-12T18:15:00+01:00
