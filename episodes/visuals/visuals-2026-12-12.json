@@ -1,0 +1,752 @@
+{
+  "stem": "2026-12-12",
+  "cues": [
+    {
+      "line": 0,
+      "kicker": "Book of the week",
+      "headline": "Thinking, Fast and Slow, by Daniel Kahneman",
+      "sub": "A 2011 popular psychology book on judgement and decisions",
+      "source": "Farrar, Straus and Giroux"
+    },
+    {
+      "line": 1,
+      "kicker": "AI disclosure",
+      "headline": "Researched by AI agents, read by synthetic voices"
+    },
+    {
+      "line": 3,
+      "kicker": "The big idea",
+      "headline": "The fast mind usually wins, and you can't feel it",
+      "sub": "A fast mind answers at once, a slow one checks"
+    },
+    {
+      "line": 4,
+      "kicker": "The book",
+      "headline": "A popular science book on judgement under uncertainty",
+      "sub": "Written for general readers, not specialists"
+    },
+    {
+      "line": 5,
+      "kicker": "The author",
+      "headline": "A psychologist with a Nobel prize in economics",
+      "sub": "Shared the 2002 prize for bringing psychology into economics",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "kicker": "Daniel Kahneman",
+          "title": "Key dates",
+          "items": [
+            {
+              "label": "1970s",
+              "detail": "Research with Amos Tversky",
+              "say": "Amos Tversky"
+            },
+            {
+              "label": "2002",
+              "detail": "Nobel prize in economics",
+              "say": "Nobel prize"
+            },
+            {
+              "label": "2011",
+              "detail": "Thinking, Fast and Slow",
+              "say": "published it"
+            },
+            {
+              "label": "2024",
+              "detail": "Dies in March, aged 90",
+              "say": "died in March"
+            }
+          ]
+        }
+      },
+      "source": "Princeton University"
+    },
+    {
+      "line": 6,
+      "keep": true,
+      "kicker": "Amos Tversky",
+      "headline": "Decades of research with Amos Tversky",
+      "sub": "The book largely summarises their joint work"
+    },
+    {
+      "line": 7,
+      "keep": true,
+      "kicker": "Reception",
+      "headline": "A bestseller that won a science communication award",
+      "kpis": [
+        {
+          "value": 1,
+          "prefix": "over ",
+          "suffix": " million",
+          "label": "copies sold in about a year"
+        }
+      ],
+      "source": "Wikipedia"
+    },
+    {
+      "line": 9,
+      "kicker": "Influence",
+      "headline": "Bias vocabulary moved into board rooms",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Words the book made common",
+          "items": [
+            {
+              "label": "Anchoring",
+              "say": "anchoring"
+            },
+            {
+              "label": "Loss aversion",
+              "say": "loss aversion"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 10,
+      "kicker": "How demanding",
+      "headline": "A long read that gets dense in the middle",
+      "kpis": [
+        {
+          "value": 500,
+          "prefix": "about ",
+          "label": "pages"
+        },
+        {
+          "value": 38,
+          "label": "short chapters in five parts"
+        }
+      ],
+      "source": "LitCharts"
+    },
+    {
+      "line": 11,
+      "kicker": "Big idea 1",
+      "headline": "Two systems: fast and automatic, slow and deliberate",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Two modes of thinking",
+          "items": [
+            {
+              "label": "System One",
+              "detail": "Fast, automatic, effortless",
+              "say": "System One is fast"
+            },
+            {
+              "label": "System Two",
+              "detail": "Slow, deliberate, tires quickly",
+              "say": "System Two is slow"
+            }
+          ]
+        }
+      },
+      "source": "Thinking, Fast and Slow (FSG, 2011)"
+    },
+    {
+      "line": 14,
+      "keep": true,
+      "kicker": "Big idea 1",
+      "headline": "System One proposes, System Two mostly signs off"
+    },
+    {
+      "line": 15,
+      "keep": true,
+      "kicker": "Big idea 1",
+      "headline": "Confidence comes from a coherent story, not good evidence"
+    },
+    {
+      "line": 16,
+      "kicker": "In Kahneman's words",
+      "headline": "What you see is all there is",
+      "sub": "The mind rarely asks what's missing",
+      "source": "APA Monitor"
+    },
+    {
+      "line": 17,
+      "kicker": "Planning practice",
+      "headline": "A good meeting is not a firm order",
+      "sub": "Check how many similar promises became orders"
+    },
+    {
+      "line": 18,
+      "kicker": "For planners",
+      "headline": "A confident story isn't evidence",
+      "sub": "Ask what data would change the number"
+    },
+    {
+      "line": 19,
+      "kicker": "Big idea 2",
+      "headline": "Hard questions get swapped for easy ones",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Two shortcuts",
+          "items": [
+            {
+              "label": "Anchoring",
+              "detail": "Any number pulls the estimate",
+              "say": "Anchoring is the best known"
+            },
+            {
+              "label": "Availability",
+              "detail": "Easy to recall feels likely",
+              "say": "Availability is the second"
+            }
+          ]
+        }
+      },
+      "source": "Thinking, Fast and Slow (FSG, 2011)"
+    },
+    {
+      "line": 20,
+      "kicker": "Tversky and Kahneman, 1974",
+      "headline": "A wheel of fortune rigged to stop at 10 or 65"
+    },
+    {
+      "line": 22,
+      "kicker": "Anchoring experiment",
+      "headline": "A meaningless number moved the answer by 20 points",
+      "sub": "Share of African countries in the UN, typical estimate",
+      "kpis": [
+        {
+          "value": 20,
+          "suffix": " points",
+          "label": "shift from a random anchor",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Typical estimate, percent",
+          "suffix": "%",
+          "items": [
+            {
+              "label": "Wheel showed 10",
+              "value": 25
+            },
+            {
+              "label": "Wheel showed 65",
+              "value": 45,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "Tversky and Kahneman, Science, 1974"
+    },
+    {
+      "line": 23,
+      "kicker": "Big idea 2",
+      "headline": "Vivid and recent events feel more likely than they are"
+    },
+    {
+      "line": 24,
+      "kicker": "For planners",
+      "headline": "Get the forecast before anyone shows the budget",
+      "sub": "Last year's number and the sales target are anchors too"
+    },
+    {
+      "line": 25,
+      "kicker": "Big idea 3",
+      "headline": "The planning fallacy: plans sit too close to the best case"
+    },
+    {
+      "line": 26,
+      "kicker": "Kahneman's own project",
+      "headline": "A curriculum team in Israel, 1970s",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Years to finish the textbook",
+          "items": [
+            {
+              "label": "Team's guess",
+              "value": 2
+            },
+            {
+              "label": "Similar teams, at least",
+              "value": 7
+            },
+            {
+              "label": "Actual",
+              "value": 8,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "McKinsey Quarterly"
+    },
+    {
+      "line": 27,
+      "keep": true,
+      "kicker": "The inside view",
+      "headline": "The team's own estimate: about two years",
+      "kpis": [
+        {
+          "value": 2,
+          "suffix": " years",
+          "label": "team estimate"
+        }
+      ]
+    },
+    {
+      "line": 28,
+      "keep": true,
+      "kicker": "The base rate",
+      "headline": "Similar teams took seven years or more",
+      "kpis": [
+        {
+          "value": 40,
+          "suffix": "%",
+          "label": "of similar teams never finished",
+          "accent": true
+        },
+        {
+          "value": 7,
+          "suffix": "+ years",
+          "label": "for the rest"
+        }
+      ]
+    },
+    {
+      "line": 29,
+      "keep": true,
+      "kicker": "The outcome",
+      "headline": "Eight years, and by then nobody used it",
+      "kpis": [
+        {
+          "value": 8,
+          "suffix": " years",
+          "label": "actual",
+          "accent": true
+        }
+      ]
+    },
+    {
+      "line": 30,
+      "kicker": "The fix",
+      "headline": "Take the outside view first",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "kicker": "Outside view",
+          "title": "Forecast in this order",
+          "steps": [
+            {
+              "label": "Find similar cases",
+              "say": "record of similar projects"
+            },
+            {
+              "label": "Take the base rate",
+              "say": "the base rate"
+            },
+            {
+              "label": "Adjust for your case",
+              "say": "adjust"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 31,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Anchor a launch on how the last ten launches ramped"
+    },
+    {
+      "line": 32,
+      "kicker": "Regression to the mean",
+      "headline": "Praise and blame don't explain a lucky run",
+      "sub": "An unusually good result is usually followed by a more ordinary one",
+      "source": "Thinking, Fast and Slow (FSG, 2011)"
+    },
+    {
+      "line": 33,
+      "at": "A record forecast month",
+      "kicker": "For planners",
+      "headline": "Don't redesign the process after one outlier month"
+    },
+    {
+      "line": 34,
+      "kicker": "Big idea 4",
+      "headline": "Prospect theory: gains and losses from a reference point",
+      "source": "Thinking, Fast and Slow (FSG, 2011)"
+    },
+    {
+      "line": 35,
+      "kicker": "Loss aversion",
+      "headline": "A loss weighs roughly twice as much as an equal gain",
+      "sub": "Review of 607 estimates from 150 studies",
+      "kpis": [
+        {
+          "value": 1.96,
+          "decimals": 2,
+          "suffix": "x",
+          "label": "average loss aversion",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Felt weight of the same amount",
+          "decimals": 1,
+          "items": [
+            {
+              "label": "Gain",
+              "value": 1
+            },
+            {
+              "label": "Loss",
+              "value": 1.96,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "Journal of Economic Literature, 2024"
+    },
+    {
+      "line": 36,
+      "keep": true,
+      "kicker": "Sunk costs",
+      "headline": "Stopping a project turns hope into a certain loss"
+    },
+    {
+      "line": 37,
+      "kicker": "Framing",
+      "headline": "Same facts, different frame, different choice"
+    },
+    {
+      "line": 38,
+      "kicker": "For planners",
+      "headline": "Write-offs get resisted, slow movers stay out of sight",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Same money, two frames",
+          "items": [
+            {
+              "label": "Write-off",
+              "detail": "Feels like a loss",
+              "say": "Writing off excess stock"
+            },
+            {
+              "label": "Slow movers",
+              "detail": "Stays out of sight",
+              "say": "slow movers"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 39,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "State every big choice as a gain and as a loss"
+    },
+    {
+      "line": 40,
+      "kicker": "Why now",
+      "headline": "AI forecasts leave the overrides to people",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Where bias enters a plan",
+          "items": [
+            {
+              "label": "Forecast overrides",
+              "say": "overrides"
+            },
+            {
+              "label": "Judgement calls",
+              "say": "judgement calls"
+            },
+            {
+              "label": "Sign-off meetings",
+              "say": "meetings"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 42,
+      "kicker": "What holds",
+      "headline": "Anchoring, planning fallacy and loss aversion hold up"
+    },
+    {
+      "line": 43,
+      "kicker": "What has dated",
+      "headline": "Priming studies failed to replicate",
+      "sub": "Kahneman accepted the criticism in 2017",
+      "source": "Mind Hacks"
+    },
+    {
+      "line": 45,
+      "keep": false,
+      "kicker": "Reading tip",
+      "headline": "Trust the findings that have been repeated many times"
+    },
+    {
+      "line": 46,
+      "kicker": "A fair criticism",
+      "headline": "Stronger on diagnosis than on cure",
+      "sub": "Fixes work as procedures, not willpower"
+    },
+    {
+      "line": 47,
+      "kicker": "A procedure",
+      "headline": "Run a pre-mortem before big decisions",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "kicker": "Pre-mortem",
+          "title": "Gary Klein's exercise",
+          "steps": [
+            {
+              "label": "Imagine a year has passed",
+              "say": "a year later"
+            },
+            {
+              "label": "Assume the plan failed",
+              "say": "has failed"
+            },
+            {
+              "label": "Everyone writes why",
+              "say": "write down why"
+            }
+          ]
+        }
+      },
+      "source": "Farnam Street"
+    },
+    {
+      "line": 48,
+      "kicker": "Who should read it",
+      "headline": "Demand planners, S&OP leaders, anyone who signs off plans",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Reading order",
+          "items": [
+            {
+              "label": "Parts 1 to 3",
+              "detail": "Read first",
+              "say": "parts one to three"
+            },
+            {
+              "label": "Part 4",
+              "detail": "Worth the effort",
+              "say": "Part four"
+            },
+            {
+              "label": "Part 5",
+              "detail": "Skim",
+              "say": "Part five"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 50,
+      "keep": true,
+      "kicker": "Reading guide",
+      "headline": "Start with the two systems, shortcuts and overconfidence"
+    },
+    {
+      "line": 52,
+      "keep": true,
+      "kicker": "Which edition",
+      "headline": "Penguin paperback, 2012, widely available",
+      "sub": "About a month at a chapter or two a day"
+    },
+    {
+      "line": 53,
+      "kicker": "Free to watch",
+      "headline": "Kahneman's Talks at Google lecture on the book"
+    },
+    {
+      "line": 54,
+      "kicker": "Also on the shelf",
+      "headline": "Two books to read next",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Also on the shelf",
+          "items": [
+            {
+              "label": "Histories of the Future",
+              "detail": "Jonathon Karelse, 2022",
+              "say": "Histories of the Future"
+            },
+            {
+              "label": "Prediction Machines",
+              "detail": "Agrawal, Gans and Goldfarb, 2018",
+              "say": "Prediction Machines"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 56,
+      "keep": true,
+      "kicker": "Histories of the Future",
+      "headline": "Unconscious bias still causes forecast errors"
+    },
+    {
+      "line": 57,
+      "keep": true,
+      "kicker": "Prediction Machines",
+      "headline": "AI makes prediction cheap and judgement valuable"
+    },
+    {
+      "line": 59,
+      "kicker": "Next Saturday",
+      "headline": "This Is Lean, by Niklas Modig and Pär Åhlström"
+    }
+  ],
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Book of the week",
+        "title": "A random wheel moved estimates 20 points",
+        "detail": "Thinking, Fast and Slow, by Daniel Kahneman"
+      }
+    },
+    {
+      "line": 0,
+      "at": "twenty points",
+      "template": "stat",
+      "props": {
+        "kicker": "Anchoring experiment",
+        "value": 20,
+        "suffix": " points",
+        "label": "shift from a random number",
+        "source": "Tversky and Kahneman, 1974"
+      }
+    },
+    {
+      "line": 1,
+      "template": "headline",
+      "props": {
+        "kicker": "Thinking, Fast and Slow",
+        "title": "Two minds, one usually wins",
+        "detail": "Daniel Kahneman, 2011"
+      }
+    },
+    {
+      "line": 1,
+      "at": "A fast, automatic mind",
+      "template": "list",
+      "props": {
+        "title": "Two systems",
+        "items": [
+          "Fast and automatic",
+          "Slow and careful"
+        ]
+      }
+    },
+    {
+      "line": 1,
+      "at": "signs it off",
+      "template": "takeaway",
+      "props": {
+        "kicker": "The catch",
+        "text": "The slow mind usually signs off without checking"
+      }
+    },
+    {
+      "line": 2,
+      "template": "headline",
+      "props": {
+        "kicker": "The planning fallacy",
+        "title": "Why plans run late",
+        "detail": "Kahneman's own textbook project"
+      }
+    },
+    {
+      "line": 2,
+      "at": "guessed two years",
+      "template": "stat",
+      "props": {
+        "kicker": "Team's guess",
+        "value": 2,
+        "suffix": " years",
+        "label": "to write the textbook"
+      }
+    },
+    {
+      "line": 2,
+      "at": "seven or more",
+      "template": "stat",
+      "props": {
+        "kicker": "Similar teams",
+        "value": 7,
+        "suffix": "+ years",
+        "label": "the base rate"
+      }
+    },
+    {
+      "line": 2,
+      "at": "theirs took eight",
+      "template": "stat",
+      "props": {
+        "kicker": "Actual",
+        "value": 8,
+        "suffix": " years",
+        "label": "to finish",
+        "source": "McKinsey Quarterly"
+      }
+    },
+    {
+      "line": 3,
+      "template": "takeaway",
+      "props": {
+        "kicker": "The fix",
+        "text": "Take the outside view first"
+      }
+    },
+    {
+      "line": 3,
+      "at": "then adjust",
+      "template": "list",
+      "props": {
+        "title": "Outside view",
+        "items": [
+          "Similar projects",
+          "Base rate",
+          "Then adjust"
+        ]
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "Who should read it",
+        "text": "Anyone who signs off forecasts, budgets or project plans"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "A book every Saturday",
+        "detail": "Apple Podcasts and Spotify"
+      }
+    }
+  ]
+}
