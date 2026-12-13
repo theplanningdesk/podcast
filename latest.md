@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-12 17:18 UTC
+# Source digest, fetched 2026-12-13 04:58 UTC
 75 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 140, freight 46, management 28, companies 13
+Items per lane: planning 141, freight 46, management 28, companies 13
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -98,6 +98,8 @@ Items per lane: planning 140, freight 46, management 28, companies 13
   Due to the holiday’s early start in 2027, shippers will have less time to build critical buffer stock, potentially leading to demand and rate increases.
 
 ## SDCExec
+- 2026-12-12 17:30 | From Blind Spots to Full Visibility: Supply Chain Threat Detection Strategy | https://www.sdcexec.com/safety-security/risk-compliance/article/22979128/paessler-gmbh-early-threat-detection-for-supply-chain-networks
+  Lean teams will never fix everything, so the goal is to see the full picture and act on what matters most. Fighting threat quantity...
 - 2026-12-11 17:30 | Balancing Net-Zero Goals and Grid Capacity: A Roadmap for Terminal Energy Diversification | https://www.sdcexec.com/sustainability/fuel-efficiency/article/22974017/propane-education-research-council-perc-balancing-netzero-goals-and-grid-capacity-a-roadmap-for-terminal-energy-diversification
   As port authorities rapidly expand their terminal tractor and forklift fleets to meet this demand, they are encountering a critical...
 - 2026-12-10 17:30 | The Role of Packaging in Automotive Manufacturing’s Green Goals | https://www.sdcexec.com/sustainability/packaging/article/22974008/specialized-packaging-group-spg-the-role-of-packaging-in-automotive-manufacturings-green-goals
@@ -116,8 +118,6 @@ Items per lane: planning 140, freight 46, management 28, companies 13
   This award spotlights top software and technology startups in the supply chain and logistics space.
 - 2026-12-06 17:30 | How AI-Powered Item-Level Tracking Transforms Logistics | https://www.sdcexec.com/software-technology/emerging-technologies/article/22979121/reelables-give-cargo-a-voice-realtime-supply-chain-visibility
   The next evolution of Industry 4.0 is about giving cargo a voice. Here's how.
-- 2026-12-05 17:30 | Building Interplanetary Supply Chains: America's Next Competitive Advantage | https://www.sdcexec.com/warehousing/robotics/article/22974001/logic-robotics-why-the-us-must-lead-the-new-era-of-autonomous-logistics
-  The nation that builds the first unified, autonomous logistics platform will set the rules for the next era of space and defense...
 
 ## Manufacturing Dive
 - 2026-12-11 16:56 | FY 2027 NDAA restricts exports of advanced semiconductors | https://www.manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996/
@@ -272,8 +272,10 @@ Items per lane: planning 140, freight 46, management 28, companies 13
 (nothing in the window)
 
 ## Dagens Industri
-- 2026-12-12 16:33 | 1 600 skadade i serbisk explosion – minst elva döda | https://www.di.se/nyheter/1-600-skadade-i-serbisk-explosion-minst-elva-doda/
-  Över 1 600 personer har skadats efter att en kedjereaktion av explosioner inträffat vid en fabrik som tillverkar sprängämnen utanför Serbiens huvudstad Belgrad. Minst elva personer har bekräftats döda, uppger serbiska myndigheter. Serbien utlyser tre dagar av landssorg.
+- 2026-12-12 19:04 | Kina tar sikte mot himlen – Di synar flygande ”bilar” | https://www.di.se/nyheter/kina-tar-sikte-mot-himlen-di-synar-flygande-bilar/
+  GUANGZHOU. Medan politiker och företagare i Europa sliter sitt hår för att rädda den krisande bilindustrin siktar utmanarna i Kina redan på nästa boom – flygande ”bilar”. Di har besökt en av Kinas ledande fabriker och bevittnat en provflygning.
+- 2026-12-12 18:31 | Över 1 700 skadade i serbisk explosion – minst elva döda | https://www.di.se/nyheter/over-1-700-skadade-i-serbisk-explosion-minst-elva-doda/
+  Över 1 700 personer har skadats efter att en kedjereaktion av explosioner inträffat vid en fabrik som tillverkar sprängämnen i Baric utanför Serbiens huvudstad Belgrad. Minst elva personer har bekräftats döda, uppger serbiska myndigheter. Serbien utlyser tre dagar av landssorg.
 
 ## MIT Sloan Management Review
 (nothing in the window)
@@ -546,6 +548,8 @@ Items per lane: planning 140, freight 46, management 28, companies 13
   The National Retail Federation has raised its import forecast and now expects record volumes for November and December and a stronger start to 2027. The post Retailers raise cargo import forecast, December to be busiest on record appeared first on FreightWaves .
 - 2026-12-09 16:09 | Carriers move planners’ tribal knowledge into AI software | https://www.freightwaves.com/news/market-express-fraley-schilling-ai-load-planning [planning terms]
   Planners at Market Express can now cover a colleague's board at lunch because Optym Truckload stores driver preferences that once lived only in one planner's head, James Trendell said. The post Carriers move planners’ tribal knowledge into AI software appeared first on FreightWaves .
+- 2026-12-13 01:30 | Warehousing prices hit COVID-era highs as capacity shrinks | https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks
+  Warehousing capacity is in decline, which will have a lasting impact on transportation and supply chains into 2027. The post Warehousing prices hit COVID-era highs as capacity shrinks appeared first on FreightWaves .
 - 2026-12-11 21:15 | FMCSA loses again on withholding federal funding over non-domiciled dispute | https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute
   The Federal Motor Carrier Safety Administration (FMCSA), for the second time in four weeks, has seen one knock-on effect of its tighter regulations for non-domiciled CDLs overturned by an appellate court. Much as the Second Circuit Court of Appeals did last month in a case involving FMCSA’s reduction in New York’s federal highway funds over […] The post FMCSA loses again on withholding federal…
 - 2026-12-11 21:03 | Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests | https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-regulator-sets-timeline-for-54-condition-requests
@@ -554,8 +558,6 @@ Items per lane: planning 140, freight 46, management 28, companies 13
   DHL Group is the latest logistics company to report a cyber incident. The post DHL discloses system hacked by outside party appeared first on FreightWaves .
 - 2026-12-11 15:48 | Passport Global to acquire UK e-commerce shipper with parent company help | https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help
   Cross-border B2C logistics companies are combining to gain better economics and expand their geographic footprint in a competitive market, as Global-e’s latest acquisition shows. The post Passport Global to acquire UK e-commerce shipper with parent company help appeared first on FreightWaves .
-- 2026-12-11 15:45 | US-Mexico trade surges 33% to record $103.7B in October | https://www.freightwaves.com/news/us-mexico-trade-surges-33-to-record-103-7b-in-october
-  Mexico ranked as the United States' top trading partner in October, with bilateral commerce topping $103 billion. The post US-Mexico trade surges 33% to record $103.7B in October appeared first on FreightWaves .
 
 ## Splash247
 - 2026-12-11 10:03 | Taiwan’s CMT doubles down on newcastlemaxes | https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/
@@ -599,7 +601,7 @@ Items per lane: planning 140, freight 46, management 28, companies 13
 
 ## VerkehrsRundschau
 - 2026-12-11 09:00 | Logistik-Ausblick 2027: Kleine Lichtblicke | https://www.verkehrsrundschau.de/nachrichten/transport-logistik/kleine-lichtblicke-3944416 [planning terms]
-  Prognosen sagen für 2027 nur ein mageres Prozent Wachstum vorher. Doch in manchen Bereichen ist auch mehr möglich, meinen Profis aus Transport und Logistik. Wo die Chancen im kommenden Jahr liegen. Das Wachstum bleibt 2027 bescheiden, verteilt sich aber sehr unterschiedlich. Logistiker sehen Potenzial in Kontraktlogistik, Hafenhinterland- und Osteuropaverkehren, spezialisierten Transportlösungen sowie neuen Geschäften durch KI. Hier finden Sie weitere Informationen zur Mitgliederversammlung…
+  Prognosen sagen für 2027 nur ein mageres Prozent Wachstum vorher. Doch in manchen Bereichen ist auch mehr möglich, meinen Profis aus Transport und Logistik. Wo die Chancen im kommenden Jahr liegen. Das Wachstum bleibt 2027 bescheiden, verteilt sich aber sehr unterschiedlich. Logistiker sehen Potenzial in Kontraktlogistik, Hafenhinterland- und Osteuropaverkehren, spezialisierten Transportlösungen sowie neuen Geschäften durch KI. Wirtschaftlich schwierige Zeiten erfordern zum Teil harte…
 - 2026-12-11 14:24 | AMÖ: Neuer Aufsichtsrat und Abschied vom Vorstand 11.12.2026, 14:24 Uhr | https://www.verkehrsrundschau.de/nachrichten/transport-logistik/amoe-neuer-aufsichtsrat-und-abschied-vom-vorstand-3955719
   Der Möbelspeditionsverband AMÖ hat einen neuen Aufsichtsrat gewählt. Lukas Brüggemann übernimmt den Vorsitz. Auch Vorstand Andreas Eichinger scheidet aus. Beim Bundesverband Möbelspedition und Logistik (AMÖ) gibt es Veränderungen in der Führung. Die Delegiertenversammlung hat Lukas Brüggemann zum neuen Aufsichtsratsvorsitzenden gewählt. Seine Stellvertreterin wird Martina Kohlhepp. Gleichzeitig endet die Amtszeit des bisherigen hauptamtlichen Vorstands Andreas Eichinger. Der Aufsichtsrat…
 - 2026-12-11 13:48 | Spritpreisdeckel kommt: 12-Uhr-Regel soll fallen 11.12.2026, 13:48 Uhr | https://www.verkehrsrundschau.de/nachrichten/recht-geld/spritpreisdeckel-kommt-12-uhr-regel-soll-fallen-3955703
@@ -641,8 +643,8 @@ Items per lane: planning 140, freight 46, management 28, companies 13
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 540.0 cm, measured 2026-12-12T18:15:00+01:00
-- KAUB (Rhine km 546.23): 141.0 cm, measured 2026-12-12T18:15:00+01:00
-- KÖLN (Rhine km 688.0): 205.0 cm, measured 2026-12-12T18:15:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 290.0 cm, measured 2026-12-12T18:15:00+01:00
-- EMMERICH (Rhine km 851.9): 115.0 cm, measured 2026-12-12T18:15:00+01:00
+- MAXAU (Rhine km 362.327): 515.0 cm, measured 2026-12-13T05:45:00+01:00
+- KAUB (Rhine km 546.23): 188.0 cm, measured 2026-12-13T05:45:00+01:00
+- KÖLN (Rhine km 688.0): 225.0 cm, measured 2026-12-13T05:45:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 302.0 cm, measured 2026-12-13T05:45:00+01:00
+- EMMERICH (Rhine km 851.9): 127.0 cm, measured 2026-12-13T05:45:00+01:00
