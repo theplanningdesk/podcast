@@ -784,7 +784,7 @@ Bonsall et al. [81]
 3.3.1.1. RESIT (Main approach). RESIT models each variable as a non-
 linear function of its parents plus independent noise and tests residual 
 independence [75,76]: 
-𝑋𝑖 = 𝑓 (Pa(𝑖)) + 𝑒𝑖 (2)
+𝑋𝑖 = 𝑓(Pa(𝑖)) + 𝑒𝑖 (2)
 where 𝑓 is a nonlinear regressor and 𝑒𝑖 is independent of Pa(𝑖). This 
 enables discovery under nonlinear dependencies common in high-
 dimensional KPIs. Given these properties and prior evidence on non-
@@ -836,7 +836,7 @@ the causal diagram construction process, minimizing potential biases
 and improving the model’s validity.
 To minimize bias introduced by human judgment, the ground-truth 
 construction followed a documented protocol with three elements. (1)
-Standardized instrument : every expert received the same questionnaire 
+Standardized instrument: every expert received the same questionnaire 
 and interview script, so that differences in responses reflect differences 
 in judgment rather than in how the question was asked. (2) Independent 
 review before aggregation: experts completed the questionnaire individ-
@@ -1126,7 +1126,7 @@ may indicate model instability.
 timates the causal effect on random data subsets to test consistency 
 across samples [113]. Let 𝜃 be the estimated causal effect from the full 
 dataset. For each subset 𝑆𝑖, calculate 𝜃𝑆𝑖 using Eq. (11). 
-𝜃𝑆1 , 𝜃𝑆2 , … , 𝜃𝑆𝑛 . (11)
+𝜃𝑆1, 𝜃𝑆2, … , 𝜃𝑆𝑛. (11)
 Significant variation among 𝜃𝑆𝑖 values suggests that the initial 
 estimate 𝜃 may lack robustness.
 3.3.6.3. Use a placebo treatment (Placebo test). This method tests the 
@@ -1177,7 +1177,7 @@ it can help answer questions like ‘‘What if a supply chain delay had
 not occurred?’’ and estimate the resulting impact on other performance 
 metrics. Mathematically, a counterfactual scenario can be represented 
 in Eq. (13). 
-𝑌𝑋=𝑥 = 𝑓 (𝑋 = 𝑥, 𝑈 ) (13)
+𝑌𝑋=𝑥 = 𝑓(𝑋 = 𝑥, 𝑈) (13)
 where 𝑌𝑋=𝑥 is the outcome (𝑌 ) that would happen if the intervention 𝑋
 were set to a specific value 𝑥, 𝑓 is the function (causal model or causal 
 graph) that describes how variables interact, and 𝑈 represents the other 
@@ -1187,7 +1187,7 @@ The result of the function is the estimated counterfactual data.
 Using the counterfactual_samples function, we can compute 
 counterfactuals in three steps, as described by [116].
 • Step 1 (Abduction): Inferring the latent variables or unobserved 
-factors (𝑈 ) from the observed data.
+factors (𝑈) from the observed data.
 • Step 2 (Action): Simulating the effect of an intervention (e.g., set-
 ting 𝑋 = 𝑥) by altering the values in the structural equations.
 • Step 3 (Prediction): Make predictions about the future (𝑌 ) based 
@@ -1322,7 +1322,7 @@ described in Section 3.3.2 (cf. Fig. 1, step 12).
 Listing 1: Prompt for reasoning.
 You are a helpful assistant for
 counterfactual reasoning and causal
-reasoning . Answer the question based
+reasoning. Answer the question based
 on the causal links given in the
 updated causal model
 3.4.1.5. Reconciling LLM use with the interpretability goal. A reasonable 
@@ -1446,8 +1446,8 @@ to the overall risk score; given that the causal DAG already separates
 direct from indirect paths, this assumption is consistent with how the 
 ATE values enter the score. The score for each alternative (labeled as 
 𝑊 𝑆𝑖) is calculated by adding together the values of different criteria 
-(labeled as 𝑎𝑖𝑗 ), where each criteria value is multiplied by its respective 
-weight (labeled as 𝑤𝑗 ), reflecting its importance [124].
+(labeled as 𝑎𝑖𝑗), where each criteria value is multiplied by its respective 
+weight (labeled as 𝑤𝑗), reflecting its importance [124].
 The WSM-score is defined in Eq. (19). 
 𝑊 𝑆𝑖 =
 𝑛∑
@@ -1463,7 +1463,7 @@ the internal KPI or outcome 𝑖 under varying conditions. For example,
 affecting the outcome 𝑖, such as Backlog. 𝑤𝑗 denotes the importance 
 of the external factor 𝑗 affecting the outcome (e.g., the pandemic has 
 a higher weight than weather conditions) that affects the internal KPI 
-outcome. Weights 𝑤𝑗 are allocated to the computed ATE values (𝑎𝑖𝑗 ), 
+outcome. Weights 𝑤𝑗 are allocated to the computed ATE values (𝑎𝑖𝑗), 
 with the weighting based on expert judgment. Subsequently, the overall 
 risk score 𝑊 𝑆𝑖 was obtained by summing the weighted ATE values of 
 all variables.
@@ -1738,12 +1738,12 @@ data may affect other variables in the dataset.
 4.1.6. Sensitivity analysis summary
 The internal-KPI results above rest on four sensitivity checks, re-
 ported earlier in their respective contexts and consolidated here. (i)
-Effect-estimate stability under added confounding : the random-common-
+Effect-estimate stability under added confounding: the random-common-
 cause refuter (Section 3.3.6.1) introduced a synthetic confounder and 
 recomputed the ATE; the estimate moved negligibly (𝑝 = 0.96), indi-
 cating insensitivity to the kind of unobserved confounder that would 
 most worry a decision-maker. (ii) Effect-estimate stability under data 
-subsampling : the random-subset refuter (Section 3.3.6.2) recomputed 
+subsampling: the random-subset refuter (Section 3.3.6.2) recomputed 
 the ATE on random subsets of the dataset (𝑝 = 0.76), confirming that 
 the Backlog → Escalation effect is not driven by a narrow slice of ob-
 servations. (iii) Specificity against spurious signal: the placebo-treatment 
@@ -2277,9 +2277,9 @@ ship.
 What external factors like strikes or
 particular holiday season and other
 complex relationships affect borgwarner
-production ? and the following existing
-causal model (DAG) in the form [ Variable A
-] - - > [ Variable B], are there any
+production? and the following existing
+causal model (DAG) in the form [Variable A
+] - - > [Variable B], are there any
 other causal relationships that are
 relevant to the research question or any
 thing that would affect the existing
@@ -2287,16 +2287,16 @@ causal variables , provide at least 15
 levels or more in your answer and if
 possible at least 2 parents for each
 variable including the new ones you
-identify : Causal Model : [ Hurricane ] -->
-[ Borgwarner ], [ Inflation ] - -> [ Borgwarner
-], [ Pandemic ] - - > [ Borgwarner ]. Give
+identify: Causal Model: [Hurricane] -->
+[Borgwarner], [Inflation] - -> [Borgwarner
+], [Pandemic] - - > [Borgwarner]. Give
 the results back in the same format [A] -
 -> [B], result should only include this "
-Updated Causal Model : " which is the
+Updated Causal Model :" which is the
 combination of existing model + new causal
 relationships found and nothing else and
 don ’t include any description about the
-causal relationship .
+causal relationship.
 Next, the causal model was enhanced by adding additional layers 
 of complexity, ensuring that each variable has at least two parent 
 variables. This refinement more accurately captures real-world dynam-
@@ -2308,9 +2308,9 @@ two parent variables.
 What external factors like strikes or
 particular holiday season and other
 complex relationships affect borgwarner
-production ? and the following existing
-causal model (DAG) in the form [ Variable A
-] - - > [ Variable B], are there any
+production? and the following existing
+causal model (DAG) in the form [Variable A
+] - - > [Variable B], are there any
 other causal relationships that are
 relevant to the research question or any
 thing that would affect the existing
@@ -2318,18 +2318,18 @@ causal variables , provide at least 15
 levels or more in your answer and if
 possible at least 2 parents for each
 variable including the new ones you
-identify : Causal Model : [ Hurricane ] -->
-[ Borgwarner ], [ Inflation ] - -> [ Borgwarner
-], [ Pandemic ] - - > [ Borgwarner ]. Give
+identify: Causal Model: [Hurricane] -->
+[Borgwarner], [Inflation] - -> [Borgwarner
+], [Pandemic] - - > [Borgwarner]. Give
 the results back in the same format [A] -
 -> [B], result should only include this "
-Updated Causal Model : " which is the
+Updated Causal Model :" which is the
 combination of existing model + if
 possible at least the 2 parents for each
 variable including the new ones you
 identify and nothing else and don ’t
 include any description about the causal
-relationship .
+relationship.
 Finally, the focus was narrowed to specifically model BorgWarner’s 
 backlog, one of its key performance indicators (KPIs), in an effort to 
 make the causal graph more closely align with the ground truth (cf. 
@@ -2340,31 +2340,31 @@ I. Gupta et al.
 Listing A.3: Prompt used to narrow the causal graph’s focus.
 What external factors like strikes or
 particular holiday season affect
-Borgwarner Backlogs ? and the following
+Borgwarner Backlogs? and the following
 existing causal model (DAG) in the form [
-Variable A ] - - > [ Variable B] or [
-Variable C] - - >[ Variable A ] - - > [
+Variable A ] - - > [Variable B] or [
+Variable C] - - >[Variable A ] - - > [
 Variable B] , are there any other causal
 relationships that are relevant to the
 research question or any thing that would
 affect the existing causal variables ,
 provide at least 4 levels or more in your
 answer and provide at least 2 parents for
-each variable in the form [ Variable C] -
--> [ Variable A] - - > [ Variable B]
-including the new ones you identify :
-Causal Model : [ Hurricane ] - ->[ Supplier
-Shut down ] - -> [ Borgwarner Backlog ], [
-Inflation ] - -> [ Borgwarner Backlog ], [
-Pandemic ] - - > [ Borgwarner Backlog ].
+each variable in the form [Variable C] -
+-> [Variable A] - - > [Variable B]
+including the new ones you identify:
+Causal Model: [Hurricane] - ->[Supplier
+Shut down] - -> [Borgwarner Backlog], [
+Inflation] - -> [Borgwarner Backlog], [
+Pandemic] - - > [Borgwarner Backlog].
 Give the results back in the same format [
 A] - -> [B] or [C] - -> [A] - -> [B],
 result should only include this " Updated
-Causal Model : " which is the combination of
+Causal Model :" which is the combination of
 existing model + new causal relationships
 found and nothing else and don ’t include
 any description about the causal
-relationship .
+relationship.
 Then, we started by building a basic Node-RED flow, setting up a 
 simple causal relationship to establish the foundation. In this setup, 
 each status node fed directly into a central function node, which was 
@@ -2373,22 +2373,22 @@ Listing A.4 shows the prompt integrated into the code to build basic
 Node-RED flow.
 Listing A.4: Prompt integrated into the code used to build a basic 
 Node-RED flow.
-msg. payload = result + " Create a JSON object
+msg.payload = result + " Create a JSON object
 that node red uses to create a flow in the
-form [ Variable A] --> [ Variable B] or [
-Variable C] - -> [ Variable A] - - > [
+form [Variable A] --> [Variable B] or [
+Variable C] - -> [Variable A] - - > [
 Variable B] where Variable B should be
 function node and rest else should a
-status node . use this template of the JSON
+status node. use this template of the JSON
 object to create the flow " +
 exampleString + " results should include
-only the flow following the template . the
+only the flow following the template. the
 flow should look like where the function
 node should be in the right and all the
 status nodes should be behind the function
 node and should be connected to function
 node , the nodes should be named and don ’t
-add any comments in the JSON object " ;
+add any comments in the JSON object ";
 Next, we refined the Node-RED flow by explicitly defining the cen-
 tral node as a function node, ensuring that all status nodes connected 
 directly to it (cf. Listing A.5). This structured layout was designed to 
@@ -2396,17 +2396,17 @@ better reflect real-world relationships, making the flow more intuitive
 and logically organized.
 Listing A.5: Prompt integrated into the code used to refine 
 Node-RED flow.
-msg. payload = result + " Create a JSON object
+msg.payload = result + " Create a JSON object
 that node red uses to create a flow for
-example in the form [ Variable A] --> [
-Variable B] or [ Variable C] --> [ Variable
-A] --> [ Variable B] where common node is
+example in the form [Variable A] --> [
+Variable B] or [Variable C] --> [Variable
+A] --> [Variable B] where common node is
 function node which is Variable B in the
-above example rest should be status nodes .
+above example rest should be status nodes.
 use this template of the JSON object to
 create the flow " + exampleString + "
 results should include only the flow
-following the template . the flow should
+following the template. the flow should
 look like where the function node should
 be in the right and all the status nodes
 should be behind the function node and
@@ -2421,24 +2421,24 @@ both direct and indirect causal relationships, making the flow more
 closely resemble the ground truth graph.
 Listing A.6: Prompt integrated into the code used to structure 
 Node-RED flow with a clear and consistent pattern.
-msg. payload = result + " Create a JSON object
+msg.payload = result + " Create a JSON object
 that node red uses to create a flow in the
-form [ Variable A] --> [ Variable B] where
+form [Variable A] --> [Variable B] where
 Variable A is status node and Variable B
-is function node or in the form [ Variable
-C] - -> [ Variable A] --> [ Variable B]
+is function node or in the form [Variable
+C] - -> [Variable A] --> [Variable B]
 where Variable C is status node and is
-connecting to [ Variable A] --> [ Variable
+connecting to [Variable A] --> [Variable
 B] . use this template of the JSON object
 to create the flow " + exampleString + "
 results should include only the flow
-following the template . the flow should
+following the template. the flow should
 look like where the function node should
 be in the right and all the status nodes
 should be to the left of the function node
 and should be connected , the nodes should
 be named and don ’t add any comments in
-the JSON object " ;
+the JSON object ";
 Data availability statement
 The data that support the findings of this study are available from 
 the corresponding author upon reasonable request.

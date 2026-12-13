@@ -1,0 +1,2254 @@
+TITLE: Distillation and Interpretability of Ensemble Forecasts of ENSO Phase Using Entropic Learning
+AUTHORS: Michael Groom, Davide Bassetti, Illia Horenko, T. Okane
+VENUE: Journal of Advances in Modeling Earth Systems (2026-12-01)
+DOI: https://doi.org/10.1029/2026ms005830
+LICENCE: cc-by-nc
+LINK: https://doi.org/10.1029/2026ms005830
+
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+Distillation and Interpretability of Ensemble Forecasts
+of ENSO Phase using Entropic Learning
+Michael Groom1, Davide Bassetti2, Illia Horenko2, Terence J. O’Kane3
+1CSIRO Environment, Eveleigh, New South Wales, Australia
+2Faculty of Mathematics, Rheinland-Pf¨alzische Technische Universit¨at Kaiserslautern Landau,
+Kaiserslautern, Germany
+3CSIRO Environment, Hobart, Tasmania, Australia
+Key Points:
+• We compress large entropic learning ensembles into compact distilled models while
+maintaining skill and improving interpretability
+• Diagnostic maps derived from the distilled models successfully trace the evolution
+of ENSO events from their initial precursor states
+• Important predictors are linked to known ocean-atmosphere precursors, highlight-
+ing physical consistency and improving trustworthiness
+Corresponding author: Michael Groom, Michael.Groom@csiro.au
+–1–
+arXiv:2602.16857v1 [physics.comp-ph] 15 Feb 2026
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+Abstract
+This paper introduces a distillation framework for an ensemble of entropy-optimal Sparse
+Probabilistic Approximation (eSPA) models, trained exclusively on satellite-era obser-
+vational and reanalysis data to predict ENSO phase up to 24 months in advance. While
+eSPA ensembles yield state-of-the-art forecast skill, they are harder to interpret than in-
+dividual eSPA models. We show how to compress the ensemble into a compact set of “dis-
+tilled” models by aggregating the structure of only those ensemble members that make
+correct predictions. This process yields a single, diagnostically tractable model for each
+forecast lead time that preserves forecast performance while also enabling diagnostics
+that are impractical to implement on the full ensemble.
+An analysis of the regime persistence of the distilled model “superclusters”, as well
+as cross-lead clustering consistency, shows that the discretised system accurately cap-
+tures the spatiotemporal dynamics of ENSO. By considering the effective dimension of
+the feature importance vectors, the complexity of the input space required for correct
+ENSO phase prediction is shown to peak when forecasts must cross the boreal spring pre-
+dictability barrier. Spatial importance maps derived from the feature importance vec-
+tors are introduced to identify where predictive information resides in each field and are
+shown to include known physical precursors at certain lead times. Case studies of key
+events are also presented, showing how fields reconstructed from distilled model centroids
+trace the evolution from extratropical and inter-basin precursors to the mature ENSO
+state. Overall, the distillation framework enables a rigorous investigation of long-range
+ENSO predictability that complements real-time data-driven operational forecasts.
+Plain Language Summary
+El Ni˜no–Southern Oscillation (ENSO) is the dominant mode of interannual climate
+variability in the Pacific that alternates between El Ni˜no, La Ni˜na, and neutral phases
+and has broad societal and economic impacts. State-of-the-art methods are now able to
+reliably forecast the phase of ENSO up to 2 years in advance, often by combining the
+predictions of many individual models into a large ensemble. While ensembling improves
+forecasting skill, it also makes it harder to interpret why a particular forecast was made.
+In this study, we develop an approach for compressing a large ensemble of models into
+a much smaller set of “distilled” models that are still able to make accurate long-range
+forecasts but are also much easier to interpret. Our work provides a practical tool that
+makes advanced forecasting techniques both trustworthy and useful, not just for issu-
+ing forecasts, but for deepening our scientific understanding of what makes the climate
+predictable.
+1 Introduction
+The El Ni˜no–Southern Oscillation (ENSO) is the dominant mode of interannual
+climate variability, and accurate seasonal-to-interannual forecasts of ENSO are critical
+for mitigating climate-related risks across global ecosystems and economies. While dy-
+namical models based on coupled ocean-atmosphere physics have historically served as
+the operational standard, they continue to face challenges related to model bias and the
+well-known spring predictability barrier (Barnston et al., 2012; Tippett et al., 2012). In
+recent years, data-driven approaches (particularly those utilising Deep Learning) have
+emerged as competitive alternatives, demonstrating the ability to exceed the forecast skill
+of dynamical models and remain skilful at lead times of up to 18 months or longer (Ham
+et al., 2019; Zhou & Zhang, 2023). However, the intrinsically “black box” nature of Deep
+Learning (DL) models raises concerns regarding the physical plausibility and trustwor-
+thiness of their predictions.
+–2–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+In an attempt to address these concerns, a growing body of research has sought to
+integrate interpretability and Explainable AI (XAI) methods, into DL-based ENSO fore-
+casting. For example, Wang et al. (2023) demonstrated that their spatio-temporal in-
+formation extraction and fusion DL model has skill out to 22 months, and used back-
+propagation to derive the gradient of the prediction with respect to each input variable
+at each grid point as a means of extracting sources of ENSO predictability. Q. Chen et
+al. (2025) and Lyu et al. (2024) developed hybrid architectures combining Convolutional
+Neural Networks (CNNs) and Transformers that achieve correlation skill exceeding 0.5
+at lead times of up to 20 months. Q. Chen et al. (2025) applied a gradient-based sen-
+sitivity analysis to show that their model captures physical ENSO precursors that are
+consistent with established mechanisms, as well as potentially offering new insights on
+inter-basin interactions at longer lead times, while Lyu et al. (2024) used Integrated Gra-
+dients (Sundararajan et al., 2017) to show which regions of sea surface temperature (SST)
+anomalies are most sensitive for predicting the Ni˜no3.4 index at varying lead times for
+El Ni˜no vs. La Ni˜na events.
+Although the XAI methods employed in these studies are primarily external meth-
+ods for adding interpretability to a given DL model—rather than being “baked-in” to
+the model structure itself—analysing the predictions made by DL models using these in-
+terpretability techniques has often led to the verification of known physical precursors,
+and in some cases has highlighted mechanisms that were previously unknown or under-
+appreciated. Zhou and Zhang (2024) performed perturbation experiments on their Transformer-
+based model to quantify input-output relationships, revealing the existence of upper-ocean
+temperature anomaly pathways that propagate in a counter-clockwise loop consisting
+of two bands at 5◦S-5◦N and 8◦N-15◦N. Li et al. (2024) quantified the relative contri-
+butions of SST anomalies in different ocean basins, confirming the dominant role of the
+tropical Pacific as well as highlighting the role of remote forcing from the Indian and trop-
+ical Atlantic oceans at longer lead times. Wang et al. (2024) demonstrated the impor-
+tant role that sea surface salinity plays in improving skill at lead times greater than 6
+months, while Colfescu et al. (2024) showed that 10m zonal wind, in particular over the
+Indian Ocean, has comparable predictive skill to that of SST for lead times between 11
+and 21 months. When combined with linear correlation/regression analysis, this find-
+ing was suggested to be mechanistically linked to preceding SST anomalies over the west-
+ern Indian Ocean and their subsequent eastward propagation via the 10m wind anoma-
+lies. Finally, Y. Chen et al. (2025) identified a tropical Pacific Ocean mode in 300m heat
+content that is responsible for much of the skill beyond 1 year in the popular CNN model
+of Ham et al. (2019).
+DL models have also proven capable of capturing ENSO diversity and asymmetry.
+Sun et al. (2023) developed a CNN-based model for predicting SST anomalies in 13 dif-
+ferent regions across the tropical Pacific, with skill out to 12 months, thereby being able
+to distinguish between Central and Eastern Pacific events. The authors also generated
+activation maps for successfully predicted events, finding that precursors in the north
+Pacific, south Pacific and tropical Atlantic play a critical role at 10 months lead time,
+while for correctly predicted events at 16 months lead time, signals in the tropical Pa-
+cific associated with the discharge-recharge cycle are most important. Rivera Tello et
+al. (2023) also utilised a CNN-based model to predict both Eastern (EP) and Central
+(CP) Pacific ENSO diversity indices, with a focus on strong EP El Ni˜no events. By em-
+ploying the technique of Layerwise Relevance Propagation (Binder et al., 2016), they were
+able to show that well-known precursors, such as high SST and sea surface height (SSH)
+anomalies in the eastern Pacific in combination with westerly wind anomalies in the central-
+western equatorial Pacific, were most relevant for successfully predicting events where
+the EP index was greater than 1.5, as well as some (perhaps) less well-known precursors
+such as southerly wind anomalies in the north-eastern Pacific, consistent with the wind
+signature of the positive phase of the North Pacific Meridional Mode (Chiang & Vimont,
+2004).
+–3–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+Despite these advances, some challenges remain. For example, gradient-based ex-
+planations are post-hoc approximations that can be unstable or noisy, raising questions
+about whether they truly represent the model’s decision-making process (Adebayo
+et al., 2018; Ghorbani et al., 2019). Furthermore, the vast majority of the studies cited
+above use Coupled Model Intercomparison Project (CMIP) climate model output as their
+main source of training data. This is often due to there being insufficient observational
+data required for training performant DL models (for example, the Ham et al. (2019)
+CNN model requires at least O(1000) samples according to Y. Chen et al. (2025)), but
+risks the introduction of known systematic biases into the DL model outputs (Zhou &
+Zhang, 2023). It is therefore highly desirable to be able to replicate the find-
+ings of these studies while relying solely on high-quality observational/reanalysis
+products, e.g. datasets produced using satellite observations and other modern remote
+sensing methods. This necessitates the use of a methodology other than deep learning
+for circumventing the “small data” problem (Horenko, 2020).
+Entropic Learning (EL) methods such as the entropy-optimal Sparse Probabilis-
+tic Approximation (eSPA) algorithm, originating from the pioneering work by Gerber
+et al. (2020), are explicitly designed for this small data regime and have been shown to
+provide predictions that are comparable to or better than DL across a wide range of tasks,
+but requiring vastly fewer model parameters and at a small fraction of the computational
+cost (Horenko, 2020; Vecchi et al., 2022; Horenko et al., 2023; Vecchi et al., 2024; Bas-
+setti et al., 2024, 2025). By restricting model complexity through information-theoretic
+principles, EL allows for models to be trained directly on the limited histor-
+ical observational record without needing to rely on climate model outputs,
+while also obtaining state-of-the-art skill in long-range ENSO prediction (Groom et al.,
+2024, 2026). Another key advantage of EL models is their inherent interpretability; rather
+than requiring post-hoc analysis, the model structure itself—based on clustering
+in a probabilistically sparsified feature space—is completely transparent. This
+structure enables insights that are otherwise difficult to obtain for the class of problems
+considered here. For example, the feature importance vectors that are learnt by EL mod-
+els are not possible to obtain using common techniques such as permutation importance
+(Altmann et al., 2010) for the types of learning tasks considered in this paper, due to
+the existence of serial correlations in the data.
+In Groom et al. (2026), we sought to operationalise our earlier results on ENSO
+prediction with eSPA (Groom et al., 2024) by generating an ensemble of eSPA models
+and assessing skill against the International Research Institute (IRI) ENSO prediction
+plume (Ehsan et al., 2024). Compared to the IRI plume, the eSPA ensemble produced
+probabilistic forecasts with comparable skill over the range of lead times for which the
+IRI forecasts are issued for, while maintaining skill out to 20-24 months lead time (de-
+pending on the particular skill metric). However, this performance came at a cost, since
+the large ensemble of models made applying the interpretability techniques introduced
+in Groom et al. (2024) difficult, as they are intended to be applied to a single eSPA model.
+This trade-off between ensemble performance and model interpretability motivates the
+application of distillation techniques. Buciluˇa et al. (2006) introduced the concept of model
+compression, demonstrating that the function learned by a large ensemble of classifiers
+could be compressed into a single, smaller model without significant loss of accuracy. This
+idea was generalised by Hinton et al. (2015) to knowledge distillation, whereby a com-
+pact “student” model is trained to mimic the soft targets (i.e. class probabilities) of a
+more cumbersome “teacher” ensemble.
+In this study, we invoke the term distillation to denote a similar goal as those stud-
+ies, i.e. to learn a more compact model from a large ensemble while retaining as much
+performance as possible, while noting that the specific methodology introduced here for
+achieving this goal in the context of EL is different. Specifically, we apply distillation to
+an eSPA ensemble forecasting system very similar to the one introduced in Groom et al.
+–4–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+(2026). Rather than training a neural network student, we leverage eSPA’s clustering
+structure to aggregate the internal states of successful ensemble members into a reduced
+set of “superclusters.” This process distils the ensemble into a single, parsimonious rep-
+resentation for each lead time, retaining the probabilistic skill of the original ensemble
+while enabling a rigorous examination of how successful long-range ENSO predictions
+are made. In addition to the various interpretability techniques introduced in Groom et
+al. (2024), which can be applied to the distilled models with only minor changes, we in-
+troduce new techniques that are analogous to the gradient-based sensitivity/salience meth-
+ods for DL but which avoid many of the known pitfalls of those methods.
+The remainder of this paper is organised as follows. Section 2 describes the datasets,
+pre-processing, ensemble forecast procedure, distillation methodology as well as various
+quantities that can be derived from the distilled models. Section 3 presents the main re-
+sults, including feature importance visualisation, case studies of key events and the iden-
+tification of precursors. Section 4 discusses the implications of the findings and concludes
+the paper. In addition to the figures shown in this paper and the supporting informa-
+tion, a full suite of interactive visualisations for every plot type and combination of lead
+time, class etc is available via a web app hosted at https://app.michaelgroom.net/.
+The interested reader is highly encouraged to explore these interactive visualisations, as
+they allow for a much richer examination of the full set of results than can be conveyed
+through the limited number of static images in this manuscript.
+2 Methodology
+2.1 Datasets and pre-processing
+Following Groom et al. (2026), only observational/reanalysis data from the satel-
+lite era are employed when training and validating the entropic learning models in this
+study. A similar set of oceanic and atmospheric fields, as in Groom et al. (2026), is used
+as predictors, with only minor updates to how these fields are processed, which will be
+summarised here.
+The oceanic fields considered are monthly means of global sea surface temperature
+(SST) between 60◦S-60◦N and the vertical derivative of subsurface temperature (dT/dz)
+between 30◦S-30◦N and restricted to longitudes of 120◦E-90◦W and depths of 0-700m.
+The atmospheric fields considered are monthly means of the zonal and meridional sur-
+face wind stresses (τx and τy), restricted to latitudes of 20◦S-20◦N and longitudes of 120◦E-
+80◦W, with a mask applied so that only oceanic wind stresses are selected. The SST and
+wind stress data are taken from the ERA5 reanalysis (Hersbach et al., 2020) on a global
+0.25◦×0.25◦ grid. SST comes from the boundary conditions of ERA5, which are provided
+by the HadISST2.1.1.0 product (Titchner & Rayner, 2014) prior to September 2007 and
+OSTIA (Donlon et al., 2012) thereafter. The dT/dz data are calculated from the 3D po-
+tential temperature field provided by the ORAS5 reanalysis (Zuo et al., 2019), which is
+forced by CORE bulk formulas (Large & Yeager, 2009) derived from ERA-Interim (Dee
+et al., 2011) from 1979 to 2014 and from the ECMWF operational NWP system there-
+after. All three datasets are restricted to the satellite era (taken to be January 1979 on-
+wards) so as to avoid the much higher uncertainties in the reanalysis products prior to
+them assimilating satellite observations.
+The Ni˜no3.4 index is calculated from the ERA5 SST field using a 1991-2020 cli-
+matology for consistency with real-time operational forecasts (Ehsan et al., 2024). Un-
+like in Groom et al. (2026), in this study we use the relative Ni˜no3.4 index (L’Heureux
+et al., 2024), whereby the tropical mean anomaly is subtracted from the Ni˜no3.4 index
+and the resulting index is rescaled to have the same variance as the original index. This
+has the advantage of removing any net warming trend from the Ni˜no3.4 index and has
+also been demonstrated to be less sensitive to the particular choice of climatological pe-
+–5–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+riod. The 1991-2020 climatology is also used for calculating anomalies of the SST, dT/dz
+and wind stress fields, which are then linearly detrended. The anomalies are also regrid-
+ded to a 1◦×1◦ grid using bilinear interpolation, with an isotropic Gaussian filter applied
+for anti-aliasing.
+Following Groom et al. (2026), a Singular Spectrum Analysis (SSA) is performed
+on each of the three fields (the two wind stress components are stacked together in the
+SVD) using a 12-month embedding length. Initially, a fixed percentage of the total vari-
+ance in each field (85% for SST and dT/dz and 70% for wind stress) is used to select the
+number of PCs to retain as features (162, 188 and 83 respectively), which is then fur-
+ther trimmed using the method described in section 3.2 below. To improve skill at short
+lead times, the monthly Ni˜no3.4 index is also added as a feature, along with the class
+probability distributions at lead times up to n − 1 months (Groom et al., 2026). The
+targets for prediction (class probability distributions) are generated by considering the
+probability of the Ni˜no3.4 index being greater than 0.5◦C (El Ni˜no), less than −0.5◦C
+(La Ni˜na) or neither (neutral) in n months time. As in Groom et al. (2026), the 3-month
+running average of the Ni˜no3.4 index is used for defining the classes, which are labelled
+as classes -1, 0 and 1 respectively when calculating metrics that depend on the ordinal
+ranking of classes, such as the ranked probability score. As of January 2025, a total of
+552 instances are available for training.
+2.2 Ensemble forecast procedure
+Initially, a set of predictions are generated by training an ensemble of eSPA clas-
+sifiers at each lead time n and then averaging over their individual predictions. Note that
+separate eSPA models are trained for each lead time of 1, 2, 3, . . ., 24 months, as opposed
+to a single model that makes predictions for multiple lead times, and for each new fore-
+cast (i.e. a sequence of 1-24 month lead predictions starting from a particular date) a
+completely independent set of models is trained from scratch. The ensemble forecasts
+are performed using the same methodology described in Groom et al. (2026), which will
+be briefly summarised here.
+For each year and month in the evaluation period (which contains start dates from
+January 2002 to December 2022), a feature matrix X is loaded, containing only instances
+up to the month prior to the start date (i.e. the first month to be predicted). A final pre-
+processing step of mapping the data to a uniform distribution with values between 0 and
+1 via a quantile transformation is applied to each of the features in X. Then, for each
+lead time n from 1 to 24 months, the class probability matrix Π(n) is loaded, contain-
+ing only instances up to n+1 months prior to the start date (reflecting real-time con-
+ditions where the data can only be labelled up to the month at which the forecast is is-
+sued). To help condition the predictions of each model at lead time n on the sequence
+of class probabilities that have already been observed/predicted, we provide as additional
+features the class probability distributions up to n−1 months. For the training set these
+will be the true distributions, while for the prediction at n months ahead of the latest
+available data we provide the mean predictions from the ensemble that have already been
+made up to n−1 months ahead. Furthermore, to help with the seasonal variability in
+ENSO precursors, only instances within ±1 month of the target month are retained.
+Given the data (X, Π(n)), an ensemble of 50 eSPA models is trained by perform-
+ing 50 separate train/test splits of the data (keeping 80% of the data from training and
+20% of the data for testing), conducting a grid search for the optimal hyperparameters
+(K, εE and εC being the number of clusters, the entropy weighting and classification weight-
+ing respectively) on each split and saving the model with the best score on the test set
+(measured using the ranked probability score). These 50 models are then used to pre-
+dict the class probability distribution for the most recent instance in X (which is unla-
+belled and therefore not in the training set), with each of these individual predictions
+–6–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+(a)
+(b)
+(e)
+(iii)
+(ii)
+(c)
+(i)
+(iv)
+(d)
+(v)
+(i)W=1 ¯T ¯T∑ i=1 W(i)
+(ii)˜X=¯X→ ↑ W
+(iii)˜C:,k=1 |Sk| ∑ i→Sk ˜X:,i
+(iv)˜! = arg min
+˜!→”!
+
+1
+D¯T
+¯T∑
+i=1
+D∑
+d=1
+(
+˜Xdi↓
+K∑
+k=1
+˜Cdk˜!ki
+)2
+
+(v) ” = arg min
+#→””
+[
+↓1 T T∑ t=1 M∑ m=1 #mtlog (K∑ k=1 ”mk!kt )]
+1
+(i)W=1 ¯T ¯T∑ i=1 W(i)
+(ii)˜X=¯X→ ↑ W
+(iii)˜C:,k=1 |Sk| ∑ i→Sk ˜X:,i
+(iv)˜! = arg min
+˜!→”!
+
+1
+D¯T
+¯T∑
+i=1
+D∑
+d=1
+(
+˜Xdi↓
+K∑
+k=1
+˜Cdk˜!ki
+)2
+
+(v) ” = arg min
+#→””
+[
+↓1 T T∑ t=1 M∑ m=1 #mtlog (K∑ k=1 ”mk!kt )]
+1
+(i)W=1 ¯T ¯T∑ i=1 W(i)
+(ii)˜X=¯X→ ↑ W
+(iii)˜C:,k=1 |Sk| ∑ i→Sk ˜X:,i
+(iv)˜! = arg min
+˜!→”!
+
+1
+D¯T
+¯T∑
+i=1
+D∑
+d=1
+(
+˜Xdi↓
+K∑
+k=1
+˜Cdk˜!ki
+)2
+
+(v) ” = arg min
+#→””
+[
+↓1 T T∑ t=1 M∑ m=1 #mtlog (K∑ k=1 ”mk!kt )]
+1
+(i)W=1 ¯T ¯T∑ i=1 W(i)
+(ii)˜X=¯X→ ↑ W
+(iii)˜C:,k=1 |Sk| ∑ i→Sk ˜X:,i
+(iv)˜! = arg min
+˜!→”!
+
+1
+D¯T
+¯T∑
+i=1
+D∑
+d=1
+(
+˜Xdi↓
+K∑
+k=1
+˜Cdk˜!ki
+)2
+
+(v) ” = arg min
+#→””
+[
+↓1 T T∑ t=1 M∑ m=1 #mtlog (K∑ k=1 ”mk!kt )]
+1
+Figure 1. Schematic of the distillation procedure. Starting with an ensemble of eSPA models
+(a)—see Figure 2 of Groom et al. (2026) for a complete description—a set of superclusters is fit
+to the centroids of each eSPA model (b), and the aggregated feature importance is calculated (c).
+Then, fuzzy affiliations over these superclusters are calculated (d), along with a matrix of condi-
+tional probabilities based on these fuzzy affiliations (e). The legend in the bottom left contains
+the key equations involved in each of these steps. The dashed lines in (b) indicate the decision
+boundaries.
+averaged to give the ensemble mean prediction at lead n for that forecast. For further
+details see Groom et al. (2026). One important difference from that study is that, rather
+than perform a new SSA decomposition, updated every year of the hindcast period (thus
+reflecting real-time conditions), here we perform a single SSA using the entire dataset
+to generate the PCs used in the feature matrix X. While all other anti-leakage proto-
+cols from Groom et al. (2026) are retained, this modification is made to ensure that the
+same latent space is being used by all eSPA models across all forecasts, which is a nec-
+essary assumption to make when applying the various interpretability methods described
+in the following sections. Comparisons with the strictly real-time approach of Groom et
+al. (2026) show that the present approach does not result in any artificial increase in skill
+(see figure S1 of the supporting information for details).
+–7–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+2.3 Distillation of ensemble forecasts
+The approach described in section 2.2 above, when combined with the post-processing
+techniques discussed in Groom et al. (2026), has been demonstrated to produce forecasts
+with probabilistic skill that is comparable to operational baselines (such as the Interna-
+tional Research Institute for Climate and Society ENSO prediction plume) over the range
+of lead times they issue forecasts for (typically ≤ 12 months), while also being substan-
+tially cheaper to operate than a conventional, fully-coupled dynamical seasonal predic-
+tion system. However, as discussed in the introduction, the ensemble forecasting approach
+introduces a lot of additional complexity that makes applying the interpretability meth-
+ods introduced in Groom et al. (2024) more challenging, as there is now a total of 302400
+models to analyse for the evaluation period of January 2002 to December 2022. This mo-
+tivates an attempt to distil the information contained in the full ensemble down to a sin-
+gle model for each lead time while retaining as much of the skill as possible, thereby en-
+abling the application of various interpretability methods to this much smaller set of dis-
+tilled models. A visual summary of this procedure is given in figure 1, with a detailed
+description of each step given in the sections below.
+2.3.1 Affiliations over superclusters
+The distillation process starts by employing a filtering step which is common to many
+of the DL studies cited in the introduction, namely to select only the models at each lead
+time from the full ensemble whose predictions for their respective target dates are ver-
+ified to indicate the correct phase of ENSO. The next step is to collect the centroids from
+these models that the most recent instance in their respective training set features X
+was assigned to (which corresponds to the centroid each model relied on to make its pre-
+diction in its respective forecast), transform them back into the unscaled feature space
+through the inverse of the quantile transform that was applied, and save them to a new
+dataset ¯X ∈ RD×N× ¯T that is indexed by feature dimension d = 1, . . . , D, lead time
+n = 1, . . . , N and instance i = 1, . . . , ¯T (note: the maximum possible number of in-
+stances at each lead time is ¯T = 12600). In the schematic in figure 1, these model cen-
+troids are displayed as grey crosses in panel (b). The W vector for each correct model
+is also stored to produce a single, averaged vector W (n) ∈ RD for each lead time (step
+(i) and panel (c) of figure 1).
+Next, k-means clustering is performed on the new dataset ¯X(n) for each lead time
+(step (iii) in figure 1), resulting in a set of “superclusters” ˜C(n) ∈ RD×K representing
+regions of the feature space that are typically occupied by the centroids of correct eSPA
+models. In the figure 1 schematic these superclusters are displayed as black circles in panel
+(b). To help ensure that the relative importance of each feature that is learned by the
+individual (correct) eSPA models is preserved, ¯X(n) is scaled by √ W (n) (step (ii) in fig-
+ure 1). This is done after after min-max scaling so that every feature dimension has a
+range of [0, 1], reflecting the range over which W (n) was first learnt. This makes k-means
+clustering with the Euclidean metric on ˜X(n) = ¯X(n) ⊙ √ W (n) equivalent to cluster-
+ing on ¯X(n) with the weighted-Euclidean metric, i.e. the same metric eSPA uses for clus-
+tering but without the additional classification loss term. To choose the number of clus-
+ters K to use, initially the gap statistic (Tibshirani et al., 2001) was employed for each
+lead time. However, since the number of clusters across lead times was always observed
+to be close to a median value of 12, a constant K = 12 was used for all lead times.
+Once the set of supercluster centroids is obtained, the clustering quality can be fur-
+ther improved by letting the assignment matrix ˜Γ be fuzzy rather than discrete, i.e. ˜Γ ∈
+ΩΓ where ΩΓ =
+{
+Γkt ∈ [0, 1]∀ k, t : ∑K k=1 Γkt = 1∀ t } , and solving the following quadratic
+–8–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+program for ˜Γ(n) at each lead time,
+L
+(
+˜Γ(n)
+)
+= 1 D ¯T
+¯T∑
+i=1
+D∑
+d=1
+(
+˜X(n) di −
+K∑
+k=1
+˜C(n) dk ˜Γ(n) ki
+)2
+→ min
+˜Γ(n)∈ΩΓ
+, (1)
+which can be efficiently solved using the spectral projected gradient method described
+in Gerber et al. (2020) (step (iv) of figure 1). This results in a matrix of fuzzy assign-
+ments for each instance in ˜X(n), however since there can be multiple instances associ-
+ated with the same target date the assignments ˜Γ(n) :,i are averaged over all instances i cor-
+responding to the same target date t = 1, . . . , T (where T = 276 for the evaluation
+period of January 2002 to December 2024) and then renormalised to give a matrix Γ(n)
+of fuzzy cluster assignments over target dates, which we will call the affiliation matrix
+(shown in panel (d) of figure 1). By making the affiliation matrix fuzzy in this way, we
+are able to better capture the diversity across ENSO events while only relying on a min-
+imal set of superclusters.
+Once Γ(n) has been calculated, the conditional probability of observing class m given
+assignment to cluster k on target date t can be calculated by solving the following (con-
+vex) nonlinear program for Λ(n):
+L
+(
+Λ(n)
+)
+= − 1 T
+T∑
+t=1
+M∑
+m=1
+Π(n) mt log
+( K∑
+k=1
+Λ(n) mkΓ(n) kt
+)
+→ min
+Λ(n)∈ΩΛ
+. (2)
+Here Λ(n) ∈ ΩΛ is the matrix of conditional probabilities for lead time n, which are con-
+strained to be in the feasible set ΩΛ = {Λmk ∈ [0, 1]∀m, k : ∑M m=1 Λmk = 1∀k}. In
+the figure 1 schematic these conditional probabilities are shown in panel (e). Note that
+this is the same cross-entropy loss functional that appears in eSPA, but without the ap-
+plication of Jensen’s inequality as here Γ(n) is not assumed to be discrete. This nonlin-
+ear program can be efficiently solved using an interior-point method such as Ipopt (W¨achter
+& Biegler, 2006) (step (v) of figure 1).
+Figure 2 shows a plot of Γ(n) vs. target date for n = 3 months lead time. The y-
+axis of figure 2(a) corresponds to each of the 12 superclusters for this lead time, which
+are ordered by the expected value of their conditional probabilities Λ(n) :,k . The grey shad-
+ing indicates target dates for which there are no correct predictions at this lead time,
+either because no forecasts were issued for those target dates at this lead time (i.e. at
+either end of the evaluation period) or because none of the 50 eSPA models in the en-
+semble correctly predicted the phase of ENSO on those target dates at this lead time.
+By ordering the y-axis by the expected value of each supercluster (i.e. from -1 to 1), clear
+patterns emerge in the sequence of preferred transitions between superclusters that cor-
+relate strongly with the Ni˜no3.4 index. These will be explored explicitly in section 2.3.2
+below.
+Following the methodology introduced in Groom et al. (2024), the centroid ˜C(n) :,k
+for each supercluster k = 1, . . . , 12 at lead time n can be used to construct a compos-
+ite pattern in the original SST, dT/dz and wind stress fields. This involves first convert-
+ing to the unweighted centroids ¯C(n) = ˜C(n) ⊙ ( 1/ √ W (n) ) , and then rescaling to the
+range of the original feature dimensions (i.e. the principal components of each field). At
+this point the composites for each field f = 1, 2, 3 (where f = 1 is SST, f = 2 is dT/dz
+and f = 3 is wind stress), can be generated as
+C(n) k (x, l, f) =
+Nf∑
+d=1
+¯C(n) (df +d−1),k · EOFd(x, l) (3)
+where EOFd(x, l) is the d-th EOF of the f-th field (a function of both the spatial co-
+ordinates x and the lag dimension l = 0, . . . , 11), Nf is the total number of PCs for field
+–9–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+1
+4
+11
+2
+3
+5
+7
+9
+6
+8
+10
+12Cluster
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+20022003200420052006200720082009201020112012201320142015201620172018201920202021202220232024
+Target date
+-2
+-1
+0
+1
+2
+Index
+(a)
+(b)
+Figure 2. The affiliation probabilities Γ(n) vs. target date for a lead time of n=3 months over
+the evaluation period of January 2002 to December 2024 (a), and the 3-month running average
+of the Ni˜no3.4 index over this same period (b). The background shading in (b) corresponds to
+target dates where the Ni˜no3.4 index is ≥0.5◦ (red) or ≤ −0.5◦ (blue).
+f and df is the starting index of the dimensions of field f in the overall list of dimen-
+sions d = 1, . . . , D. Note: for the dT/dz there is an extra spatial dimension z in x and
+for the wind stress field there are two components c ∈ {x, y}.
+Figure 3 shows a scatter plot of the features X projected onto the 3 most impor-
+tant dimensions at a lead time of n = 3 months (dimensions 2, 156 and 334 of the vec-
+tor W (3)), with each point t coloured by (the expected value of) its corresponding la-
+bel, given by Π(3) :,t , i.e. the phase of the Ni˜no3.4 index 3 months ahead of time t. Super-
+imposed on this plot are the centroids for the 3-month lead time superclusters 1, 3, 5,
+6 and 12, whose corresponding spatial composites are shown in the surrounding panels.
+Note that each point in this phase space actually corresponds to a spatiotemporal pat-
+tern due to the 12-month embedding, however only the lag-0 spatial patterns are shown
+in figure 3. Also note that although these supercluster centroids were not fit on the fea-
+tures X, but rather centroids from eSPA models whose predictions were verified to be
+correct, an affiliation probability for each instance X:,t (t = 1, . . . , T ) to each superclus-
+ter ˜C(n) :,k (k = 1, . . . , 12) can still be calculated by solving equation 1 using X in place
+of ˜X(n). Figure S2 of the supplementary material shows a plot of these alternative af-
+filiation probabilities for 3 months lead time.
+2.3.2 Transition matrices
+As mentioned above, the sequences of affiliation probabilities over superclusters ex-
+hibit transitions in time that are reflective of preferred pathways between clusters for a
+given forecast lead time. This observation can be made more explicit by calculating K×
+K transition probability matrices P (n) for each lead time. By convention, these are row-
+stochastic, i.e. P (n) ∈ ΩP where ΩP = {Pij ∈ [0, 1]∀i, j : ∑K j=1 Pij = 1∀i}. In other
+words, P (n) ij is the probability of transitioning to cluster j at time t+1, given that the
+system is in cluster i at time t. Given that Γ(n) is in general fuzzy, P (n) can be solved
+–10–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+Feature 2
+Feature 156
+Feature 334
+Figure 3. Visualisations of the lag-0 composites of SST, dT/dz and wind stress correspond-
+ing to superclusters 12, 6, 5, 3 and 1 at n=3 months lead time, as well as the projection of the
+centroids for these clusters onto the 3 most important feature dimensions at this lead time. The
+projection of the features X onto these 3 dimensions is also shown, with each point coloured by
+its corresponding label, i.e. the phase of the Ni˜no3.4 index in 3 months time.
+for using maximum likelihood estimation (MLE), which results in the following (convex)
+nonlinear program:
+L
+(
+P (n)
+)
+= − 1 T − 1
+T−1∑
+t=1
+K∑
+j=1
+Γ(n) j,t+1 log
+( K∑
+i=1
+P (n) ij Γ(n) it
+)
+→ min
+P (n)∈ΩP
+. (4)
+In practice, equation 4 can be solved using the same interior-point method that is used
+to solve for Λ(n) in equation 2 by transposing P (n) and converting the row-stochastic con-
+straints ΩP to column-stochastic constraints ΩP T. Note that equation 4 can be extended
+to handle cases where there are gaps in the sequence (e.g. due to missing affiliations on
+certain target dates) by splitting the sum over t into separate sums over piecewise con-
+tinuous segments.
+Figure 4(a) shows a plot of P (n) for n = 3 months lead time. Each cell (i, j) of
+the heatmap shows the probability P (3) ij , along with 95% confidence intervals (CIs) on
+that probability obtained via bias-corrected and accelerated bootstrapping (using the
+jackknife method to estimate the acceleration parameter). Cells that are white but still
+contain an annotation are those that have a maximum likelihood estimate of P (3) ij = 0
+but which have a non-zero upper-bound on their 95% confidence interval, which cells that
+are entirely white are those with both a zero MLE probability and a zero upper-bound
+on their 95% CI. Figure 4(b) shows a visualisation of the matrix in figure 4(a) as a di-
+rected cyclic graph (i.e. a Markov chain), where only the probabilities P (3) ij ≥ 0.05 are
+–11–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+(a) (b)
+Figure 4. The transition probability matrix P (n) for a lead time of n=3 months, including
+95% confidence interval estimates (a), and a visualisation of the matrix as a directed cyclic graph
+(b), where only the probabilities P (n) ij ≥0.05 are shown as edges. The nodes are coloured by the
+expected value of the conditional probabilities Λ(n) :,k for each cluster, and the edges are coloured
+(and sized) by the transition probabilities P (n) ij .
+shown as edges. This visualisation makes it easier to see the dominant pathways between
+clusters. For example, transitions from La Ni˜na clusters to El Ni˜no clusters must occur
+via neutral clusters and vice versa.
+Formulating the t → t+1 transitions at each lead n as a (discrete-time) Markov
+chain also allows for the computation of various important properties of the Markov chain
+that have a clear physical meaning. Calculating the eigenvalues λ1, . . . , λK of P (n), sorted
+by their magnitude from largest to smallest, allows one to calculate the relaxation time
+as
+r = 1 1 − |λ2|, (5)
+which gives a global measure of the average persistence. For n = 3, r = 6.3 months,
+which is very close to the e-folding time of the Ni˜no3.4 index of 6.1 months (see figure
+S3 of the supplementary material), indicating that this set of clusters capture the dy-
+namics of ENSO quite well. In general, the relaxation time r for each lead time n is close
+to the e-folding time, with the average relaxation time across all lead times equal to 6.0
+months.
+If a Markov chain is irreducible and aperiodic, then (as per the Perron–Frobenius
+theorem) there is a unique stationary distribution π and the a-th power of the transi-
+tion matrix, P a, converges to a rank-one matrix where each row is the stationary dis-
+tribution, i.e.
+lim
+a→∞
+P a = 1π, (6)
+where 1 is a column vector with all entries equal to 1. Equivalently, π satisfies P Tπ =
+π and can therefore be calculated as the leading eigenvector of P T (whose eigenvalues
+are sorted by their magnitude, giving λ1 = 1). From the stationary distribution, one
+–12–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+can calculate the mean return time for each state i as mi = 1/πi. In figure 4(b), the
+size of each node has been scaled by the inverse of its respective mean return time, i.e.
+smaller nodes have a longer mean return time (e.g. m12 = 43.9 months for node 12)
+whereas larger nodes have a shorter mean return time (e.g. m1 = 8.0 months for node
+1). Other quantities which can be easily calculated from P and/or π are the mean exit
+time from state i,
+ei = 1 1 − Pii , (7)
+and the mean first passage time from state i to state j (i ̸= j),
+Hij = Zii − Zij πj , (8)
+where Z =
+(
+I − P + 1 ⊗ πT)−1 is the fundamental matrix of the Markov chain (which
+exists provided the chain is finite, irreducible and aperiodic). Using the n = 3 months
+lead time Markov chain as an example, the mean exit times range from e1 = 5.0 months
+to e12 = 1.9 months. Similarly, the minimum and maximum mean first passage times
+are H7,3 = 5.6 months and H9,12 = 86.8 months respectively. All of these quantities
+can be calculated/displayed for every Markov chain in the online interactive visualisa-
+tions accompanying this article.
+In addition to calculating t → t + 1 transition probabilities at each lead n, it is
+also possible to calculate transition probabilities G(n) between leads n and n−1 for a
+fixed time t, i.e. by solving
+L
+(
+G(n)
+)
+= − 1 T
+T∑
+t=1
+K∑
+j=1
+Γ(n−1) j,t log
+( K∑
+i=1
+G(n) ij Γ(n) it
+)
+→ min
+G(n)∈ΩP
+. (9)
+This represents the probability of the lead n−1 forecast being assigned to cluster j for
+target time t, given that the lead n forecast was assigned to cluster i for target time t
+(i.e. the forecast for that same target date that was issued the previous month). By con-
+catenating the cluster indices across all lead times into a global list {1, . . . ,K}, each ma-
+trix G(n) can be seen as forming one block of a K×K upper block-diagonal matrix G.
+In other words, G is a directed acyclic graph—specifically, a Bayesian network—representing
+the transitions between cluster states with descending lead time for a given target date.
+As before with calculating P (n), gaps in the sequence can be handled by restricting the
+sum over t in equation 9 to those times t for which both Γ(n) :,t and Γ(n−1) :,t are defined. It
+is also important to note that if Γ(n−1) :,t in equation 9 is swapped for Π:,t then G(n) is equiv-
+alent to (the transpose of) Λ(n). Indeed, Λ can itself be interpreted as a Bayesian net-
+work between two stochastic processes X(t), discretised into states SX = {SX 1 , . . . , SX K},
+and Y (t), discretised into states SY = {SY 1 , . . . , SY M}, with corresponding probabilis-
+tic representations ΓX(t) = Γ(t) and ΓY (t) = Π(t) (Horenko, 2020). Therefore, for
+completeness, Λ(1) can also be added to G, making it a (K + M) × (K + M) matrix.
+–13–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+-1.0 1.0-0.5 0.0 0.5
+(a) (b)
+Figure 5. (a) The Bayesian network G of lead n→n−1 transition probabilities. (b) SST com-
+posites for each cluster on the most probable path between node 9 (n=24 months) to node 3
+(n=0 months), highlighted in red. –14–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+The transition probabilities represented by the Bayesian network G therefore give
+a measure of the consistency of the superclusters across different lead times, where in
+the ideal case the conditional probabilities calculated by traversing the graph from node
+k ∈ {1, . . . , K(n)} at lead n to node m ∈ {1, . . . , M} at lead 0 (i.e. class m) would be
+identical to Λ(n) mk, i.e. the conditional probability that is calculated directly between clus-
+ter k at lead n and class m. In addition, G can be used to find the most probable path
+between node i at lead n and node j at lead l < n by computing the Dijkstra path be-
+tween these two nodes, with the cost of edge each set to − log(p) where p is the edge prob-
+ability. Figure 5 shows a plot of G, with the most probable path from node 9 at n = 24
+months to node 3 at n = 0 months (i.e. the El Ni˜no class) highlighted in red. Along-
+side this plot are the SST composites for each cluster on the most probable path for n =
+24, 23, . . . , 1 months. This sequence of composites represents the canonical 24-month path-
+way to an El Ni˜no event that is captured by the set of superclusters. A similar canon-
+ical pathway to a La Ni˜na event can also be generated, for example by computing the
+Dijkstra path between node 8 at n = 24 months to node 1 at n = 0 months (shown
+in figure S4 of the supplementary material). For any particular target date in the eval-
+uation period, the specific pathway taken to the event at time t is determined by the af-
+filiations Γ(n) :,t at each lead n, which are fuzzy in general—a reflection of the diversity among
+events. A similar sequence of composites can be therefore generated for each particu-
+lar event by calculating the reconstructed feature vector at each lead for time t as
+ˆX(n) :,t = ˜C(n) · Γ(n) :,t (10)
+and then constructing the composite patterns in the original SST, dT/dz and wind stress
+fields using equation 3. This enables case studies to be conducted of the pathways for
+particular events of interest in the evaluation period, which will be explored in detail in
+section 3.3.
+2.3.3 Imputing missing affiliations
+Aside from providing insight into the dynamics that are accurately captured by the
+distilled models, both the t → t + 1 and n → n − 1 transition matrices can also be
+used to impute missing affiliations (i.e. on target dates for which there are no correct
+predictions) at each lead time. The process for doing this imputation is as follows. First,
+gaps in the affiliation sequence for a given lead time n are found and the affiliations ei-
+ther side of the gap are stored. For simplicity we will just consider the case of a 1-month
+gap for now, in which case the stored affiliations are Γ(n) :,t−1 and Γ(n) :,t+1. Next, both the
+t → t + 1 transition probability matrix P (n) and its reverse-time equivalent P (n) r (cal-
+culated by solving equation 4 with Γ(n) j,t−1 instead of Γ(n) j,t+1) are used to evolve the affil-
+iations Γ(n) :,t−1 and Γ(n) :,t+1 to time t, e.g.
+Γ(f) :,t = P TΓ:,t−1 (11)
+is the forward evolution and
+Γ(r) :,t = P T r Γ:,t+1 (12)
+is the backward evolution. The evolved affiliations are then combined with Λ(n) to give
+the predicted class probability vector for time t, i.e.
+ˆΠ:,t = ΛΓ:,t (13)
+is calculated for both Γ(f) :,t and Γ(r) :,t . If one or both of the predicted class probability vec-
+tors at time t correctly predicts the true class with majority probability then the affil-
+iation is saved (in the case where both forward and backward predictions are correct the
+one with the higher majority probability is saved), otherwise the gap in the sequence is
+kept. For gaps of longer than 1 month this process is repeated iteratively.
+–15–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+1
+4
+11
+2
+3
+5
+7
+9
+6
+8
+10
+12Cluster
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+20022003200420052006200720082009201020112012201320142015201620172018201920202021202220232024
+Target date
+-2
+-1
+0
+1
+2
+Index
+Figure 6. The imputed affiliation probabilities Γ(n) vs. target date for a lead time of n=3
+months. See the figure 2 caption for further details.
+Once this “horizontal” imputation of affiliations at each lead n has been performed,
+a second, “vertical” imputation is performed using the n → n − 1 transition matrices
+G(n) and their equivalent n → n + 1 transition matrices G(n) r (i.e. calculated by solv-
+ing equation 9 with Γ(n+1) j,t instead of Γ(n−1) j,t ). Specifically, for each time t we look for
+any missing affiliations in the sequence {Γ(1) :,t , . . . , Γ(24) :,t } and, as before, store the affil-
+iations either side of any gaps that are found, i.e. Γ(n+1) :,t and Γ(n−1) :,t for simplicity. Next,
+G(n+1) and G(n−1) r are used to evolve Γ(n+1) :,t and Γ(n−1) :,t to lead n in the same manner
+as equations 11 and 12. The evolved affiliations are then combined with Λ(n) using equa-
+tion 13 to give the predicted class probability vector ˆΠ(n) :,t , with the same criteria as be-
+fore used to determine whether either of the evolved affiliations should be saved. Again,
+for gaps of longer than 1 month this process is repeated iteratively. The final result of
+this imputation process for n = 3 months lead time is shown in figure 6. When com-
+pared with figure 2, there are now only 2 gaps remaining in the sequence vs. 8 gaps in
+the original sequence.
+2.4 Composites of diagnostic fields
+Once an affiliation sequence Γ(n) has been calculated (and any missing values im-
+puted), it is possible to use this sequence to generate composites for any gridded data
+that is available over the same range of target dates that Γ(n) is defined for. This is done
+in a two-step procedure. First, composites for each cluster k at the desired lead time n
+are generated by averaging the gridded data F (x, t), weighted by each cluster’s affilia-
+tion probabilities, i.e.
+C(n) k (x) =
+∑T
+t=1 Γ(n) kt ⊙ F (x, t) ∑T
+t=1 Γ(n) kt . (14)
+Then, for each target date t, these cluster composites C(n) k are blended according to that
+target date’s affiliation probability distribution:
+C(n)(x, t) =
+∑K
+k=1 Γ(n) kt ⊙ C(n) k (x) ∑K
+k=1 Γ(n) kt . (15)
+–16–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+⋮
+Target date: January 2016
+(a) (b)
+(c)
+Figure 7. (a) Diagnostic composites of the n-month ahead SST field for clusters 1, . . . , 12 at
+n = 24 months. (b) The combined diagnostic composite of 24-month ahead SST for a target date
+of January 2016. (c) The detrended ground truth SST field for January 2016.
+This procedure allows for the visualisation of not only the precursors of particu-
+lar events of interest, but also the future state that is being predicted for each target date
+at a given lead. Figure 7 shows an example of this, where the diagnostic field is (detrended)
+SST on the original 0.25◦×0.25◦ grid for a lead time of n = 24 months ahead. Figure
+7(a) shows the individual cluster composites of this field that are generated from equa-
+tion 14, while figure 7(b) shows the combined composite generated from equation 15 for
+a target date of January 2016. Compared to the (detrended) ground truth SST field for
+January 2016 shown in figure 7(c), the patterns are broadly quite similar (the area-weighted
+pattern correlation is 0.75), although the amplitude of the anomalies in the composite
+is reduced relative to the ground truth. It is important to stress that, although this data
+was used to derive the training inputs for the eSPA models, here it is being treated in
+a diagnostic rather than prognostic manner. Similar composites are able to be generated
+over the same range of dates for fields that are not related to the training inputs in any
+way, for example subsurface temperature as shown in figure S5 of the supplementary ma-
+terial.
+–17–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+2.5 Skill metrics
+The following metrics are used both for scoring individual eSPA models as well as
+for assessing the ensemble predictions against ground truth data. The ranked probabil-
+ity score (RPS) is defined as
+RPS = 1 T
+T∑
+t=1
+M∑
+m=1
+
+
+m∑
+j=1
+ˆΠj,t −
+m∑
+j=1
+Πj,t
+
+
+2
+, (16)
+where ˆΠm,t and Πm,t are the predicted and true probabilities for class m = 1, . . . , M
+and instance t = 1, . . . , T respectively. The RPS thus penalises predictions that are fur-
+ther away from the ground truth more heavily in cases where the classes are ordinal, with
+a worst-case value of M−1. Similarly, the ranked probability skill score (RPSS) is de-
+fined as
+RPSS = 1 − RPS RPSc (17)
+where RPSc denotes the RPS that is obtained when using climatological probabilities
+for the predictions (Weigel et al., 2007). By definition, a positive RPSS denotes skill rel-
+ative to climatology, with a value of 1 denoting perfect skill.
+3 Results
+3.1 Skill assessment
+To demonstrate that the distillation procedure does not result in a decrease in skill
+relative to that of the original ensemble of eSPA models, an assessment of the probabilis-
+tic skill is performed. Specifically, we compare the ranked probability skill score of pre-
+dictions ˆΠ, calculated using equation 13, based on
+1. the (imputed) affiliation probabilities of centroids ˜X(n) from correct eSPA mod-
+els,
+2. affiliation probabilities of the most recent feature vector X:,t at each time t,
+3. the mean predictions from the original ensemble of eSPA models,
+for each target date and lead time in the evaluation period. Note that option 1 relies on
+knowledge of which eSPA models in the ensemble are correct vs. incorrect and thus is
+not representative of real-time forecasting skill. It is merely included to indicate the skill
+that could be obtained if the ensemble of eSPA models was able to be perfectly filtered
+(for example using an approach similar to the meta-model proposed in Groom et al. (2026))
+and all incorrect models were removed (note: dates for which there are gaps in the af-
+filiation sequence, e.g. due to no correct models, are also not included in the skill assess-
+ment for these centroid affiliation probabilities). Option 2 does not rely on such knowl-
+edge and therefore represents an estimate of real-time forecasting skill (noting the caveats
+given above in section 2.2 regarding the use of all available data to generate the PCs)
+since it only relies on relating each new observation X:,t to the existing set of superclus-
+ters ˜C(n) to generate a prediction for each lead time n at time t. By construction, there
+are no gaps in these alternate affiliation sequences over observations and therefore this
+skill assessment includes all dates in the evaluation period.
+Figure 8 shows the RPSS as a function of lead time n for each of these three ap-
+proaches. The RPSS of the centroid affiliation probabilities, shown in blue, is greater or
+equal to 0.76 across all lead times (note: this calculation excludes the subset of target
+dates at each lead time for which there are still missing affiliations after imputation). This
+shows that the various quantities that are derived from these affiliation sequences are
+based on predictions that are both very accurate and very confident. The RPSS of the
+original ensemble of eSPA models, shown in green, dips below 0 for lead times greater
+–18–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+0 5 10 15 20 25
+Lead time
+−1.00
+−0.75
+−0.50
+−0.25
+0.00
+0.25
+0.50
+0.75
+1.00
+RPSS
+0.87
+0.84
+0.78 0.8 0.76 0.78
+0.88 0.85
+0.81
+0.88
+0.79
+0.86
+0.77
+0.83 0.84
+0.88 0.86 0.88 0.91 0.9 0.84
+0.76
+0.86 0.88
+0.56
+0.39
+0.25
+0.16
+0.1
+-0.02 0.0
+0.05 0.06
+0.1 0.1
+0.21
+0.07
+0.19 0.19 0.21
+0.34 0.33 0.33
+0.27
+0.2
+0.17 0.2
+0.14
+0.66
+0.47
+0.3
+0.17
+0.06
+-0.0 -0.01
+-0.05 -0.07 -0.08 -0.06 -0.03 -0.05 -0.01 -0.08 -0.09 -0.11 -0.11 -0.13 -0.15 -0.16 -0.19 -0.12 -0.11
+Figure 8. Ranked probability skill score vs. lead time, calculated for predictions based on the
+affiliation probabilities of centroids ˜X(n) from correct eSPA models (blue), affiliation probabilities
+of features X (orange) as well as the mean predictions from the original ensemble of eSPA models
+(green). Error bars correspond to 95% confidence intervals, calculated using bootstrapping.
+than n = 6 months, and is significantly less than 0 (at the 95% confidence level) for lead
+times greater than n = 16 months. By comparison, the RPSS of the feature affiliation
+probabilities, shown in orange, remains above 0 for all lead times except n = 6 months.
+Furthermore, it is significantly greater than 0 for all lead times except for 5 ≤ n ≤ 11
+and n = 13. The slight reduction in skill relative to the original eSPA ensemble at short
+lead times is attributed to the exclusion of categorical feature dimensions when calcu-
+lating the assignments in equation 1, which (as shown in section 3.2 below) are most im-
+portant at lead times of n ≤ 6 months due to the persistence of ENSO itself being a
+relevant predictor at these lead times. While in principle these categorical feature dimen-
+sions could be included in equation 1, this would result in having to solve a more cum-
+bersome nonlinear program rather than the quadratic program that is solved in the cur-
+rent formulation. Thus, as predictive skill is only an ancillary focus in this paper, that
+extension is deferred to future work. Similarly, it is possible to make further improve-
+ments to the RPSS of the feature affiliation probabilities by including more superclus-
+ters than the default choice of K = 12. However, here we adopt a principle of maxi-
+mal parsimony and avoid overcomplicating the distillation procedure above what is strictly
+necessary for our primary aim of interpretability.
+3.2 Feature importance
+In addition to aggregating clusters from the correct models in the ensemble into
+superclusters, a similar procedure can be performed for the feature importance vector
+W . Specifically, for each lead time n we construct an aggregated feature importance vec-
+tor W (n) that is the average of the W vectors of all the correct eSPA models in the en-
+semble making forecasts at that lead time. Further stratification by target season or class
+–19–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+1 155 333 397
+Feature index
+0.00
+0.02
+0.04
+0.06
+0.08
+0.10
+0.12
+0.14
+Probability
+1
+2
+34 7101114 2023
+155
+156
+157158159160162163164170 192
+333
+334
+335336337338
+397
+398
+399
+400
+401
+402
+403
+˜D = 34
+Wd
+1/D
+(a) 3 months
+1 155 333 397
+Feature index
+0.00
+0.02
+0.04
+0.06
+0.08
+0.10
+0.12
+0.14
+Probability
+1
+2
+3
+4 79101114151823 2931 3839 93
+155
+156
+157158159160164 172179 192 210
+333
+334
+335336
+337338339340
+397398
+399
+400
+404
+405
+406
+˜D = 43
+Wd
+1/D (b) 6 months
+1 155 333 397
+Feature index
+0.00
+0.02
+0.04
+0.06
+0.08
+Probability
+1
+2
+3
+45678910 11 121314151617182022232728 2930313435373839 46 64 80 97
+155
+156
+157
+158159160162163164168169170171172179183 192196197200 210 224 244 262
+333
+334
+335336
+337338339
+397
+398
+399
+400
+407
+408
+409
+˜D = 73
+Wd
+1/D (c) 9 months
+1 155 333 397
+Feature index
+0.00
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+0.07
+Probability
+1
+2
+3
+4578910
+11
+121314151617212223252729303132333435 37 383941
+44
+47
+48
+576163 9297 119
+155156
+157158159
+160161
+162
+163164165168169170172173174179181183188190191192193197 205209 222223 236242244246 256 285 312
+333
+334
+335336
+337338339
+397
+398
+399400 410
+411
+412
+˜D = 92
+Wd
+1/D
+(d) 12 months
+1 155 333 397
+Feature index
+0.000
+0.005
+0.010
+0.015
+0.020
+0.025
+0.030
+Probability
+1
+2
+3
+4
+56
+7
+8
+91011
+12
+1315
+1617 1819
+20
+21
+22
+23
+24
+26272829
+30
+313233
+34
+35
+37
+39
+40
+41
+43
+44
+47
+4849535659 60 68
+71
+7576 8386 9697101102105 114118119
+155
+156157 158
+159
+160161
+162
+163
+164
+165166168169170
+171
+173174175
+179
+181
+183
+184
+188190191 192 193
+197
+198199203205207 211213215 216 223224225 234 235236237 241 244 247 263268272 273 274 277 284 301 329
+333
+334
+335
+336
+337
+338340 341
+397
+398
+399
+400
+416
+417
+418
+˜D = 132
+Wd
+1/D (e) 18 months
+1 155 333 397
+Feature index
+0.000
+0.002
+0.004
+0.006
+0.008
+0.010
+Probability
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+1415
+16
+1819
+20
+21
+22
+23
+24
+26
+2728
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+47
+4849
+50
+51
+54
+55
+565860
+61
+62
+64
+65
+68
+69
+71
+7476
+79
+86
+88
+90
+93
+96
+104
+109
+110
+119121124
+155
+156
+157
+158
+159
+160161162
+163164
+165
+166
+167
+168169170
+171172
+173
+174
+175
+176177
+179
+180
+181
+183
+184
+185
+188
+192
+193
+194195
+197
+198
+199200
+201
+203205 206207
+209
+211213
+215216
+217
+223
+224229
+230
+234
+235
+238
+240
+241
+244
+246
+253
+254255
+256258
+260
+263267268271 273277279 286 290 297298301308309316
+319
+324326
+333
+334
+335
+336
+337
+338
+339
+340341
+397
+398
+399
+400
+424
+˜D = 171
+Wd
+1/D (f) 24 months
+Figure 9. The (aggregated) feature importance vector W (n) at various lead times. Features
+1-154 are the SSA modes of SST (in order of explained variance), features 155-332 are the SSA
+modes of dT/dz, features 333-396 are the SSA modes of wind stress, while features ≥397 are the
+Ni˜no3.4 index plus the categorical features containing predictions from earlier lead times.
+(or both) is also possible. Figure 9 shows plots of W (n) for lead times of 3, 6, 9, 12, 18
+and 24 months, i.e. equivalent plots to those of figure 6 in Groom et al. (2024) but for
+an ensemble average rather than individual models (and for features derived using SSA
+rather than PCA).
+W (n) exhibits similar trends with lead time to those observed in Groom et al. (2024),
+whereby more importance is placed on the higher-order SSA modes in each field as n in-
+creases, indicating that extra-tropical and inter-basin patterns become increasingly im-
+portant for making successful predictions at longer lead times. The title of each subplot
+in figure 9 gives the number of features in W (n) that are greater than the maximum en-
+tropy limit of 1/D (where D is the total number of features at lead time n), i.e.
+˜D =
+D∑
+d=1
+1
+{
+Wd > 1 D } (18)
+where 1 is the indicator function, which is one measure of the “effective dimension” of
+the feature space that is important for predicting ENSO phase at that lead time. This
+can be used to trim the number of features in X by removing those SSA modes in the
+SST, dT/dz and wind stress fields that are never important at any lead time (i.e. W (n) d ≤
+1/D ∀ n = 1, . . . , 24). Doing so results in a smaller overall number of PCs being retained:
+154, 178 and 64 in each field respectively, which we subsequently denote as N1, N2 and
+N3. This provides a data-driven method for determining the appropriate number of PCs
+that are relevant for the prediction task, rather than relying on subjective estimates based
+on explained variance. Figures S6 and S7 of the supplementary material show the full
+set of plots of W (n) across all lead times.
+While the expression Wd > 1/D is suitable for determining which features are im-
+portant, in expectation ˜D → D/2 as the hyperparameter εE → ∞ (see Appendix A
+–20–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+1 3 5 7 9 11 13 15 17 19 21 23
+Lead Time
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+Effective Dimension
+DJF
+JFM
+FMA
+MAM
+AMJ
+MJJ
+JJA
+JAS
+ASO
+SON
+OND
+NDJ
+1 3 5 7 9 11 13 15 17 19 21 23
+Lead Time
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+Component Weight
+Target season: DJF
+SST
+dT/dz
+Wind stress
+Other
+(a)
+(b)
+Figure 10. Normalised effective dimension (a) and component weights for target season DJF
+(b) vs. lead time. Dashed lines in both plots indicate the all-seasonal average.
+for a proof). For a better measure of the effective dimension of W (n), and thus the spar-
+sity of the feature space at a given lead time, we use the following expression
+Deff = exp
+(
+−
+D∑
+d=1
+Wd log (Wd)
+)
+, (19)
+i.e. the exponential of the entropy of W (Hill, 1973), which has the required property
+that Deff → 1 as εE → 0 and Deff → D as εE → ∞. Normalising by D therefore
+gives a quantity that varies between 1/D and 1, depending on the sparsity of the prob-
+ability distribution. This quantity is plotted in figure 10a as a function of lead time, strat-
+ified by target season. From this plot, some important trends can be observed. At short
+lead times (≤ 3 months) there is less variation in the seasonally-stratified feature im-
+portance about the all-seasonal average, given by the dashed line in the plot, and the
+effective dimension is low, indicating that only the leading SSA modes in each field (as
+well as the index itself) are important. Similar behaviour is observed at long lead times
+–21–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+(≥ 18 months), although now the effective dimension is high, indicating that almost all
+SSA modes are important to some degree and therefore the complexity of the input space
+(features + labels) is higher relative to short lead times. However, for the intermediate
+lead times the variability of the feature importance with target season is much greater:
+the effective dimension is typically lowest for target seasons MJJ, JJA and JAS and high-
+est for NDJ, DJF and JFM. This can be explained by considering the Boreal spring pre-
+dictability barrier. For example, predictions at these lead times targetting Boreal win-
+ter need to successfully predict the onset of the next event, through the spring predictabil-
+ity barrier. This requires comparatively more information and therefore the effective di-
+mension (i.e. the entropy of the probability distribution W ) is higher. Similarly, predic-
+tions at these lead times targetting Boreal summer only need to successfully predict the
+decay of the current event—a task which is comparatively easier—therefore requiring less
+information on average and a lower effective dimension / entropy of the probability dis-
+tribution W .
+Additional insight into the relative importance of each field may be gained by in-
+specting plots of the type shown in figure 10b, which shows the total importance (cal-
+culated as ∑Nf d=1 W (n) df +d−1 for f = 1, 2, 3) assigned to each field as a function of lead
+time, in this case restricted to target season DJF (with dashed lines indicating the all-
+seasonal averages). The remaining probability mass in W (n), belonging to the index and
+categorical features, is summed and also plotted as “other”. For lead times n > 3 months,
+the most important contributions come from the SST and dT/dz fields as expected, with
+dT/dz being the most important and SST close behind. Across all lead times, the im-
+portance of the wind stress field is relatively constant, meaning that the steady increase
+with lead time in importance assigned to dT/dz and SST is mostly from a steady de-
+crease in importance assigned to the index and categorical features, i.e. persistence is
+a less important predictor at longer lead times. For the particular target season of DJF
+shown in figure 10b, at the intermediate lead times of 3 < n < 18 months the impor-
+tance assigned to the index and categorical features is lower than the all-seasonal aver-
+age, while the importance assigned to the dT/dz and SST fields is higher than the all-
+seasonal average. This is for the same reason as the trend in the effective dimension at
+these lead times: predicting the onset of the next event through the Boreal spring bar-
+rier requires placing less emphasis on the persistence of the current event and more em-
+phasis on the (potentially) weaker signals contained in the dT/dz and SST fields, which
+are likely to be spread out over a wide range of SSA modes in those fields. Similar con-
+clusions can be drawn when inspecting the same plot of component weights for a tar-
+get season of MJJ (figure S8 in the supplementary material), where now the importance
+assigned to the index and categorical features over this range of lead times is higher than
+the all-seasonal average, while the importance assigned to the dT/dz and SST fields is
+lower.
+Finally, we conclude this section by demonstrating how the feature importance plots
+in figure 9 can be converted to spatial importance maps that highlight the geographi-
+cal regions that receive the most weight when making predictions at a given lead time.
+To convert the aggregated feature-importance vectors W (n) ∈ RD into spatial impor-
+tance maps in physical space, the SSA bases of each field (i.e. the EOFs) are combined
+with the weights W (n) j assigned to each PC from that field to form a normalised impor-
+tance attribution map at each lead time. The index/categorical features are excluded
+prior to this step, with the truncated W (n) renormalised so that ∑ W (n) = 1. The pro-
+cedure for generating the spatial importance maps can be summarised as follows:
+1. Load the lagged SSA EOFs (embedding length L = 12, i.e. lags l = 0, . . . , 11)
+for the following fields:
+(a) EOFSST j (x, l) for j = 1, . . . , N1 (denoted as field f = 1),
+(b) EOFdT/dz j (x, z, l) for j = 1, . . . , N2 (denoted as field f = 2),
+–22–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+(c) EOFτ j,c(x, l) for j = 1, . . . , N3 and c ∈ {x, y} (denoted as field f = 3),
+as well as per-gridpoint standard deviations σ(f)(x) of each field and land-sea masks
+Ωf.
+2. For each lead time n, split W (n) into field-specific blocks W = (W (1), W (2), W (3)).
+These blocks define the relative importance of each SSA mode within each field.
+3. For a given lag l, compute per-field maps proportional to the squared, standard-
+ised EOF amplitudes, weighted by both W (f) and the eigenvalue spectrum of the
+SSA decomposition. Specifically, given the eigenvalues λ(f) j for fields f ∈ {1, 2, 3},
+first compute the following (unnormalised) maps:
+˜I(1)(x; l) =
+N1∑
+j=1
+W (1) j λ(1) j
+(
+EOF(1) j (x, l)
+σ(1)(x)
+)2
+, (20)
+˜I(2)(x, z; l) =
+N2∑
+j=1
+W (2) j λ(2) j
+(
+EOF(2) j (x, z, l)
+σ(2)(x, z)
+)2
+, (21)
+˜I(3)(x; l) =
+N3∑
+j=1
+W (3) j λ(3) j ∑
+c
+(
+EOF(3) j,c (x, l)
+σ(3)(x)
+)2
+. (22)
+Each field is then normalised by its own total (W -weighted) variance, i.e.
+I(f) = ˜I(f) ∑
+j W (f) j λ(f) j . (23)
+This weighting by W (f) j is crucial, as it turns the spatial map that is obtained from
+merely conveying “where the field has variance” to instead be “where the field has
+variance in the modes that are important for predictability”.
+4. Average over all (n, l) combinations that lie on the diagonal d = n + l for each
+lead n ∈ {0, . . . , 24} and lag l ∈ {0, . . . , 11}:
+¯I(f) d = 1 Nd
+min(d,24)∑
+n=1
+I(f)(x ; l = d − n) , (24)
+where Nd is the number of contributing maps for each diagonal d = 1, . . . , 24 months.
+Note: this is essentially the same diagonal averaging procedure used to compute
+reconstructed components in SSA (Vautard & Ghil, 1989).
+5. Finally, rescale each field map so that it has unit mean over the ocean:
+¯I(f) d ← ¯I(f) d⟨ ¯I(f) d ⟩ Ωf . (25)
+For the purposes of visualisation, the dT/dz importance maps are restricted to
+an equatorial average between 5◦S and 5◦N.
+This last step ensures that the three fields are on a common, dimensionless scale and makes
+¯I(f) d directly comparable across lead times and between fields, since values > 1 indicate
+above-average importance within that field’s domain. Stratification by target season and/or
+class is also straightforward to implement as it merely consists of restricting the indi-
+vidual vectors W that are used to form the aggregated probability measure W (n). Ad-
+ditionally, in the case of stratification by target season, the per-gridpoint standard de-
+viations σ(f)(x) are recomputed for only the months in that target season.
+–23–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+Figure 11. Spatial feature importance maps for target season DJF at various lead times.
+–24–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+Figure 11 shows an example of these spatial importance maps for lead times of 3,
+6, 9, 12, 18 and 24 months (plotted in descending order), restricted to the target season
+DJF. While it is also possible to restrict the spatial importance maps to just the El Ni˜no/Neutral/La
+Ni˜na class, we find that this results in only negligible differences. To help with the com-
+parison of relative importance between each field, the total weight in W (n) assigned to
+that field is shown in the bottom left corner of each subplot. The sequence of images shown
+in figure 11 highlights the spatial variation in importance for predicting the phase of an
+ENSO event occurring in DJF at a given lead time. At the longest lead times shown (24
+and 18 months), the most important regions for SST are the eastern tropical Pacific (con-
+fined mainly to near the coast of South America), the northeastern extra-tropical Pa-
+cific, the western and central Indian Ocean and some smaller hotspots located either side
+of New Guinea. For dT/dz, there is very little importance appearing in the equatorial
+slice, aside from a small region located in the upper thermocline (z < 100m) of the cen-
+tral Pacific, while for wind stress the important regions are along the equator west of the
+dateline, as well as hotspots located off the coast of Central and South America and ei-
+ther side of New Guinea (i.e. in the same locations as the hotspots for SST).
+For the intermediate lead times (12 and 9 months), there is a slight increase in im-
+portance in the equatorial Pacific for the SST field. At 12 months lead time, the most
+important regions are now the tropical Atlantic (north of the equator in particular), the
+Indian Ocean and the Maritime Continent, with importance remaining in the eastern
+equatorial Pacific off the coast of South America. At 9 months lead time, the importance
+in the eastern equatorial Pacific has reduced, while a pattern of importance in the north-
+eastern extra-tropical Pacific that has been present throughout the sequence thus far,
+and which closely matches the Nortrh Pacific Meridional Mode (Chiang & Vimont, 2004),
+has stengthened. The importance in the tropical Atlantic has also further strengthened
+and there is an eastward shift of importance from the Indian Ocean to the Maritime Con-
+tinent. In the dT/dz field at these lead times, the upper thermocline of the central Pa-
+cific is still the most important region, with the importance concentrating more strongly
+there, although the overall imnportance in the equatorial slice is still quite weak—an in-
+dication that most of the importance for this field is in the off-equatorial regions still.
+Meanwhile in the wind stress field, there is a westward shift in importance towards the
+Western Pacific Warm Pool and the Maritime Continent, coinciding with the regions where
+westerly wind bursts—an important trigger for El Ni˜no events at these lead times—primarily
+occur. There is also the emergence of a secondary region of importance in the eastern
+equatorial Pacific (west of the Gal´apagos Islands) at 9 months lead.
+For the shortest lead times (6 and 3 months), the SST importance concentrates strongly
+in the equatorial Pacific. At 6 months lead the tropical Atlantic is still strongly impor-
+tant, while the importance in the Indian Ocean has reduced. The importance over the
+Maritime Continent and Western Pacific Warm Pool has also increased, along with the
+emergence of a new region of importance over the South Pacific islands (i.e. just south
+of the SPCZ). At 3 months lead these regions remain important, with the main change
+being a shift in importance away from the tropical Atlantic and, as expected, towards
+the central and eastern equatorial Pacific. For dT/dz, there is only a slight eastward shift
+of the most important region in the upper thermocline at these lead times, however there
+is now a much higher concentration of importance in this region of the equatorial slice.
+Finally, for the wind stress field there is little change in importance between 9 and 6 months
+lead time aside from a reduction of importance in the South American coastal region and
+an increase in importance of the other areas. Similarly, between 6 and 3 months lead time,
+the only major change is a reduction in importance over the Maritime Continent and
+an eastward shift of the region of importance over the western equatorial Pacific to be
+concentrated closer to the dateline.
+A minor caveat to note is that the current 2D equatorial slice for visualising the
+dT/dz field may be missing regions of off-equatorial importance that are significant and
+–25–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+of interest, particularly at longer lead times. However, by performing the equatorial av-
+erage after the 3D field has been rescaled to have unit mean, we can at least determine
+whether most of the importance lies near the equator or not. Similarly, another limita-
+tion to note is that the “true” importance for predictability at a given lead time may
+actually be in other fields that are correlated with the ones we are using here. The full
+set of importance maps for all lead times, target seasons and classes can be viewed us-
+ing the web app accompanying this article.
+3.3 Case studies
+The affiliation sequences Γ(n) :,t provide a means of analysing the pathways taken by
+individual ENSO events through the phase space defined by the set of superclusters across
+all lead times. As mentioned in section 2.3.1, for any particular target date t in the eval-
+uation period, the specific pathway taken to the event is determined by the affiliations
+Γ(n) :,t at each lead n. Using equation 10, a reconstructed feature vector ˆX(n) :,t can be cal-
+culated at each lead time n for a given target date t. These feature vectors can then be
+converted to spatiotemporal composites in the original SST, dT/dz and wind stress fields
+using equation 3.
+However, because each feature dimension corresponds to an SSA mode with a 12-
+month embedding length, the reconstructed feature vector ˆX(n) :,t at lead n encodes in-
+formation about the state of each field at lags l = 0, . . . , 11 months prior to time t−n
+months. As was done for the spatial importance maps in section 3.2, we employ diag-
+onal averaging to reconstruct a single time series from these embedded representations.
+Specifically, for each offset d = 1, . . . , 24 months prior to the target date t, we average
+over all (n, l) combinations that lie on the diagonal d = n + l:
+¯C(d)(x, t) = 1 Nd
+min(d,24)∑
+n=1
+C(n)(x, t; l = d − n) , (26)
+where Nd is the number of contributing (n, l) pairs for each diagonal d (i.e. those sat-
+isfying 0 ≤ l ≤ 11 and 1 ≤ n ≤ 24), and C(n)(x, t; l) denotes the composite at lag l
+produced from the reconstructed feature vector at lead n. Explicitly, this composite is
+computed by first calculating the reconstructed feature vector in the latent space using
+equation 10, rescaling by 1/
+√
+W (n) to the unweighted feature space, and then applying
+equation 3 at the desired lag l. The corresponding class probability distribution at each
+offset d is similarly averaged:
+¯Π(d) :,t = 1 Nd
+min(d,24)∑
+n=1
+Λ(n)Γ(n) :,t , (27)
+where the sum is restricted to the same valid (n, l) pairs.
+This diagonal averaging procedure produces a sequence of 24 composite patterns
+for each target date, representing the reconstructed precursor states at d = 24, 23, . . . , 1
+months prior to the event. Unlike the canonical pathways shown in figure 5, which rep-
+resent the most probable trajectory through the Bayesian network G, these case study
+composites capture the specific combination of supercluster states that were actually oc-
+cupied (in a fuzzy sense) in the lead up to a particular event at time t. This enables de-
+tailed comparisons between different events of the same type (e.g. different El Ni˜no events)
+to identify commonalities and differences in their precursor evolution. It also enables com-
+parisons between the reconstructed precursors and observations at that same lead, pro-
+viding another means of interpreting which regions the model is relying on most to suc-
+cessfully predict a given event.
+–26–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+(a) (b)
+Figure 12. January 2016 case study, showing reconstructed (a) and observed (b) precursors.
+–27–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+(a) (b)
+Figure 13. January 2016 case study, showing reconstructed (a) and observed (b) precursors.
+–28–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+Figures 12 and 13 show such a comparison for a target date of January 2016, at
+lead times of 24, 18 and 12 months (figure 12) and 9, 6 and 3 months (figure 13). In both
+figures the left-hand side subplots show the reconstructed SST, dT/dz and wind stress
+fields while the right-hand side subplots show the observed fields at the same lead prior
+to the target date. The titles of each left-hand side subplot contain the predicted class
+probability distribution (given by equation 27) at lead n, while the right-hand side sub-
+plot titles contain the observed phase of ENSO at that same lead.
+At 24 months lead time, the main areas of agreement in the SST field are the large
+warm anomaly in the northeast Pacific ocean near the Gulf of Alaska, often referred to
+as “The Blob” (Bond et al., 2015), a horseshoe-type pattern of warm anomalies that ex-
+tends from the northeast Pacifc to the Maritime Continent and then back towards the
+south Pacific islands that is reminiscent of the negative phase of the PDO (Zhang et al.,
+1997) as well as an anomalously cold tropical Atlantic ocean. The agreement in other
+regions is not as strong, with the overall area-weighted pattern correlation for SST be-
+tween the reconstructed and observed fields only equal to 0.32. The agreement between
+the dT/dz fields is slightly stronger, with the patterns best matching west of 160◦W (the
+area-weighted pattern correlation is 0.39), while the agreement between the wind stress
+fields is similar with an area-weighted vector pattern correlation of 0.47.
+At 18 months lead time there is still some agreement between the SST fields out-
+side of the tropical Pacific, in particular south of 20◦S, as well as the tropical and south
+Atlantic, but overall the agreement is worse than at 24 months lead; as reflected by a
+pattern correlation of only 0.015. There is somewhat better agreement in the dT/dz field
+(the pattern correlation is 0.34) and but less so for the wind stress field (vector pattern
+correlation of 0.14). Moving to 12 months lead time, in the SST fields the main region
+of agreement is the diagonal band of warm SSTs extending from the coast of North Amer-
+ica to the equatorial Pacific—matching the canonical pattern of the North Pacific Merid-
+ional Mode—as well as a cold anomaly in the tropical Atlantic. The overall agreement
+is still quite low however, with a pattern correlation of 0.027. The fact that the NPMM
+is captured in the reconstructed composite is noteworthy as it is known to be a key trig-
+ger for El Ni˜no events via the seasonal footprinting mechanism at this lead time (Vimont
+et al., 2001). In terms of dT/dz there is better agreement, mainly east of 160◦W, with
+a pattern correlation of 0.54. Similarly, in the wind stress field there are also now regions
+of good agreement (vector pattern correlation of 0.47), mainly over the same diagonal
+band corresponding to the NPMM pattern as well as in the western tropical Pacific, where
+anomalous westerlies are beginning to form.
+At 9 months lead, the regions of agreement in all three fields are mostly the same,
+with the exception that the reconstructed SST field now matches the warming pattern
+along the equator that is present in the observed SST field. The pattern correlation for
+SST has also improved to 0.32. For dT/dz, east of 160◦W is still the best region of agree-
+ment, although the reconstructed field now also better matches the observed field in the
+upper Western Pacific Warm Pool (above 100m depth) where the thermocline is shoal-
+ing and the overall pattern correlation is now 0.80. Meanwhile for wind stress the recon-
+structed field now closely matches the observed westerly wind bursts and the pattern cor-
+relation is 0.67. At 6 months lead time the visual agreement across all three fields im-
+proves dramatically. For SST, the reconstructed field now exhibits the characteristic warm
+tongue in the eastern and central equatorial Pacific and the pattern correlation has in-
+creased to 0.62. For dT/dz the reconstructed and observed patterns match very closely
+(the pattern correlation is 0.82), while for wind stress the anomalous westerlies along the
+equator are well-captured by the reconstruction, as is the convergence zone in the east-
+ern equatorial Pacific, with an overall pattern correlation of 0.65. Finally, at three months
+lead time the reconstructed SST field has developed into the canonical El Ni˜no pattern
+(e.g. closely matching the SST composite for cluster 8 in figure 5), with the area-weighted
+pattern correlation further improving to 0.73, while the reconstructed and observed dT/dz
+–29–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+fields remain well-matched (pattern correlations of 0.89 and 0.62 respectively). For wind
+stress the agreement is similar to 6 months lead, however the reconstructed field now matches
+the south-easterly anomalies in the south Pacific between 140◦E and 140◦W that cor-
+respond to a north-easterly displacement of the South Pacific Convergence Zone.
+This case study, along with a similar case study for a target date of January 2018
+shown in figures S9 and S10 of the supplementary material, illustrates how only a small
+number of key features are required to be correctly identified in order to relate the ob-
+served precursor pattern to the canonical patterns that are captured by the superclus-
+ter centroids. Moreover, these key features may only need to be present in a subset of
+the fields at a given lead time, and may jump between fields as the lead time varies. For
+the full suite of case studies, the reader is referred to the web app accompanying this manuscript.
+Under the assumption that the regions of best agreement between the reconstructed
+and observed fields at a given lead n correspond to the features that are being used to
+correctly predict the phase of ENSO in n months time, we can calculate the correlation
+between the reconstructed and observed fields at each grid point across all possible case
+studies in the evaluation period (i.e. target dates from January 2002 to December 2024
+and lead times n = 1, . . . , 24 for which the affiliation vector Γ(n) :,t is available). These
+provide a complementary picture to the spatial importance maps presented in section
+3.2. As with the importance maps, we can restrict the correlation to just target dates
+for a given season, class, or both.
+Figure 14 shows the correlation maps for lead times of 24, 18, 12, 9, 6 and 3 months
+across all target dates in the evaluation period for which an El Ni˜no was present. The
+range of the plots for each field has been restricted so that only positive correlations are
+shown (i.e. the quantity being plotted is actually max(r, 0)). At the longest lead times
+(24 and 18 months), there are only small regions in all three fields for which the corre-
+lation across all El Ni˜no events in the evaluation period is high. The correlation becomes
+much higher at 12 months lead; for SST the regions of highest correlation correspond
+to the patterns of variability associated with the North Pacific Meridional Mode and the
+Atlantic Meridional Mode (Chiang & Vimont, 2004), while for dT/dz and wind stress
+the regions of highest correlation correspond well with the regions of highest feature im-
+portance identified in figure 11 at this lead time. The same is true for dT/dz and wind
+stress at 9 months lead, while for SST there is now high correlation in the tropical At-
+lantic (matching well with the feature importance map at 9 months lead) and central
+Pacific. At 6 and 3 months lead time, the highest correlation for SST is now in the trop-
+ical Pacific where the primary warm anomaly associated with El Ni˜no occurs. For dT/dz
+there is generally high correlation across the thermocline, while for wind stress the cor-
+relation in the region of westerly wind bursts increases further, along with a secondary
+region of high correlation west of the Gal´apagos Islands that agrees well with the fea-
+ture importance maps.
+–30–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+Figure 14. Correlation maps for all target dates on which an El Ni˜no occurred.
+–31–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+Figure S11 in the supplementary material shows the same plot as figure 14 but for
+target dates in the evaluation period for which a La Ni˜na was present. Key differences
+with respect to figure 14 are summarised as follows:
+(i) At 24 and 18 months lead there is stronger correlation for SST in the tropical Pa-
+cific and similar (weak) correlation across the dT/dz and wind stress fields.
+(ii) For SST at 12 and 9 months lead there is much stronger correlation across the east-
+ern and central Pacific. The correlation in the Indian ocean is also much higher,
+while in the tropical Atlantic it is lower.
+(iii) For dT/dz at 12 and 9 months lead the correlation is much higher in the West-
+ern Pacific Warm Pool, lower in the central Pacific and similar in the eastern Pa-
+cific. For wind stress there is generally weaker correlation at these lead times than
+in the El Ni˜no case.
+(iv) At 6 and 3 months lead the main difference for SST is the much higher correla-
+tion in the Indian Ocean basin. For dT/dz the correlation is high across the en-
+tire thermocline (even more so than for El Ni˜no), while for wind stress the regions
+of high correlation are generally similar to figure 14, with the exception of lower
+correlation over the Maritime Continent and in the region west of the Gal´apagos
+Islands.
+3.4 Precursor identification plots
+To conclude this section, we demonstrate how the importance maps from section
+3.2 (or the correlation maps from section 3.3) can be further enhanced by combining them
+with other composites so as to identify not just the location of a particular precursor but
+also its amplitude and sign. To do this, we take the (detrended, smoothed and regrid-
+ded) observational data for which the SSA decomposition was computed on, form com-
+posites for a desired target season and/or observed class, and then overlay specific con-
+tours of the importance maps on top of these composites.
+The procedure is as follows:
+1. For each target date t and lead time n in the evaluation period, the observational
+fields F (f)(x, t−n), with f = 1, 2, 3 corresponding to the SST, dT/dz and wind
+stress fields respectively, are retrieved at the date n months prior to the target date.
+2. The collections for each field are then aggregated to form composites, weighted
+by the number of valid samples. Specifically, for each lead n = 1, . . . , 24 we com-
+pute
+¯F (f) n (x) = 1 Nn ∑ t∈Tn F (f)(x, t − n), (28)
+where Tn is the set of target dates for which lead-n affiliations are available and
+Nn = |Tn| is the number of such dates.
+3. The composites can be stratified by target season and/or observed ENSO class
+by restricting the sum in equation 28 to the appropriate subset of target dates.
+For example, to generate composites for El Ni˜no events occurring in DJF, the sum
+is restricted to target dates t for which Π3,t = 1 (i.e. El Ni˜no class) and month(t) ∈
+{12, 1, 2}.
+4. The spatial importance maps ¯I(f) d (x) (for d = n), computed for the same strat-
+ification (target season and/or class), are then overlaid as contours on top of these
+composites when plotting. Contour levels are chosen to highlight regions of above-
+average importance, specifically 1×, 2× and 4× the domain-mean importance are
+chosen and are represented using various types of hatching (dots, diagonal lines
+and crosses respectively) in the case of SST and dT/dz or as a contour flood with
+different shades of grey in the case of wind stress.
+–32–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+Figure 15. Precursor plots for all DJF target dates on which an El Ni˜no occurred.
+–33–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+This results in plots that simultaneously display: (i) the mean observed precursor
+pattern, indicating the sign and amplitude of anomalies at each grid point in each field,
+and (ii) contours delineating where the model assigns above-average importance for mak-
+ing successful predictions at that lead time. The combination allows for direct identi-
+fication of which physical signals (precursors) the model is relying on at a given lead, help-
+ing to bridge the gap between “where the model is looking” and “what does it expect
+to see there”. Furthermore, by stratifying by ENSO class and/or target season, differ-
+ences in the precursor patterns and important regions between El Ni˜no and La Ni˜na events
+or different phases of the seasonal cycle can be examined.
+Figure 15 shows an example of this type of plot, with the composites restricted to
+target season DJF and the El Ni˜no class; i.e. the contours are derived from essentially
+the same importance maps shown in figure 11 (with only negligible differences due to
+the additional stratification by class). Figure S12 in the supplementary material shows
+a similar plot for DJF and La Ni˜na. As the general trends in spatial importance for this
+target season have already been discussed in section 3.2, the discussion here will be kept
+brief. The main point to note is that the regions of highest importance tend to map very
+nicely onto specific anomalous structures in each field, for example the cold SST anomaly
+in the equatorial and north-eastern Pacific at 24 months lead or the strong westerly anoma-
+lies in wind stress near 160◦E at 9, 6 and 3 months lead. This helps to further validate
+the feature importance methodology, confirming that the regions identified as most im-
+portant for prediction correspond to genuine precursor anomalies. The consistency be-
+tween the spatial importance maps and the observational composites provides additional
+confidence that eSPA models, conditional on predicting the correct class, are making these
+correct predictions by successfully capturing key dynamical pathways leading to ENSO
+events.
+4 Conclusions
+This study has presented a comprehensive framework for distilling and interpret-
+ing the information contained within large ensembles of Entropic Learning (EL) mod-
+els. While the approach detailed in Groom et al. (2026) established that ensembles of
+entropy-optimal Sparse Probabilistic Approximation (eSPA) models could achieve com-
+parable forecast skill to (multi-model ensembles of) operational dynamical systems, while
+also remaining skilful at lead times longer than those of the forecasts issued by such sys-
+tems, the sheer volume of models in the entire ensemble presented a barrier to physical
+interpretation. By aggregating the internal states of successful ensemble members into
+a reduced set of “superclusters” for each lead time, we have successfully distilled the en-
+semble into a more parsimonious and interpretable representation while also retaining
+comparable probabilistic forecast skill. Furthermore, the distillation procedure is less costly
+to perform than the generation of the original ensemble, which was itself demonstrated
+in Groom et al. (2026) to be ∼ 1000−10000× cheaper than a conventional dynamical
+model.
+A key finding of this work is that the distilled superclusters capture the underly-
+ing dynamics of ENSO with remarkable fidelity. The transition probability matrices de-
+rived from supercluster affiliation sequences exhibit a mean relaxation time of 6.0 months,
+closely matching the observed e-folding time of the Ni˜no3.4 index. Furthermore, the con-
+struction of a Bayesian network linking cluster assignments across lead times revealed
+consistent dynamical pathways and, in combination with the transition probability ma-
+trices, provides a principled way to impute missing affiliations for target dates where no
+correct ensemble members exist at a given lead. These transition operators demonstrate
+that distilled models, as well as the original eSPA models they are based on, learn an
+accurate discrete approximation of the system’s spatiotemporal evolution.
+–34–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+An analysis of the aggregated feature importance vectors provided unique insights
+into the information required to predict ENSO phase. We introduced the concept of (nor-
+malised) effective dimension and showed that the complexity of the input space required
+for correct phase prediction peaks when forecasts must traverse the boreal spring pre-
+dictability barrier. This aligns with physical intuitions: predicting the onset of an event
+through the spring barrier requires integrating weak signals from a broad range of pre-
+cursors, whereas predicting the decay of an event is a simpler task that is well-informed
+by the persistence of the event itself. Furthermore, the spatial importance maps derived
+from the aggregated feature importance vectors help identify where predictive informa-
+tion resides in each field and were shown to include known physical precursors, for ex-
+ample the North Pacific Meridional Mode. Crucially, the focus of the models was shown
+to shift between different regions of each field as well as across fields depending on the
+lead time and target season. The case studies of the 2015/16 El Ni˜no and 2017/18 La
+Ni˜na events further illustrate this, showing how the reconstructed fields trace the evo-
+lution from extratropical precursors (such as “The Blob” and PDO-like patterns) to the
+mature ENSO state.
+Recent advances in Deep Learning (DL)-based ENSO forecasting have increasingly
+paired skilful architectures with post-hoc XAI (typically some type of gradient-based sen-
+sitivity/saliency analysis) to connect their predictions to physically meaningful precur-
+sors. However, these methods can result in explanations that are misleading, and many
+DL studies still rely heavily on CMIP-based training data (given that common approaches
+for circumventing the small-data problem such as data augmentation cannot be applied
+in this context), which further complicates the physical interpretation of the resulting
+attributions. In this study our goal was to explicitly learn such attributions directly from
+the observational record, and the approach introduced here provides a complementary
+and robust route to interpretability. Rather than explaining an opaque model after the
+fact, it yields a compact set of transparent objects (superclusters, transition operators
+etc) whose meaning is directly tied to the model structure. For example, the spatial im-
+portance maps play a similar role to saliency-style attribution, but are derived directly
+from the internal states of our distilled model rather than from gradients. Similarly, the
+reconstructed composites provide a concrete narrative by tracing coherent precursor-to-
+event pathways across lead times that can be directly compared against observations.
+Taken together, these results suggest that distillation of EL ensembles can match the sci-
+entific intent of XAI for DL-based forecast systems, while offering a more intrinsically
+interpretable diagnostic framework for long-range ENSO predictability that is directly
+grounded in observations.
+There are several caveats to the above results that should be made explicit. Firstly,
+distilled quantities such as the (imputed) affiliation sequences and aggregated feature im-
+portance vectors rely on filtering ensemble members by verification, a procedure which
+is not available in real time. They should therefore be interpreted primarily as a diag-
+nostic of what the subset of eSPA ensemble members that are correctly predicting ENSO
+phase are capturing, rather than of the ensemble as a whole. Second, to ensure a con-
+sistent latent space for interpretability, this study uses a single SSA decomposition trained
+on all available data. While the resulting skill of the eSPA ensemble hindcasts produced
+using features derived from this decomposition does not materially increase relative to
+a strictly real-time protocol, this choice is still a methodological trade-off that introduces
+a small discrepancy between the hindcasts performed in this study vs those from Groom
+et al. (2026). Finally, the interpretability products presented here are descriptive: they
+identify robust associations and pathways in the distilled model state space, but do not
+by themselves establish causality.
+–35–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+There are several direct extensions that could be applied to our framework:
+1. Replace the verification-based filtering with a real-time model-selection or weight-
+ing scheme (e.g. a meta-model) so that the “oracle” distilled quantities can be ap-
+proximated in an operational setting.
+2. Extend the affiliation sequence calculation to incorporate categorical features so
+that short-lead persistence information is retained without sacrificing the bene-
+fits of fuzzy cluster assignments.
+3. Calculate separate superclusters for each target season, so that the resulting af-
+filiation sequence and transition operators become cyclostationary.
+4. Move from phase classification to continuous targets (e.g. relative Ni˜no3.4 index)
+or even multi-index formulations (e.g. ENSO + IOD), to take into account the
+varying amplitude between different events. This is now possible thanks to recent
+algorithmic developments presented in Bassetti et al. (2025).
+5. Expand the composites and feature importance maps to additional fields of inter-
+est (e.g. subsurface and/or off-equatorial) as well as to different datasets to test
+which precursors are robust across observing systems and reanalyses.
+Overall, the distillation approach presented here provides a compact and physically-
+interpretable representation of what an ensemble of entropic learning models is exploit-
+ing when it successfully predicts ENSO phase across lead times. By turning an unwieldy
+ensemble into a reduced set of prototype models, the framework enables a rigorous in-
+vestigation of long-range ENSO predictability that complements real-time data-driven
+operational forecasts. Furthermore, the framework also complements post-hoc DL ex-
+plainability methods by providing interpretability that is largely intrinsic, and can there-
+fore be interrogated directly in terms of regimes, pathways, and physically meaningful
+precursors.
+Appendix A Threshold-count effective dimension of W
+Let D ≥ 2 and let X = (X1, . . . , XD) be i.i.d. draws from a continuous distri-
+bution on R. For ε > 0, define the softmax weights
+Wd(ε) := exp(−Xd/ε)∑D
+j=1 exp(−Xj/ε)
+, d = 1, . . . , D, (A1)
+and the threshold-count effective dimension
+˜D(ε) :=
+D∑
+d=1
+1
+{
+Wd(ε) > 1 D } . (A2)
+Theorem 1 (Large-ε limit of A2). Assume that the distribution of Xd is continuous and
+symmetric about some µ ∈ R (i.e. Xd − µ = −(Xd − µ)). Then
+lim
+ε→∞
+E[ ˜D(ε)] = D 2 . (A3)
+Proof. Consider a single realisation x1, . . . , xD and write ¯x := ∑D j=1 xj / D. Using the
+Taylor expansion
+exp(−xd/ε) = 1 − xd ε + O(ε−2), (A4)
+we obtain
+D∑
+j=1
+exp(−xj/ε) = D −
+∑D
+j=1 xj
+ε + O(ε−2) = D ( 1 − ¯x ε + O(ε−2) ) . (A5)
+–36–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+Inverting (A5) requires the following identity for a geometric series
+1
+1 − z = 1 + z + z2 + ··· (|z| < 1). (A6)
+Define z := ¯x ε + O(ε−2), therefore z → 0 as ε → ∞, and thus
+( D∑
+j=1
+exp(−xj/ε)
+)−1
+= 1 D ( 1 − ¯x ε + O(ε−2) )−1
+= 1 D ( 1 + z + O(z2) )
+= 1 D ( 1 + ¯x ε + O(ε−2) ) . (A7)
+Substituting (A7) and (A4) into (A1) gives the expansion
+Wd(ε) = 1 D + ¯x − xd D ε + O(ε−2), d = 1, . . . , D. (A8)
+Now, define ¯X := ∑D j=1 Xj / D. Since the random variables Xd are continuous, P(Xd = ¯X) = 0. Therefore, by (A8) we have
+1
+{
+Wd(ε) > 1 D } → 1 { Xd < ¯X } almost surely as ε → ∞. (A9)
+By dominated convergence (each summand is bounded by 1, hence almost sure conver-
+gence implies convergence of expectations) and exchangeability (since X is i.i.d.), we have:
+lim
+ε→∞
+E[ ˜D(ε)] =
+D∑
+d=1
+P(Xd < ¯X) = D P(X1 < ¯X). (A10)
+It remains to show that P(X1 < ¯X) = 1/2 under symmetry. Let Zd := Xd − µ
+and ¯Z := ¯X − µ. Symmetry implies
+(Z1, . . . , ZD) = (−Z1, . . . ,−ZD). (A11)
+The event {X1 < ¯X} is equivalently {Z1 < ¯Z}, which is mapped under (Z1, . . . , ZD) ↦→
+(−Z1, . . . ,−ZD) to {Z1 > ¯Z}. Hence
+P(Z1 < ¯Z) = P(Z1 > ¯Z). (A12)
+By continuity, P(Z1 = ¯Z) = 0, so the two probabilities must both equal 1/2. Substi-
+tuting (A12) into (A10) therefore gives (A3).
+Remark 1. If the distribution of Xd is continuous but not symmetric, the argument above
+still yields
+lim
+ε→∞
+E[ ˜D(ε)] = D P(X1 < ¯X), (A13)
+which need not equal D/2. Trivially, 0 ≤ P(X1 < ¯X) ≤ 1, so the limit lies in [0, D].
+Moreover, if µ := E[X1] exists, then ¯X → µ as D → ∞, and under continuity of the
+cumulative distribution function F at µ we get
+P(X1 < ¯X) → P(X1 < µ) = F (µ), (D → ∞), (A14)
+so for large D the limit is asymptotically D F (µ).
+To relate the above result to eSPA, Theorem 1 of Vecchi et al. (2022) shows that
+the solution for the feature importance vector W is equivalent to (A1) up to a constant,
+which can be combined with the hyperparameter εE to give the general expansion pa-
+rameter ε used in the proof. ε therefore controls the sparsity, or equivalently the effec-
+tive dimension, of W , so we would like our measure of the effective dimension to vary
+between 1 and D in the limits ε → 0 and ε → ∞ respectively. Theorem 1 above shows
+that, under some mild assumptions, this requirement is not satisfied by the threshold-
+count definition of the effective dimension in (A2).
+–37–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+Open Research Section
+The ERA5 and ORAS5 datasets are available at the following links: https://cds
+.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-monthly-means
+and https://cds.climate.copernicus.eu/datasets/reanalysis-oras5. Source code
+for eSPA is available at https://github.com/EntropicLearning/EntropicLearning
+.jl The data used to generate the figures in this paper is available at https://zenodo
+.org/records/18492383. The interactive visualisations accompanying this manuscript
+are available via a web app hosted at https://app.michaelgroom.net/.
+Conflict of Interest declaration
+The authors declare there are no conflicts of interest for this manuscript.
+Acknowledgments
+MG wishes to acknowledge Adam Malone for assistance with prototyping and implement-
+ing the online visualisations that accompany this manuscript.
+References
+Adebayo, J., Gilmer, J., Muelly, M., Goodfellow, I., Hardt, M., & Kim, B. (2018).
+Sanity checks for saliency maps. In Proceedings of the 32nd international con-
+ference on neural information processing systems (p. 9525–9536). Red Hook,
+NY, USA: Curran Associates Inc.
+Altmann, A., Tolo¸si, L., Sander, O., & Lengauer, T. (2010). Permutation impor-
+tance: a corrected feature importance measure. Bioinformatics, 26(10), 1340–
+1347. doi: 10.1093/bioinformatics/btq134
+Barnston, A. G., Tippett, M. K., L’Heureux, M. L., Li, S., & DeWitt, D. G. (2012).
+Skill of Real-Time Seasonal ENSO Model Predictions During 2002–11: Is Our
+Capability Increasing? Bulletin of the American Meteorological Society, 93 (5),
+ES48–ES50.
+Bassetti, D., Posp´ıˇsil, L., Groom, M., O’Kane, T. J., & Horenko, I. (2025). An
+entropy-optimal path to humble ai.
+doi: 10.48550/arXiv.2506.17940
+Bassetti, D., Posp´ıˇsil, L., & Horenko, I. (2024). On Entropic Learning from Noisy
+Time Series in the Small Data Regime. Entropy, 26 (7), 553.
+Binder, A., Montavon, G., Lapuschkin, S., M¨uller, K.-R., & Samek, W. (2016).
+Layer-Wise Relevance Propagation for Neural Networks with Local Renormal-
+ization Layers. In A. E. Villa, P. Masulli, & A. J. Pons Rivero (Eds.), Artificial
+Neural Networks and Machine Learning – ICANN 2016 (pp. 63–71). Cham:
+Springer International Publishing.
+Bond, N. A., Cronin, M. F., Freeland, H., & Mantua, N. (2015). Causes and im-
+pacts of the 2014 warm anomaly in the ne pacific. Geophysical Research Let-
+ters, 42 (9), 3414-3420. doi: https://doi.org/10.1002/2015GL063306
+Buciluˇa, C., Caruana, R., & Niculescu-Mizil, A. (2006). Model compression. In
+Proceedings of the 12th ACM SIGKDD international conference on Knowledge
+discovery and data mining (pp. 535–541). Philadelphia PA USA: ACM. doi:
+10.1145/1150402.1150464
+Chen, Q., Cui, Y., Hong, G., Ashok, K., Pu, Y., Zheng, X., . . . Wang, Z. (2025).
+Toward long-range ENSO prediction with an explainable deep learning
+model. npj Climate and Atmospheric Science, 8(1), 259. doi: 10.1038/
+s41612-025-01159-w
+Chen, Y., Chen, X., Jin, Y., Zhao, Y., Dong, J., Gan, Y., & Bi, H. (2025). The
+Hidden Predictor of Multi-Year ENSO Predictions Revealed by Deep Learn-
+–38–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+ing. Journal of Geophysical Research: Oceans, 130(7), e2025JC022394. doi:
+10.1029/2025JC022394
+Chiang, J. C. H., & Vimont, D. J. (2004). Analogous pacific and atlantic meridional
+modes of tropical atmosphere–ocean variability. Journal of Climate, 17 (21),
+4143 - 4158. doi: 10.1175/JCLI4953.1
+Colfescu, I., Christensen, H., & Gagne, D. J. (2024). A Machine Learning-Based Ap-
+proach to Quantify ENSO Sources of Predictability. Geophysical Research Let-
+ters, 51 (13), e2023GL105194. doi: 10.1029/2023GL105194
+Dee, D. P., Uppala, S. M., Simmons, A. J., Berrisford, P., Poli, P., Kobayashi, S., . . .
+Vitart, F. (2011). The era-interim reanalysis: configuration and performance
+of the data assimilation system. Quarterly Journal of the Royal Meteorological
+Society, 137(656), 553-597. doi: https://doi.org/10.1002/qj.828
+Donlon, C. J., Martin, M., Stark, J., Roberts-Jones, J., Fiedler, E., & Wimmer,
+W. (2012). The operational sea surface temperature and sea ice analy-
+sis (ostia) system. Remote Sensing of Environment, 116 , 140-158. (Ad-
+vanced Along Track Scanning Radiometer(AATSR) Special Issue) doi:
+https://doi.org/10.1016/j.rse.2010.10.017
+Ehsan, M. A., L’Heureux, M. L., Tippett, M. K., Robertson, A. W., & Turmelle,
+J. (2024). Real-time ENSO forecast skill evaluated over the last two decades,
+with focus on the onset of ENSO events. npj Climate and Atmospheric Sci-
+ence, 7 (1), 301. doi: 10.1038/s41612-024-00845-5
+Gerber, S., Pospisil, L., Navandar, M., & Horenko, I. (2020). Low-cost scalable dis-
+cretization, prediction, and feature selection for complex systems. Science Ad-
+vances, 6 (5), eaaw0961. doi: 10.1126/sciadv.aaw0961
+Ghorbani, A., Abid, A., & Zou, J. (2019). Interpretation of Neural Networks Is
+Fragile. Proceedings of the AAAI Conference on Artificial Intelligence, 33 (01),
+3681–3688. doi: 10.1609/aaai.v33i01.33013681
+Groom, M., Bassetti, D., Horenko, I., & O’Kane, T. J. (2024). On the Compara-
+tive Utility of Entropic Learning versus Deep Learning for Long-Range ENSO
+Prediction. Artif. Intell. Earth Syst., 3 , 240009.
+Groom, M., Bassetti, D., Horenko, I., & O’Kane, T. J. (2026). Entropic learn-
+ing enables skilful forecasts of enso phase at up to 2 years lead time. Jour-
+nal of Advances in Modeling Earth Systems, 18(1), e2025MS005128. doi:
+https://doi.org/10.1029/2025MS005128
+Ham, Y.-G., Kim, J.-H., & Luo, J.-J. (2019). Deep learning for multi-year ENSO
+forecasts. Nature, 573(7775), 568–572.
+Hersbach, H., Bell, B., Berrisford, P., Hirahara, S., Hor´anyi, A., Mu˜noz-Sabater,
+J., . . . Th´epaut, J.-N. (2020). The era5 global reanalysis. Quarterly
+Journal of the Royal Meteorological Society, 146(730), 1999-2049. doi:
+https://doi.org/10.1002/qj.3803
+Hill, M. O. (1973). Diversity and evenness: A unifying notation and its conse-
+quences. Ecology, 54(2), 427–432.
+Hinton, G., Vinyals, O., & Dean, J. (2015). Distilling the Knowledge in a Neural
+Network. arXiv. (arXiv:1503.02531 [stat]) doi: 10.48550/arXiv.1503.02531
+Horenko, I. (2020). On a Scalable Entropic Breaching of the Overfitting Barrier for
+Small Data Problems in Machine Learning. Neural Computation, 32 (8), 1563–
+1579.
+Horenko, I., Vecchi, E., Kardoˇs, J., W¨achter, A., Schenk, O., O’Kane, T. J., . . . Ger-
+ber, S. (2023). On cheap entropy-sparsified regression learning. Proceedings of
+the National Academy of Sciences, 120 (1), e2214972120.
+Large, W. G., & Yeager, S. G. (2009). The global climatology of an interannually
+varying air–sea flux data set. Climate Dyn., 33, 341–364.
+Li, T., Tang, Y., Lian, T., & Hu, A. (2024). Quantifying the Relative Contributions
+of the Global Oceans to ENSO Predictability With Deep Learning. Geophysi-
+cal Research Letters, 51 (5), e2023GL106584. doi: 10.1029/2023GL106584
+–39–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+Lyu, P., Tang, T., Ling, F., Luo, J.-J., Boers, N., Ouyang, W., & Bai, L. (2024).
+ResoNet: Robust and Explainable ENSO Forecasts with Hybrid Convolution
+and Transformer Networks. Advances in Atmospheric Sciences, 41(7), 1289–
+1298. doi: 10.1007/s00376-024-3316-6
+L’Heureux, M. L., Tippett, M. K., Wheeler, M. C., Nguyen, H., Narsey, S., Johnson,
+N., . . . Liberto, T. D. (2024). A relative sea surface temperature index for
+classifying enso events in a changing climate. Journal of Climate, 37 (4), 1197 -
+1211. doi: 10.1175/JCLI-D-23-0406.1
+Rivera Tello, G. A., Takahashi, K., & Karamperidou, C. (2023). Explained pre-
+dictions of strong eastern Pacific El Ni˜no events using deep learning. Scientific
+Reports, 13 (1), 21150. doi: 10.1038/s41598-023-45739-3
+Sun, M., Chen, L., Li, T., & Luo, J. (2023). CNN-Based ENSO Forecasts With
+a Focus on SSTA Zonal Pattern and Physical Interpretation. Geophysical Re-
+search Letters, 50(20), e2023GL105175. doi: 10.1029/2023GL105175
+Sundararajan, M., Taly, A., & Yan, Q. (2017). Axiomatic attribution for deep net-
+works. In D. Precup & Y. W. Teh (Eds.), Proceedings of the 34th international
+conference on machine learning (Vol. 70, pp. 3319–3328). PMLR.
+Tibshirani, R., Walther, G., & Hastie, T. (2001). Estimating the number of clusters
+in a data set via the gap statistic. Journal of the Royal Statistical Society: Se-
+ries B (Statistical Methodology), 63 (2), 411-423. doi: https://doi.org/10.1111/
+1467-9868.00293
+Tippett, M. K., Barnston, A. G., & Li, S. (2012). Performance of Recent Mul-
+timodel ENSO Forecasts. Journal of Applied Meteorology and Climatology,
+51 (3), 637–654.
+Titchner, H. A., & Rayner, N. A. (2014). The met office hadley centre sea ice
+and sea surface temperature data set, version 2: 1. sea ice concentrations.
+Journal of Geophysical Research: Atmospheres, 119 (6), 2864-2889. doi:
+https://doi.org/10.1002/2013JD020316
+Vautard, R., & Ghil, M. (1989). Singular spectrum analysis in nonlinear dynamics,
+with applications to paleoclimatic time series. Physica D: Nonlinear Phenom-
+ena, 35 (3), 395-424. doi: https://doi.org/10.1016/0167-2789(89)90077-8
+Vecchi, E., Bassetti, D., Graziato, F., Posp´ıˇsil, L., & Horenko, I. (2024). Gauge-
+optimal approximate learning for small data classification. Neural Computa-
+tion, 36 (6), 1198-1227.
+Vecchi, E., Posp´ıˇsil, L., Albrecht, S., O’Kane, T. J., & Horenko, I. (2022). eSPA+:
+Scalable Entropy-Optimal Machine Learning Classification for Small Data
+Problems. Neural Computation, 34(5), 1220–1255.
+Vimont, D. J., Battisti, D. S., & Hirst, A. C. (2001). Footprinting: A seasonal con-
+nection between the tropics and mid-latitudes. Geophysical Research Letters,
+28 (20), 3923-3926. doi: https://doi.org/10.1029/2001GL013435
+Wang, H., Hu, S., Guan, C., & Li, X. (2024). The role of sea surface salinity in
+ENSO forecasting in the 21st century. npj Climate and Atmospheric Science,
+7 (1), 206. doi: 10.1038/s41612-024-00763-6
+Wang, H., Hu, S., & Li, X. (2023). An Interpretable Deep Learning ENSO Fore-
+casting Model. Ocean-Land-Atmosphere Research, 2 , 0012. doi: 10.34133/olar
+.0012
+Weigel, A. P., Liniger, M. A., & Appenzeller, C. (2007). The Discrete Brier and
+Ranked Probability Skill Scores. Monthly Weather Review, 135(1), 118–124.
+W¨achter, A., & Biegler, L. T. (2006). On the implementation of an interior-point fil-
+ter line-search algorithm for large-scale nonlinear programming. Mathematical
+Programming, 106 (1), 25–57. doi: 10.1007/s10107-004-0559-y
+Zhang, Y., Wallace, J. M., & Battisti, D. S. (1997). Enso-like interdecadal vari-
+ability: 1900–93. Journal of Climate, 10(5), 1004 - 1020. doi: 10.1175/1520
+-0442(1997)010⟨1004:ELIV⟩2.0.CO;2
+–40–
+manuscript submitted to Journal of Advances in Modeling Earth Systems (JAMES)
+Zhou, L., & Zhang, R.-H. (2023). A self-attention–based neural network for three-
+dimensional multivariate modeling and its skillful ENSO predictions. Science
+Advances, 9 (10), eadf2827.
+Zhou, L., & Zhang, R.-H. (2024). Enso-related precursor pathways of interannual
+thermal anomalies identified using a transformer-based deep learning model in
+the tropical pacific. Geophysical Research Letters, 51 (12), e2023GL107347. doi:
+https://doi.org/10.1029/2023GL107347
+Zuo, H., Balmaseda, M. A., Tietsche, S., Mogensen, K., & Mayer, M. (2019). The
+ecmwf operational ensemble reanalysis–analysis system for ocean and sea ice: a
+description of the system and assessment. Ocean Science, 15(3), 779–808. doi:
+10.5194/os-15-779-2019
+–41–

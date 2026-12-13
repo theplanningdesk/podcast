@@ -377,7 +377,7 @@ fiXi + αD ∑
 i∈I
 ∑
 j∈J
-(Dij − wij ) (1a)
+(Dij − wij) (1a)
 Subject to
 1. Define delay time for train j in station i.
 Dij ≥ T depart ij − T arrive ij ∀ i ∈ I, j ∈ J (1b)
@@ -386,15 +386,15 @@ Dij ≥ T depart ij − T arrive ij ∀ i ∈ I, j ∈ J (1b)
 j∈J
 ∑
 k∈Kj
-(Z c ijk + Z s ijk) ≤ 2|J ||Kj | · Xi ∀ i ∈ I (1c)
+(Zc ijk + Zs ijk) ≤ 2|J||Kj| · Xi ∀ i ∈ I (1c)
 3. If station i is deployed, then at least one battery must be swapped or charged in station i.
 ∑
 j∈J
 ∑
 k∈Kj
-(Z c ijk + Z s ijk) ≥ Xi ∀ i ∈ I (1d)
+(Zc ijk + Zs ijk) ≥ Xi ∀ i ∈ I (1d)
 4. Train j cannot both swap and charge batteries in station i.
-Zs i,j,k1 + Z c i,j,k2 ≤ 1 ∀ i ∈ I, j ∈ J, k1, k2 ∈ Kj (1e)
+Zs i,j,k1 + Zc i,j,k2 ≤ 1 ∀ i ∈ I, j ∈ J, k1, k2 ∈ Kj (1e)
 5. Train j cannot depart station i until passenger trains have passed.
 T depart ij − T arrive ij ≥ wij ∀ i ∈ I, j ∈ J (1f)
 6. Upper bound on the number of batteries that train j can carry.
@@ -406,7 +406,7 @@ Yjk ≤ btrain j ∀ j ∈ J (1g)
 either. In other words, for each train, batteries can only be stored in the first few consecutive consists.
 Assume the consists closer to the locomotive have smaller indices.
 ∑
-k′∈{k′|k′≥k+1,k′∈Kj }
+k′∈{k′|k′≥k+1,k′∈Kj}
 Yjk′ ≤ M · Yjk ∀ j ∈ J, k ∈ Kj (1h)
 8. If train j chooses to swap batteries in station i, the number of swapped batteries cannot exceed the
 number of available batteries in i.
@@ -451,24 +451,24 @@ T depart ij − T arrive ij ≥ lsZs ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1r)
 16. If the battery in consist k of train j is charged in station i, then when train j leaves station i, the
 SOC of consist k is a function of the SOC when j arrives at i, and charging time.
 Sdepart ijk = Sarrive ijk + rc · min{ 1 − Sarrive ijk rc , T depart ij − T arrive ij } ∀ i ∈ I, j ∈ J, k ∈ Kj (1s)
-To linearize constraints (1s), and to incorporate variables Z c ijk and Z s ijk, we introduce a new variable
+To linearize constraints (1s), and to incorporate variables Zc ijk and Zs ijk, we introduce a new variable
 T c ijk = min{ 1−Sarrive ijk rc , T depart ij − T arrive ij }. Constraints (1s) can be replaced by the constraints below.
-Sdepart ijk ≤ Sarrive ijk + rc · T c ijk + M · Z s ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1t)
-Sdepart ijk ≥ Sarrive ijk + rc · T c ijk − ϵ · Z c ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1u)
+Sdepart ijk ≤ Sarrive ijk + rc · T c ijk + M · Zs ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1t)
+Sdepart ijk ≥ Sarrive ijk + rc · T c ijk − ϵ · Zc ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1u)
 T c ijk ≤ 1 − Sarrive ijk rc ∀ i ∈ I, j ∈ J, k ∈ Kj (1v)
 T c ijk ≤ T depart ij − T arrive ij ∀ i ∈ I, j ∈ J, k ∈ Kj (1w)
-0 ≤ T c ijk ≤ M · Z c ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1x)
+0 ≤ T c ijk ≤ M · Zc ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1x)
 0 ≤ Zc ijk ≤ M · T c ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1y)
-(a) When Z c ijk = Zs ijk = 0, constraints (1t) - (1x), together with constraints (1o), force S depart ijk =
+(a) When Zc ijk = Zs ijk = 0, constraints (1t) - (1x), together with constraints (1o), force Sdepart ijk =
 Sarrive ijk .
-(b) When Z c ijk = 1, constraints (1e) force Z s ijk = 0, and hence we have Sdepart ijk = Sarrive ijk + rc · T c ijk
+(b) When Zc ijk = 1, constraints (1e) force Zs ijk = 0, and hence we have Sdepart ijk = Sarrive ijk + rc · T c ijk
 from constraints (1t) and (1u).
-(c) When Z s ijk = 1, constraints (1e) force Z c ijk = 0, so we have T c ijk = 0 from constraints (1x).
+(c) When Zs ijk = 1, constraints (1e) force Zc ijk = 0, so we have T c ijk = 0 from constraints (1x).
 Constraints (1t) become redundant, and constraints (1u) become equivalent to constraints (1o).
 Constraints (1p) make Sdepart ijk = 1.
 17. If the battery in consist k of train j is neither charged nor swapped in station i, then the SOC at
 its departure and arrival should be same.
-Sdepart ijk − Sarrive ijk ≤ Zc ijk + Z s ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1z)
+Sdepart ijk − Sarrive ijk ≤ Zc ijk + Zs ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1z)
 18. If consist k of train j carries a battery, then it is assumed to be fully charged when the train departs
 the origin. Also, to save computational time, the SOC of the battery is assumed to be 100% when
 11
@@ -476,7 +476,7 @@ it arrives at the origin.
 Sdepart ojk ≥ Yjk ∀ j ∈ J, k ∈ Kj (1aa)
 Sarrive ojk ≥ Yjk ∀ j ∈ J, k ∈ Kj (1ab)
 19. If consist k of train j carries a battery, then the battery is neither charged nor swapped at the origin.
-Zc ojk + Z s ojk ≤ 2Yjk ∀ j ∈ J, k ∈ Kj (1ac)
+Zc ojk + Zs ojk ≤ 2Yjk ∀ j ∈ J, k ∈ Kj (1ac)
 20. For train j, the arrival and departure time at the origin equal 0.
 T depart oj + T arrive oj = 0 ∀ j ∈ J (1ad)
 21. For train j, if station i2 is immediately after station i1 on the route, then the arrival time at i2
@@ -497,55 +497,55 @@ Sarrive ijk + ∑
 i∈I
 Sdepart ijk ≤ 2|I| · Yjk ∀ j ∈ J, k ∈ Kj (1ag)
 24. Variables definition
-Dij , T depart ij , T arrive ij ≥ 0 ∀ i ∈ I, j ∈ J (1ah)
+Dij, T depart ij , T arrive ij ≥ 0 ∀ i ∈ I, j ∈ J (1ah)
 0 ≤ Sarrive ijk ≤ Sdepart ijk ≤ 1 ∀ i ∈ I, j ∈ J, k ∈ Kj (1ai)
-Xi, Yjk, Z c ijk, Z s ijk ∈ {0, 1} ∀ i ∈ I, j ∈ J, k ∈ Kj (1aj)
+Xi, Yjk, Zc ijk, Zs ijk ∈ {0, 1} ∀ i ∈ I, j ∈ J, k ∈ Kj (1aj)
 Note that in constraints (1t) and (1u), we assume the charge rate rc is a constant. However, in practice,
 the charge rate reduces as SOC grows (Wang et al. 2016). For simplicity, we assume the charge rate r is
 linearly correlated to the SOC s. Let r0 (r0 is a constant) be the charge rate when the battery is empty
 (s = 0). Furthermore, when the battery is fully charge (s = 1), the charge rate r becomes 0. Therefore,
-points (0, r0) and (1, 0) are on the curve of linear function r = f (s). By plugging the two points in the
-linear equation with parameters, we can get function f (s) and its inverse function f −1(r):
-r = f (s) = −r0 · s + r0 (1ak)
+points (0, r0) and (1, 0) are on the curve of linear function r = f(s). By plugging the two points in the
+linear equation with parameters, we can get function f(s) and its inverse function f −1(r):
+r = f(s) = −r0 · s + r0 (1ak)
 s = f −1(r) = − 1 r0 · r + 1 (1al)
 12
 Let s(t|SA) and h(t|SA) respectively be the SOC and charge rate of a battery when it has been
 charged t units of time given an initial SOC of SA (which is the SOC of a battery when it arrives at a
 station). Actually, the value of h(t|SA) does not depend on t but s(t|SA), but since s(t|SA) depends on
-t, mathematically, we would like to express the charge rate h(t|S A) as a function of t, with a given initial
+t, mathematically, we would like to express the charge rate h(t|SA) as a function of t, with a given initial
 SOC of SA. In other words, h(t|SA) is the charge rate when the SOC equals s(t|SA). For simplicity,
 during each single time unit, let us assume the charge rate remains same from the beginning to the end
 of the unit. We also assume the length of each time unit is 1 and the charge rate is the amount of power
 increase during each time unit.
-To find the expression of h(t|SA), let us start with the relationship between h(t|S A) and h(t + 1|SA).
+To find the expression of h(t|SA), let us start with the relationship between h(t|SA) and h(t + 1|SA).
 After t time units of charging with initial SOC being SA, the charge rate is h(t|SA) and SOC is s(t|SA).
 With additional one time unit (t + 1 time units since the start of charging), the SOC will increase by
 h(t|SA). From equation (1ak), we can indicate that the charge rate will decrease by r0 · h(t|SA), based
 on h(t|SA). Consequently, we have h(t + 1|SA) = h(t|SA) − r0 · h(t|SA) = (1 − r0) · h(t|SA). Therefore,
 h(t|SA) is a geometric sequence with a common ratio of 1 − r0. The first term of h(t|SA) is h(0|SA) =
-f (SA) = −r0 · SA + r0. Hence, the equation of h(t|SA) is:
+f(SA) = −r0 · SA + r0. Hence, the equation of h(t|SA) is:
 h(t|SA) = r0 · (1 − SA) · (1 − r0)t t = 0, 1, 2, 3, ... (1am)
-It can be indicated that the SOC by the end of t time units (s(t|S A)) equals the initial SOC (SA)
+It can be indicated that the SOC by the end of t time units (s(t|SA)) equals the initial SOC (SA)
 plus the sum of the products of unit time length and the charge rate after each time unit since the start
 of charging. Together with constraints (1t) and (1u) that accommodate the interaction between swap
 decision and SOC, this can be mathematically formulated as the following equation.
-s(t|SA) ≤ SA + h(0|SA) + h(1|SA) + h(2|SA) + ... + h(t − 1|SA) + M · Z s
+s(t|SA) ≤ SA + h(0|SA) + h(1|SA) + h(2|SA) + ... + h(t − 1|SA) + M · Zs
 = SA +
 t−1∑
 i=0
-h(i|SA) + M · Z s
-= 1 − (1 − SA) · (1 − r0)t + M · Z s t = 0, 1, 2, 3, ... (1an)
-s(t|SA) ≥ SA + h(0|SA) + h(1|SA) + h(2|SA) + ... + h(t − 1|SA) − ϵ · Z c
+h(i|SA) + M · Zs
+= 1 − (1 − SA) · (1 − r0)t + M · Zs t = 0, 1, 2, 3, ... (1an)
+s(t|SA) ≥ SA + h(0|SA) + h(1|SA) + h(2|SA) + ... + h(t − 1|SA) − ϵ · Zc
 = SA +
 t−1∑
 i=0
-h(i|SA) − ϵ · Z c
-= 1 − (1 − SA) · (1 − r0)t − ϵ · Z c t = 0, 1, 2, 3, ... (1ao)
+h(i|SA) − ϵ · Zc
+= 1 − (1 − SA) · (1 − r0)t − ϵ · Zc t = 0, 1, 2, 3, ... (1ao)
 Let Sarrive, Sdepart and T c be the SOC at arrival, SOC at departure and charging time of a battery in a
 station, respectively. We may combine equations (1t), (1u), (1an) and (1ao), and convert to the following
 constraints.
-Sdepart ijk ≤ 1 − (1 − Sarrive ijk ) · (1 − r0)T c ijk + M · Z s ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1ap)
-Sdepart ijk ≥ 1 − (1 − Sarrive ijk ) · (1 − r0)T c ijk − ϵ · Z c ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1aq)
+Sdepart ijk ≤ 1 − (1 − Sarrive ijk ) · (1 − r0)T c ijk + M · Zs ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1ap)
+Sdepart ijk ≥ 1 − (1 − Sarrive ijk ) · (1 − r0)T c ijk − ϵ · Zc ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1aq)
 For computational efficiency, we should keep the value of M as small as possible. From observation of
 Constraints (1ap), we fix the value of M at 2.
 The next step is to linearize constraints (1ap) and (1aq). We use Piecewise Linear Approximation
@@ -554,16 +554,16 @@ domain of variable Sarrive ijk , where sijk0 = 0, sijkn = 1, and n is a constant
 13
 n = 10). Similarly, let tijkv (v = 0, 1, ..., m) be the breakpoints over the domain of variable T c ijk, where
 tijk0 = 0, tijkm is the maximum number of consecutive charging hours of a battery (such as 12 hours),
-and m is a constant selected by us (for example, m = 12). Let function g(sijku, tijkv ) = (1 − sijku) · (1 −
-r0)tijkv . In addition, we have constants wijkuv = min{g(sijku, tijk,v+1)−g(sijku, tijkv ), g(sijk,u+1, tijk,v+1)−
-g(sijk,u+1, tijkv )}.
+and m is a constant selected by us (for example, m = 12). Let function g(sijku, tijkv) = (1 − sijku) · (1 −
+r0)tijkv. In addition, we have constants wijkuv = min{g(sijku, tijk,v+1)−g(sijku, tijkv), g(sijk,u+1, tijk,v+1)−
+g(sijk,u+1, tijkv)}.
 To conduct Piecewise Linear Approximation with Rectangle Method, we introduce new continuous
-variables Fijk = (1 − Sarrive ijk ) · (1 − r0)T c ijk . Then we have binary variables βijku (u = 0, 1, ..., n − 1) and
+variables Fijk = (1 − Sarrive ijk ) · (1 − r0)T c ijk. Then we have binary variables βijku (u = 0, 1, ..., n − 1) and
 continuous variables γijku (u = 0, 1, ..., n) for variables Sarrive ijk . Similarly, we have binary variables τijkv
 (v = 0, 1, ..., m − 1) and continuous variables ηijkv (v = 0, 1, ..., m) for variables T c ijk.
 Therefore, we can replace constraints (1ap) and (1aq) with the following linear constraints.
-Sdepart ijk ≤ 1 − Fijk + M · Z s ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1ar)
-Sdepart ijk ≥ 1 − Fijk − ϵ · Z c ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1as)
+Sdepart ijk ≤ 1 − Fijk + M · Zs ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1ar)
+Sdepart ijk ≥ 1 − Fijk − ϵ · Zc ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1as)
 n−1∑
 u=0
 βijku = 1 ∀ i ∈ I, j ∈ J, k ∈ Kj (1at)
@@ -578,10 +578,10 @@ u=0
 (sijku · γijku) = Sarrive ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1aw)
 m−1∑
 v=0
-[tijkv · τijkv + (tijk,v+1 − tijkv ) · ηijkv ] = T c ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1ax)
-γijku ≤ βijk,u−1 + βijku ∀ i ∈ I, j ∈ J, k ∈ Kj , u = 1, 2, ..., n − 1 (1ay)
-ηijkv ≤ τijk,v−1 + τijkv ∀ i ∈ I, j ∈ J, k ∈ Kj , v = 1, 2, ..., m − 1 (1az)
-ηijkv ≤ τijkv ∀ i ∈ I, j ∈ J, k ∈ Kj , v = 1, 2, ..., m − 1 (1ba)
+[tijkv · τijkv + (tijk,v+1 − tijkv) · ηijkv] = T c ijk ∀ i ∈ I, j ∈ J, k ∈ Kj (1ax)
+γijku ≤ βijk,u−1 + βijku ∀ i ∈ I, j ∈ J, k ∈ Kj, u = 1, 2, ..., n − 1 (1ay)
+ηijkv ≤ τijk,v−1 + τijkv ∀ i ∈ I, j ∈ J, k ∈ Kj, v = 1, 2, ..., m − 1 (1az)
+ηijkv ≤ τijkv ∀ i ∈ I, j ∈ J, k ∈ Kj, v = 1, 2, ..., m − 1 (1ba)
 γijk0 ≤ βijk0 ∀ i ∈ I, j ∈ J, k ∈ Kj (1bb)
 ηijk0 ≤ τijk0 ∀ i ∈ I, j ∈ J, k ∈ Kj (1bc)
 γijkn ≤ βijk,n−1 ∀ i ∈ I, j ∈ J, k ∈ Kj (1bd)
@@ -590,15 +590,15 @@ v=0
 Fijk ≤
 n∑
 w=0
-(γijkw · g(sijkw, tijkv )) + ηijkv wijkuv + M · (2 − τijkv − βijku)
-∀ i ∈ I, j ∈ J, k ∈ Kj , u = 0, 1, ..., n − 1, v = 0, 1, ..., m − 1 (1bf)
+(γijkw · g(sijkw, tijkv)) + ηijkvwijkuv + M · (2 − τijkv − βijku)
+∀ i ∈ I, j ∈ J, k ∈ Kj, u = 0, 1, ..., n − 1, v = 0, 1, ..., m − 1 (1bf)
 Fijk ≥
 n∑
 w=0
-(γijkw · g(sijkw, tijkv )) + ηijkv wijkuv − M · (2 − τijkv − βijku)
-∀ i ∈ I, j ∈ J, k ∈ Kj , u = 0, 1, ..., n − 1, v = 0, 1, ..., m − 1 (1bg)
-βijku, τijkv ∈ {0, 1} ∀ i ∈ I, j ∈ J, k ∈ Kj , u = 0, 1, ..., n − 1, v = 0, 1, ..., m − 1 (1bh)
-0 ≤ γijku ≤ 1, 0 ≤ ηijkv ≤ 1 ∀ i ∈ I, j ∈ J, k ∈ Kj , u = 0, 1, ..., n, v = 0, 1, ..., m (1bi)
+(γijkw · g(sijkw, tijkv)) + ηijkvwijkuv − M · (2 − τijkv − βijku)
+∀ i ∈ I, j ∈ J, k ∈ Kj, u = 0, 1, ..., n − 1, v = 0, 1, ..., m − 1 (1bg)
+βijku, τijkv ∈ {0, 1} ∀ i ∈ I, j ∈ J, k ∈ Kj, u = 0, 1, ..., n − 1, v = 0, 1, ..., m − 1 (1bh)
+0 ≤ γijku ≤ 1, 0 ≤ ηijkv ≤ 1 ∀ i ∈ I, j ∈ J, k ∈ Kj, u = 0, 1, ..., n, v = 0, 1, ..., m (1bi)
 Fijk ≥ 0 ∀ i ∈ I, j ∈ J, k ∈ Kj (1bj)
 In summary, the Integrated Model with Rectangle Piecewise Linear Approximation (IMRPLA) is as
 follows.
@@ -609,15 +609,15 @@ Since we are given the power demand between each potential station and we aim to
 of stations, the basic idea of this algorithm is to deploy stations sequentially in the order of the "benefit"
 they provide. Assume we already have some deployed stations. The benefit of a potential but undeployed
 station i includes the following aspects.
-1. The maximum amount of power it can provide: ¯Ei = bstation i + |J | · ci.
+1. The maximum amount of power it can provide: ¯Ei = bstation i + |J| · ci.
 If station i is deployed, we assume (1) all batteries available in station i are swapped with some
 depleted batteries on trains, and (2) all trains are fully charged in station i.
 2. The total amount of power required from station i to the first downstream deployed station: edown i .
 3. The total amount of power required from the last upstream deployed station to station i: eup i .
 4. The negative value of the fixed cost of station i: −fi.
-5. The total amount of planned waiting time in station i for all trains: ∑ j∈J wij .
-Initialization. Let I deploy and I undeploy represent the set of deployed and undeployed stations, respec-
-tively, with I deploy ∪ I undeploy = I. In the entire system, the total power demand is ∑ j∈J ∑|I|−1 i=o ei,i+1,j ,
+5. The total amount of planned waiting time in station i for all trains: ∑ j∈J wij.
+Initialization. Let Ideploy and Iundeploy represent the set of deployed and undeployed stations, respec-
+tively, with Ideploy ∪ Iundeploy = I. In the entire system, the total power demand is ∑ j∈J ∑|I|−1 i=o ei,i+1,j,
 and the total initial power supply at the origin is ∑ j∈J btrain j , so the total power provided by the stations
 along the route (∆E) should satisfy the following constraint.
 ∆E ≥
@@ -629,10 +629,10 @@ ei,i+1,j −
 ∑
 j∈J
 btrain j (2)
-Each potential station i can provide maximum amount of power ¯Ei = bstation i + |J | · ci. Let ˜E be the
+Each potential station i can provide maximum amount of power ¯Ei = bstation i + |J| · ci. Let ˜E be the
 maximum amount of power from selected stations with initialization ˜E = 0. Then we (1) sort all potential
-stations in decreasing order of "benefit" value Bi = ¯Ei + edown i + eup i − αFfi + αD ∑ j∈J wij , (2) deploy
-the one (station i∗) with the maximum "benefit" value: i∗ = argmaxi∈I undeploy {Bi}, (3) fix Xi∗ = 1, and
+stations in decreasing order of "benefit" value Bi = ¯Ei + edown i + eup i − αFfi + αD ∑ j∈J wij, (2) deploy
+the one (station i∗) with the maximum "benefit" value: i∗ = argmaxi∈Iundeploy{Bi}, (3) fix Xi∗ = 1, and
 15
 (4) add ¯Ei to ˜E until ˜E ≥ ∆E. If, in step (2), multiple undeployed stations have the same maximum
 "benefit" value, then we randomly select one from those.
@@ -652,10 +652,10 @@ In this section, we use Benders Decomposition to solve IMRPLA. Section 5.1 intro
 of traditional Benders Decomposition. Section 5.2 discusses extra feasibility cuts.
 5.1 Traditional Benders Decomposition
 The motivation behind Benders Decomposition is: we may divide variables into two categories: binary
-variables v = (X, Y, Z c, Zs, β, τ) and continuous variables u = (D, Sarrive, Sdepart, T arrive, T depart, γ,
+variables v = (X, Y, Zc, Zs, β, τ) and continuous variables u = (D, Sarrive, Sdepart, T arrive, T depart, γ,
 η, F). For simplicity, we formulate IMRPLA as the model below. Let’s name this model OP (Original
 Problem).
-OP : Minimize c⊺u + f v (3a)
+OP : Minimize c⊺u + fv (3a)
 Subject to Au + Dv ≥ b (3b)
 v ∈ V (3c)
 u ≥ 0 (3d)
@@ -673,33 +673,33 @@ Algorithm 1 Fix Algorithm
 Initialization
 Calculate total power demand Edemand ← ∑ j∈J ∑|I|−1 i=o ei,i+1,j
 Calculate initial power supply in the origin Einitial ← ∑ j∈J btrain j
-Calculate the minimum amount of power required from stations ∆E ← E demand − Einitial
+Calculate the minimum amount of power required from stations ∆E ← Edemand − Einitial
 for i ∈ I do
-Maximum amount of power provided from station i: ¯Ei ← bstation i + |J | · ci.
+Maximum amount of power provided from station i: ¯Ei ← bstation i + |J| · ci.
 Total amount of power required from station i to the first downstream deployed station: edown i .
 Total amount of power required from the last upstream deployed station to station i: eup i .
 Negative value of the fixed cost of station i: −fi.
-Total amount of planned waiting time in station i for all trains: ∑ j∈J wij .
+Total amount of planned waiting time in station i for all trains: ∑ j∈J wij.
 Bi ← ¯Ei + edown i + eup i − αFfi + αD ∑ j∈J wij
 Sort stations in decreasing order of Bi
 Initialize the total amount of power from deployed stations ˜E ← 0
-Initialize the set of deployed stations I deployed ← ϕ
-Initialize the set of undeployed stations I undeploy ← I, Xi ← 0 (∀ i ∈ I)
+Initialize the set of deployed stations Ideployed ← ϕ
+Initialize the set of undeployed stations Iundeploy ← I, Xi ← 0 (∀ i ∈ I)
 while ˜E < ∆E do
-for i ∈ I undeploy do
+for i ∈ Iundeploy do
 Update edown i , eup i & Bi
-i∗ ← argmaxi∈I undeploy {Bi}
+i∗ ← argmaxi∈Iundeploy{Bi}
 Deploy station i∗ by fixing Xi∗ = 1 in Model 1
 ˜E ← ˜E + ¯Ei∗
-I deploy ← I deploy ∪ {i∗}, I undeploy ← I undeploy\{i∗}
+Ideploy ← Ideploy ∪ {i∗}, Iundeploy ← Iundeploy\{i∗}
 Fix Y = 1 to make each train load the maximum number of batteries allowed
 Iterations
 while Model 1 is infeasible do
-for i ∈ I undeploy do
+for i ∈ Iundeploy do
 Update edown i , eup i & Bi
-i∗ ← argmaxi∈I undeploy {Bi}
+i∗ ← argmaxi∈Iundeploy{Bi}
 Deploy station i∗ by fixing Xi∗ = 1 in Model 1
-I deploy ← I deploy ∪ {i∗}, I undeploy ← I undeploy\{i∗}
+Ideploy ← Ideploy ∪ {i∗}, Iundeploy ← Iundeploy\{i∗}
 if Model 1 is feasible then
 Solve Model 1 and record the feasible solution
 Break
@@ -720,15 +720,15 @@ Minimize w (7a)
 Subject to w ≥ (b − Dˆv)⊺πp ∀ p = 1, ..., P (7b)
 w free (7c)
 Consequently, OP can be reformulated as the following MP (Master Problem) with v and w variables.
-MP : Minimize f v + w (8a)
-Subject to w ≥ (b − Dv)⊺ ˆπp ∀ p = 1, ..., P (8b)
+MP : Minimize fv + w (8a)
+Subject to w ≥ (b − Dv)⊺ˆπp ∀ p = 1, ..., P (8b)
 v ∈ V (8c)
 w free (8d)
 For large problems where we cannot enumerate all extreme points of DSP, let Q < P, R be the number
 of extreme rays we have found for DSP, and ˆρr is extreme ray r of DSP. The Relaxed MP (RMP)
 with fewer constraints is given by Model (9).
-RMP : Minimize f v + w (9a)
-Subject to w ≥ (b − Dv)⊺ ˆπp ∀ p = 1, ..., Q (9b)
+RMP : Minimize fv + w (9a)
+Subject to w ≥ (b − Dv)⊺ˆπp ∀ p = 1, ..., Q (9b)
 0 ≥ (b − Dv)⊺ ˆρr ∀ r = 1, ..., R (9c)
 v ∈ V (9d)
 w free (9e)
@@ -747,12 +747,12 @@ Initialization
 Find an initial feasible solution (ˆu, ˆv) to OP.
 Solve DSP: Maxπ{f ˆv + (b − Dˆv)⊺π|A⊺π ≤ c, π ≥ 0}, get extreme point ˆπ1
 Q ← 1, R ← 0
-UB = Upper bound ← c⊺ ˆu + f ˆv
+UB = Upper bound ← c⊺ˆu + f ˆv
 LB = Lower bound ← −∞
 Iterations
 while UB−LB UB > gapϵ do
 Step 1
-Solve RMP: Minv,w{f v + w|w ≥ (b − Dv)⊺ ˆπp ∀ p = 1, ..., Q, v ∈ V, w free}
+Solve RMP: Minv,w{fv + w|w ≥ (b − Dv)⊺ˆπp ∀ p = 1, ..., Q, v ∈ V, w free}
 if RMP is infeasibe then Stop
 } else {
 Let (ˆv, ˆw) be the optimal solution to RMP
@@ -762,11 +762,11 @@ Step 2
 Solve DSP: Maxπ{f ˆv + (b − Dˆv)⊺π|A⊺π ≤ c, π ≥ 0}
 if DSP is bounded then
 Get and extreme point ˆπ of DSP
-UB ← f ˆv + (b − Dˆv)⊺ ˆπ
+UB ← f ˆv + (b − Dˆv)⊺ˆπ
 if UB−LB UB ≤ gapϵ then
 The current solution is optimal, stop
 } else {
-Add optimality cut w ≥ (b − Dv)⊺ ˆπ to RMP, Q ← Q + 1
+Add optimality cut w ≥ (b − Dv)⊺ˆπ to RMP, Q ← Q + 1
 Go the the next iteration
 } else {
 Get an extreme ray ˆρ of DSP
@@ -781,15 +781,15 @@ From constraints (1m) and (1n), we can conclude that Bijk = 0 indicates the powe
 consist k train j is used up (SOC=0) when train j arrives at station i. Variable Bijk = 1 indicates
 the power in the battery of consist k train j is not used up (SOC>0) when train j arrives at station
 i. Therefore, when Bijk = 0, the power in batteries of consists 1, ..., k − 1 must have been used up,
-i.e., ∑k−1 k′=1 Bijk′ = 0. Similarly, when Bijk = 1, the SOC in batteries of consists k + 1, ..., |Kj | must
+i.e., ∑k−1 k′=1 Bijk′ = 0. Similarly, when Bijk = 1, the SOC in batteries of consists k + 1, ..., |Kj| must
 19
-be 100%, i.e., ∑|Kj | k′=k+1 Bijk′ = |Kj | − k. The feasibility cuts are as follows.
+be 100%, i.e., ∑|Kj| k′=k+1 Bijk′ = |Kj| − k. The feasibility cuts are as follows.
 k−1∑
 k′=1
 Bijk′ ≤ (k − 1)Bijk ∀ i ∈ I, j ∈ J, k ∈ Kj (10a)
-|Kj |∑
+|Kj|∑
 k′=k+1
-Bijk′ ≥ (|Kj | − k)Bijk ∀ i ∈ I, j ∈ J, k ∈ Kj (10b)
+Bijk′ ≥ (|Kj| − k)Bijk ∀ i ∈ I, j ∈ J, k ∈ Kj (10b)
 Bi,j,k+1 ≥ Bijk ∀ i ∈ I, j ∈ J, k ∈ Kj (10c)
 2. Feasibility cuts for the connection between B and X variables
 Variable Bijk = 0 indicates the SOC of battery k in train j equals 0 when it arrives at location i.
@@ -798,7 +798,7 @@ in train j have a SOC of zero, and the power required from location i to i′ is
 (ei,i′,j > 0), then a charging/swapping station must be deployed in location i. In other words, if∑
 k∈Kj Bijk = 0 and ei,i′,j > 0, then Xi must equal 1. The feasibility constraint can be formulated
 as follows.
-M Xi ≥ ei,i′,j −
+MXi ≥ ei,i′,j −
 ∑
 k∈Kj
 Bijk ∀ i ∈ I, j ∈ J (10d)
@@ -806,7 +806,7 @@ Also, when arriving at location i, if all batteries in train j have a SOC of zer
 from location i to i′ is greater than zero (ei,i′,j > 0), then a station must be deployed in location i.
 In other words, if ∑ k∈Kj Bijk = 0 and ei,i′,j > 0, then Xi must equal 1. The feasibility constraint
 can be formulated as follows.
-M Xi ≥ ei,i′,j (1 −
+MXi ≥ ei,i′,j(1 −
 ∑
 k∈Kj
 Bijk) ∀ i ∈ I, j ∈ J (10e)
@@ -814,39 +814,39 @@ Bijk) ∀ i ∈ I, j ∈ J (10e)
 If consist k of train j carries a battery (Yjk = 1), then its SOC is assumed to be 100% when the train
 arrives the origin, and hence Bo,j,k = 1. Otherwise, Bo,j,k = 0. The feasibility cuts are as follows.
 Yjk = Bo,j,k ∀ j ∈ J, k ∈ Kj (10f)
-4. Feasibility cuts for the connection among B, Z c and Z s variables
+4. Feasibility cuts for the connection among B, Zc and Zs variables
 Variable Bijk = 0 indicates the SOC of battery k in train j equals 0 when it arrives at location i. The
-amount of power that train j carries when it arrives at location i ranges between min{0, ∑ k∈Kj Bijk −
+amount of power that train j carries when it arrives at location i ranges between min{0, ∑ k∈Kj Bijk−
 1} and ∑ k∈Kj Bijk. Let i′ be the location immediately succeeding station i. If the maximum
 potential amount of power in train j (∑ k∈Kj Bijk) is smaller than the power required from location
-i to i′ (ei,i′,j ), then at least one battery of train j must be charged or swapped in location i.
+i to i′ (ei,i′,j), then at least one battery of train j must be charged or swapped in location i.
 M
 ∑
 k∈Kj
-(Z c ijk + Z s ijk) ≥ ei,i′,j − ∑
+(Zc ijk + Zs ijk) ≥ ei,i′,j − ∑
 k∈Kj
 Bijk ∀ i ∈ I, j ∈ J (10g)
 Also, When arriving at location i, if all batteries in train j have a SOC of zero, and the power required
 from location i to i′ is greater than zero (ei,i′,j > 0), then at least one battery must be charged or
-swapped in location i. In other words, if ∑ k∈Kj Bijk = 0 and ei,i′,j > 0, then ∑ k∈Kj (Zc ijk + Zs ijk)
+swapped in location i. In other words, if ∑ k∈Kj Bijk = 0 and ei,i′,j > 0, then ∑ k∈Kj(Zc ijk + Zs ijk)
 20
 must be greater than or equal to 1. The feasibility constraint can be formulated as follows.
 M
 ∑
 k∈Kj
-(Z c ijk + Z s ijk) ≥ ei,i′,j (1 − ∑
+(Zc ijk + Zs ijk) ≥ ei,i′,j(1 − ∑
 k∈Kj
 Bijk) ∀ i ∈ I, j ∈ J (10h)
 5. Feasibility cuts for the connection between B and β variables
 We can make two indications from (1m) and (1n): (1) If Bijk = 0, then ∑k k′=1 Sarrive ijk′ = 0, and we
-have ∑k k′=1 βijk′0 = k. (2)If Bijk = 1, then ∑|Kj | k′=k+1 Sarrive ijk′ = |Kj |−k, andwehave ∑|Kj | k′=k+1 βijk′n =
-|Kj | − k. The indications can be formulated as the following constraints.
+have ∑k k′=1 βijk′0 = k. (2)If Bijk = 1, then ∑|Kj| k′=k+1 Sarrive ijk′ = |Kj|−k, andwehave ∑|Kj| k′=k+1 βijk′n =
+|Kj| − k. The indications can be formulated as the following constraints.
 k∑
 k′=1
 βijk′0 ≥ k(1 − Bijk) ∀ i ∈ I, j ∈ J, k ∈ Kj (10i)
-|Kj |∑
+|Kj|∑
 k′=k+1
-βijk′n ≥ (|Kj | − k)Bijk ∀ i ∈ I, j ∈ J, k ∈ Kj (10j)
+βijk′n ≥ (|Kj| − k)Bijk ∀ i ∈ I, j ∈ J, k ∈ Kj (10j)
 βijk0 ≥ 1 − Bijk ∀ i ∈ I, j ∈ J, k ∈ Kj (10k)
 βi,j,k+1,n ≥ Bijk ∀ i ∈ I, j ∈ J, k ∈ Kj (10l)
 6 Computational Experiments

@@ -1,0 +1,1975 @@
+TITLE: A predictive-prescriptive analytics framework for resilient blood supply chain network design
+AUTHORS: Mohammadamin Khosravi, Hassan Khademizare, Hassan Hosseininasab, Davood Shishebori
+VENUE: Supply Chain Analytics (2026-11-14)
+DOI: https://doi.org/10.1016/j.sca.2026.100253
+LICENCE: cc-by
+LINK: https://doi.org/10.1016/j.sca.2026.100253
+
+Journal Pre-proof
+A Predictive-Prescriptive Analytics Framework for
+Resilient Blood Supply Chain Network Design]
+MohammadAmin khosravi, Hassan Khademizare,
+Hassan Hosseininasab, Davood Shishebori
+PII: S2949-8635(26)00062-2
+DOI: https://doi.org/10.1016/j.sca.2026.100253
+Reference: SCA100253
+To appear in: Supply Chain Analytics
+Received date: 21 August 2026
+Revised date: 6 November 2026
+Accepted date: 12 November 2026
+Please cite this article as: MohammadAmin khosravi, Hassan Khademizare,
+Hassan Hosseininasab and Davood Shishebori, A Predictive-Prescriptive
+Analytics Framework for Resilient Blood Supply Chain Network Design],
+Supply Chain Analytics, (2026) doi:https://doi.org/10.1016/j.sca.2026.100253
+This is a PDF of an article that has undergone enhancements after acceptance,
+such as the addition of a cover page and metadata, and formatting for readability.
+This version will undergo additional copyediting, typesetting and review before it
+is published in its final form. As such, this version is no longer the Accepted
+Manuscript, but it is not yet the definitive Version of Record; we are providing
+this early version to give early visibility of the article. Please note that Elsevier’s
+sharing policy for the Published Journal Article applies to this version, see:
+https://www.elsevier.com/about/policies-and-standards/sharing#4-published-
+journal-article. Please also note that, during the production process, errors may be
+discovered which could affect the content, and all legal disclaimers that apply to
+the journal pertain.
+
+A Predictive-Prescriptive Analytics Framework for Resilient Blood Supply Chain 
+Network Design] 
+ 
+ 
+Authors: 
+1. MohammadAmin khosravi* 
+ Ph.D. Candidate in Industrial Engineering 
+ Department of Industrial Engineering 
+ Faculty of Engineering 
+ Yazd University, Iran 
+ Email: Amin1.khosravi@gmail.com 
+ 
+2. Dr.Hassan Khademizare 
+ Professor of Industrial Engineering 
+ Department of Industrial Engineering 
+ Faculty of Engineering 
+ Yazd University, Iran 
+ Email: hkhademiz@yazd.ac.ir 
+ 
+3. Dr. Hassan Hosseininasab 
+ Professor of Industrial Engineering 
+ Department of Industrial Engineering 
+ Faculty of Engineering 
+ Yazd University, Iran 
+ Email: hhn@yazd.ac.ir 
+ 
+4. Dr.Davood Shishebori 
+Journal Pre-proof
+ Professor of Industrial Engineering 
+ Department of Industrial Engineering 
+ Faculty of Engineering 
+ Yazd University, Iran 
+ Email: shishebori@yazd.ac.ir 
+ 
+ 
+ 
+ 
+Abstract 
+The blood supply chain is complex due to its perishable nature, time criticality, dependence on 
+voluntary donations, and vulnerability to demand fluctuations, particularly during crises such 
+as natural disasters and pandemics. This study proposes a decision making framework for 
+sustainable and resilient BSC network design by combining fuzzy demand forecasting with 
+multi objective robust optimization. The framework operates in two stages. First, a Long Short 
+Term Memory (LSTM) neural network forecasts blood demand across five transfusion centers 
+in Fars province, Iran, generating triangular fuzzy numbers for optimistic, baseline, and 
+pessimistic scenarios. The forecasting model achieves a Mean Absolute Percentage Error 
+(MAPE) of 4.42% across the five transfusion centers. Second, these fuzzy outputs are 
+incorporated into a multi-objective, fuzzy-informed optimization framework that captures 
+demand variability through scenarios and adopts a conservative upper-bound treatment of 
+temporary-center disruption rates and environmental emission coefficients. The model 
+integrates decisions on permanent and temporary center locations, donor allocation, and blood 
+flow management while minimizing total cost, blood shortage, and environmental emissions. 
+The model is solved using the Non dominated Sorting Genetic Algorithm II (NSGA II), 
+producing a converged (GD = 0.07) and uniformly distributed (Spread = 0.08) Pareto front 
+with seven non dominated solutions. Validation against CPLEX and MOPSO on small scale 
+instances confirms the reliability of NSGA II, with an optimality gap below 0.5%. Sensitivity 
+and resilience analyses show that the designed network maintains a 99.3% demand fulfillment 
+rate under severe disruption scenarios while allowing temporary center locations and resource 
+allocations to adapt to changing conditions. The framework provides a data driven decision 
+support tool for healthcare policymakers and offers a transferable approach for resilient 
+healthcare network planning. By preserving uncertainty throughout the forecasting and 
+optimization pipeline, the study strengthens the connection between data driven prediction and 
+real world network design. 
+Keywords: Blood Supply Chain, Predictive analytics, Prescriptive analytics, Demand 
+forecasting, Robust optimization, Network design 
+1. Introduction 
+Journal Pre-proof
+Blood supply chains (BSCs) operate under conditions that distinguish them from many 
+conventional supply chains. Blood products are perishable and highly time-sensitive, while 
+their availability depends largely on voluntary donations. In addition, both blood supply and 
+demand are subject to uncertainty and fluctuations, making the coordination of collection, 
+processing, inventory, and distribution particularly challenging [1].These characteristics make 
+blood supply chains especially vulnerable to unexpected disruptions. Events such as natural 
+disasters and pandemics can interfere with blood collection, processing, and distribution 
+activities, potentially affecting blood availability and the timely delivery of blood products[1] 
+. 
+Uncertainty in demand is one of the main challenges in managing these systems. Blood 
+consumption does not always follow a stable or linear pattern, which limits the ability of 
+conventional forecasting approaches to capture changes over time. Methods such as ARIMA 
+have therefore been complemented by machine learning and, more recently, deep learning 
+approaches. Among these methods, Long Short-Term Memory (LSTM) networks have been 
+increasingly used for time-series forecasting because of their ability to capture complex 
+temporal patterns and dependencies in historical demand dataError! Reference source not 
+found.[3]. Nevertheless, a forecast expressed as a single point estimate does not fully describe 
+the uncertainty surrounding future demand. This limitation is particularly relevant when 
+forecasts are used as inputs to supply chain decisions, since deviations between forecasted and 
+realized demand can affect the feasibility and performance of subsequent decisions. Recent 
+research has therefore emphasized the value of probabilistic demand forecasting and explicitly 
+incorporating demand uncertainty into supply chain optimization models[4][5]. Representing 
+forecasted demand through alternative scenarios can provide decision models with a more 
+explicit description of this uncertainty[6]. 
+Demand forecasting, however, is only one part of the decision problem. In a BSC, network 
+design involves decisions on facility location, capacity, allocation, and transportation, which 
+together determine how blood is collected and distributed across the network to meet healthcare 
+demand [7]. These decisions also have implications beyond operational efficiency, particularly 
+for service responsiveness, network resilience, and environmental sustainability[8] . Existing 
+blood supply chain network design studies have often focused on economic and service-related 
+objectives, while environmental performance has received comparatively less attention[9]. 
+More importantly, demand forecasting and network planning have often been addressed as 
+separate analytical tasks, limiting the direct use of forecast information in subsequent supply 
+chain decisions[10]. 
+This study addresses this issue by integrating the forecasting and network design stages within 
+a unified predictive–prescriptive analytics framework. In the forecasting stage, an LSTM 
+model generates fuzzy demand estimates, which are subsequently represented through 
+optimistic, baseline, and pessimistic scenarios. These scenario-based demand inputs are then 
+incorporated into a multi-objective fuzzy-informed optimization framework that accounts for 
+demand variability and adopts a conservative treatment of temporary-center disruption rates 
+and environmental emission coefficients through their upper-bound values. The proposed 
+framework considers three sources of uncertainty demand, disruption of temporary centers, and 
+Journal Pre-proof
+environmental emission coefficients and evaluates the network from economic, social, and 
+environmental perspectives. Accordingly, the main contributions of the study are fourfold: (1) 
+linking data-driven demand forecasting with network optimization while retaining demand 
+uncertainty between the two stages; (2) incorporating demand, temporary-center disruption, 
+and emission uncertainty within the decision model; (3) jointly considering total cost, blood 
+shortage, and environmental emissions as conflicting objectives; and (4) integrating strategic, 
+tactical, and operational decisions within the network design problem. The framework is 
+evaluated using real-world data from five transfusion centers in Fars Province, Iran. 
+2. Literature Review and Research Positioning 
+The blood supply chain (BSC) is particularly sensitive to disruptions because blood products 
+are perishable and must be transported under strict time and temperature conditions. Delays or 
+inappropriate storage conditions can compromise product quality and availability, while 
+fluctuations in demand and transportation constraints make coordination across healthcare 
+facilities more difficult[11][12] .These characteristics have motivated extensive research into 
+blood supply network design, demand forecasting, and decision-making under uncertainty. 
+One major research stream focuses on uncertainty in BSC network design. Sheibani and 
+Ostovari (2025) developed a multi-objective robust model using fuzzy programming to address 
+demand uncertainty and supply disruptions[13]. Fariman et al. (2024) adopted a scenario-based 
+multi-objective framework to improve the flexibility of blood supply networks under uncertain 
+conditions[14].Both studies demonstrate the importance of incorporating uncertainty into 
+network planning, although they approach the problem primarily from the optimization 
+perspective. 
+A second stream concerns blood demand forecasting. Since network configuration, capacity 
+planning, and resource allocation depend on anticipated demand, forecasting accuracy is an 
+important prerequisite for effective BSC management[15][16]. Earlier studies commonly used 
+time-series methods such as ARIMA, moving averages, and exponential smoothing. While 
+useful in relatively stable settings, these methods may have difficulty capturing nonlinear 
+patterns and complex temporal dependencies in healthcare demand [17]. This has encouraged 
+the use of machine learning and deep learning techniques, including recurrent neural networks 
+such as Long Short-Term Memory (LSTM) and Gated Recurrent Unit (GRU) architectures, for 
+forecasting healthcare demand and patient flows [18]. 
+Recent findings support this shift toward data-driven forecasting. Zebari et al. (2025) combined 
+LSTM and XGBoost in a hybrid model for blood demand prediction and reported improved 
+RMSE compared with earlier methods [19].Salmani et al. (2024), using data from 38 Iranian 
+transfusion centers, compared ARIMA, smoothing techniques, and LSTM models. Their 
+results showed that LSTM performed better, particularly for long-term forecasts extending up 
+to five years[20]. These studies advance the forecasting component of BSC management, but 
+their primary focus is on prediction rather than on transferring forecast-related uncertainty into 
+strategic network design decisions. 
+Other studies have addressed uncertainty at different decision levels. Qing et al. [21]proposed 
+a robust multi-period blood inventory-routing model that considers uncertainty in demand, 
+donation supply, and travel times, while accounting for perishability and supply–demand 
+imbalances. Pouraliakbari Mamaghani et al.[22] developed a fuzzy robust multi-objective 
+Journal Pre-proof
+network design model for blood supply in disaster relief. Their approach uses possibilistic 
+programming to represent epistemic uncertainty and considers system cost, patient waiting-
+related costs, and unmet demand. These studies provide important approaches to uncertainty-
+aware blood supply planning, but they do not establish the same forecasting-to-strategic-design 
+structure examined in the present study. 
+The integration of predictive analytics with supply chain decisions has also received attention 
+beyond the blood supply context. A study published in Supply Chain Analytics combined 
+polylinear regression with a transformer-encoder-extended LSTM architecture for multi-item 
+demand forecasting and evaluated the resulting forecasts through alternative inventory review 
+strategies [23]. Its findings highlight the value of linking predictive models with downstream 
+inventory decisions. Within the BSC literature, Mansur et al. [24]proposed a multi-objective 
+model that maximizes profit and fulfillment rate while minimizing carbon emissions. Their 
+multi-echelon network includes transshipment between regional blood banks to balance 
+inventory, but assumes deterministic demand. Thus, demand uncertainty is not directly 
+represented in the optimization model. 
+These studies help clarify the distinction between the present research and existing approaches. 
+LSTM-based blood demand forecasting has already been investigated, while fuzzy and robust 
+optimization approaches have been applied to blood supply network design and related 
+planning problems. Multi-objective models have also considered economic, service, and 
+environmental performance. Accordingly, the contribution of the present study does not lie in 
+introducing any one of these techniques independently. Rather, it lies in connecting a two-layer 
+LSTM forecasting stage to strategic BSC network design, representing forecasted demand 
+through three separate optimistic, baseline, and pessimistic scenarios, and evaluating the 
+resulting network decisions against cost, shortage, and environmental objectives. Unlike 
+models that use deterministic demand, this structure allows differences among the forecast 
+scenarios to be reflected in the optimization decisions. The model also applies a conservative 
+upper-bound treatment to selected uncertain parameters associated with temporary-center 
+disruptions and environmental emissions. 
+Network flexibility is another important concern in BSC research. Fallahi et al. [25]developed 
+a closed-loop blood supply chain model incorporating transportation flows and quality 
+considerations, and highlighted the economic and environmental benefits of network 
+integration. Hejazi et al. [26]examined closed-loop network design under uncertainty and 
+partial disruptions, emphasizing the importance of flexible network configurations. 
+Momenitabar et al.[27] considered lateral resupply and backup suppliers in a fuzzy robust 
+closed-loop model and demonstrated their potential to reduce shortages and improve economic 
+and environmental performance. These studies focus on specific network structures and 
+flexibility mechanisms, whereas the present study examines how forecasting-based demand 
+scenarios can inform strategic location, allocation, and flow decisions within a unified network 
+design model. 
+Recent research has also addressed more focused tactical and operational problems. Carneiro 
+et al. (2026) developed an optimization framework for scheduling donor invitations and 
+supporting tactical donor allocation [28]. Belfarsi et al. (2025) examined transfusion 
+management and shortage prediction in resource-constrained settings, proposing heuristic 
+matching procedures that account for blood-group compatibility [29]. Abbaszadeh and 
+Hashemi Doulabi (2026) investigated drone-assisted blood collection routing [30]. Although 
+Journal Pre-proof
+these studies address important aspects of blood supply management, their primary decision 
+focus differs from the strategic network design problem considered here. 
+Overall, the literature points to three related but not fully connected areas of research: blood 
+demand forecasting, uncertainty-aware network design, and multi-objective assessment of 
+economic, social, and environmental performance. Previous forecasting studies have improved 
+the prediction of blood demand, but have not necessarily carried differences between forecast 
+scenarios into strategic network design. Conversely, several network design studies have 
+addressed uncertainty, disruptions, or sustainability without directly linking their optimization 
+inputs to an LSTM-based demand forecasting process. In addition, the simultaneous 
+consideration of total cost, blood shortage, and environmental emissions remains important 
+when assessing alternative network configurations. 
+To address these issues, this study develops an integrated predictive-prescriptive framework 
+for strategic BSC network design. The forecasting component uses a two-layer LSTM 
+architecture to generate triangular fuzzy demand estimates, which are represented by 
+optimistic, baseline, and pessimistic scenarios. Each scenario is defuzzified separately and 
+retained as a distinct demand input to the optimization model; therefore, scenario-level 
+differences are considered, although the full triangular fuzzy membership information is not 
+propagated into the model. For temporary-center disruption rates and environmental emission 
+coefficients, the model adopts a conservative treatment based on their upper-bound values. 
+These inputs are incorporated into a tri-objective network design model that minimizes total 
+cost, blood shortage, and environmental emissions. The framework brings strategic facility-
+location decisions together with allocation and blood-flow decisions, allowing the trade-offs 
+among these objectives to be examined within a common planning structure. 
+Table 1: Summary of Previous Studies and Research Gap Identification 
+No Study Main Focus Uncertainty 
+Type / 
+Approach 
+Forecasting / 
+Modeling 
+Method 
+Objectives Solution 
+Method 
+Data Type 
+1 Shibani & 
+Ostovari 
+(2025)[12] 
+Blood network 
+design 
+Multi-objective 
+robust + fuzzy 
+No demand 
+forecasting model 
+Cost + Social Fuzzy goal 
+programming 
+Real data 
+2 Fariman et al. 
+(2024)[14] 
+Flexible 
+network design 
+Scenario 
+analysis 
+No LSTM or 
+neural networks 
+Multi-
+objective 
+(post-disaster 
+recovery) 
+ε-constraint 
+method 
+Simulation 
+3 Zebari et al. 
+(2025)[19] 
+Blood demand 
+forecasting 
+— Hybrid LSTM + 
+XGBoost 
+Forecasting 
+accuracy 
+Python Experimental 
+data 
+4 Salmani et al. 
+(2024)[20] 
+Blood demand 
+forecasting 
+(Iran) 
+— Comparison of 
+ARIMA, 
+Smoothing, 
+LSTM 
+Long-term 
+forecasting 
+(5-year) 
+TensorFlow Historical 
+Iranian data 
+5 Pouraliakbari-
+Mamaghani 
+et al. 
+(2022)[22] 
+Blood network 
+design with 
+social 
+dimensions & 
+congestion 
+Robust multi-
+objective + 
+queuing 
+No demand 
+forecasting 
+Cost + Patient 
+waiting cost + 
+Unsatisfied 
+demand 
+Metaheuristic 
+algorithm 
+Real data 
+Journal Pre-proof
+6 Carneiro et al. 
+(2026)[28] 
+Donor 
+allocation to 
+blood collection 
+sessions 
+Uncertainty in 
+voluntary 
+participation 
+No demand 
+forecasting 
+Maximize 
+invited 
+donors + 
+Geographic 
+compatibility 
+BILP + 
+Greedy 
+method 
+Real 
+Portuguese data 
+7 Belfarsi et al. 
+(2025)[29] 
+Transfusion 
+management & 
+shortage 
+prediction in 
+resource-
+constrained 
+areas 
+Uncertainty in 
+resource 
+availability 
+LSTM, Linear 
+Regression, 
+ARIMA 
+Minimize 
+shortage + 
+Blood type 
+compatibility 
++ Expiration 
+priority 
+Heuristic 
+matching 
+algorithms 
+Historical data 
+8 Abbaszadeh 
+& Hashemi 
+Doulabi 
+(2026)[30] 
+Drone-aided 
+blood collection 
+routing 
+Six-hour time 
+constraint for 
+platelet 
+extraction 
+No demand 
+forecasting 
+Maximize 
+usable blood 
+units 
+Column 
+generation + 
+Memetic 
+algorithm 
+Real data 
+9 Fallahi et al. 
+(2021)[25] 
+Blood network 
+with closed-
+loop structure 
+Uncertainty in 
+quality and 
+flow 
+No demand 
+forecasting 
+Cost + 
+Quality 
+Mixed-
+integer linear 
+programming 
+Real data 
+10 Momenitabar 
+et al. (2022) 
+[27] 
+Sustainable 
+closed-loop 
+network design 
+Fuzzy / Robust No demand 
+forecasting 
+Multi-
+objective 
+GAMS Simulation 
+11 Present 
+Study 
+Forecasting + 
+Sustainable 
+and resilient 
+blood network 
+design 
+Fuzzy 
+scenario-based 
+on LSTM 
+output + Fuzzy 
+robust (three 
+uncertainty 
+sources) 
+Two-layer 
+LSTM with 
+triple scenario 
+output 
+(optimistic–
+baseline–
+pessimistic) 
+Tri-objective 
+(Cost + 
+Shortage + 
+Emissions) 
+NSGA-II Real Fars 
+province data 
++ Disruption 
+simulation 
+3. Problem Statement and Research Innovations 
+Designing a resilient blood supply chain network requires careful coordination of facilities, 
+resources, and blood flows under conditions of uncertainty. The perishable nature of blood, 
+dependence on voluntary donations, and the need for timely delivery make these networks 
+vulnerable to demand fluctuations and operational disruptions. These challenges become more 
+pronounced during emergencies, when demand may increase while the capacity of supply and 
+collection facilities is simultaneously affected. 
+Recent studies have explored the use of machine learning and optimization to address these 
+challenges. Eslami et al. [30]integrated neural network-based demand forecasting with robust 
+optimization for blood supply planning under pre-disaster conditions. Other research has 
+combined machine learning with fuzzy multi-objective optimization to address blood 
+shortages, spoilage, and disruptions[31] . Ghasemi et al. [32]also developed a multi-objective 
+fuzzy mathematical model incorporating machine learning algorithms for blood supply chain 
+planning under disruptions. In addition, previous studies have considered fixed and temporary 
+facilities and represented uncertain parameters through fuzzy approaches in blood supply 
+network design[33] . These contributions demonstrate the growing role of predictive and 
+uncertainty-aware methods in blood supply chain planning. However, the specific way in 
+Journal Pre-proof
+which forecast-based demand scenarios are incorporated into strategic network design, 
+alongside disruption and environmental considerations, remains an important area for further 
+investigation. 
+The present study addresses this issue through an integrated predictive–prescriptive framework 
+that connects two-layer LSTM-based demand forecasting with multi-objective blood supply 
+chain network design. The forecasting stage produces triangular fuzzy demand estimates, 
+represented by optimistic, baseline, and pessimistic scenarios. Each scenario is defuzzified 
+separately and incorporated into the optimization model as a distinct demand input. Thus, 
+differences among the forecast scenarios are reflected in network decisions, although the 
+complete fuzzy membership information is not transferred to the optimization stage. The model 
+also applies a conservative upper-bound treatment to selected uncertain parameters associated 
+with temporary-center disruptions and environmental emissions. 
+The optimization model jointly minimizes total cost, blood shortage, and environmental 
+emissions while addressing strategic facility-location decisions, resource allocation, and blood 
+flows within a unified network structure. NSGA-II is used to generate a set of non-dominated 
+solutions, providing decision makers with alternative network configurations and allowing 
+them to assess trade-offs among the three objectives. 
+Accordingly, the main contribution of this study is not the introduction of LSTM forecasting, 
+fuzzy modeling, or multi-objective optimization as separate techniques. It lies in connecting 
+scenario-based blood demand forecasting to strategic network design and examining its 
+interaction with disruption-related and environmental considerations. This integration provides 
+a common decision-making framework for evaluating the trade-offs between economic 
+efficiency, blood availability, and environmental performance. 
+4. Proposed Methodology and Research Approach 
+Building on the gaps identified in the literature, this study develops a hybrid and data driven 
+framework for the design of a resilient and sustainable blood supply chain network. The 
+proposed approach combines deep learning, fuzzy modeling, and multi objective optimization 
+to support decision-making under multiple sources of uncertainty. Rather than treating demand 
+forecasting and network design as separate tasks, the framework establishes a sequential 
+connection between them, allowing information derived from historical data to directly inform 
+subsequent planning decisions. 
+The methodology consists of three interconnected stages. In the first stage, an LSTM neural 
+network is used to forecast daily blood demand across five cities in Fars province. Instead of 
+generating a single demand estimate, the forecasting process produces three scenarios 
+optimistic, baseline, and pessimistic represented as triangular fuzzy numbers to reflect the 
+uncertainty associated with future demand. In the second stage, these fuzzy outputs are 
+converted into numerical inputs through a weighted defuzzification procedure. This process 
+gives greater importance to the baseline scenario while retaining information from the other 
+possible demand conditions, thereby providing a practical link between the forecasting and 
+optimization components of the framework. In the third stage, the resulting demand 
+information is incorporated into a multi objective mathematical model that jointly addresses 
+strategic facility location, tactical donor allocation and routing, and operational decisions 
+Journal Pre-proof
+related to blood flows, shortages, and environmental impacts. The model simultaneously seeks 
+to minimize total supply chain costs, including fixed, operational, transportation, and shortage-
+related costs, while also minimizing blood shortages at demand centers and transportation 
+related emissions. 
+Given the size and multi-objective nature of the resulting optimization problem, NSGA-II is 
+employed to generate and evaluate Pareto optimal solutions. The performance of the proposed 
+solution approach is subsequently assessed by comparing its results with those obtained from 
+CPLEX for a reduced-scale version of the problem. As illustrated in Figure 1, the overall 
+framework links the learning, uncertainty representation, and optimization stages into a single 
+decision-making process, providing the basis for designing a blood supply network that 
+considers both sustainability and resilience under uncertain operating conditions. 
+ 
+Figure 1: Overall Research Framework 
+4.1 Fuzzy Demand Forecasting Using LSTM 
+Blood demand forecasting was performed using a two-layer Long Short-Term Memory 
+(LSTM) network, which is well suited to capturing temporal dependencies and patterns in time-
+series data [34]. The dataset comprised five years of daily blood demand records from five 
+major blood transfusion centers in Fars Province, Iran. To account for the sequential nature of 
+demand, the observations were arranged into overlapping input sequences of 15 consecutive 
+days, with the following 15 days considered as the forecasting horizon. Thus, each sample 
+consisted of 15 days of historical demand used to predict demand over the subsequent 15-day 
+period. 
+The forecasting network consisted of two LSTM layers with 64 and 32 memory cells, 
+respectively. A Dropout layer with a rate of 0.2 was placed after the first LSTM layer to reduce 
+overfitting and improve the model's generalization capability. The second LSTM layer was 
+connected to a fully connected output layer, whose structure was defined to accommodate the 
+15-day forecasting horizon and the scenario-based triangular fuzzy demand estimates. 
+Accordingly, the model generated lower, middle, and upper values for each of the optimistic, 
+baseline, and pessimistic demand scenarios. 
+Journal Pre-proof
+Model performance was evaluated using a rolling-window validation approach, which 
+preserves the chronological order of observations and is commonly used in time-series 
+forecasting [35]. Rather than randomly dividing the dataset into training and testing samples, 
+the model was trained on successive historical periods and evaluated on the observations 
+immediately following each training period. The evaluation window was then shifted forward, 
+and the process was repeated across subsequent periods. This approach provides a more 
+realistic assessment of forecasting performance because the model is evaluated on observations 
+that occur after the data used for training. It also reflects the sequential nature of operational 
+forecasting, in which newly available observations can be incorporated into subsequent model 
+updates. 
+The network was trained using the Adam optimizer and mean squared error (MSE) as the loss 
+function. The training process was conducted for 100 epochs with a batch size of 16. The 
+combination of the two-layer architecture, Dropout regularization, and chronological 
+validation was intended to support reliable learning of demand patterns while limiting 
+overfitting. The resulting 15-day fuzzy demand forecasts were then passed to the optimization 
+model for use in the subsequent network design and decision-making process. 
+ 
+Table 2: Statistical Characteristics of Daily Blood Demand Data by Center (Blood Units per Day) 
+Center Records Mean Std. Dev. Min Max CV (%) 
+Shiraz 1,825 124.7 38.2 52 241 30.6 
+Marvdasht 1,825 72.3 21.4 28 138 29.6 
+Jahrom 1,825 56.8 17.9 19 112 31.5 
+Fasa 1,825 43.5 14.6 15 94 33.6 
+Lar 1,825 35.2 12.1 12 78 34.4 
+Analysis of the five year blood demand data shows considerable day to day variability, with 
+coefficients of variation ranging from 29.6% to 34.4%. The demand series also exhibits a clear 
+seasonal structure. In particular, demand tends to increase during the final months of the year 
+and the beginning of the following year, which coincides with the Nowruz holiday period. 
+Since these seasonal effects are already reflected in the historical observations, they are not 
+introduced as separate explanatory variables. Instead, the LSTM model learns such recurring 
+patterns directly from the temporal structure of the data. A relatively mild upward trend can 
+also be observed over the five year period. Events such as pandemics, natural disasters, and 
+sudden demand shocks are likewise not represented as independent input variables. Their 
+effects are embedded in the historical series and therefore enter the learning process through 
+the corresponding observations and deviations. The presence of these nonlinear temporal 
+patterns and irregular fluctuations provides a strong rationale for using an LSTM based 
+forecasting model. 
+The LSTM model directly generates three fuzzy scenarios (optimistic, baseline, and 
+pessimistic) through the training process, each defined as a triangular fuzzy number comprising 
+Journal Pre-proof
+three components: lower bound (L), middle value (M), and upper bound (U). For direct training 
+of fuzzy numbers, three-point training labels are constructed as follows: First, for each center 
+and each specific day, the mean and standard deviation of multi-year historical data are 
+calculated. Then, using control coefficients α and β, three scenarios are defined. The baseline 
+scenario represents the historical mean. From an operational perspective in a blood supply 
+chain, the pessimistic scenario reflects adverse conditions(such as natural disasters, epidemics, 
+or other emergencies) where blood demand surges above the historical average. Therefore, the 
+upper bound (U) is constructed by adding the product of β and the standard deviation to the 
+mean (M + β×σ). Conversely, the optimistic scenario represents favorable conditions where 
+demand falls below the baseline, so the lower bound (L) is constructed by subtracting the 
+product of α and the standard deviation from the mean (M − α×σ). The middle value for all 
+three scenarios remains the historical mean[36]. 
+The coefficients α and β are not chosen arbitrarily; they were calibrated through a combination 
+of historical data dispersion analysis and a preliminary sensitivity check across the 
+conventional range. To ensure empirical validity, the resulting pessimistic-optimistic intervals 
+were evaluated against the actual historical daily demand for each center. The coefficients were 
+adjusted iteratively until the constructed fuzzy bands consistently enveloped the observed 
+demand fluctuations across all five centers, meaning that the extreme historical values were 
+adequately covered by the upper and lower bounds. This calibration ensures that the fuzzy 
+intervals remain anchored to real demand variability rather than to an arbitrary spread, while 
+avoiding unnecessary conservatism in the downstream optimization model. 
+The LSTM model is not intended to simply reproduce the statistical properties used to construct 
+these labels. Rather, it learns the temporal relationship between historical demand patterns and 
+the corresponding fuzzy demand values. Through this process, the model can capture nonlinear 
+dependencies, recurring seasonal behavior, and temporal fluctuations that may not be 
+adequately represented by the mean and standard deviation alone. Consequently, the mean and 
+standard deviation determine the statistical structure of the training labels, whereas the LSTM 
+determines how the fuzzy demand values evolve over time for each center. The coefficients α 
+and β serve only to regulate the width of the uncertainty interval, while the actual prediction of 
+the three fuzzy scenarios is performed by the trained neural network based on the temporal 
+information contained in the input data. 
+Finally, since the network predicts the three components independently, there is a theoretical 
+risk that the output for a given day could violate the intended ordering (i.e., L ≤ M ≤ U). To 
+prevent this, a simple post-processing step is applied to the network output before 
+defuzzification: if a predicted triplet does not satisfy this ordering, the three values are 
+reordered accordingly. This safeguard ensures that the optimistic, baseline, and pessimistic 
+scenarios consistently preserve their intended ranking(where the pessimistic scenario always 
+carries the highest demand burden and the optimistic scenario the lowest) and that no illogical 
+demand scenario enters the robust optimization model. 
+Because the subsequent mathematical optimization model requires deterministic numerical 
+inputs, the fuzzy forecasts must be converted into crisp demand values before they can be 
+Journal Pre-proof
+incorporated into the optimization framework. This study therefore applies a weighted 
+defuzzification method to the triangular fuzzy numbers. The method assigns different weights 
+to the lower, middle, and upper components of the fuzzy number and combines them into a 
+single representative demand value. This approach is particularly relevant in the present context 
+because the relative importance assigned to different parts of the uncertainty range can be 
+adjusted according to the decision making requirements of the blood supply chain. 
+In a blood supply chain, the consequences of insufficient supply are considerably more critical 
+than those associated with excess inventory. A shortage can directly affect the ability of 
+healthcare facilities to meet patients' needs, whereas surplus supply primarily results in 
+additional handling, storage, and potential wastage costs. For this reason, the optimization 
+framework should place greater emphasis on demand conditions that represent higher supply 
+requirements. From a robust optimization perspective, this corresponds to assigning greater 
+importance to the upper end of the fuzzy demand range. Increasing the weight assigned to the 
+upper bound shifts the resulting deterministic demand toward a more conservative value and 
+consequently encourages network decisions that provide greater protection against potential 
+shortages[37]. 
+ 
+ )1( 
+3 3w = ,
+2 2w = ,
+1 1w = 
+This weighted defuzzification procedure has also been applied in supply chain design problems 
+as a practical approach for transforming fuzzy information into deterministic decision data[38]. 
+An important advantage of the method is that it does not disregard the uncertainty range when 
+producing the final numerical value. Instead, the relative contribution of the lower, middle, and 
+upper values remains explicitly reflected in the defuzzified demand. This provides greater 
+flexibility in representing different attitudes toward uncertainty within the subsequent 
+optimization model. 
+To examine the sensitivity of the optimization results to the selected weights, three weighting 
+configurations were considered. The baseline configuration uses w₁ = 1, w₂ = 2, and w₃ = 3. 
+A more conservative configuration was then examined by increasing the weight of the upper 
+bound to w₃ = 4 while keeping w₁ = 1 and w₂ = 2. Finally, an optimistic configuration was 
+considered using equal weights of w₁ = 2, w₂ = 2, and w₃ = 2. The comparison produced a 
+consistent response in the model outcomes. Under the optimistic configuration, the defuzzified 
+demand decreases and the resulting shortage increases by approximately 35%. In contrast, the 
+conservative configuration increases the defuzzified demand and reduces the final shortage by 
+approximately 50%, while total cost increases by about 4%. 
+Despite these changes in the magnitude of the results, the overall direction of the results and 
+the trade offs among the three objectives remain unchanged across the weighting 
+configurations. This indicates that the model is not overly sensitive to moderate changes in the 
+defuzzification weights. Based on these results, the weighting scheme of (1, 2, 3) was adopted 
+as a reasonable compromise between shortage protection and economic efficiency. The 
+defuzzified 1 2 3
+1 2 3
+w L w M w UD w w w  +  + = ++
+Journal Pre-proof
+selection was guided by three considerations. First, it is consistent with the conservative 
+orientation of robust optimization, which is particularly appropriate for a critical blood supply 
+network where shortage reduction is a primary concern. Second, it is consistent with the views 
+expressed by experts from the provincial blood transfusion organization during semi structured 
+interviews, where ensuring sufficient supply under crisis conditions was identified as a major 
+priority. Third, the initial sensitivity analysis indicated that the weighting scheme (1, 2, 3) 
+provides a suitable balance between reducing shortages and controlling the total cost of the 
+network. 
+4.2 Mathematical Modeling of Blood Supply Chain 
+Developing a mathematical model for the blood supply chain network requires a clear 
+representation of the main components and their relationships. In the proposed model, 
+robustness is addressed by considering three fuzzy demand realizations, represented by the 
+lower, middle, and upper values (L, M, U), together with the possibility of disruption at 
+temporary centers and the environmental effects associated with transportation and operational 
+activities. The resulting formulation is designed so that the network decisions remain the same 
+across the considered demand scenarios, while the relevant constraints are required to remain 
+feasible under each scenario. 
+The model is structured around three fundamental elements: sets, parameters, and decision 
+variables. The sets define the entities and dimensions of the network, including permanent 
+healthcare facilities such as hospitals and blood donation centers, fixed centers, temporary 
+centers, donor locations, and planning periods. Parameters describe the quantitative 
+characteristics of the system and are obtained from the available operational and empirical data. 
+Decision variables, in turn, represent the strategic and tactical decisions made within the 
+network, including facility selection, blood collection, allocation, transportation, and inventory 
+decisions. Together, these components provide the mathematical structure required to represent 
+the operational characteristics of the blood supply chain and to analyze network decisions under 
+demand uncertainty and potential disruptions. 
+Table 3: Sets 
+Characteristics Description Notation 
+Capable of collecting blood from donors, 
+new fixed centers, temporary centers, and 
+main hub 
+Permanent centers: Set of permanent 
+centers such as hospitals or blood 
+transfusion centers 
+ℳ={m1,m2,…,mr} 
+Capable of collecting blood from donors 
+and temporary centers, and transferring to 
+permanent centers 
+New fixed centers (e.g., kiosks): Set of 
+potential locations for establishing fixed 
+blood collection centers 
+𝒦 ={k1,k2,...,km} 
+Capable of collecting blood from donors 
+and transferring to fixed or permanent 
+centers 
+Temporary centers: Set of locations 
+available for temporary deployment 
+𝒥 ={j1,j2,...,jn} 
+Categorization of donors based on 
+demographic and geographic characteristics 
+Donor groups ℒ ={l1,l2,...,lp} 
+Planning periods Time horizon T ={t1,t2,...,tq} 
+Possible demand states: optimistic, baseline, 
+pessimistic 
+Scenarios 𝒮 ={s1,s2,s3} 
+Table 4: Coefficients 
+Description Notation 
+Pollution emission coefficient per unit-kilometer α 
+Journal Pre-proof
+Emission coefficient from disposing each unit of expired blood ϵ 
+Large number 
+ 
+Table 5: Cost Parameters 
+Notation Type Description 
+𝐶𝑘 𝑓𝑖𝑥 Fixed costs Fixed cost of establishing fixed center k 
+𝐶𝑗 𝑡𝑒𝑚𝑝 Fixed costs Operational cost of temporary center at location j per time period 
+𝑀𝑘 Fixed costs Periodic maintenance cost of fixed center k 
+𝑐𝑗𝑚 𝑡𝑟𝑎𝑛𝑠 Transportation and collection costs Transportation cost per unit of blood from temporary center j to permanent center or 
+hospital m 
+𝑐𝑗𝑘 𝑡𝑟𝑎𝑛𝑠 Transportation and collection costs Transportation cost per unit of blood from temporary center j to fixed center k 
+𝑐𝑘𝑚 𝑡𝑟𝑎𝑛𝑠 Transportation and collection costs Transportation cost per unit of blood from fixed center k to permanent center or 
+hospital m 
+𝑐𝑘𝑙 𝑐𝑜𝑙𝑙 Transportation and collection costs Collection cost of blood from donor group l at fixed center k 
+𝑐𝑗𝑙 𝑐𝑜𝑙𝑙 Transportation and collection costs Collection cost of blood from donor group l at center j 
+𝑐𝑚𝑙 𝑐𝑜𝑙𝑙 Transportation and collection costs Collection cost of blood from donor group l at center m 
+𝜋𝑗 𝑡 Penalty costs Shortage cost per unit of blood at center j in period t 
+wasteC
+ 
+Penalty costs Cost per unit of expired blood 
+𝐶𝑗 𝑚𝑜𝑣𝑒 Relocation costs Cost of relocating temporary center j from one location to another per period 
+Table 6: Operational Parameters 
+Notation Type Description Notation Type Description 
+𝜂𝑗 𝑡 Capacity and 
+demand 
+Blood collection capacity of 
+temporary center j in period t 
+𝜃𝑠 Probabilities Probability of 
+scenario s occurrence 
+𝐷𝑚𝑠𝑡 Capacity and 
+demand 
+Blood demand at 
+center m under scenario s in 
+period t 
+𝜌𝑗 𝑡 Probabilities Disruption probability of center j in 
+period t 
+𝛿𝑗 𝑡 Capacity and 
+demand 
+Disruption rate of capacity at 
+center j in period t 
+B Constraints Total budget available for 
+establishing centers and operations 
+𝐸𝑙 𝑡 Capacity and 
+demand 
+Maximum collectable blood 
+from donor group l in period t 
+𝐵𝑚𝑎𝑖𝑛 Constraints Total budget for maintaining fixed 
+centers 
+𝐶𝑗𝑚 𝑟𝑜𝑢𝑡𝑒 Capacity and 
+demand 
+Maximum blood quantity 
+transportable on a route 
+𝐵𝑐𝑡 Constraints Total transportation budget 
+ν Capacity and 
+demand 
+Minimum percentage of 
+center capacity utilization 
+γ Constraints Maximum permissible number of 
+temporary center relocations per 
+period 
+μ Capacity and 
+demand 
+Minimum percentage of 
+collected blood that must be 
+dispatched 
+𝜏𝑡 Constraints Minimum number of temporary 
+centers required in period t 
+𝑁𝑚𝑎𝑥 Capacity and 
+demand 
+Maximum donor groups 
+assignable to one center 
+𝛽 Constraints Minimum percentage of strategic 
+reserve relative to expected 
+demand 
+𝑑𝑗𝑙 Distance and 
+coverage 
+Distance between donor 
+group l and temporary center j 
+𝑍𝑚𝑎𝑥 Constraints Maximum allowable blood storage 
+age in terms of time periods 
+𝑑𝑗𝑚 Distance and 
+coverage 
+Distance between temporary 
+center j and permanent 
+center m 
+𝐼𝑘𝑡 Constraints Blood inventory at fixed center k at 
+the end of period t 
+𝑑𝑗𝑘 Distance and 
+coverage 
+Distance between temporary 
+center j and fixed center k 
+Imt Constraints Blood inventory at center m at the 
+end of period t 
+𝑑𝑘𝑚 Distance and 
+coverage 
+Distance between fixed 
+center k and permanent 
+center m 
+Omt Constraints Quantity of expired blood at 
+center m at the end of period t 
+𝑅𝑗𝑙 Distance and 
+coverage 
+Maximum coverage radius for 
+donor group 
+Okt Constraints Quantity of expired blood at fixed 
+center k at the end of period t 
+𝑆𝑚𝑖𝑛 Distance and 
+coverage 
+Minimum permissible 
+distance between centers to 
+avoid service concentration 
+𝑆𝑚𝑠𝑡 Shortage Blood shortage at healthcare 
+center m in period t under 
+scenario s 
+Journal Pre-proof
+𝑡𝑗𝑚 Transportation Blood transportation time 
+from j to m 
+𝑡𝑚𝑎𝑥 Transportati
+on 
+Maximum permissible 
+transportation time to prevent 
+spoilage 
+Table 7: Strategic and Tactical Variables 
+Notation Type Description 
+𝑦𝑘 Binary 1 if fixed center k is established; 0 otherwise 
+𝑤𝑗 𝑡 Binary 1 if temporary center j is active in period t; 0 otherwise 
+𝑧𝑗𝑙 𝑡 Binary 1 if donor group l is assigned to center j in period t; 0 otherwise 
+𝑧𝑘𝑙 𝑡 Binary 1 if donor group l is assigned to new fixed center k in period t; 0 otherwise 
+𝑧𝑚𝑙 𝑡 Binary 1 if donor group l is assigned to permanent center m in period t; 0 otherwise 
+𝑣𝑗𝑗′ 𝑡 Binary 1 if temporary center j is relocated to location ′j′ in period t; 0 otherwise 
+𝐻𝑚 Binary 1 if permanent center m is the main hub; 0 otherwise 
+Table 8: Flow Variables 
+Notation Type Description 
+𝑥𝑗𝑚 𝑡 Continuous Quantity of blood transferred from temporary center j to fixed center m in period t 
+𝑥𝑗𝑘 𝑡 Continuous Quantity of blood transferred from temporary center j to permanent center k in period t 
+𝑥𝑘𝑚 𝑡 Continuous Quantity of blood transferred from permanent center k to fixed center m in period t 
+𝑞𝑗 𝑡 Continuous Quantity of blood collected at temporary center j in period t 
+𝑞𝑘 𝑡 Continuous Quantity of blood collected at fixed center k in period t 
+𝑞𝑚 𝑡 Continuous Quantity of blood collected at permanent center m in period t 
+mm
+th 
+ 
+Continuous Quantity of blood transferred from permanent center m to permanent center m′ in period t 
+Based on these definitions and assumptions, the mathematical model is formulated as follows: 
+1min fix temp t move t k k k k j j j jj
+k k t j t j t j
+coll t t coll t t coll t t
+jl jl l kl kl l ml ml l
+j l t k l t m l t
+trans t trans
+jm jm jk
+j m t k t
+Z C y y C w C v
+c z E c z E c z E n
+c
+M
+xc
+
+       
+        
+   
+= + + + 
+
++ + +
+++
+    
+  
+ 
+t trans t trans t
+jk km km
+j k m
+m
+t
+mm
+m t m t
+t t t waste
+jt
+m
+j j k mt
+j t k t m
+x c x n c h
+q c O O
+
+
+     
+
+
+   
+++
++  ++ 
+   
+  
+ 
+(2) 
+2min S t mt
+m M t T
+ZS
+
+= 
+ 
+)3( 
+ 
+3min t t t jm jm jk jk km km kt mt
+j m t j k t k m t t k t m
+Z d x d x d x O O
+            
+= + + + +     
+ 
+ (4) 
+St: 
+,,t t t t t jm km m ms ms
+jk
+x x q S D m t s
+
++ + + =    
+ 
+)5(
+ 
+.,t kt mt ms
+k m m
+I I D t s
+  
++      
+ 
+)6(
+ 
+(1 ) ,t t t j j jq j t −   
+ 
+)7(
+ 
+Journal Pre-proof
+,tt k k kq y k t   
+ 
+)8( 
+,t t t j jl l
+l
+q z E j t
+
+=   
+ 
+)9( 
+,t t t k kl l
+l
+q z E k t
+
+=   
+ 
+)10(
+ 
+,,t route jm jmx C j m t    
+ 
+)11(
+ 
+,,t route jk jkx C j k t    
+ 
+)12( 
+,,t route km kmx C k m t    
+ 
+)13( 
+,t t t jm jk j
+mk
+x x q j t
+
++    
+ 
+)14( 
+tt
+j
+j
+wt
+
+  
+ 
+)15(
+ 
+(1 ) , ,t t t t jm jk j jx x q j m t −    +
+ 
+)16(
+ 
+1,t t t jl kl ml
+j k m
+z z z l t
+  
++ +      
+ 
+)17(
+,,t jl jlz R j l t    
+ 
+)18(
+ 
+,,t kl klz R k l t    
+ 
+)19(
+ 
+,,t ml mlz R m l t    
+ 
+)20(
+ 
+max ,t jl
+l
+z N j t
+
+   
+ 
+)21(
+ 
+max ,t kl
+l
+z N k t
+
+   
+ 
+)22(
+ 
+max ,t ml
+l
+z N m t
+
+   
+ 
+)23(
+ 
+min ,,t jm jd S w j m t     
+ 
+)24(
+ 
+min ( 1) , ,t jk j kd S w y j k t  + −    
+ 
+)25(
+ 
+min ,km kd S y k m    
+ )26( 
+1
+,
+,t t t j j j j
+j j j
+w w v j t− 
+
+ +   
+ 
+)27( 
+t
+jj
+jj
+vt
+
+  
+ 
+)28( 
+1 ,,tt jj jv w j j t−     
+ 
+)29( 
+max ,jmt t j m   
+ (30) 
+max ,jkt t j k   
+ )31( 
+max ,kmt t k m   
+ 
+)32(
+ 
+,,tt jm jx Mw j m t    
+ 
+)33( 
+,,tt jk jx Mw j k t    
+ 
+)34( 
+Journal Pre-proof
+,,t km kx y m M k t    
+ 
+)35( 
+fix temp t move t
+k k j j j jj
+k j t j t j
+C y C w C v B
+     
++ + 
+
+   
+ 
+)36(
+ 
+coll t t coll t t coll t t
+jl jl l kl kl l ml ml l
+j l t k l t m l t
+trans t trans t trans t
+jm jm jk jk km km ct
+j m t j k t k m t
+c z E c z E c z E n
+c x c x c x n B
+        
+        
+++
++ + + 
+  
+  
+ 
+)37( 
+k k main
+k
+M y B
+
+
+ 
+)38(
+ 
+, , 1 , ,t t t k t k t k jk km k t
+jm
+I I q x x O k t−
+
+= + + − −   
+ 
+)39( 
+, , 1 , , , ,t t t t t t t m t m t m jm km m m ms ms mm m t
+j k m m
+I I q x x h D S h O m m t s−
+   
+= + + + + − +   − −   
+ 
+ (40) 
+max
+,
+max(1, 1)
+,
+t
+k t k jk
+t Z j
+I q x k t
+= − + 
+ +   
+
+
+ 
+)41( 
+max
+,
+max(1, 1)
+,
+t
+m t m jm km
+t Z j k
+I q x x m t  
+= − +  
+ + +   
+
+  
+ 
+)42( 
+,,, , , , , , , , 0,
+,,
+,
+, , , ,
+)
+,
+, , (t t t t t t t t t jm jk km j k m ms kt mt k mt m mmmt m mx x x q q q S I I O O h h H H
+j k m m l t s m m
+M +
+       
+ 
+ )43(
+ 
+, , , , , {0,1} , , , , , ,,t t t t t t m mk j jl kl l jj my w z z z v h j j k m m l t        
+ 
+)44( 
+Given the critical role of the blood supply network and the potential consequences of 
+disruptions, a conservative treatment of operational uncertainty is required. Accordingly, the 
+proposed model adopts a worst case robustification approach, in which network design 
+decisions are assessed against the most severe disruption conditions considered in the analysis. 
+A network configuration that remains feasible under such conditions is expected to maintain 
+an acceptable level of performance when disruption is less severe. This provides a conservative 
+basis for evaluating network resilience and supports decisions that are less sensitive to adverse 
+operating conditions. 
+Within this framework, the disruption rate is represented by a triangular fuzzy number to 
+account for the uncertainty associated with the severity of disruptions. To incorporate the risk 
+averse perspective into the mathematical formulation, the upper bound of the fuzzy disruption 
+rate is considered as the effective disruption level. This value represents the highest disruption 
+intensity considered within the defined uncertainty range and therefore provides the basis for 
+the worst case assessment of the network. 
+The fuzzy disruption rate is defined as follows: 
+( , , )t t t t j j j jL M U =
+ (45) 
+With this approach, the disruption rate is transformed into a deterministic but conservative 
+parameter defined as: 
+Journal Pre-proof
+tt
+jjU =
+ (46) 
+Applying this value in the model ensures that all calculations related to capacity and costs 
+resulting from disruption are based on the most severe reduction in center efficiency. Since the 
+disruption rate only appears in certain key model relationships, the structural change is limited 
+to rewriting these relationships. 
+In the first objective function of the base model, the cost associated with disruption effects was 
+defined as ∑𝑗,𝑡 𝜋𝑗 𝑡𝛿𝑗 𝑡𝑞𝑗 𝑡 By substituting the fuzzy robust disruption rate, this term is modified 
+as: 
+,
+t t t
+j j j
+jt
+Uq
+ (47) 
+Similarly, the effective capacity constraint, defined in the base model as: 
+𝑞𝑗 𝑡 ≤ (1 − 𝛿𝑗 𝑡)𝜂𝑗 𝑡∀𝑗, 𝑡 (48) 
+is rewritten by applying the fuzzy robust value for the disruption rate as: 
+𝑞𝑗 𝑡 ≤ (1 −
+t
+jU ) 𝜂𝑗 𝑡 ∀𝑗, 𝑡 (49) 
+Furthermore, in addition to uncertainty arising from temporary center disruptions, two other 
+key parameters are modeled using a similar fuzzy robust approach due to their uncertain nature 
+and dependence on environmental, operational, and human factors: 
+1. Transportation pollution emission coefficient (α): This coefficient depends on factors such 
+as fleet type, fuel quality, and road conditions, exhibiting significant fluctuations in practice. 
+Therefore, it is modeled as a triangular fuzzy number, with its upper bound applied as the 
+pessimistic scenario in the third objective function. 
+2. Emission coefficient from disposing expired blood (ϵ): This coefficient depends on the 
+disposal method, equipment type, and energy consumption, modeled as a triangular fuzzy 
+number. The upper bound of this fuzzy number represents the worst-case environmental 
+conditions and is applied in the third objective function. 
+Thus, following the integrated approach of the model, the upper bounds of all fuzzy numbers 
+are adopted as the pessimistic and conservative values serving as the basis for decision-making. 
+The treatment of uncertainty in the proposed model follows a hybrid approach that 
+distinguishes between demand variability and uncertainty in disruption and environmental 
+parameters. Specifically, the demand forecasts generated by the LSTM model are represented 
+through three scenarios(optimistic, baseline, and pessimistic) and incorporated into the 
+optimization model through the scenario-dependent demand parameter (
+mtsD ). Accordingly, 
+the demand-balance constraints are evaluated for each (
+sS ), while the network design and 
+operational decisions are maintained consistently across the considered scenarios. This 
+Journal Pre-proof
+structure enables the model to account for variations in forecasted demand without reducing 
+the three demand conditions to a single representative scenario. 
+For temporary-center disruptions, the uncertain disruption rate is represented by a triangular 
+fuzzy number, and its upper bound is used as the effective disruption level in the mathematical 
+formulation. This choice is consistent with the structure of the model, in which the disruption 
+rate affects both the disruption-related operational cost and the effective capacity of temporary 
+centers. In particular, the capacity constraint is evaluated under the most adverse disruption 
+level, as expressed by the existing constraint in the model. A similar conservative treatment is 
+applied to the environmental parameters (
+ ) and (
+ ), representing transportation-related 
+emissions and emissions from the disposal of expired blood, respectively. Their upper bounds 
+are incorporated into the third objective function to account for the adverse environmental 
+conditions considered in the analysis. 
+The overall treatment of these uncertain parameters can be summarized as follows: 
+, , ; (1 ) , , ,U U U jt jt jt jt jtq j t s S     = = =  −  
+ (50) 
+where the superscript (U) denotes the upper bound of the corresponding triangular fuzzy 
+parameter. Thus, the proposed formulation combines scenario-dependent demand 
+representation with a conservative, worst-case treatment of temporary-center disruption and 
+environmental emission coefficients. This distinction provides a consistent basis for evaluating 
+network performance under the demand conditions and adverse parameter realizations 
+considered in the model. 
+5. Computational Results and Pareto Front Analysis 
+For each center and each day, three triangular fuzzy demand values were constructed to 
+represent the optimistic, baseline, and pessimistic scenarios. The lower, middle, and upper 
+values of each triangular fuzzy number were determined using the mean and standard deviation 
+of the corresponding multi year historical demand observations. This procedure allows the 
+variability observed in the historical data to be reflected explicitly in the demand forecasts. 
+Table 9 provides an illustrative example of the resulting fuzzy demand values for a selected 
+day at the Shiraz center. 
+Table 9: Fuzzy Numbers for Scenarios 
+Scenario Lower Bound 
+()s
+ta Middle Value 
+()s
+tm Upper Bound 
+()s
+tb Defuzzified Value 
+Optimistic 87.6 89.6 95.3 92.17 
+Baseline 89.5 95.3 97.6 95.48 
+Pessimistic 98.6 100.8 105.6 102.83 
+Following the generation of triangular fuzzy demand estimates, the defuzzification procedure 
+was applied to obtain crisp demand values for use in the optimization model. While Table 9 
+illustrates the triangular fuzzy demand estimates for one separately selected day at the Shiraz 
+center, Table 10 presents the corresponding defuzzified demand forecasts for the same center 
+across the 15-day forecasting horizon. 
+Table 10: Defuzzified Demand Values for Shiraz Center 
+Day Optimistic Baseline Pessimistic Day Optimistic Baseline Pessimistic 
+Journal Pre-proof
+1 95.83 100.83 107.50 9 112.26 118.12 125.93 
+2 97.89 102.99 109.80 10 114.32 120.28 128.23 
+3 99.94 105.15 112.11 11 116.37 122.44 130.54 
+4 101.99 107.32 114.41 12 118.42 124.60 132.84 
+5 104.05 109.48 116.71 13 120.48 126.76 135.14 
+6 106.10 111.64 119.02 14 122.53 128.92 137.45 
+7 108.15 113.80 121.32 15 124.58 131.08 139.75 
+8 110.21 115.96 123.62 — — — — 
+Following the application of the LSTM model to the actual demand data collected from five 
+blood transfusion centers in Fars province, its forecasting performance was assessed using the 
+root mean square error (RMSE) and mean absolute percentage error (MAPE). To provide a 
+benchmark for the evaluation, the results were compared with those obtained from the classical 
+ARIMA model under the same data and evaluation conditions. As reported in Table 11, the 
+LSTM model achieves lower forecasting errors than ARIMA across all five centers. The 
+proposed model also yields an average MAPE of approximately 4.42%, indicating a high level 
+of forecasting accuracy and suggesting that the model provides sufficiently reliable demand 
+estimates for operational planning and subsequent supply chain decision making. 
+Table 11: Forecasting Accuracy Comparison of LSTM and ARIMA Models Across Centers 
+Center Model RMSE MAPE (%) 
+Shiraz LSTM 2.26 4.78 
+ARIMA 3.47 6.91 
+Marvdasht LSTM 1.91 4.63 
+ARIMA 2.98 6.12 
+Jahrom LSTM 1.64 4.26 
+ARIMA 2.73 5.88 
+Fasa LSTM 1.42 4.31 
+ARIMA 2.56 5.73 
+Lar LSTM 1.28 4.12 
+ARIMA 2.37 5.65 
+After solving the proposed model with the NSGA II algorithm using real data from Fars 
+province, a set of Pareto optimal solutions was obtained. The resulting solutions illustrate the 
+trade offs among the three main objectives of the model, namely total cost, blood shortage, and 
+environmental emissions. Each Pareto solution corresponds to a different configuration of the 
+blood supply network and reflects a particular balance among these competing objectives. 
+Therefore, selecting the final solution is not solely a computational issue and requires 
+consideration of managerial priorities and practical implementation requirements. 
+The NSGA II parameters were determined through a combination of preliminary computational 
+experiments and recommendations reported in previous studies on supply chain network 
+design.[38] A population size of 120 individuals, a maximum of 250 generations, and a 
+crossover probability of 0.9 were selected based on the observed computational performance. 
+These settings provided a suitable balance between maintaining diversity in the population and 
+achieving convergence toward the Pareto front. The mutation probability was defined 
+adaptively as 1/L, where L denotes the chromosome length. This formulation helps maintain 
+sufficient population diversity during the early stages of the search while allowing more 
+focused exploration of promising regions as the algorithm progresses. The termination 
+condition was based on two criteria: reaching the maximum number of generations or 
+observing no improvement in the Pareto front for 50 consecutive generations. The overall 
+parameter selection procedure was consistent with commonly used practices for evaluating and 
+implementing metaheuristic algorithms in supply chain network design. 
+Journal Pre-proof
+A feasibility checking procedure was incorporated into each iteration of the NSGA II algorithm 
+to prevent infeasible solutions from remaining in the population.[40] Each newly generated 
+solution was examined against the model constraints, including facility capacity, material flow, 
+shortage limits, the number of active centers, and temporary center relocation requirements. 
+Solutions that violated these constraints were either discarded or modified through a repair 
+operator that moved them toward the nearest feasible solution. As a result, only feasible 
+solutions were retained in the population throughout the optimization process. This procedure 
+ensures that the Pareto solutions reported by the algorithm satisfy the operational and structural 
+requirements of the proposed blood supply network. 
+Table 12: Final Set of Pareto Solutions Generated by NSGA-II 
+Solution Total 
+cost 
+Blood 
+shortage 
+Emissions Normalized 
+cost 
+Normalized 
+shortage 
+Normalized 
+emissions 
+Chebyshev 
+distance 
+1 39,200 1 1,020 1.000 0.000 1.000 1.000 
+2 37,500 2 960 0.833 0.059 0.829 0.833 
+3 36,000 3 900 0.686 0.118 0.657 0.686 
+4 34,200 7 840 0.510 0.353 0.486 0.510 
+5 32,000 11 780 0.294 0.588 0.314 0.588 
+6 30,500 14 725 0.147 0.765 0.157 0.765 
+7 29,000 18 670 0.000 1.000 0.000 1.000 
+The obtained results reveal a positive relationship between total cost and environmental 
+emissions. Solutions associated with higher total costs generally involve greater transportation 
+activity and higher logistical requirements, which in turn lead to increased emissions. In 
+contrast, both the cost and shortage objectives and the emissions and shortage objectives 
+exhibit an inverse relationship. Reducing blood shortages typically requires the allocation of 
+additional resources and greater transportation activity to maintain adequate supply across the 
+network. Consequently, solutions that achieve lower shortage levels tend to incur higher costs 
+and generate greater environmental emissions. 
+All solutions forming the Pareto front were subsequently evaluated against the main 
+operational and structural constraints of the model, including facility capacity, material flow, 
+transportation requirements, the minimum and maximum number of active centers, and 
+temporary center relocation constraints. The feasibility assessment showed that none of the 
+generated solutions exceeded the capacity of the selected centers. In addition, the shortage level 
+remained below the maximum allowable threshold established by the blood transfusion 
+organization for every Pareto solution. Therefore, all solutions retained on the final Pareto front 
+satisfy the model constraints and can be considered feasible alternatives for practical 
+implementation within the blood supply network. Journal Pre-proof
+ 
+Figure 2: Pareto Front Diagram 
+ 
+To identify the preferred network configuration from the obtained Pareto solutions, the ideal 
+point approach was employed. Since the three objective functions(total cost, blood shortage, 
+and environmental emissions)are expressed in different units and have different numerical 
+ranges, min–max normalization was first applied to make their values comparable. The 
+normalized value of objective (j) for solution (i) was calculated as follows: 
+min
+ij jnorm
+ij max min
+jj
+fff ff −= −
+ (51) 
+where (
+ijf ) denotes the value of objective (j) for solution (i), and (
+min
+jf ) and (
+max
+jf ) represent 
+the minimum and maximum values of the corresponding objective among the obtained Pareto 
+solutions, respectively. As all three objectives are minimization objectives, a normalized value 
+closer to zero indicates better performance[41]. 
+Following normalization, the ideal point was defined by combining the best observed value of 
+each objective. The Chebyshev distance was then used to evaluate the deviation of each Pareto 
+solution from this reference point. This measure considers the maximum normalized deviation 
+across the objective functions and is expressed as: 
+x {}ma norm i j J ijDf =
+ (52) 
+where (
+iD ) denotes the Chebyshev distance of solution (i) from the ideal point, and (J) 
+represents the set of objective functions. The solution with the smallest Chebyshev distance is 
+selected because it minimizes the maximum deviation from the ideal performance across the 
+objectives[42]. Applying this criterion to the seven Pareto solutions identified Solution No. 4 
+as the preferred alternative, with a Chebyshev distance of 0.510. 
+Figure 3 presents the network configuration corresponding to Solution No. 4. Although this 
+solution does not attain the best value for any individual objective, its selection indicates a 
+balanced performance across economic, social, and environmental considerations. In 
+particular, it provides an intermediate compromise among total cost, blood shortage, and 
+Journal Pre-proof
+environmental emissions by limiting the maximum deviation from the ideal point. Therefore, 
+Solution No. 4 was selected as the preferred network configuration for subsequent analysis. 
+ 
+ 
+Figure 3. Proposed Network Design Structure and Operational Flow 
+This configuration achieves the best compromise among the three conflicting objectives: total 
+cost (34,200 million Rials), blood shortage (7 units), and environmental emissions (840 kg 
+CO₂e). The network spans Fars province, comprising five permanent centers (M1–M5: Shiraz 
+as the main hub, Marvdasht, Jahrom, Fasa, Lar), two fixed centers (K2: Abadeh, K4: 
+Firoozabad), 2 temporary centers (J1&J2) with capacity ranges indicated in parentheses, and 
+five donor regions distributed across northern and southern Fars. Arrows represent blood flow 
+allocation from collection points to demand centers, . This balanced solution maintains a 99.3% 
+demand fulfillment rate even under severe disruption scenarios, confirming the resilience and 
+operational effectiveness of the designed network while aligning with organizational priorities 
+across economic, social, and environmental dimensions. 
+ 
+5.1 Convergence and Reproducibility Analysis of NSGA-II 
+The convergence behavior of NSGA-II was evaluated over 250 generations using 10 
+independent runs. Figure 4 presents the arithmetic mean of the normalized values of the three 
+objective functions: total cost, blood shortage, and environmental emissions. Averaging the 
+results across independent runs provides an overall view of the algorithm's search behavior and 
+reduces the influence of run-specific variations. 
+Journal Pre-proof
+ 
+Figure 4: Convergence Diagram of Objective Functions 
+As shown in Figure 4, the objective values exhibit a general downward trend, with the most 
+substantial improvements occurring during the early generations. The rate of improvement 
+gradually decreases, and the curves become relatively stable after approximately generation 
+200. This pattern indicates that the algorithm's progress becomes more limited in the final 
+generations. However, stabilization of the objective values alone does not establish global 
+optimality or confirm the full convergence of the Pareto front; solution diversity and 
+distribution must also be considered when evaluating multi-objective performance. 
+To further assess the consistency of the algorithm across independent executions, the best, 
+worst, mean, standard deviation, and coefficient of variation were calculated for each objective. 
+The results are reported in Table 13. 
+Table 13: Statistical Results of 10 Independent Runs of NSGA-II 
+Statistical Indicator Total Cost (Million 
+Rials) 
+Blood Shortage 
+(Units) 
+Emissions (kg 
+CO₂e) 
+Best Value 34,100 6 830 
+Worst Value 34,900 9 855 
+Mean 34,450 7.4 842 
+Standard Deviation 250 1.1 8.5 
+Coefficient of Variation 
+(%) 
+0.73 14.86 1.01 
+The results indicate relatively low variability in total cost and emissions, with coefficients of 
+variation of 0.73% and 1.01%, respectively. Blood shortage exhibits a higher coefficient of 
+variation (14.86%), indicating greater sensitivity to differences among the solutions obtained 
+in independent runs. This variation may be associated with the discrete nature of shortage and 
+its sensitivity to allocation and distribution decisions. Nevertheless, the observed ranges 
+between the best and worst values remain limited across all three objectives. 
+Overall, the convergence trajectories and statistical indicators provide complementary 
+evidence of the algorithm's behavior and reproducibility. While the convergence diagram 
+illustrates the gradual stabilization of objective values, the statistical results quantify their 
+variability across independent runs. These findings provide an initial assessment of the stability 
+Journal Pre-proof
+of NSGA-II, which is complemented by the Pareto-front quality and diversity measures 
+discussed in the subsequent validation section. 
+5.2 Sensitivity Analysis 
+A sensitivity analysis was conducted to examine how changes in key operational and economic 
+assumptions affect the performance of the proposed blood supply chain network. Four 
+parameters were selected for this purpose: disruption rate, demand level, fixed center 
+establishment cost, and the restriction on temporary center relocation. These parameters 
+represent different sources of uncertainty and managerial decisions that may influence network 
+configuration, resource allocation, and service continuity. 
+The parameter ranges were selected to cover a range of operational conditions rather than to 
+represent statistically estimated probability intervals. For the disruption rate, values of 10%, 
+30%, and 50% were considered to represent mild, moderate, and severe disruptions, 
+respectively. This range allows the model's response to be examined as disruption intensity 
+increases and available network capacity becomes more constrained. Demand uncertainty was 
+represented through an optimistic scenario with a 15% decrease and a pessimistic scenario with 
+a 25% increase relative to the normal demand level. These asymmetric changes were used to 
+reflect alternative demand conditions and to examine the network's ability to respond to both 
+lower demand and demand surges. The fixed center establishment cost was varied by ±20% 
+around its baseline value (a = 0.8, 1.0, and 1.2), providing a practical way to assess the effect 
+of changes in infrastructure investment costs. Finally, temporary center relocation was 
+examined under three operating conditions: no relocation constraint, a restrictive setting (γ = 
+0), and a less restrictive setting (γ = 1). These cases were included to assess the extent to which 
+relocation flexibility contributes to network resilience. 
+The knee-point solution of the Pareto front was used as the reference solution because it 
+represents a balanced compromise among total cost, blood shortage, and emissions. In each 
+parameter analysis, the selected parameter was varied while the remaining model inputs and 
+operating assumptions were kept unchanged. This one-at-a-time procedure makes it possible 
+to examine the effect of each parameter separately and to distinguish its influence on the three 
+objective functions. The results are reported in Table 14. 
+Table 14: Summary of Sensitivity Analysis for Key Parameters 
+Parameter Scenario Total Cost 
+(Million Rials) 
+Blood Shortage 
+(Units) 
+Emissions (kg 
+CO₂e) 
+Disruption Rate Mild (10%) 33,800 8 870 
+Moderate (30%) 35,200 12 890 
+Severe (50%) 37,500 16 930 
+Demand Level Optimistic (15% decrease) 31,500 5 760 
+Baseline (Normal) 34,200 7 840 
+Pessimistic (25% increase) 39,400 16 990 
+Establishment 
+Cost 
+Decrease (a=0.8) 34,500 5 810 
+Baseline (a=1.0) 34,200 7 840 
+Increase (a=1.2) 37,000 10 920 
+Temporary 
+Relocation 
+No Constraint 34,200 7 840 
+Severe Constraint (γ=0) 35,000 11 865 
+Constraint (γ=1) 35,500 8 850 
+Journal Pre-proof
+The results in Table 14 show that the model responds to changes in the examined parameters 
+through adjustments in both network performance and configuration. The magnitude and 
+direction of these changes, however, differ across the three objective functions. 
+The disruption-rate analysis shows a clear deterioration in network performance as disruption 
+intensity increases. Moving from the mild scenario (10%) to the severe scenario (50%) raises 
+total cost from 33,800 to 37,500 million Rials, an increase of approximately 10.9%. Blood 
+shortage doubles, rising from 8 to 16 units, while emissions increase from 870 to 930 kg CO₂e. 
+The larger relative change in shortage indicates that service availability is particularly 
+vulnerable to increasing disruption intensity. Under the severe scenario, the model also changes 
+the network configuration by removing the temporary center in Shiraz and establishing a new 
+fixed center in Kazerun. This adjustment suggests that, when disruption becomes sufficiently 
+severe, modifying the location and type of available facilities may be necessary to maintain 
+service continuity. 
+Demand variation also has a substantial effect on all three objectives. Under the optimistic 
+scenario, total cost decreases from 34,200 to 31,500 million Rials, while shortage falls from 7 
+to 5 units and emissions decline from 840 to 760 kg CO₂e. These changes correspond to 
+reductions of approximately 7.9%, 28.6%, and 9.5%, respectively. In contrast, the pessimistic 
+scenario increases total cost to 39,400 million Rials, shortage to 16 units, and emissions to 990 
+kg CO₂e. Relative to the normal-demand case, these values represent increases of 
+approximately 15.2% in cost, 128.6% in shortage, and 17.9% in emissions. The particularly 
+large increase in shortage highlights the difficulty of maintaining the same service level when 
+demand rises without a corresponding increase in available capacity. The resulting network 
+adjustments are consistent with this pattern: the model reduces the number of active centers 
+under lower demand, whereas higher demand leads to the activation of additional capacity and 
+temporary centers to limit shortages. 
+The effect of fixed center establishment cost is less uniform across the objectives. When this 
+cost is reduced to 80% of its baseline value, total cost increases slightly from 34,200 to 34,500 
+million Rials, while shortage decreases from 7 to 5 units and emissions fall from 840 to 810 kg 
+CO₂e. Thus, the lower establishment cost improves the shortage and environmental outcomes 
+in this scenario, but does not produce a reduction in total system cost. This result reflects the 
+fact that the model evaluates the network configuration in terms of the combined operational 
+consequences of its decisions, rather than the establishment cost in isolation. When the 
+establishment cost rises to 120% of the baseline value, total cost increases to 37,000 million 
+Rials, shortage reaches 10 units, and emissions rise to 920 kg CO₂e. These results indicate that 
+infrastructure investment costs can influence the balance between facility establishment, 
+operational expenditure, and service performance. 
+Temporary center relocation also has a noticeable effect on the network's ability to respond to 
+changing conditions. When relocation is fully unrestricted, the reference outcomes are 34,200 
+million Rials in total cost, 7 units of shortage, and 840 kg CO₂e in emissions. Under the 
+restrictive setting of γ = 0, total cost increases by approximately 2.3%, shortage rises by 57.1%, 
+and emissions increase by approximately 3.0%. Under γ = 1, the corresponding increases are 
+approximately 3.8% in cost, 14.3% in shortage, and 1.2% in emissions. The results suggest that 
+restricting relocation can reduce the network's ability to respond to local changes in demand or 
+disruptions. In particular, the increase in shortage under γ = 0 indicates the operational value 
+of retaining relocation flexibility during the planning horizon. 
+Journal Pre-proof
+Taken together, the sensitivity analysis indicates that disruption intensity and demand variation 
+have the strongest effects on network performance, particularly with respect to blood shortage. 
+Establishment cost and relocation restrictions also affect the results, although their effects differ 
+across the objective functions. From a managerial perspective, the findings emphasize the 
+importance of maintaining sufficient backup capacity, ensuring access to temporary facilities, 
+and preserving the ability to relocate these facilities when local operating conditions change. 
+They also show that infrastructure investment decisions should not be assessed solely on their 
+direct cost, since their consequences extend to service availability and environmental 
+performance. Overall, the results demonstrate how the proposed model can support network 
+configuration decisions under a range of adverse and favorable operating conditions. 
+5.3 Validation and Algorithm Comparison 
+To assess the accuracy and computational performance of the NSGA-II algorithm, a reduced-
+scale instance of the proposed model was considered, consisting of three permanent centers, 
+three temporary centers, four donor regions, and six planning periods. The solutions obtained 
+by NSGA-II were compared with two benchmark approaches: CPLEX, using the ε-constraint 
+method, and the multi-objective particle swarm optimization (MOPSO) algorithm. To ensure 
+a consistent comparison, all three approaches were evaluated using the same input data, model 
+structure, operational constraints, and parameter settings for the considered small-scale 
+instance. 
+For the exact approach, the ε-constraint method was employed to generate solutions by 
+considering total cost as the primary objective to be minimized, while blood shortage and 
+environmental emissions were incorporated as constraints under specified ε-bounds. 
+Accordingly, the CPLEX results provide a benchmark for evaluating the cost performance of 
+NSGA-II under the considered constraints. The relative percentage difference (Gap) between 
+the methods was calculated as: 
+( ) ( ) % / 100comparison reference referenceGap f f f= − 
+ (53) 
+where 
+referencef denotes the objective value of the reference method and 
+comparisonf represents the 
+corresponding value obtained by the other approach. For the CPLEX comparison, the sign and 
+magnitude of the gap indicate the relative cost difference between NSGA-II and CPLEX. For 
+MOPSO, the corresponding differences are calculated relative to the NSGA-II results. Negative 
+and positive values indicate better and worse performance, respectively, for minimization 
+objectives. 
+For MOPSO, a population size of 120, a maximum of 250 iterations, acceleration coefficients 
+of c₁ = 1.5 and c₂ = 1.5, a linearly decreasing inertia weight from 0.9 to 0.4, an archive size of 
+100, and a mutation rate of 0.1 were used. The Generational Distance (GD) and Spread 
+indicators were used to assess convergence and distribution quality, respectively. These 
+indicators were calculated for the NSGA-II and MOPSO solutions, with lower values 
+indicating better convergence and distribution characteristics. The comparative results of the 
+three approaches are summarized in Table 15. 
+Table 15: Comparison of NSGA-II, CPLEX, and MOPSO Results on Small-Scale Instance 
+Indicator NSGA-II CPLEX MOPSO CPLEX Gap MOPSO Gap 
+Total Cost (Million Rials) 15,180 13,400 15,920 0.13% (Worse) 4.74% 
+Journal Pre-proof
+Shortage (Blood Units) 5 5 10 0% (Equal) 100% 
+Emissions (kg CO₂e) 418 420 460 -0.48% (Better) 10.05% 
+Weighted Objective Function 5,180 5,200 5,450 -0.39% (Better) 5.21% 
+Solution Time (minutes) 65 180 52 177% Faster 20% Slower 
+Generational Distance (GD) 0.07 — 0.17 — 143% 
+Spread Indicator 0.08 — 0.22 — 175% 
+The comparison indicates that NSGA II achieves competitive performance relative to CPLEX 
+across the evaluated quality indicators, including cost, shortage, emissions, and the weighted 
+objective function, and clearly outperforms MOPSO in terms of Pareto front quality. Although 
+NSGA II obtains a higher total cost than CPLEX (15,180 compared with 13,400 million Rials), 
+both approaches achieve the same blood shortage level, while NSGA II produces slightly lower 
+emissions and a marginally better weighted objective value. Although MOPSO requires 
+approximately 52 minutes compared with 65 minutes for NSGA II, its convergence and 
+distribution metrics are considerably weaker. NSGA II achieves a GD of 0.07 and a Spread of 
+0.08, compared with 0.17 and 0.22 for MOPSO, respectively. These results indicate that the 
+solutions generated by NSGA II are closer to the reference Pareto front and more uniformly 
+distributed. 
+The difference in computational time should be considered in relation to the characteristics of 
+the blood supply chain problem. In this context, solution quality, particularly the ability to 
+reduce blood shortages, is more important than a moderate reduction in computational time. 
+Although CPLEX achieves a lower cost, the differences between NSGA II and CPLEX in terms 
+of shortage, emissions, and the weighted objective function remain relatively small, providing 
+evidence of the competitive performance of the proposed implementation and the effectiveness 
+of the constraint and penalty mechanisms. 
+From a computational perspective, NSGA II has a complexity of O(MN²) per generation, where 
+M denotes the number of objectives and N represents the population size. This polynomial 
+complexity makes the algorithm substantially more suitable for larger instances than exact 
+approaches whose computational requirements can grow exponentially with problem size. At 
+the real-world scale considered in this study, involving five permanent centers, eight temporary 
+centers, and 15 planning periods, CPLEX becomes computationally impractical, whereas 
+NSGA II obtains solutions within approximately 65 minutes. Therefore, considering both 
+solution quality and computational requirements, NSGA II provides a practical and reliable 
+approach for solving the proposed blood supply chain network design problem under 
+uncertainty. 
+6. Conclusion, Managerial Implications, and Future Research Directions 
+This study developed an integrated and data-driven framework for designing a blood supply 
+chain network by combining LSTM-based fuzzy demand forecasting with multi-objective 
+optimization. The proposed framework establishes a direct link between demand forecasting 
+and network design, allowing demand variability represented through fuzzy demand scenarios 
+to be incorporated into the subsequent decision-making process. This integrated structure 
+enables the simultaneous consideration of economic, social, and environmental objectives 
+rather than treating them as separate aspects of network planning. The use of NSGA-II further 
+allows the generation of a diverse Pareto front and supports the identification of solutions that 
+provide different trade-offs among the competing objectives. 
+Journal Pre-proof
+The results indicate that combining the three fuzzy demand scenarios generated by LSTM with 
+a conservative treatment of disruption-related parameters provides a basis for evaluating 
+network performance under different demand and operational conditions. The analysis of the 
+Pareto front confirms the inherent trade-offs among cost, shortage, and environmental 
+emissions and highlights the importance of selecting a solution according to the priorities of 
+decision-makers. As shown in Table 12, the cost values of the Pareto solutions range from 
+29,000 to 39,200, while shortage values range from 1 to 18 and environmental emissions range 
+from 670 to 1,020. These results indicate that solutions with lower costs may involve higher 
+shortages or different environmental outcomes. Therefore, selecting a network configuration 
+requires considering the relative importance of all three objectives rather than focusing on a 
+single performance measure. Validation using real data from Fars Province, together with 
+comparisons against CPLEX and MOPSO, showed that NSGA-II can provide competitive 
+solutions within a practical computational time. Overall, the findings support the applicability 
+of the proposed framework as a decision-support approach for strategic blood supply chain 
+network design under demand variability and disruption conditions. 
+6.1 Research Limitations 
+This study focuses primarily on strategic network design and therefore does not explicitly 
+incorporate several operational characteristics of blood supply chains. These include ABO and 
+Rh blood group differentiation and donor-recipient compatibility, differentiation among blood 
+products with different shelf lives, and exogenous factors that may affect demand, such as 
+sudden crises and changes in donor behavior. Excluding these factors was intended to limit 
+computational complexity and maintain the solvability of the model at a real-world scale. 
+Consequently, the current formulation is mainly applicable to strategic decisions concerning 
+facility location, allocation, and blood flow management. The absence of blood group 
+compatibility constraints means that the model does not distinguish between shortages of 
+different blood groups, while the lack of product-specific shelf-life considerations limits its 
+ability to represent expiration and inventory rotation in detail. Similarly, although demand 
+variability and selected disruption-related parameters are considered, external demand shocks 
+are not explicitly modeled as separate explanatory factors. Therefore, the results should be 
+interpreted within the scope of the demand scenarios and disruption assumptions considered in 
+this study and should not be regarded as a complete representation of all operational conditions 
+in blood supply chains. 
+Future research could extend the proposed framework by incorporating blood group 
+compatibility matrices, distinguishing among different blood product types and their respective 
+shelf lives, and integrating relevant exogenous variables into the forecasting and optimization 
+modules. These extensions would provide a more detailed representation of operational 
+conditions and could further improve the applicability of the framework to real-world blood 
+supply chain management. 
+6.2 Managerial Implications for Policymakers 
+Based on the research findings, the following recommendations are proposed for relevant 
+organizations (Blood Transfusion Organization, Healthcare System, Disaster Management): 
+1. Utilize the LSTM model for monitoring and forecasting daily blood demand in high-
+fluctuation regions. The forecasting results can help policymakers identify changes in 
+Journal Pre-proof
+demand and prepare appropriate capacity and resource plans for different demand 
+conditions. 
+2. Implement scenario-based demand planning instead of deterministic point estimates. 
+The optimistic, baseline, and pessimistic demand scenarios allow decision-makers to 
+compare alternative network configurations under different demand conditions and 
+reduce reliance on a single forecast value. 
+3. Deploy temporary centers and alternative routes during crisis conditions while 
+maintaining sustainability requirements. The disruption analysis can support decisions 
+regarding the activation of temporary centers, the use of available capacity, and the 
+redistribution of blood flows when normal operations are affected. 
+4. Select Pareto solutions based on regional priorities (cost-oriented or shortage-oriented). 
+The numerical results in Table 12 provide a direct basis for this selection. For example, 
+the solutions with lower cost values involve different shortage and emission levels than 
+those with higher costs. Policymakers can therefore select the facility-location and 
+allocation configuration associated with a Pareto solution according to regional service 
+requirements, budget limitations, and environmental priorities. In particular, when 
+reducing shortages is the main priority, solutions with lower shortage values may be 
+preferred, even if they involve higher costs. 
+5. Leverage sensitivity analysis results in capacity planning and resource allocation 
+policymaking. The results can help decision-makers assess how changes in demand, 
+disruption intensity, establishment costs, and relocation conditions affect network 
+performance. This information can be used to prepare contingency plans, determine 
+resource requirements, and evaluate alternative policies before implementation. 
+6.3 Recommendations for Future Research 
+To further develop and apply the research framework, the following directions are suggested 
+for subsequent studies: 
+1. Employ hybrid deep learning algorithms (e.g, CNN-LSTM or BiLSTM) to improve 
+forecasting accuracy, particularly during periods of considerable demand fluctuation. 
+2. Model uncertainty in other key parameters (cost, transportation time, permanent center 
+disruptions) using fuzzy/stochastic approaches. 
+3. Develop the model by incorporating ABO/Rh blood group compatibility matrices, 
+differentiating blood product types with varying shelf lives, and including exogenous 
+variables affecting demand (such as crises and epidemiological shocks) as separate 
+inputs in the forecasting model. This represents one of the most important future 
+research directions and can significantly enhance the model's applicability at 
+operational and tactical levels. 
+4. Integrate epidemiological or behavioral factors (such as donor willingness to donate) 
+into the forecasting model to improve its ability to capture changes in blood demand 
+and supply that may not be reflected in historical demand patterns alone. 
+5. Develop and implement the proposed model at a national scale using data from multiple 
+provinces and different geographical regions to enhance generalizability and achieve 
+more comprehensive validation of results. 
+Declarations 
+Journal Pre-proof
+Conflict of Interest 
+The authors declare that they have no known competing financial or personal interests that 
+could have influenced the work reported in this paper. 
+Funding 
+The authors received no financial support or funding for the research, authorship, or 
+publication of this article. 
+Data Availability 
+The data used in this study are not publicly available due to data access and confidentiality 
+restrictions. Further information may be obtained from the corresponding author upon 
+reasonable request, subject to applicable permissions. 
+Author Contributions 
+All authors contributed to the study conception and design, methodology, analysis, 
+interpretation of results, and preparation and revision of the manuscript. All authors read and 
+approved the final manuscript. 
+Use of Artificial Intelligence 
+The authors used artificial intelligence-based tools solely for language editing, grammar 
+correction, and improvement of the clarity and readability of the manuscript. AI tools were 
+not used to generate the research methodology, analyze or interpret the data, develop the 
+mathematical model, or produce the scientific findings. The authors take full responsibility 
+for the content, accuracy, and integrity of the manuscript. 
+Ethics Statement 
+This study used operational and aggregated data and did not involve human participants, 
+personal data, or direct intervention with patients. Therefore, ethical approval was not 
+required for this study. 
+Refrences 
+[1] Gilani Larimi, N., Azhdari, A., Ghousi, R., & Du, B. (2022). Integrating GIS in reorganizing blood 
+supply network in a robust-stochastic approach by combating disruption damages. Socio-Economic 
+Planning Sciences, 82, 101250. doi:10.1016/j.seps.2022.101250 
+[2] Hewamalage, H., Bergmeir, C., & Bandara, K. (2021). Recurrent Neural Networks for Time Series 
+Forecasting: Current status and future directions. International Journal of Forecasting, 37(1), 388–427. 
+doi: 10.1016/j.ijforecast.2020.06.008 
+[3] Wang Y, Zhang W, Rao Q, Ma Y, Ding X, Zhang X, Li X. Forecasting demands of blood components 
+based on prediction models. Transfusion Clinique et Biologique. 2024;31(3):141–148. 
+doi:10.1016/j.tracli.2024.04.003. 
+[4] Shokouhifar, M., Sabbaghi, M. M., & Pilevari, N. (2021). Inventory management in blood supply chain 
+considering fuzzy supply/demand uncertainties and lateral transshipment. Transfusion and Apheresis 
+Science, 60(3), Article 103103. doi: 10.1016/j.transci.2021.103103 
+[5] Paull S, Bubak A, Stuckenschmidt H. Machine learning for master production scheduling: Combining 
+probabilistic forecasting with stochastic optimisation. Expert Systems with Applications. 
+2025;271:126586. doi:10.1016/j.eswa.2025.126586. 
+Journal Pre-proof
+[6] Petrovic D, Kalata M, Luo J. A fuzzy scenario-based optimisation of supply network cost, robustness 
+and shortages. Computers & Industrial Engineering. 2021;160:107555. doi:10.1016/j.cie.2021.107555. 
+[7] Diglio A, Mancuso A, Masone A, Sterle C. Multi-echelon facility location models for the reorganization 
+of the Blood Supply Chain at regional scale. Transportation Research Part E: Logistics and 
+Transportation Review. 2024;183:103438. doi:10.1016/j.tre.2024.103438. 
+[8] Rekabi, S., Shokri Garjan, H., Goodarzian, F., Pamucar, D., & Kumar, A. (2024). Designing a 
+responsive-sustainable-resilient blood supply chain network considering congestion by linear regression 
+method. Expert Systems with Applications, 245, 122976. doi:10.1016/j.eswa.2023.122976 
+[9] Rekabi S, Sazvar Z, Tavakkoli-Moghaddam R. A data-driven approach to optimize a blood supply chain 
+within the Industry 5.0 framework: A stochastic optimization model. Expert Systems with Applications. 
+2025;289:127960. doi:10.1016/j.eswa.2025.127960. 
+[10] Meneses M, Santos D, Barbosa-Póvoa A. Tactical planning in blood supply chain: An integrated demand 
+forecasting and optimization approach. Transportation Research Part E: Logistics and Transportation 
+Review. 2026;205:104429. doi:10.1016/j.tre.2025.104429. 
+[11] Pishvaee, M. S., Razmi, J., & Torabi, S. A. (2012). Robust possibilistic programming for socially 
+responsible blood supply chain network design: A new approach. Fuzzy Sets and Systems, 206, 1–20. 
+doi: 10.1016/j.fss.2012.04.010 
+[12] Lakhwani, T. S., & Yerasani, S. (2025). A metaheuristic approach for optimizing drone routing in 
+healthcare supply chains. Supply Chain Analytics, 12, 100153. doi: 10.1016/j.sca.2025.100153 
+[13] Sheibani, M., Ostovari, A., & Benyoucef, L. (2025). Multi-objective blood supply chain network design 
+under uncertainty: Integrating environmental and social considerations. Process Integration and 
+Optimization for Sustainability, 9, 625–650. doi: 10.1007/s41660-025-00484-0 
+[14] Fariman, S. K., Danesh, K., Pourtalebiyan, M., et al. (2024). A robust optimization model for multi-
+objective blood supply chain network considering scenario analysis under uncertainty. Scientific Reports, 
+14, Article 9452. doi: 10.1038/s41598-024-57521-0 
+[15] Ala A, Simić V, Bacanin N, Tirkolaee EB. Blood supply chain network design with lateral freight: A 
+robust possibilistic optimization model. Engineering Applications of Artificial Intelligence. 
+2024;136:108053. doi:10.1016/j.engappai.2024.108053. 
+[16] Thakur SK, Sinha AK, Negi DK, Singh S. Forecasting demand for blood products: Towards inventory 
+management of a perishable product. Bioinformation. 2024;20(1):20–28. 
+doi:10.6026/973206300200020. 
+[17] Imamoglu, G., Topcu, Y. I., & Aydin, N. (2023). A systematic literature review of the blood supply 
+chain through bibliometric analysis and taxonomy. Systems, 11(3), Article 124. doi: 
+10.3390/systems11030124 
+[18] Harrou, F., Dairi, A., Kadri, F., & Sun, Y. (2022). Effective forecasting of key features in hospital 
+emergency department: Hybrid deep learning-driven methods. Machine Learning with Applications, 7, 
+100200. doi: 10.1016/j.mlwa.2021.100200 
+[19] Zebari, R. R., Zebari, G. M., Zebari, A. A., & Mohammed, M. A. (2025). LSTM-XGBoost: An 
+ensemble model for blood demand distribution forecasting – a case study in Zakho City, Kurdistan 
+Region, Iraq. Operations Research Forum, 6, Article 14. doi: 10.1007/s43069-024-00413-w 
+[20] Miri-Moghaddam, E., Khosravi Bizhaem, S., Moezzifar, Z., & Salmani, F. (2024). Long-term 
+prediction of Iranian blood product supply using LSTM: A 5-year forecast. BMC Medical Informatics 
+and Decision Making, 24(1), Article 213. doi: 10.1186/s12911-024-02614-z 
+Journal Pre-proof
+[21] Qing L, Yin Y, Ignatius J, Wang D. Robust multi period blood inventory routing under multiple 
+uncertainties. European Journal of Operational Research. 2026;328(1):137–161. 
+doi:10.1016/j.ejor.2025.05.036. 
+[22] Pouraliakbari-Mamaghani, M., Ghodratnama, A., Pasandideh, S. H. R., & Zhalechian, S. (2022). A 
+fuzzy-robust multi-objective optimization model for blood supply chain network design in disaster relief 
+considering congestion. Operational Research, 22, 1987–2032. doi: 10.1007/s12351-021-00648-z 
+[23] Lingkon MLR, Hossain MS, Chakrabortty RK. An analytics driven hybrid method for multi item 
+demand forecasting in supply chains. Supply Chain Analytics. 2026;13:100194. 
+doi:10.1016/j.sca.2026.100194. 
+[24] Mansur A, Hidayat T, Rizky N, Wangsa ID. A multi objective analytical framework for sustainable 
+blood supply chain optimization. Supply Chain Analytics. 2025;11:100142. 
+doi:10.1016/j.sca.2025.100142. 
+[25] Fallahi, A., Mokhtari, H., & Akhavan Niaki, S. T. A. (2021). Designing a closed-loop blood supply 
+chain network considering transportation flow and quality aspects. Sustainable Operations and 
+Computers, 2, 170–189. doi: 10.1016/j.susoc.2021.07.002 
+[26] Hejazi, T. H., Seyyed-Esfahani, M. M., Dezhahang, H., & Ramezani, D. (2024). Designing a closed-
+loop supply chain under conditions of uncertainty and partial disruptions. Journal of Applied Research 
+in Industrial Engineering, 11(3), 369–397. 
+[27] Momenitabar, M., Ebrahimi, Z. D., Arani, M., Mattson, J., & Ghasemi, P. (2022). Designing a 
+sustainable closed-loop supply chain network considering lateral resupply and backup suppliers using 
+fuzzy inference system. Environment, Development and Sustainability. doi: 10.1007/s10668-022-02332-
+4 
+[28] Carneiro, A., Monteiro, P. T., & Henriques, R. (2026). Optimizing donor outreach for blood collection 
+sessions: A scalable decision support framework. European Journal of Operational Research, 312(1), 
+145–162. doi: 10.48550/arXiv.2603.29643 
+[29] Belfarsi, E. A., Brubaker, S., & Valero, M. (2025). Optimizing blood transfusions and predicting 
+shortages in resource-constrained areas. Health Care Management Science, 28(1), 45–63. doi: 
+10.5220/0013182700003911 
+[30] Abbaszadeh, A., & Hashemi Doulabi, H. (2026). Drone-aided blood collection routing problem: A 
+column generation approach. Transportation Research Part E: Logistics and Transportation Review, 
+185, 103512. doi: 10.48550/arXiv.2601.20693 
+[31] Eslami R, Faraji N, Mousapour Mamoudan M, Jolai F, Aghsami A. Hybrid neural network based 
+metaheuristics in designing robust supply chains under pre disaster: A case study of blood supply chain. 
+Journal of Industrial Information Integration. 2025;47:100923. doi:10.1016/j.jii.2025.100923. 
+[32] Ghasemi M, Ashtiani MH, Mohammadi pour-Tazian A, Rahmani M, Dulebenets MA. A multi-objective 
+fuzzy mathematical model and machine learning algorithms for a blood supply chain considering 
+disruptions. Applied Soft Computing. 2026;186(Part B):114148. doi:10.1016/j.asoc.2025.114148. 
+[33] Khojasteh Eghbali S, Mousavi SM, Salimian S. Designing blood supply chain networks with disruption 
+considerations by a new interval-valued fuzzy mathematical model: M/M/C queueing approach. 
+Computers & Industrial Engineering. 2023;182:109260. doi:10.1016/j.cie.2023.109260. 
+[34] Razzaq, M. A., Luo, J., Umar, M., Tariq, M., Amin, S., & Adnan, A. (2024). A comprehensive review 
+of time-series forecasting models in industrial manufacturing systems. Micromachines, 12(6), Article 
+380. doi: 10.3390/mi12060380 
+[35] Bergmeir, C., & Benítez, J. M. (2012). On the use of cross-validation for time series predictor 
+evaluation. Information Sciences, 191, 192–213. doi: 10.1016/j.ins.2011.12.028 
+Journal Pre-proof
+[36] Shokouhifar, M., Sabbaghi, M. M., & Pilevari, N. (2021). Inventory management in blood supply chain 
+considering fuzzy supply/demand uncertainties and lateral transshipment. Transfusion and Apheresis 
+Science, 60(3), Article 103103. doi: 10.1016/j.transci.2021.103103 
+[37] Ben-Tal, A., El Ghaoui, L., & Nemirovski, A. (2009). Robust optimization. Princeton University Press. 
+doi: 10.1515/9781400831050 
+[38] Amini, S., & Nikraz, H. (2016). Proposing two defuzzification methods based on output fuzzy set 
+weights. International Journal of Intelligent Systems and Applications, 8(2), 1–12. doi: 
+10.5815/ijisa.2016.02.01 
+[39] Kumar RS, Choudhary A, Babu SAKI, Kumar SK, Goswami A, Tiwari MK. Designing multi period 
+supply chain network considering risk and emission: A multi objective approach. Annals of Operations 
+Research. 2017;250:427–461. doi:10.1007/s10479-015-2086-z. 
+[40] Samanipour F, Jelovica J. Adaptive repair method for constraint handling in multi objective genetic 
+algorithm based on relationship between constraints and variables. Applied Soft Computing. 
+2020;90:106143. doi:10.1016/j.asoc.2020.106143. 
+[41] Efatmaneshnik M, Chitsaz N, Qiao L. Decision making for multi-objective problems: Mean and median 
+metrics. Systems Engineering. 2023;26(6):814–829.doi:10.1002/sys.21690 
+[42] Emmerich MTM, Deutz AH. A tutorial on multiobjective optimization: Fundamentals and evolutionary 
+methods. Natural Computing. 2018;17:585–609. doi:10.1007/s11047-018-9685-y 
+ 
+ 
+ 
+ 
+Highlights 
+• Integrate predictive and prescriptive analytics for resilient blood supply chain 
+design. 
+• · Forecast blood demand and propagate uncertainty into robust supply chain 
+optimization. 
+• · Optimize blood supply chain networks across cost, shortage, and 
+environmental objectives. 
+• · Evaluate supply chain resilience under severe demand and facility disruptions. 
+• · Support healthcare decisions through data-driven supply chain analytics and 
+network design. 
+ 
+ 
+ 
+ 
+ 
+ 
+Journal Pre-proof
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Journal Pre-proof

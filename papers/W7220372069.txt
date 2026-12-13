@@ -682,7 +682,7 @@ i∈O
 presenceOf(Yi,q)
 )︄
 , ∀ q ∈ B (13)
-aq1 = 1 ∧ aq2 = 1 ⇒ BEq1 = BSq2 ,
+aq1 = 1 ∧ aq2 = 1 ⇒ BEq1 = BSq2,
 ∀ k ∈ M, ∀ q1, q2 ∈ R(k), q2 = q1 + 1 (14)
 aq−1 ≥ aq, ∀ k ∈ M,
 ∀ q ∈ R(k), q > (k − 1) · Nb + 1 (15)
@@ -883,15 +883,15 @@ archive. The subsequent sections provide detailed formu-
 lations for each of these components.
 Algorithm 1: NN_MOVNS
 Input: Task blocks T B; constraint matrices preij, incij, excij, exc_bij, tecik; 
-time limit tmax ; Mtb; task times τ ; task powers ρ
+time limit tmax; Mtb; task times τ ; task powers ρ
 Output: Pareto archive P
-Parameters: w1 =0.8, w2 =0.9, w3 =0.3; εinit=1.0, εpost =0.3, εmin =0.1, 
-δ=0.995; γ =0.9; lr = 0.001; Bs =32; φ=0.2; f =5; τd =10; 
-As =20; Al =20; ε=10−12
+Parameters: w1=0.8, w2=0.9, w3=0.3; εinit=1.0, εpost=0.3, εmin=0.1, 
+δ=0.995; γ =0.9; lr = 0.001; Bs=32; φ=0.2; f =5; τd=10; 
+As=20; Al=20; ε=10−12
 // Initialization
-1 Generate S0 via RPW constructive heuristic; (f 0 1 , f 0 2 ) ← Evaluate(S0 )
-2 P ← {S0 }; S ← S0 ; B ← ∅; Initialize DQN: multilayer 
-perceptron(5→64→64→8), weights θ , ε ← εinit
+1 Generate S0 via RPW constructive heuristic; (f 0 1 , f 0 2 ) ← Evaluate(S0)
+2 P ← {S0}; S ← S0; B ← ∅; Initialize DQN: multilayer 
+perceptron(5→64→64→8), weights θ, ε ← εinit
 3 iter ← 0; stag ← 0; imp ← 0; warmup ← true
 4 while telapsed < tmax do
 5 if warmup and telapsed > φ · tmax then warmup ← false; ε ← εpost
@@ -901,7 +901,7 @@ from P
 // Shaking – SO1 first, then SO2 if SO1 fails; 
 retain S if both fail
 7 Ssh ← null
-8 for SO ∈ {SO1 , SO2 } do
+8 for SO ∈ {SO1, SO2} do
 9 for i ← 1 to As do if SO(S) ̸= null then Ssh ← SO(S);
 10 break
 11
@@ -909,12 +909,12 @@ retain S if both fail
 13 end 
 14 if Ssh = null then Ssh ← S
 // State construction & ε-greedy operator selection 
-over A = {N1 , . . . , N8 }
+over A = {N1, . . . , N8}
 15 Dt ← Diversity(P)
-16 st ← [stag/10, imp/5, |P|/100, Dt /1000, telapsed /tmax ]
+16 st ← [stag/10, imp/5, |P|/100, Dt/1000, telapsed/tmax]
 17 if ¬warmup and iter mod f = 0 then ε ← max(εmin, ε · δ)
-18 if warmup or ξ ∼ U [0, 1] < εt then at ← uniform random from A
-19 else at ← arg maxa∈A Q(st , a; θ)
+18 if warmup or ξ ∼ U[0, 1] < εt then at ← uniform random from A
+19 else at ← arg maxa∈A Q(st, a; θ)
 // Local search on shaken solution
 20 S∗ ← null; rt ← −0.1
 21 for i ← 1 to Al do if Nat (Ssh) ̸= null then S∗ ← Nat (Ssh);
@@ -922,7 +922,7 @@ over A = {N1 , . . . , N8 }
 23
 // Evaluation, reward & Pareto update
 24 if S∗ ̸= null then
-25 (f ′ 1 , f ′ 2 ) ← Evaluate(S∗); |P|old ← |P|; Dold ← Dt ; 
+25 (f ′ 1, f ′ 2) ← Evaluate(S∗); |P|old ← |P|; Dold ← Dt; 
 Compute f min k , f max k over P ∪ {S, S∗} for k ∈ {CT,PP}
 26 P ← UpdatePareto(P, S∗); Dt+1 ← Diversity(P)
 27 rP ← |P| − |P|old |P|old + 1 ; rd ← Dt+1 − Dold Dold + 1 ; 
@@ -930,8 +930,8 @@ ro ←
 ∑︂
 k∈{CT,PP}
 f min k
-max(fk (S), ε) · fk(S) − fk (S∗) max(f max k − f min k , ε)
-28 rt ← clip(w1 rP + w2 rd + w3 ro , −1, 1)
+max(fk(S), ε) · fk(S) − fk(S∗) max(f max k − f min k , ε)
+28 rt ← clip(w1rP + w2rd + w3ro, −1, 1)
 29 if |P| > |P|old then
 30 stag ← 0; imp ← imp + 1; S ← S∗
 31 else
@@ -941,16 +941,16 @@ max(fk (S), ε) · fk(S) − fk (S∗) max(f max k − f min k , ε)
 35 stag ← stag + 1; imp ← max(0, imp − 1)
 // Experience replay & network training
 36 Dt+1 ← Diversity(P)
-37 st+1 ← GetState(stag, imp, |P|, Dt+1 , telapsed , tmax ); 
-B ← B ∪ {(st , at , rt , st+1 )}
+37 st+1 ← GetState(stag, imp, |P|, Dt+1, telapsed, tmax); 
+B ← B ∪ {(st, at, rt, st+1)}
 38 if iter mod f = 0 and |B| ≥ B then
-39 Sample {(si , ai , ri , si+1 )}Bs i=1 from B; 
-yi ← ri + γ · maxa′ Q(si+1 , a′ ; θ) ∀ i
-40 L(θ ) ← 1 Bs
+39 Sample {(si, ai, ri, si+1)}Bs i=1 from B; 
+yi ← ri + γ · maxa′ Q(si+1, a′; θ) ∀ i
+40 L(θ) ← 1 Bs
 Bs∑︂
 i=1
-(Q(si , ai ; θ ) − yi )2 ; Update θ via Adam on 
-∇θ L(θ )
+(Q(si, ai; θ) − yi)2; Update θ via Adam on 
+∇θ L(θ)
 41 end 
 42 iter ← iter + 1
 43 end 
@@ -1259,8 +1259,8 @@ time, enables the network to adjust its behaviour accord-
 ing to the current optimisation phase. The resulting state 
 feature vector is defined as:
 st =
-[︃ stagnationt
-10 , improvementt 5 , |Pt| 100 , Dt 1000 , telapsed tmax
+[︃stagnationt
+10 , improvementt 5 , |Pt| 100 , Dt 1000, telapsed tmax
 ]︃
 where Pt denotes the Pareto set at iteration t and Dt
 represents the diversity metric, computed as the mean 
@@ -1316,9 +1316,9 @@ pairwise distances:
 rdiversity = Dt+1 − Dt Dt + 1
 where diversity Dt is calculated as:
 Dt = 1 |Pt|(|Pt| − 1)/2
-|Pt |−1∑︂
+|Pt|−1∑︂
 i=1
-|Pt |∑︂
+|Pt|∑︂
 j=i+1
 ∥f(xi) − f(xj)∥2
 The objective improvement component rewards opera-
@@ -1385,7 +1385,7 @@ the temporal-difference target is computed as:
 yt = rt + γ · max a′∈A Q(st+1, a′; θ)
 The network parameters θ are updated via gradient 
 descent on the mean squared error loss function:
-L(θ ) = 1 Bs Bs∑︂ i=1 (︁ Q(si, ai; θ) − yi )︁2
+L(θ) = 1 Bs Bs∑︂ i=1 (︁ Q(si, ai; θ) − yi )︁2
 where Bs denotes the batch size. Gradients are computed 
 through backpropagation, and parameter updates are 
 executed using the Adam optimiser. This periodic train-
@@ -1423,8 +1423,8 @@ malised as:
 at =
 {︄
 uniform random from A, if ξ < εt
-arg maxa∈A Q(st, a; θ ), otherwise (24)
-where ξ ∼ U [0, 1] and A = {N1, . . . , N8}.
+arg maxa∈A Q(st, a; θ), otherwise (24)
+where ξ ∼ U[0, 1] and A = {N1, . . . , N8}.
 4.4.6. Pareto-based diversification mechanism
 Complementing the reinforcement learning-guided
 operator selection, NN_MOVNS incorporates explicit 
@@ -1758,7 +1758,7 @@ A4 ∪ A5) denotes the nondominated subset. CP pro-
 duced a single approximation set per instance via the 
 bidirectional ε-constraint method. An empirical ref-
 erence front was then constructed for each instance 
-as: P ∗ = ND(⋃︁ all algorithms Apool) including CP solutions 
+as: P∗ = ND(⋃︁ all algorithms Apool) including CP solutions 
 where available. All indicators, HVrel (higher is better), 
 IGD+ (lower is better), and the pairwise coverage metric 
 C, are computed with respect to this common reference 
@@ -2109,7 +2109,7 @@ NN_MOVNS first, MOVNS second, and NSGA-II and
 MOPSO at a comparable lower level.
 Table 12 confirms this ranking from the aggre-
 gate performance indicators, establishing NN_MOVNS 
-≻ MOVNS ≻ {MOPSO ≈ NSGA-II}. Two effects 
+≻ MOVNS ≻{MOPSO ≈ NSGA-II}. Two effects 
 drive it: the VNS framework already outperforms both 
 population-based methods even without learning, and 
 the DQN-guided operator selection further improves this 
@@ -3029,9 +3029,9 @@ aq ≤
 ∑︂
 i∈O
 zi,q, ∀ q ∈ B (A16)
-BEq1 ≥ BSq2 − Mbig · (2 − aq1 − aq2 ),
+BEq1 ≥ BSq2 − Mbig · (2 − aq1 − aq2),
 ∀ k ∈ M, ∀ q1, q2 ∈ R(k), q2 = q1 + 1 (A17)
-BEq1 ≤ BSq2 + Mbig · (2 − aq1 − aq2 ),
+BEq1 ≤ BSq2 + Mbig · (2 − aq1 − aq2),
 ∀ k ∈ M, ∀ q1, q2 ∈ R(k), q2 = q1 + 1 (A18)
 aq−1 ≥ aq, ∀ k ∈ M, ∀ q ∈ R(k), q > (k − 1) · Nb + 1
 (A19)

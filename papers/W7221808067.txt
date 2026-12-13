@@ -14,7 +14,7 @@ Contents lists available at ScienceDirect
 International Journal of Forecasting
 journal homepage: www.elsevier.com/locate/ijforecast 
 Long-lead forecasting of El Niño–Southern Oscillation using 
-score-driven models with many predictors▷
+score-driven models with many predictors$
 Janneke van Brummelen a, Sebastian Jensen b,c, Siem Jan Koopman a,∗, 
 Desislava Petrova d
 a Vrije Universiteit Amsterdam, The Netherlands
@@ -54,7 +54,7 @@ related impacts and disasters worldwide (Sarachik & Cane,
 2010), some of which are now exacerbated by climate 
 change (Wilcox, Mudelsee, Spötl, & Edwards, 2023). Fur-
 thermore, ENSO is the primary source of seasonal climate 
-▷ This article is part of a Special issue entitled: ‘Forecasting Envi-
+$ This article is part of a Special issue entitled: ‘Forecasting Envi-
 ronmental and Climate Time Series’ published in International Journal 
 of Forecasting.
 ∗ Correspondence to: Department of Econometrics and Data 
@@ -288,20 +288,20 @@ particular, a distinction is made between short-range
 2.2. Score-driven model formulation
 The univariate time series yt is for the Niño 3.4 index 
 in month t and its model is given by 
-yt = µt + x′ t β + εt , εt ∼ IID(0, σ 2), t = 1, . . . , T , (1)
+yt = µt + x′ tβ + εt, εt ∼ IID(0, σ 2), t = 1, . . . , T, (1)
 where µt is the time-varying signal variable; xt is the k×1
 vector of covariates, fixed and known, in month t; β is the 
 corresponding k×1 vector of fixed regression coefficients; 
 and εt is a noise variable with mean zero and variance 
 σ 2 > 0. In addition, T is the length of the sample, and k
-is the dimension of the vector of covariates xt .
+is the dimension of the vector of covariates xt.
 Motivated by the smoothed periodogram in Fig. 1, the 
 time-varying signal µt in our model specification (1) is 
 decomposed into three dynamic components: we have 
-µt = αt + γt + ψt , where
+µt = αt + γt + ψt, where
 (A) location αt is specified as a random walk process 
-αt+1 = αt + θα st with some initial value α1, some 
-scale θα , and zero-mean noise st ; in case θα = 0, αt
+αt+1 = αt + θαst with some initial value α1, some 
+scale θα, and zero-mean noise st; in case θα = 0, αt
 reduces to the constant α = α1;
 (B) seasonal component γt is modeled as a sum of 
 q autoregressive processes of order 2, where the 
@@ -316,7 +316,7 @@ ing to periods longer than those of the seasonal
 components.
 The motivation for decomposing the signal into trend, 
 seasonal, and cycle components is to enable an accurate 
-description of the dynamic properties of yt . A description 
+description of the dynamic properties of yt. A description 
 of the signal in terms of these dynamic components can 
 also lead to a better understanding of the key dynamic 
 features of the Niño 3.4 index while still providing ac-
@@ -333,16 +333,16 @@ months and a cycle periodicity of (approximately) 18 and
 ity can be estimated together with the other parameters 
 of the model.
 All dynamic components are driven by the same zero-
-mean noise sequence st , which defines the model (1) as 
+mean noise sequence st, which defines the model (1) as 
 a score-driven model; see Creal et al. (2013) and Harvey 
 (2013). In particular, we define st as the score function of 
 the predictive density contribution at time t, as denoted 
-by p(yt |y1, . . . , yt−1, x1, . . . , xt ; λ), where λ is the param-
+by p(yt|y1, . . . , yt−1, x1, . . . , xt; λ), where λ is the param-
 eter vector containing all unknown fixed coefficients in 
 model (1), including β, with respect to the time-varying 
-signal µt . More specifically, we define st as
+signal µt. More specifically, we define st as
 st = St
-∂ log p(yt |y1, . . . , yt−1x1, . . . , xt ; λ)
+∂ log p(yt|y1, . . . , yt−1x1, . . . , xt; λ)
 ∂µt
 ,
 where St is a scaling function such as the inverse of the 
@@ -352,7 +352,7 @@ practical purposes, one can also set St equal to unity, St =
 components is intuitive, because the score is the steepest 
 ascent direction to improve the local fit in terms of the 
 log likelihood at time t, given the current position of the 
-time-varying parameter µt . Thus, the score provides a 
+time-varying parameter µt. Thus, the score provides a 
 natural direction for updating the (sub-)components. We 
 notice that this holds regardless of whether the model is 
 correctly specified or not. The conditions for optimality of 
@@ -367,9 +367,9 @@ selected variables can potentially be good predictors of
 ENSO for different time periods ahead, we typically as-
 sume that, initially, k can be relatively large. However, 
 we always ensure that k < T . We adopt three different 
-strategies to select lagged variables in xt . In the first strat-
+strategies to select lagged variables in xt. In the first strat-
 egy, no predictor covariates (hereafter also regressors) 
-are selected and the model is reduced to yt = µt + εt . 
+are selected and the model is reduced to yt = µt + εt. 
 In the second, selection is based on a general-to-specific 
 (G2S) approach, where regressors with non-significant 
 coefficient estimates are sequentially removed from the 
@@ -387,7 +387,7 @@ nents (PCs) computed from the original dataset; we in-
 dicate the latter option by G2S PCA or LASSO PCA.
 Finally, the model specification in (1) is not complete 
 without an explicit choice for the density function of the 
-disturbance term εt , denoted by pε (·). We consider the 
+disturbance term εt, denoted by pε(·). We consider the 
 normal density, that is εt ∼ NID(0, σ 2), where σ 2 denotes 
 the disturbance variance. This density leads to a score 
 function that is linear in both the observations and the 
@@ -400,9 +400,9 @@ An overview of the econometric methodology for
 score-driven models is provided by Artemova, Blasques, 
 van Brummelen, and Koopman (2022). The parameter 
 vector λ is estimated by maximum likelihood. The time-
-varying components αt , γt , and ψt are unobserved, but for 
-given datasets of yt and xt , and for a given value of λ, the 
-filtered values of ˆαt , ˆγt , and ˆψt , and thus of ˆµt , can be 
+varying components αt, γt, and ψt are unobserved, but for 
+given datasets of yt and xt, and for a given value of λ, the 
+filtered values of ˆαt, ˆγt, and ˆψt, and thus of ˆµt, can be 
 computed recursively for t = 1, . . . , T using the score-
 driven updating equations. The resulting filtered values 
 are used to evaluate the log-likelihood function, which 
@@ -411,16 +411,16 @@ this purpose, some elements in λ may be subject to fur-
 ther transformations to enforce model restrictions such as 
 stationarity; see Appendix B.2. A more detailed discussion 
 of parameter estimation is presented in Appendix B.4.
-Given that sT and therefore ˆµT +1 are known at time 
+Given that sT and therefore ˆµT+1 are known at time 
 T , one-step-ahead forecasting is trivial. For larger forecast 
-horizons, we use the assumption that ET [sT +k] = 0 for 
+horizons, we use the assumption that ET [sT+k] = 0 for 
 k > 1, where ET [·] denotes the conditional expectation 
 given the information available at time T . Thus, fore-
 casts for more than one step ahead can be obtained by 
-recursively evaluating the filtering equations with sT +k re-
+recursively evaluating the filtering equations with sT+k re-
 placed by zero. For regressors, we only consider lag orders 
 that are equal to or greater than the forecast horizon h. 
-The term x′ T +hβ is therefore known at time T and can be 
+The term x′ T+hβ is therefore known at time T and can be 
 used for forecasting.
 3. Design of empirical forecasting study
 3.1. Forecasting design
@@ -455,7 +455,7 @@ July 2005, January, March, May, and July of 2006). We
 repeat this process until we reach the end of the sample 
 (December 2024). In summary, we use a rolling window 
 approach with re-estimation every month. In this way, for 
-each selected model, we generate 20 × 12 − h + 1 = 241 −
+each selected model, we generate 20×12−h+1 = 241−
 h forecasts, which are compared with the realizations 
 (from the second subsample), yielding 241 − h forecast 
 errors. The rolling window approach is preferred over an 
@@ -921,7 +921,7 @@ cyclical components. It is of less consequence whether
 the trend component is specified as a constant or a ran-
 dom walk process. This is also in line with the in-sample 
 results and the absence of a zero-frequency unit root. 
-Regarding the former, the signal-to-noise coefficient, θα , 
+Regarding the former, the signal-to-noise coefficient, θα, 
 has an insignificant estimate.
 At short forecast horizons of one and three months 
 ahead, i.e. h ∈ {1, 3}, the specification with seasonals 

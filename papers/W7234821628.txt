@@ -1,0 +1,2014 @@
+TITLE: Optimizing interdependent fourth-party logistics services in carbon-constrained global supply chains: Coordinating strategic decisions and green logistics
+AUTHORS: Yifan Xin, Ismail Mohamed Ali, Yangyan Shi, Ripon Kumar Chakrabortty
+VENUE: Transportation Research Part E Logistics and Transportation Review (2026-11-17)
+DOI: https://doi.org/10.1016/j.tre.2026.105379
+LICENCE: cc-by
+LINK: https://doi.org/10.1016/j.tre.2026.105379
+
+Contents lists available at ScienceDirect
+Transportation Research Part E
+journal homepage: www.elsevier.com/locate/tre
+Optimizing interdependent fourth-party logistics services in 
+carbon-constrained global supply chains: Coordinating strategic 
+decisions and green logistics
+Yifan Xin
+ a,∗, Ismail M. Ali a, Yangyan Shi b, Ripon K. Chakrabortty
+ a
+a School of Systems & Computing, Campbell St, UNSW Canberra at ADFA, Canberra, ACT, 2610, Australia
+b Macquarie Business School, Macquarie University, Sydney, 2109, NSW, Australia
+a r t i c l e i n f o
+Keywords:
+Fourth-party logistics
+Global supply chain
+Hybrid carbon policies
+Predict–Optimize–Update
+Low-carbon operations
+ a b s t r a c t
+Modern fourth-party logistics (4PL) providers are evolving from logistics executors to control tow-
+ers that orchestrate decisions across global supply chains. However, existing 4PL models largely 
+treat demand forecasting, strategic decision-making, and logistics execution as separate services, 
+without specifying how upstream strategic decisions are transferred into downstream logistics ex-
+ecution. This paper develops a two-stage 4PL control tower framework that integrates upstream 
+strategic decision support with downstream logistics execution in a carbon-regulated global sup-
+ply chain involving competing manufacturers and third-party logistics (3PL) providers under hy-
+brid carbon policies. The ﬁrst service, Predict–Optimize–Update (POU), couples machine learning 
+(ML) demand forecasts with a multi-period dynamic optimization module that captures strategic 
+interdependence among carbon-constrained manufacturers, providing decision support for sup-
+plier selection, pricing, production, and abatement decisions and updating the information set 
+with newly observed competitor responses and market signals. These decisions feed the down-
+stream Eco-Eﬃcient Logistics Flow (EELF) service, which uses a multi-objective mixed-integer lin-
+ear programming (MILP) model to conﬁgure the international logistics network while balancing 
+proﬁt and emissions. By passing updated strategic decisions into logistics design, the framework 
+connects the two services through a sequential decision process. A case study of electric vehicle 
+shipments from China to the Netherlands shows that, compared with a traditional 4PL forecast-
+ing service, the integrated framework increases supply chain net proﬁt by 39.86% and reduces 
+emissions by 37.29%. Pareto and scalability analyses further show how 4PL providers can select 
+conﬁgurations that balance proﬁt, emissions, and computational responsiveness under changing 
+operational, market, and carbon policy conditions.
+1. Introduction
+Global supply chains are larger and more complex. Firms may initially manage logistics using their own resources, known as 
+ﬁrst-party logistics (1PL), or purchase transportation and warehousing services from second-party logistics (2PL) providers. As logis-
+tics outsourcing expands, third-party logistics (3PL) providers manage and execute a broader range of logistics activities, allowing 
+ﬁrms to focus on their core operations (Rajesh et al., 2011). However, 3PL arrangements remain largely execution-focused and 
+∗ Corresponding author.
+ E-mail address: yifan.xin@unsw.edu.au (Y. Xin).
+https://doi.org/10.1016/j.tre.2026.105379
+Received 2 June 2026; Received in revised form 27 September 2026; Accepted 5 November 2026
+Transportation Research Part E 218 (2027) 105379 
+Available online 17 November 2026 
+1366-5545/© 2026 The Author(s). Published by Elsevier Ltd. This is an open access article under the CC BY license 
+( http://creativecommons.org/licenses/by/4.0/ ). 
+Y. Xin et al.
+Fig. 1. Composite google trends index for 4PL-related search terms, January 2021–April 2026.
+contract-fragmented, with only partial access to network-wide data. Information sharing and end-to-end visibility therefore remain 
+restricted (Chen et al., 2019). These limitations hinder the development of coordinated improvement solutions for the entire global 
+supply chain network. Fourth-party logistics (4PL) providers have emerged to address this coordination gap (Mogale et al., 2025). 
+As supply chain control towers, they integrate data, planning interfaces, and logistics information across multiple 3PL providers, 
+improving network-wide visibility and supporting more consistent optimization decisions (Huang et al., 2019). Google Trends data 
+from a composite index of 4PL-related queries indicates a sustained rise in global attention over the past ﬁve years, with a pronounced 
+surge in 2025 and 2026 (Fig. 1). This pattern indicates growing interest in 4PL, while its practical relevance is further reﬂected in 
+documented implementations. Bayer combined 4PL services with dedicated control-tower teams and reported a 12–15% reduction 
+in external freight costs within two years.1
+Building on this control tower role, the scope of 4PL services has evolved. Earlier 4PL services still concentrated on logistics 
+execution, coordinating transport, warehousing, and inventory ﬂows across multiple 3PLs (Büyüközkan et al., 2009). In recent years, 
+however, many 4PL providers have repositioned themselves as solution integrators, oﬀering services beyond logistics in supply chain 
+management (Yin et al., 2026). For example, Rinchem, a chemical-focused 4PL provider, now oﬀers strategic planning, demand 
+forecasting, supply chain optimization, and global logistics management as part of its core service portfolio.2 Such oﬀerings illustrate 
+how leading 4PLs have moved from pure logistics execution toward integrated solution design and coordination across the end-to-end 
+supply chain. However, on the academic side, the literature linking 4PL to supply chain management remains sparse (Guchhait and 
+Sarkar, 2025). In particular, there is a lack of studies that capture the information ﬂows and network structures generated by diﬀerent 
+4PL services within supply chain organizations (Sarkar and Guchhait, 2025), creating a clear need for mathematical models to analyze 
+these interactions. Such models are needed to determine how a modern 4PL conﬁgures its service portfolio and information sharing 
+rules, and to quantify the value of coordinating forecasting, planning, and execution across ﬁrms (Feng et al., 2023). In turn, this 
+provides a basis for analyzing how modern 4PL arrangements coordinate specialized services to deliver both local performance gains 
+and system-wide supply chain eﬃciency.
+From a supply chain management perspective, demand reﬂects both the strategic behavior of manufacturers (Kouvelis et al., 
+2025) and the choices made by end customers (Candogan and Gurkan, 2025). Understanding demand patterns is therefore central to 
+logistics network design and the evaluation of modern 4PL services (Crainic et al., 2024). Accurate demand information determines 
+how the control tower allocates capacity, chooses transport modes, and coordinates planning decisions across multiple manufacturers 
+and 3PL providers (Joglekar et al., 2022). In practice, leading 4PL providers now incorporate demand forecasting and sales analytics 
+1 Accenture, Building Logistics Resilience for Bayer, available at: https://www.accenture.com/us-en/case-studies/consulting/
+building-logistics-resilience-for-bayer (accessed 26 July 2026).
+2 Rinchem Company, LLC, 4PL Cost Savings Case Study, available at: https://www.rinchem.com/4pl-cost-savings-case-study/ (accessed 11 
+November 2025).
+Transportation Research Part E 218 (2027) 105379 
+2 
+Y. Xin et al.
+as core parts of their service portfolio.23 Yet most academic research still models demand as an exogenous random variable, treated 
+as a source of uncertainty (Zhang et al., 2025a) rather than as an outcome of strategic and consumer-driven interactions. In practical 
+4PL implementations, these demand-related services are typically built on historical data and machine learning (ML) forecasts3. Such 
+forecasting services are usually developed for a single focal ﬁrm (Hassan et al., 2020) and simply translate historical patterns into 
+demand predictions. They ignore how demand co-evolves with competitive and cooperative interactions among manufacturers or how 
+realized outcomes in one period should feed back into forecasts and decisions in subsequent periods (Duran et al., 2025). Linking 
+forecasting with optimization and systematic information updates would then allow a 4PL control tower to adjust decisions as demand 
+materializes and ﬁrms react, reducing mismatches among capacity, inventory, and market needs. In operations management, recent 
+studies have begun to develop “Predict-then-Optimize” models (Elmachtoub and Grigas, 2022) that link prediction with optimization 
+while explicitly accounting for strategic reactions. For 4PL settings, however, similar perspectives remain largely unexplored.
+Once demand-informed production and ﬂow requirements are established, the 4PL must conﬁgure transportation, warehousing, 
+and 3PL assignments in line with carbon policies and sustainability targets. These logistics decisions directly impact logistics-related 
+carbon emissions (Trapp et al., 2020). The logistics sector, which accounts for around 13% of global carbon emissions (Waltho et al., 
+2019) and is widely recognized as hard to decarbonize (Dobers et al., 2019), sits within supply chains that are increasingly expected to 
+play an active role in achieving carbon neutrality targets (He et al., 2025). At the same time, environmentally conscious consumers pay 
+closer attention to the carbon footprint of logistics, and survey evidence from ten Chinese cities shows that 73.3% of 9370 respondents 
+are willing to pay up to a 10% price premium for products carrying low-carbon labels, indicating a broad willingness to pay more 
+for logistics options that credibly reduce emissions (Daily, 2017). These pressures imply that a 4PL control tower should no longer 
+design its service portfolio solely around cost and service levels. Instead, 4PLs should oﬀer green services that help supply chains 
+balance proﬁt and emissions while aligning logistics decisions with the green preferences of end markets, for example, by choosing 
+cleaner modes and routes and selecting cleaner 3PLs. The existing literature, however, does not relate consumers’ willingness to pay 
+for low-carbon products to the conﬁguration of 4PL logistics optimization services (Sarkar and Guchhait, 2025). The importance of 
+focusing on carbon emissions is even more pronounced in global supply chains, where shipments cross borders with varying carbon 
+regulations. For example, in the Netherlands, industrial emitters pay a national carbon tax (Voeten, 2025) on emissions above a 
+benchmark. Firms can also access subsidy schemes that support abatement technologies (Van Valkengoed and Van der Werﬀ, 2022). 
+Together with participation in the EU Emissions Trading System (ETS), these instruments create a hybrid regime that combines a 
+carbon tax, tradable allowances (Galgana and Golrezaei, 2025), and targeted subsidies. Pan et al. (2021) suggests that such mixes 
+can provide stronger and more predictable incentives for low-carbon investment than relying on a single policy tool. Moreover, in 
+global supply chains, evidence indicates that ﬁrms’ operational and transport decisions in one country are also inﬂuenced by carbon 
+policies enacted in other countries along the chain (Xin et al., 2025). However, the implications of multi-country, multi-instrument 
+carbon regulation for 4PL service conﬁguration and logistics optimization remain largely unexplored (Zhang et al., 2025b).
+Taken together, the preceding discussion reveals four related gaps. First, existing 4PL research largely examines individual services. 
+Second, demand forecasting is typically separated from manufacturers’ strategic interactions and from the updating of decisions after 
+market outcomes are observed. Third, the eﬀects of multi-country hybrid carbon policies on logistics conﬁguration, ﬂeet deployment, 
+and 3PL selection remain underexplored. Fourth, these streams have yet to be integrated into a framework that explains how 4PL 
+providers deliver sustainability-oriented services across global supply chains. The preceding gaps motivate the following research 
+questions.
+RQ1. How should a 4PL control tower support repeated strategic decisions among asymmetric manufacturers when demand forecasts, 
+realized market outcomes, and competitor responses change over time?
+RQ2. How should the resulting manufacturer decisions be translated into downstream inventory, routing, heterogeneous ﬂeet, and 
+3PL provider decisions under multi-country hybrid carbon policies?
+RQ3. What economic and environmental value can a 4PL control tower create by coordinating strategic decision support and logistics 
+execution as interdependent services?
+To address these limitations, a mathematical framework is developed for a 4PL control tower that supports global supply chain op-
+timization under carbon neutrality targets through a sequential two-stage service architecture. Within each period, Service A is solved 
+ﬁrst, and its manufacturer-level recommendations are treated as ﬁxed inputs for Service B when it conﬁgures downstream logistics. In 
+Service A, a Predict–Optimize–Update (POU) model is proposed for the entire manufacturer alliance. It integrates ML-based demand 
+forecasting, exogenous market and carbon policy features, and a game-theoretic optimization framework that provides manufacturers 
+with strategic guidance on supplier selection, pricing, production quantities, and abatement investments. Unlike explicit game mod-
+els that characterize equilibrium through simultaneous best-response conditions, the game-theoretic optimization component embeds 
+strategic interdependence within a constrained mathematical optimization framework. This design retains the economic eﬀects of 
+manufacturer interactions while accommodating multi-period states, discrete operational decisions, and complex constraints (Zhu 
+et al., 2025; Xin et al., 2026b). After each period, the control tower updates shared information using realized sales, revised fore-
+casts, and observed competitor responses, allowing manufacturers to dynamically adjust their strategies rather than relying on static, 
+isolated forecasts. While previous work has combined forecasting and optimization to guide operations management (Elmachtoub 
+3 Clique Logistics, “Streamline Your Australian Supply Chain with Fourth Party Logistics (4PL): A Comprehensive Guide”, available at: https:
+//cliquelogistics.com.au/streamline-your-australian-supply-chain-with-fourth-party-logistics-4pl-a-comprehensive-guide/ (accessed 13 November 
+2025).
+Transportation Research Part E 218 (2027) 105379 
+3 
+Y. Xin et al.
+and Grigas, 2022), the POU model extends this approach to a 4PL information management and game-theoretic optimization set-
+ting in which strategies are updated dynamically. Service B then coordinates logistics for the entire global supply chain through 
+an Eco-Eﬃcient Logistics Flow (EELF) module. It takes the output of Service A, along with 3PL performance data and parameters 
+from multiple national carbon policies, and uses an MILP model to conﬁgure inventories, heterogeneous ﬂeet deployment, and 3PL 
+assignments to balance net proﬁt and emissions. These two services form a theoretical framework that links forecasting, strategic 
+interaction, and carbon regulation to 4PL-led logistics optimization. They provide a practical decision-support tool for deploying 
+modern 4PL control tower services in carbon-constrained global supply chains. The core contributions of this work are as follows:
+• A mathematical architecture is developed to model the modern 4PL as a control tower coordinating an interdependent service 
+portfolio. The architecture formalizes how market information and strategic decisions move among manufacturers and 3PLs. This 
+extends the analytical scope of 4PL research from individual logistics services to the coordination of heterogeneous services across 
+the global supply chain.
+• POU is proposed as a closed-loop decision method for asymmetric manufacturers. Its formal recursion combines demand fore-
+casting with strategic interaction and updates the next-period information set using implemented manufacturer strategies and 
+realized market outcomes. The resulting recursion extends the conventional prediction–optimization sequence to a multi-period 
+and multi-manufacturer strategic decision process.
+• An EELF module is embedded within the 4PL service architecture and formulated as a multi-objective MILP. The module optimizes 
+inventories, heterogeneous ﬂeets, and 3PL assignments in a multi-country setting with hybrid carbon policies, thereby closing the 
+gap between 4PL logistics design and the proﬁt–emissions trade-oﬀ in global supply chains.
+• A China–Netherlands electric-vehicle case implements the complete architecture under multi-country hybrid carbon policies. The 
+numerical analysis quantiﬁes the value of the POU–EELF decision process and provides managerial insights into diﬀerentiated 
+manufacturer strategies, Pareto-eﬃcient logistics plans, POU cadence, and 3PL provider availability.
+The remainder of this paper is organized as follows. Section 2 reviews the related literature and positions the contributions of this 
+work. Section 3 presents the problem setting and the integrated 4PL control tower architecture. Section 4 develops the POU and EELF 
+service models. Section 5 reports the experiment results, sensitivity analysis, and computational scalability. Section 6 concludes the 
+paper with the main theoretical and practical implications and directions for future research.
+2. Literature review
+The framework developed in this work builds on and connects three research streams of literature. The ﬁrst stream concerns 
+4PL-based supply chain management and the services it provides. The second stream focuses on competitive behavior and decision 
+optimization in manufacturer alliances. The third stream covers global supply chain operations under carbon policy, analyzing how 
+carbon taxes, subsidies, ETSs, and related tools inﬂuence logistics planning and operational choices. In what follows, we review each 
+of these streams in turn and use them to position our 4PL-based framework’s contribution.
+2.1. 4PL in supply chain management
+4PL was ﬁrst articulated by Accenture in the late 1990s as a higher-level supply chain service, in which a single lead provider 
+integrates the resources, capabilities, and information systems of multiple organizations to design and manage end-to-end supply 
+chain solutions for its clients (Gattorna, 2017). In practice, 4PL arrangements have been shown to improve logistics indicators and 
+raise the quality of supply chain services (Giusti et al., 2019). An increasing number of studies in supply chain management adopt 
+a 4PL perspective. One stream of this literature focuses on the overall design and architecture of 4PL networks. Huang et al. (2021) 
+proposes a supply chain network design model under 4PL coordination that accounts for customer behavioral responses, thereby 
+oﬀering practical guidance on investment strategies. Sarkar and Guchhait (2025) develops a mathematical model of 4PL in a re-
+manufacturing supply chain context and shows the importance of 4PL involvement in reverse logistics. Another stream examines the 
+speciﬁc logistics services oﬀered by 4PL providers. For example, Trapp et al. (2020) focuses on container transport services under 4PL 
+management and indicates that coopetition may generate economic gains at the cost of environmental performance. Bringing these 
+two streams of research together, Zhang et al. (2025b) analyzes green 4PL supply chain network design alongside the underlying 
+logistics services, providing evidence that 4PL outperforms 3PL in both cost and emissions reduction.
+However, the role of 4PL in supply chain practice3 has expanded beyond the logistics-focused view captured in existing literature. 
+In recent years, modern 4PL providers have moved beyond acting solely as logistics agents and increasingly operate as control towers, 
+oﬀering multiple services such as demand forecasting and supply chain optimization in addition to traditional logistics service (Giusti 
+et al., 2019). The value created by a 4PL no longer depends solely on the physical design of the logistics network but also on how its 
+service portfolio is conﬁgured (Tian et al., 2025). Multiple services interact through shared data and decision-making, jointly aﬀecting 
+network performance optimization (Aghamohammadzadeh et al., 2020). Understanding these interactions is therefore central to 
+assessing how a 4PL control tower should structure its service mix, deﬁne information sharing rules, and coordinate planning across 
+multiple ﬁrms. This work focuses on two interdependent dimensions within this broader service portfolio: demand-informed strategic 
+decision support and carbon-conscious logistics conﬁguration. Although Tian et al. (2025) initiated work on service portfolios in 4PL 
+network design, their focus centered on homogeneous traditional logistics services and operational conﬁgurations. The question of 
+how a mix of distinct services, such as logistics design, forecasting, and optimization-based decision support, can be integrated under 
+4PL leadership to improve supply chain performance remains largely open.
+Transportation Research Part E 218 (2027) 105379 
+4 
+Y. Xin et al.
+2.2. Competition and decision optimization in manufacturer alliances
+Manufacturer alliances arise when ﬁrms that otherwise compete in product markets agree to cooperate on selected decisions (Choi 
+and Yeniyurt, 2015), such as sourcing or technology investment, in pursuit of shared strategic beneﬁts while retaining their autonomy. 
+In supply chain research, modeling such alliances is important because they reshape how information and risks are shared across 
+ﬁrms, thereby inﬂuencing competitive outcomes and the performance of optimization mechanisms (Arora et al., 2021). Against 
+this backdrop, a growing body of work examines how manufacturers share information while remaining competitive. Niu et al. 
+(2025) ﬁnds that manufacturer alliances undergoing servitization can use information sharing to dampen demand volatility and 
+stabilize operations. Li et al. (2025) shows that, under diﬀerent information sharing levels, manufacturers’ carbon emissions remain 
+negatively related to the carbon price. However, they largely overlook how heterogeneity within a manufacturer alliance itself 
+aﬀects incentives to share information and coordinate decisions. Lin et al. (2024a) and Xin et al. (2026b) link heterogeneous carbon 
+eﬃciency to abatement investment and information sharing behavior. Manufacturers recognize the value of shared network data, but 
+remain cautious when commercially sensitive information is involved (Bhargava et al., 2026). In a manufacturer alliance, information 
+on demand, technologies, and market can directly aﬀect ﬁrms’ competitive positions (Chen and Keppo, 2025). Concerns therefore 
+extend beyond data disclosure itself to how data are accessed, controlled, and subsequently used (Bechtsis et al., 2022; Xu et al., 
+2025). These concerns can weaken ﬁrms’ willingness to participate in collaborative planning, even when greater information sharing 
+could improve supply chain performance. Recent research therefore treats conﬁdentiality, access control, and data governance as 
+important conditions for supply chain collaboration (Zhang et al., 2024a). These conditions also clarify the potential role of modern 
+4PL providers. A neutral 4PL can receive network data from diﬀerent participants, process the information through a common 
+platform, and provide decision support without requiring competing manufacturers to disclose ﬁrm-speciﬁc information directly to 
+one another (Jiang et al., 2025; Kam et al., 2026). However, this role depends on clear information-sharing rules that deﬁne who may 
+access the data, what information may be used, and for which decisions. Under such arrangements, the 4PL does not replace ﬁrms’ 
+decision rights. Instead, it provides an information environment in which pooled network data can support coordinated planning 
+while limiting unnecessary disclosure. Despite this practical role, analytical models have yet to explain how a 4PL can use such data 
+to support decision optimization among asymmetric manufacturers that remain both cooperative and competitive.
+Within such alliances, demand provides the primary channel through which information sharing and joint decision-making among 
+ﬁrms shape prices and investments (Parilina et al., 2024). In practice, leading 4PL providers already deliver ML-based demand fore-
+casting services built on historical data.3 There is now a substantial literature on demand forecasting methods. Zhu et al. (2021) 
+forecasts demand in pharmaceutical supply chains by learning temporal features from the time-series data of other products. Aloini 
+et al. (2025) employs data-driven, ML-based demand forecasting to support timely decision-making in supply chains. However, most of 
+this literature still treats each ﬁrm’s demand problem in isolation, relying mainly on historical data and exogenous features (Sonnleit-
+ner et al., 2025) while abstracting from the strategic interactions among ﬁrms within an alliance. Moreover, consumer attitudes have 
+been shown to inﬂuence demand forecasting (Jackson and Ivanov, 2023), which suggests that purely statistical demand models may 
+not align with the decisions they are meant to support. In light of these limitations, recent work in operations research and artiﬁcial 
+intelligence has begun to combine forecasting with optimization for decision support (Sadana et al., 2025). A prominent example 
+is the “Predict-Then-Optimize” framework of Elmachtoub and Grigas (2022), integrating prediction with the optimization problem 
+to improve decision performance. Meneses et al. (2026) applies this logic in a blood supply chain by linking demand forecasting to 
+operational planning. However, existing applications of this framework largely consider static optimization for a single ﬁrm (Sadana 
+et al., 2025). In manufacturer alliances, several ﬁrms dynamically adjust their strategies in response to one another and to changing 
+market conditions (Jayanthi et al., 2009). For decision support in these alliances, it is therefore essential to capture how dynamically 
+updated strategic adjustments under competitive conditions interact with consumer demand (Guo et al., 2024). To the best of our 
+knowledge, almost no existing extensions of the “Predict-Then-Optimize” framework model multi-period dynamic interaction among 
+multiple ﬁrms.
+2.3. Global supply chain operations under carbon policy
+Rising regulatory concern over carbon emissions, together with consumer preference for green products, has pushed ﬁrms to 
+embed environmental criteria into their key decisions, making carbon policies a central inﬂuence on supply chain operations (He et al., 
+2021). Benjaafar et al. (2012) highlights that existing work rarely examines how such carbon policies as carbon taxes, carbon subsidies, 
+and cap-and-trade shape sustainable supply chain operations. Babagolzadeh et al. (2020) analyzes supply chains for temperature-
+sensitive products under a carbon tax and ﬁnds that raising the tax does not invariably enhance system eﬃciency. Bian and Zhao 
+(2020) reports similar ﬁndings and further shows that carbon subsidies are more eﬀective than purely punitive carbon taxes in 
+encouraging ﬁrms to invest in emission reduction. As a market-based instrument, cap-and-trade has also been shown to weaken 
+ﬁrms’ willingness to invest in abatement when carbon prices rise to very high levels (Pun and Ghamat, 2025). These patterns indicate 
+that supply chain decisions under carbon-policy constraints require careful optimization to balance cost, risk, and environmental 
+performance (Govindan et al., 2023). In practice, many countries implement combinations of carbon policies (Dao et al., 2024). 
+Evidence suggests that these combined carbon policies can be more eﬀective than single instruments in driving progress toward 
+carbon neutrality (Pan et al., 2021). However, most existing studies still analyze one carbon policy in isolation. Duan et al. (2024) 
+considers the joint impact of carbon taxes, subsidies, and cap-and-trade, but only at the level of manufacturers. Research on how 
+combinations of policies jointly shape supply chain and logistics decisions remains limited.
+Transportation Research Part E 218 (2027) 105379 
+5 
+Y. Xin et al.
+Beyond domestic settings, the role of carbon policy becomes more complex in global supply chains. Firms source, produce, and 
+distribute across countries that apply diﬀerent mixes of carbon policies, and these diﬀerences feed into production, transport, and 
+inventory decisions of the whole global supply chain (Ghadge et al., 2020). Urata et al. (2017) designs a global supply chain network 
+under the EU carbon tax, treating Asian countries as suppliers without carbon policy constraints. This assumption is now less realistic, 
+as several Asian countries have adopted carbon regulation (Li et al., 2024; Otsuki et al., 2024), so carbon constraints arise in both 
+exporting and importing regions. Yang et al. (2022) examines how two countries with diﬀerent carbon tax rates balance in-house 
+production and outsourcing in a global supply chain setting. Their analysis, however, focuses on production decisions rather than 
+logistics trade-oﬀs across the wider supply chain. Xin et al. (2025) provides the closest methodological reference to this work. Both 
+studies adopt a two-stage structure that passes manufacturer-level decisions to a multi-objective MILP for downstream global supply 
+chain planning. Their framework centers on a multiplayer Nash game for allocating carbon allowances under asymmetric carbon 
+policies. Its downstream model optimizes network ﬂows and heterogeneous ﬂeets but treats available logistics resources and their 
+performance as given. By contrast, our framework combines two distinct 4PL services. POU integrates demand forecasting, game-
+theoretic optimization, and information updating to support repeated manufacturer decisions, while EELF combines these decisions 
+with provider-speciﬁc logistics data and jointly optimizes routes, heterogeneous ﬂeets, and 3PL assignments. EELF thus extends the 
+downstream decision scope from conﬁguring given logistics resources to selecting and conﬁguring alternative logistics services. More 
+broadly, the proposed framework explains how strategic decision support and logistics execution can be coordinated as interdependent 
+4PL services.
+2.4. Research gaps and contribution positioning
+Building on the above review, we identify several open questions at the interface of 4PLs, manufacturer alliances, and carbon-
+conscious global supply chains.
+• Existing 4PL research primarily examines logistics services and network design. The proposed framework extends this literature 
+by modeling strategic decision support and logistics execution as an interdependent service portfolio coordinated by a 4PL control 
+tower.
+• Existing “Predict-Then-Optimize” applications link forecasts with subsequent planning decisions, while rolling-horizon models 
+update operational states across planning periods. POU advances this literature by introducing a multi-manufacturer closed-loop 
+recursion. It passes the prediction results to the optimization module and uses implemented manufacturer strategies and realized 
+market outcomes to update the next-period information set. This structure extends both the information ﬂow and the decision 
+scope of the conventional prediction–optimization process.
+• Existing carbon-constrained global supply chain models provide limited insight into how changes in manufacturer strategies aﬀect 
+downstream logistics decisions involving 3PLs across countries. The EELF service addresses this gap by linking global logistics 
+design with proﬁt and emissions trade-oﬀs under multi-country policy combinations, revealing how ﬁrms exposed to diﬀerent 
+policies transmit these incentives along the supply chain over time.
+• There remains a lack of research clarifying how 4PL providers deliver sustainability-oriented service portfolios in global supply 
+chains. Interacting carbon policies, low-carbon consumer preferences, and heterogeneous international ﬂeets all inﬂuence sus-
+tainable decision-making. By integrating the POU and EELF services within a dynamic two-stage framework, our work oﬀers an 
+implementable decision-support tool for 4PL providers and provides managerial insights for global supply chain managers.
+The review covers the three research streams required to position the proposed framework: 4PL-based supply chain management, 
+decision optimization in manufacturer alliances, and global supply chain operations under diﬀerent carbon policies. From the broader 
+literature reviewed above, Table 1 includes the studies most directly comparable with the proposed framework across various dimen-
+sions. References used primarily for deﬁnitions, contextual evidence, or support for individual modeling assumptions are not included 
+in the comparison.
+3. Problem statement
+We consider a global supply chain coordinated by a single 4PL control tower, as shown in Fig. 2. The physical network links 
+suppliers and manufacturers in an exporting country with distribution centers and retailers in an importing country through airports 
+and large and small seaports operated by several 3PL providers. The upper part of Fig. 2 depicts the 4PL control tower and its intelligent 
+decision-making layer, which delivers two services: the POU framework, referred to as Service A, and the EELF orchestrator, referred 
+to as Service B. Service A supports upstream planning for manufacturers within the exporting country’s manufacturer alliance. It 
+uses market information, carbon policy parameters, and realized operational data to run the POU algorithm workﬂow, generating 
+multi-period decision recommendations for supplier selection, procurement planning, pricing, and abatement investments across 
+asymmetric manufacturers. It supports selective sharing of demand forecasts and indicators of competitor behavior, with information 
+ﬂows managed to preserve conﬁdentiality within the alliance. Participating manufacturers retain their own decision rights, while 
+the 4PL provides decision support based on the network data reported by participating ﬁrms. The output of Service A is a set of 
+updated strategic recommendations for each manufacturer, which serve as the primary input to downstream logistics design. Service 
+B supports the downstream network that connects manufacturers to retailers. It takes the recommendations from Service A as input, 
+along with carbon taxes, allowance prices, and subsidies in the exporting and importing countries. Based on this information, the 
+Transportation Research Part E 218 (2027) 105379 
+6 
+Y. Xin et al.
+Table 1 
+Core literature in related areas and this work’s position.
+ Paper Scope 4PL setting Demand drivers Carbon policy Study features Modeling approach Objective
+4PL
+Service
+portfolio Endogenous Exogenous
+Carbon
+tax
+Carbon
+subsidy Cap-and-trade
+Sustainability
+focus
+Heterogeneous
+ﬂeet
+Model
+dynamics Forecasting Optimization
+Pricing Emission
+Urata et al. (2017) G ✓ ✓ ✓ ✓ M
+Trapp et al. (2020) G ✓ ✓ ✓ ✓ S
+Babagolzadeh et al. (2020) D ✓ ✓ ✓ ✓ ✓ S
+Huang et al. (2021) D ✓ ✓ ✓ S
+Zhu et al. (2021) D ✓ ✓ –
+Elmachtoub and Grigas (2022) – ✓ ✓ S
+Yang et al. (2022) G ✓ ✓ ✓ ✓ ✓ S
+Lin et al. (2024a) D ✓ ✓ ✓ ✓ -
+Guo et al. (2024) – ✓ ✓ ✓ ✓ ✓ -
+Zhang et al. (2025b) D ✓ ✓ ✓ ✓ ✓ S
+Pun and Ghamat (2025) D ✓ ✓ ✓ –
+Aloini et al. (2025) D ✓ ✓ ✓ –
+Tian et al. (2025) D ✓ ✓ ✓ ✓ S
+Xin et al. (2025) G ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ M
+Meneses et al. (2026) D ✓ ✓ ✓ S
+ This work G ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ M
+Notes. 𝐺/𝐷 denote global/domestic supply chains; 𝑀/𝑆 denote multi-/single-objective models.
+Transportation Research Part E 218 (2027) 105379 
+7 
+Y. Xin et al.
+Fig. 2. Integrated 4PL control tower architecture and coordinated information, decision, and logistics ﬂows in the global supply chain network.
+Table 2 
+Sets and indices for the POU module.
+ Notation Description Unit
+𝑡 ∈  Set of all time periods; –
+𝑖 ∈  Set of manufacturers in alliance; –
+𝑗 ∈  Set of suppliers. –
+4PL conﬁgures multimodal 3PL logistics ﬂows and selects shipping routes, heterogeneous ﬂeet compositions, and 3PL providers 
+by balancing net proﬁt and carbon emissions in line with the supply chain manager’s requirements. Both services operate under a 
+regulatory and market governance layer. During the multi-period planning horizon, the control tower uses network data to support 
+forecasting, tactical production planning, and global logistics design, while ﬁnal adoption remains with the participating decision-
+makers (Table 2).
+3.1. Notations
+3.2. Key assumptions
+Assumption 1. The global supply chain is represented as a ﬁnite multi-echelon network whose nodes belong to a predetermined 
+set of functional classes. The echelon structure remains unchanged over the planning horizon.
+Assumption 2. Facility locations and the set of feasible transportation lanes between node pairs are exogenously given and remain 
+ﬁxed (Govindan et al., 2017). The 4PL coordinates shipments on predeﬁned lanes and selects the 3PL to execute the transportation 
+task.
+Assumption 3. Each feasible lane admits only a predeﬁned set of transportation modes. For each 3PL, every admissible mode is 
+represented by a ﬁnite set of heterogeneous ﬂeet types. Each ﬂeet type has its own transportation cost, transit time, capacity, and 
+emission parameters (Salehi et al., 2026).
+Assumption 4. The 4PL’s control tower is modeled as a neutral provider of decision support. It applies the stated objectives and 
+constraints when processing operational and logistics data reported by participating manufacturers and 3PL providers. These data are 
+assumed to be accurate and veriﬁable. Firm-speciﬁc sensitive information is processed through the control tower and is not directly 
+disclosed among competing manufacturers (Zhang et al., 2025b). Final decision rights remain with the participating ﬁrms and supply 
+chain decision-makers.
+Assumption 5. Transportation emissions on each feasible arc are proportional to the travel distance and the number of vehicles 
+assigned to that arc. The emission factor per unit distance is speciﬁc to the transport mode, ﬂeet type, and 3PL provider, and remains 
+constant within each planning period (Yang et al., 2026).
+Transportation Research Part E 218 (2027) 105379 
+8 
+Y. Xin et al.
+Table 3 
+Parameters and decision variables for the POU module.
+ Notation Description Unit
+ Parameters
+𝑎𝑡 The baseline demand in time period 𝑡; unit
+𝑏 The price elasticity of demand; –
+𝑏′ The cross-price elasticity of demand with respect to competitors’ prices; –
+𝑐 The emissions elasticity of demand; –
+̃𝑞𝑖,𝑡 The realized sales of manufacturer 𝑖 in period 𝑡; unit
+̃𝑑𝑖,𝑡 The realized demand for manufacturer 𝑖 in period 𝑡; unit
+̂𝑑𝑖,𝑡 The ML-predicted demand for manufacturer 𝑖 in period 𝑡; unit
+𝑑𝑖,𝑡 The model-implied demand for manufacturer 𝑖 in period 𝑡 in the game-theoretic optimization; unit
+𝑒base 𝑖,𝑗,𝑡 The baseline per-unit emissions of manufacturer 𝑖 in period 𝑡 when sourcing from supplier 𝑗; t CO2e/unit
+𝑘base 𝑖,𝑗,𝑡 The baseline per-unit production cost of manufacturer 𝑖 in period 𝑡 when sourcing from supplier 𝑗; €/unit
+𝛾tax 𝑡 The carbon tax rate in period 𝑡; €/t CO2e
+𝛾sub 𝑡 The carbon subsidy rate in period 𝑡; €/t CO2e
+𝛾ex 𝑡 The reference carbon allowance price in the exporting country in period 𝑡; €/t CO2e
+𝑠𝑖,0 The initial on-hand inventory of manufacturer 𝑖 at the start of the planning horizon; unit
+𝐵𝑖,0 The initial carbon allowance balance of manufacturer 𝑖 at the start of the planning horizon; t CO2e
+Δex 𝑡 The bid–ask spread of carbon allowances in the exporting country in period 𝑡; €/t CO2e
+𝛼 The demand sensitivity to inventory shortage eﬀects; –
+𝛽 The demand sensitivity to competitive price-change eﬀects; –
+𝜌 The demand sensitivity to the market-wide ﬁll rate; –
+𝜎 The demand sensitivity to the market share; –
+𝜂 The cost sensitivity of emissions abatement; –
+𝜙cap The per-unit noncompliance penalty for uncovered production emissions; €/t CO2e
+𝜙uns The per-unit penalty for unmet demand. €/unit
+ Decision variables
+𝑥𝑖,𝑗,𝑡 Binary variable equal to 1 if manufacturer 𝑖 sources from supplier 𝑗 in period 𝑡, and 0 otherwise; –
+𝑝𝑖,𝑡 The wholesale price charged by manufacturer 𝑖 to retailers in period 𝑡; €/unit
+𝑒𝑖,𝑡 The per-unit emissions of manufacturer 𝑖 in period 𝑡; t CO2e/unit
+𝑞𝑖,𝑡 The planned sales of manufacturer 𝑖 in period 𝑡; unit
+𝑟𝑖,𝑡 The planned production quantity of manufacturer 𝑖 in period 𝑡; unit
+𝑧𝑖,𝑡 The net carbon allowance trade of manufacturer 𝑖 in period 𝑡 (positive for purchase and negative for sale); t CO2e
+𝑠𝑖,𝑡 The available inventory of manufacturer 𝑖 in period 𝑡, equal to the carryover inventory after period 𝑡 − 1 sales plus current period production; unit
+𝑢𝑖,𝑡 The uncovered production emissions of manufacturer 𝑖 in period 𝑡 subject to the noncompliance penalty; t CO2e
+𝐵𝑖,𝑡 The carbon allowance balance of manufacturer 𝑖 at the end of period 𝑡. t CO2e
+Table 4 
+Sets and indices for the EELF module.
+ Notation Description Unit
+𝑡 ∈  Set of all time periods; –
+𝑖 ∈  Set of manufacturers in alliance; –
+𝑗 ∈  Set of suppliers; –
+𝑜 ∈  Set of retailers; –
+𝑤 ∈  Set of distribution centers; –
+𝑔− ∈ EX Set of airports in the exporting country; –
+ℎ− ∈ EX Set of large seaports in the exporting country; –
+𝑘− ∈ EX Set of small seaports in the exporting country; –
+𝜄− ∈ EX ∪ EX ∪ EX Exporting-country gateway node (airport or seaport); –
+𝑔+ ∈ IM Set of airports in the importing country; –
+ℎ+ ∈ IM Set of large seaports in the importing country; –
+𝑘+ ∈ IM Set of small seaports in the importing country; –
+𝜄+ ∈ IM ∪ IM ∪ IM Importing-country gateway node (airport or seaport). –
+𝑦 ∈  Set of candidate 3PL providers; –
+𝑙 ∈  Set of lorry types; –
+𝑚 ∈  Set of cargo aircraft types; –
+𝑛 ∈  Set of cargo vessel types. –
+(𝑖, 𝜄−) ∈  L1 Set of land arcs from manufacturers to export gateways, where 𝜄− ∈ EX ∪ EX ∪ EX; –
+(𝜄+, 𝑤) ∈  L2 Set of land arcs from import gateways to distribution centers, where 𝜄+ ∈ IM ∪ IM ∪ IM; –
+(𝑤, 𝑜) ∈  L3 Set of land arcs from distribution centers to retailers; –
+(𝑔−, 𝑔+) ∈  A Set of air arcs from exporting airports to importing airports; –
+(ℎ−, ℎ+) ∈  S1 Set of sea arcs from exporting large seaports to importing large seaports; –
+(𝑘−, 𝑘+) ∈  S2 Set of sea arcs from exporting small seaports to importing small seaports; –
+(ℎ−, 𝑘+) ∈  S3 Set of sea arcs from exporting large seaports to importing small seaports; –
+(𝑘−, ℎ+) ∈  S4 Set of sea arcs from exporting small seaports to importing large seaports; –
+(𝕝1, 𝕝2) ∈  L Set of all land arcs, where  L ∶=  L1 ∪  L2 ∪  L3 ; –
+(𝕤1, 𝕤2) ∈  S Set of all sea arcs, where  S ∶=  S1 ∪  S2 ∪  S3 ∪  S4 ; –
+Transportation Research Part E 218 (2027) 105379 
+9 
+Y. Xin et al.
+Table 5 
+Parameters and decision variables for the EELF module.
+ Notation Description Unit
+ Parameters
+𝑃𝑖,𝑡 The retail price paid by end consumers for manufacturer 𝑖’s product in period 𝑡; €/unit
+𝐶prod 𝑖,𝑡 The upstream cost passed from Service A for manufacturer 𝑖 in period 𝑡; €
+𝐷𝑜,𝑖,𝑡 Demand at retailer 𝑜 for manufacturer 𝑖 in period 𝑡; unit
+𝑑(𝑢,𝑣) Distance between nodes 𝑢 and 𝑣; km
+Γ0 Initial allowance in the importing country; t CO2e
+Υ
+cmp
+Aggregate emissions cap for all supply chain activities covered by the importing-country policy; t CO2e
+Υ𝑖 Maximum inventory capacity at manufacturer 𝑖; unit
+Υ𝑤 Maximum inventory capacity at distribution center 𝑤; unit
+Υ𝑙,𝑦 Capacity of a lorry of type 𝑙 operated by 3PL 𝑦; unit/lorry
+Υ𝑚,𝑦 Capacity of a cargo aircraft of type 𝑚 operated by 3PL 𝑦; unit/aircraft
+Υ𝑛,𝑦 Capacity of a cargo vessel of type 𝑛 operated by 3PL 𝑦; unit/vessel
+Υ
+L1
+𝑖,𝑙,𝑦 Per-period availability of lorries of type 𝑙 at manufacturer 𝑖 under 3PL 𝑦; lorry
+Υ
+L2
+𝜄+,𝑙,𝑦 Per-period availability of lorries of type 𝑙 at importing gateway 𝜄+ under 3PL 𝑦; lorry
+Υ
+L3
+𝑤,𝑙,𝑦 Per-period availability of lorries of type 𝑙 at distribution center 𝑤 under 3PL 𝑦. lorry
+Υ
+A
+𝑔−,𝑚,𝑦 Per-period availability of cargo aircraft of type 𝑚 at exporting airport 𝑔− under 3PL 𝑦; aircraft
+Υ
+S
+ℎ−,𝑛,𝑦 Per-period availability of cargo vessels of type 𝑛 at exporting large seaport ℎ− under 3PL 𝑦; vessel
+Υ
+S
+𝑘−,𝑛,𝑦 Per-period availability of cargo vessels of type 𝑛 at exporting small seaport 𝑘− under 3PL 𝑦; vessel
+𝐶
+buy
+𝑡 Maximum allowance purchase in period 𝑡; t CO2e
+𝐶
+sell
+𝑡 Maximum allowance sale in period 𝑡; t CO2e
+𝑐inv Inventory holding cost per unit per period; €/(unit⋅period)
+𝑐𝑙,𝑦 Fixed rental cost of one lorry of type 𝑙 under 3PL 𝑦; €/lorry
+𝑐𝑚,𝑦 Fixed rental cost of one aircraft of type 𝑚 under 3PL 𝑦; €/aircraft
+𝑐𝑛,𝑦 Fixed rental cost of one vessel of type 𝑛 under 3PL 𝑦; €/vessel
+𝑐 𝑦 Distance-proportional unit cost for lorry transportation under 3PL 𝑦; €/(km⋅lorry)
+𝑐 𝑦 Distance-proportional unit cost for air transportation under 3PL 𝑦; €/(km⋅aircraft)
+𝑐 𝑦 Distance-proportional unit cost for sea transportation under 3PL 𝑦; €/(km⋅vessel)
+𝑒Υ Storage emission factor per unit inventory per period; t CO2e/(unit⋅period)
+𝑒𝑙,𝑦 Lorry emission factor per km for type 𝑙 under 3PL 𝑦; t CO2e/(km⋅lorry)
+𝑒𝑚,𝑦 Aircraft emission factor per km for type 𝑚 under 3PL 𝑦; t CO2e/(km⋅aircraft)
+𝑒𝑛,𝑦 Vessel emission factor per km for type 𝑛 under 3PL 𝑦; t CO2e/(km⋅vessel)
+𝛾im 𝑡 The reference carbon allowance price in the importing country in period 𝑡; €/t CO2e
+Δim 𝑡 The bid–ask spread of carbon allowances in the importing country in period 𝑡. €/t CO2e
+ Decision variables
+𝑍𝑖,𝑡 End-of-period inventory at manufacturer 𝑖 in period 𝑡 (period-𝑡 end-of-period inventory); unit
+𝑍𝑖,𝑤,𝑡 End-of-period inventory of manufacturer 𝑖 stored at distribution center 𝑤 in period 𝑡; unit
+𝑄(𝑢,𝑣) 𝑖,𝑦,𝑡 Shipment quantity of manufacturer 𝑖 sent on arc (𝑢, 𝑣) in period 𝑡 via 3PL 𝑦; unit
+𝑉 (𝑢,𝑣) 𝑙,𝑦,𝑡 Number of lorries of type 𝑙 assigned to land arc (𝑢, 𝑣) in period 𝑡 under 3PL 𝑦; lorry
+𝑉 (𝑢,𝑣) 𝑚,𝑦,𝑡 Number of cargo aircraft of type 𝑚 assigned to air arc (𝑢, 𝑣) in period 𝑡 under 3PL 𝑦; aircraft
+𝑉 (𝑢,𝑣) 𝑛,𝑦,𝑡 Number of cargo vessels of type 𝑛 assigned to sea arc (𝑢, 𝑣) in period 𝑡 under 3PL 𝑦; vessel
+𝐸im 𝑡 Regulated emissions under the importing-country policy in period 𝑡; t CO2e
+𝐵im 𝑡 Consolidated allowance balance for the importing-country activities at the end of period 𝑡; t CO2e
+𝐶𝑡 Aggregate net allowance settlement for the importing-country activities in period 𝑡, where a positive value denotes 
+a net purchase and a negative value denotes a net sale.
+ t CO2e
+4. Methodology
+This section formalizes the two-stage 4PL service mathematical architecture, as illustrated in Fig. 3. Service A is a POU module for 
+manufacturer alliances under carbon regulations. It couples ML-based demand forecasting with a carbon game-theoretic optimization 
+layer to guide dynamic sourcing and operational abatement strategies. The module is run in a rolling manner, with forecasts informing 
+the optimization and the resulting decisions feeding back to reﬁne the next forecast. Service B then coordinates the global supply 
+chain via an EELF optimizer. It combines the Service A outputs with 3PL performance data and operational inputs, and solves a multi-
+objective MILP that trades oﬀ net proﬁt and carbon emissions. The remainder of this section sets out the methodological framework 
+and its mathematical structure for the two services (Table 4).
+4.1. Service A: predict-optimize-update
+Service A delivers a dynamic decision support methodology for manufacturer alliances in global supply chains. Building on the 
+“Predict-Then-Optimize” model (Elmachtoub and Grigas, 2022), we ask two questions that remain unresolved in existing mathemati-
+cal models within supply chain management research (Meneses et al., 2026). Can the “Predict-Then-Optimize” pipeline be generalized 
+into a rolling closed loop, in which realized outcomes and optimized decisions update the next forecast and hence the next optimiza-
+Transportation Research Part E 218 (2027) 105379 
+10 
+Y. Xin et al.
+Fig. 3. Overview of integrated POU and EELF service workﬂow.
+tion? Can the framework be lifted from single-agent planning to multi-agent strategic interaction, where several ﬁrms optimize 
+distinct objectives and update their actions under explicit information-sharing rules? To address both, we introduce a POU model in 
+which a proposed carbon game-theoretic optimization layer replaces the conventional single-objective optimizer, and a closed-form 
+update structure links realized decisions to the next-period forecasting inputs. This subsection sets out the complete mathematical 
+formulation of POU and its update logic (Table 5).
+4.1.1. ML-based demand forecasting with exogenous features
+In a 4PL setting, tactical plans are only as credible as the demand signals that anchor them. For manufacturers operating under 
+carbon regulations, demand is shaped not only by seasonality but also by policy and energy price movements. We therefore develop 
+an ML-based time series forecasting module to capture potential nonlinear interactions among multiple input features and to support 
+repeated retraining as the information set expands during rolling implementation. The module can be executed repeatedly within 
+Service A and provides standardized inputs for subsequent game-theoretic carbon optimization. It is applied separately to each 
+manufacturer 𝑖 ∈ .
+Fig. 4 summarizes the workﬂow, from data acquisition to forecast delivery, and shows how the resulting forecasts interface with 
+the optimization module. The pipeline begins by pairing vehicle records with fuel type records and applying data cleaning rules 
+tailored to this setting. In particular, it ﬁlters the data to retain only electric vehicles and constructs missing indicators for exogenous 
+inputs. It then builds a daily brand panel and engineers features that are robust in rolling use, including calendar covariates, lag 
+terms, and rolling statistics. Exogenous features are incorporated to capture policy and energy price conditions, including carbon 
+policy signals, oil prices, and fuel prices. Model training uses time-series cross-validation with early stopping. Hyperparameters are 
+optimized with Optuna, a general-purpose toolkit for automatic hyperparameter optimization that eﬃciently explores the search 
+space through Bayesian-style sampling (Shekhar et al., 2021).
+Optimize-to-predict update. The optimization module closes the loop by updating the forecast inputs for the next period. First, the 
+feature set is refreshed on the expanded history and reduced to the top-𝐾 features ranked by importance, thereby retaining the most 
+informative predictors while limiting noise, overﬁtting risk, and the computational burden of repeated retraining as the information 
+set expands. Second, the forecast level is adjusted by a bounded multiplicative calibration factor that is updated based on realized 
+optimization errors. Section 4.1.3 formalizes how forecast outputs enter the optimization module and how optimization decisions 
+feed back as structured inputs to the next-period forecast. Section 5.2.4 reports the predictive evaluation and comparative evidence 
+supporting the selected forecasting algorithm.
+4.1.2. Carbon game-theoretic optimization
+Building on the forecasting module and the observed exogenous conditions, we now deﬁne Service A’s carbon game-theoretic op-
+timization module. This subsection presents the carbon game-theoretic optimization component within the POU service. The partici-
+pating manufacturers are the decision-makers, and each has its own operational decisions, proﬁt objectives, and emissions objectives. 
+Transportation Research Part E 218 (2027) 105379 
+11 
+Y. Xin et al.
+Fig. 4. Demand forecasting and feedback logic in the POU framework.
+At the beginning of each period, the optimization uses the latest demand forecasts, observed market outcomes, carbon policy param-
+eters, and previously implemented decisions as its information set. The available decisions are restricted by the sourcing, demand, 
+inventory, production, emissions, and carbon allowance constraints deﬁned below. The 4PL control tower acts as a neutral decision 
+support provider that solves the resulting optimization problem involving multiple manufacturers and provides Pareto-eﬃcient rec-
+ommendations, while the manufacturers retain their ﬁnal decision rights. Accordingly, the solution represents a Pareto solution under 
+strategic interaction rather than a Nash equilibrium. We next provide the full mathematical formulation.
+Predict-to-optimize update. In Service A, the forecasting module refreshes the optimization case in each period by updating the baseline 
+demand level in the demand system. Speciﬁcally, the forecasts { ̂𝑑𝑖,𝑡}𝑖∈ produced at period 𝑡 are injected into the optimizer through 
+a forecast-updated intercept term 
+𝑎𝑡 ∶= 1 || ∑ 𝑖∈ ̂𝑑𝑖,𝑡, (1)
+Economically, 𝑎𝑡 represents the market baseline demand faced by the manufacturer alliance in period 𝑡. The arithmetic mean maps 
+the manufacturer-level forecasts into this common market state while preserving their average level. The remaining terms in 𝑑𝑖,𝑡
+then capture manufacturer heterogeneity, thereby separating market-level demand from its allocation across manufacturers (Armona 
+et al., 2025). The full rolling POU recursion and the associated state update mechanism are presented in Section 4.1.3.
+In a carbon-conscious market with asymmetric manufacturers and dynamic strategic adjustments over time, we propose a forecast-
+informed demand function 𝑑𝑖,𝑡 that captures (i) contemporaneous pricing and emissions eﬀects, (ii) intertemporal dynamics, and (iii) 
+overall market conditions shaping demand. For a manufacturer 𝑖 ∈  in period 𝑡 ∈  , the impact of current pricing and emissions on 
+demand is given by 
+𝑑cur 𝑖,𝑡 = 𝑎𝑡 − 𝑏 𝑝𝑖,𝑡 − 𝑐√𝑒𝑖,𝑡 + 𝑏′ ∑
+𝑛∈⧵{𝑖}
+Δ𝑝𝑛𝑖,𝑡, (2)
+where Δ𝑝𝑛𝑖,𝑡 ∶= 𝑝𝑛,𝑡 − 𝑝𝑖,𝑡 denotes the price diﬀerential between manufacturer 𝑖 and competitor 𝑛 in period 𝑡. Parameters 𝑏 and 𝑐 cap-
+ture the sensitivity of demand to pricing and emissions, respectively, and 𝑏′ governs substitution pressure through relative pricing. 
+This functional form draws inspiration from the relevant literature (Yaghin and Farmani, 2023) on price competition with substi-
+tutable products and environmentally conscious consumers, while making the forecast–optimization linkage explicit through the 
+baseline term 𝑎𝑡. Price enters the demand function linearly, consistent with standard models of price competition with substitutable 
+products (Chen et al., 2023). By contrast, emissions enter through a concave term, here √𝑒𝑖,𝑡. This reﬂects that consumers’ responses 
+to carbon attributes are typically weaker than their response to price, and it implies diminishing marginal sensitivity to emissions 
+as the carbon footprint increases. Similar concave speciﬁcations are widely used in green investment and low-carbon operations 
+research (Zhang and Yi, 2024; Lin, 2025). Finally, ∑ 𝑛∈⧵{𝑖} Δ𝑝𝑛𝑖,𝑡 captures substitution through relative pricing, with 𝑏′ governing the 
+strength of competitive pressure. Within the rolling POU loop, beyond contemporaneous price and emissions eﬀects, demand also 
+responds to recent operational imbalance and market moves. We model this through 
+𝑑dyn 𝑖,𝑡 = 𝛼Δ𝑠dyn 𝑖,𝑡−1 + 𝛽 ∑
+𝑛∈⧵{𝑖}
+Δ𝑝dyn 𝑛,𝑡−1. (3)
+The ﬁrst term links realized fulﬁllment performance to subsequent demand. The inventory mismatch variable Δ𝑠dyn 𝑖,𝑡 is deﬁned as 
+Δ𝑠dyn 𝑖,𝑡 ∶= ̃𝑑𝑖,𝑡 − 𝑠𝑖,𝑡, where positive values indicate shortage and negative values indicate surplus. Shortage in 𝑡 − 1 represents unmet 
+demand, which may carry over to period 𝑡. Surplus indicates weak realized sales relative to supply and typically depresses near-
+term purchasing (Guerrieri et al., 2022). Hence, 𝛼 measures the extent to which demand reacts to prior service failure or excess 
+Transportation Research Part E 218 (2027) 105379 
+12 
+Y. Xin et al.
+inventory. The second term captures substitution driven by competitors’ recent price moves, with intensity governed by 𝛽. Here 
+Δ𝑝dyn 𝑖,𝑡 ∶= 𝑝𝑖,𝑡 − 𝑝𝑖,𝑡−1 is manufacturer 𝑖’s price adjustment between periods. If competitors increase prices in 𝑡 − 1, manufacturer 𝑖 may 
+attract additional demand in 𝑡, and the opposite holds when competitors cut prices (Huang et al., 2023). Lastly, we capture market 
+conditions observed and refreshed within the rolling POU loop. The market component is 
+𝑑mkt 𝑖,𝑡 = 𝜌FR𝑡−1 + 𝜎MS𝑖,𝑡−1 (4)
+where 
+FR𝑡 ∶=
+∑
+𝑖∈ ̃𝑞𝑖,𝑡
+∑
+𝑖∈ ̃𝑑𝑖,𝑡 , MS𝑖,𝑡 ∶=
+̃𝑞𝑖,𝑡
+∑
+𝑖∈ ̃𝑞𝑖,𝑡
+. (5)
+The ﬁrst term is the industry-wide fulﬁllment ratio, which reﬂects how the industry’s overall service level aﬀects manufacturers’ 
+demand (Chikán et al., 2022). The second term measures the market share of the focal manufacturer 𝑖 in period 𝑡, thereby capturing 
+its relative attractiveness in the market. Similar market-level demand eﬀects have been considered in prior studies (Gong et al., 2023), 
+which support the use of these indicators in the demand function.
+Accordingly, the overall demand function of manufacturer 𝑖 in period 𝑡 is given as
+𝑑𝑖,𝑡 = 𝑑cur 𝑖,𝑡 + 𝑑dyn 𝑖,𝑡 + 𝑑mkt 𝑖,𝑡 (6)
+= 𝑎𝑡 − 𝑏 𝑝𝑖,𝑡 − 𝑐√𝑒𝑖,𝑡 + 𝑏′ ∑
+𝑛∈⧵{𝑖}
+Δ𝑝𝑛𝑖,𝑡 + 𝛼Δ𝑠dyn 𝑖,𝑡−1 + 𝛽 ∑
+𝑛∈⧵{𝑖}
+Δ𝑝dyn 𝑛,𝑡−1 + 𝜌FR𝑡−1 + 𝜎MS𝑖,𝑡−1 (7)
+We next state the objective functions for the game-theoretic optimization in each period 𝑡. For each manufacturer 𝑖 ∈ , proﬁt 
+equals sales revenue less sourcing and production costs, carbon tax payments, and abatement costs, plus subsidies. It also accounts 
+for carbon allowance trading and any shortfall penalty under the cap. We also consider an emissions objective that tracks total carbon 
+released in the same period.
+Objective 1: proﬁt.
+Max 𝜋𝑖,𝑡 = 𝑝𝑖,𝑡𝑞𝑖,𝑡 −
+∑
+𝑗∈
+𝑥𝑖,𝑗,𝑡 𝑘base 𝑖,𝑗,𝑡 𝑟𝑖,𝑡 − 𝛾tax 𝑡 𝑒𝑖,𝑡𝑟𝑖,𝑡 − 𝜂(Δ𝑒𝑖,𝑡)2𝑟𝑖,𝑡 + 𝛾sub 𝑡 Δ𝑒𝑖,𝑡𝑟𝑖,𝑡 − 𝛾ex 𝑡 𝑧𝑖,𝑡 − 1 2 Δex 𝑡 |𝑧𝑖,𝑡| − 𝜙cap 𝑢𝑖,𝑡. (8)
+Objective 2: emissions.
+Min 𝑖,𝑡 = 𝑒𝑖,𝑡𝑟𝑖,𝑡. (9)
+We model abatement expenditure as 𝜂(Δ𝑒𝑖,𝑡)2𝑟𝑖,𝑡, where Δ𝑒𝑖,𝑡 denotes the per-unit emissions reduction relative to the sourcing-
+dependent baseline, deﬁned as 
+Δ𝑒𝑖,𝑡 ∶=
+∑
+𝑗∈
+𝑥𝑖,𝑗,𝑡 𝑒base 𝑖,𝑗,𝑡 − 𝑒𝑖,𝑡. (10)
+This quadratic form yields a convex cost and reﬂects rising marginal abatement cost, a common assumption in models with abatement 
+eﬀort (Fu et al., 2023). The carbon tax and subsidy enter as linear rates applied to the period output. The tax component 𝛾tax 𝑡 𝑒𝑖,𝑡𝑟𝑖,𝑡
+charges emissions on an output basis, while 𝛾sub 𝑡 Δ𝑒𝑖,𝑡𝑟𝑖,𝑡 rewards veriﬁed abatement. Both terms follow established carbon policy 
+formulations in the related literature (Yu et al., 2016; Zhou et al., 2021).
+Given the period 𝑡 solution, demand and sales realize as ( ̃𝑑𝑖,𝑡, ̃𝑞𝑖,𝑡). We compute realized proﬁt and emissions as
+̃𝜋𝑖,𝑡 = 𝑝𝑖,𝑡 ̃𝑞𝑖,𝑡 −
+∑
+𝑗∈
+𝑥𝑖,𝑗,𝑡 𝑘base 𝑖,𝑗,𝑡 𝑟𝑖,𝑡 − 𝛾tax 𝑡 𝑒𝑖,𝑡𝑟𝑖,𝑡 − 𝜂(Δ𝑒𝑖,𝑡)2𝑟𝑖,𝑡 + 𝛾sub 𝑡 Δ𝑒𝑖,𝑡𝑟𝑖,𝑡
+− 𝛾ex 𝑡 𝑧𝑖,𝑡 − 1 2 Δex 𝑡 |𝑧𝑖,𝑡| − 𝜙cap 𝑢𝑖,𝑡 − 𝜙uns[ ̃𝑑𝑖,𝑡 − ̃𝑞𝑖,𝑡 ]+, (11)
+̃𝑖,𝑡 ∶= 𝑒𝑖,𝑡𝑟𝑖,𝑡, (12)
+with [⋅]+ ∶= max{⋅, 0}. These realized outcomes provide the period 𝑡 performance signals. We use them to recalibrate next period’s 
+forecasts, closing the POU rolling loop.
+Constraints. The constraints below capture supplier selection, sales feasibility, and emissions decisions, and carbon-allowance ac-
+counting under the cap. The complementarity condition Eq. (20) prevents uncovered emissions from creating carbon allowances that 
+can be carried forward or traded (Xin et al., 2026a). They deﬁne the admissible actions of each manufacturer in each period.
+∑
+𝑗∈
+𝑥𝑖,𝑗,𝑡 = 1, ∀𝑖 ∈ , 𝑡 ∈  , (13)
+𝑥𝑖,𝑗,𝑡 ∈ {0, 1}, ∀𝑖 ∈ , 𝑡 ∈  , (14)
+0 ≤ 𝑞𝑖,𝑡 ≤ 𝑑𝑖,𝑡, 0 ≤ 𝑞𝑖,𝑡 ≤ 𝑠𝑖,𝑡, ∀𝑖 ∈ , 𝑡 ∈  , (15)
+𝑠𝑖,1 = 𝑠𝑖,0 + 𝑟𝑖,1, ∀𝑖 ∈ , (16)
+Transportation Research Part E 218 (2027) 105379 
+13 
+Y. Xin et al.
+𝑠𝑖,𝑡 = 𝑠𝑖,𝑡−1 − 𝑞𝑖,𝑡−1 + 𝑟𝑖,𝑡, ∀𝑖 ∈ , 𝑡 ∈  ⧵ {1}, (17)
+0 ≤ 𝑒𝑖,𝑡 ≤
+∑
+𝑗∈
+𝑥𝑖,𝑗,𝑡𝑒base 𝑖,𝑗,𝑡 , ∀𝑖 ∈ , 𝑡 ∈  , (18)
+𝐵𝑖,𝑡 = 𝐵𝑖,𝑡−1 + 𝑧𝑖,𝑡 − 𝑒𝑖,𝑡𝑟𝑖,𝑡 + 𝑢𝑖,𝑡, 𝐵𝑖,𝑡 ≥ 0, 𝑢𝑖,𝑡 ≥ 0 ∀𝑖 ∈ , 𝑡 ∈  , (19)
+𝐵𝑖,𝑡𝑢𝑖,𝑡 = 0, ∀𝑖 ∈ , 𝑡 ∈  , (20)
+𝑟𝑖,𝑡 ≥ 0, 𝑝𝑖,𝑡 ≥ 0, 𝑧𝑖,𝑡 ∈ ℝ ∀𝑖 ∈ , 𝑡 ∈  . (21)
+In the calculation, the optimization module for Service A is formulated as a non-convex Mixed-Integer Quadratically Constrained 
+Programming (MIQCP) problem. Auxiliary variables are used to transform square root, product, and absolute value expressions into 
+quadratic or linear relationships, which are then solved using the weighted-sum method. The scalarization assigns an equal weight 
+of 1∕(2||) to each normalized proﬁt and emissions objective, consistent with the 4PL control tower’s role as a neutral provider of 
+decision support to the manufacturer alliance. The same ﬁxed weights are used in every period and case.
+4.1.3. Predict–Optimize–Update integration and updates
+In what follows, the rolling integration that couples forecasting and period-by-period game-theoretic optimization is stated. Service 
+A is executed as a rolling closed loop over 𝑡 ∈  . Let 𝐬𝑡 denote the realized information set available at the start of period 𝑡. The 
+forecasting module in Section 4.1.1 maps 𝐬𝑡 to a demand forecast vector 
+̂𝐝𝑡 ∶= (𝐬𝑡) = ( ̂𝑑𝑖,𝑡 ) 𝑖∈. (22)
+The forecast outputs enter the optimization through the forecast-updated baseline term 
+𝑎𝑡 ∶= Φ( ̂𝐝𝑡) = 1 || ∑ 𝑖∈ ̂𝑑𝑖,𝑡, (23)
+Given (𝐬𝑡, 𝑎𝑡), the optimization in Section 4.1.2 is solved and returns a Pareto-optimal decision for period 𝑡
+𝐯𝑡 ∶= (𝐬𝑡, 𝑎𝑡), (24)
+where 𝐯𝑡 comprises the decision variables in Table 3 and satisﬁes Eqs. (13)–(21). After implementation, realized demand ̃𝐝𝑡 ∶= ( ̃𝑑𝑖,𝑡)𝑖∈
+and realized sales ̃𝐪𝑡 ∶= ( ̃𝑞𝑖,𝑡)𝑖∈ are observed. The next state is updated via 
+𝐬𝑡+1 ∶=  (𝐬𝑡, 𝐯𝑡, ̃𝐝𝑡, ̃𝐪𝑡). (25)
+This rolling recursion can be written compactly as 
+𝐬𝑡+1 = 
+(
+𝐬𝑡, (𝐬𝑡, Φ((𝐬𝑡))), ̃𝐝𝑡, ̃𝐪𝑡 ) , (26)
+which clariﬁes that the state of the next period is obtained by applying an update map to the current information set, the implemented 
+decision proﬁle, and the realized demand in period 𝑡. In Service A,  (⋅) appends realized outcomes to form 𝐬𝑡+1, so that period 𝑡
+execution becomes the input for next period forecasting and optimization. First, it updates the historical information used by the 
+optimization module. It then incorporates the newly realized observations ( ̃𝐝𝑡, ̃𝐪𝑡) into 𝐬𝑡+1, updating the lagged and rolling features 
+that serve as inputs to (𝐬𝑡+1).
+To control systematic forecast bias in the closed loop,  (⋅) also updates a multiplicative calibration factor 𝜅𝑖,𝑡 using the ra-
+tio of realized demand to forecast demand ̃𝑑𝑖,𝑡∕ ̂𝑑𝑖,𝑡. The update in Eq. (27) is a bounded exponentially weighted moving average 
+(EWMA) (Hunter, 1986), equivalently an exponential smoothing recursion on the ratio sequence, which places greater weight on 
+recent ratios while retaining information from previous periods: 
+𝜅𝑖,𝑡+1 = (1 − 𝜆)𝜅𝑖,𝑡 + 𝜆 Π[𝜅,𝜅]
+( ̃𝑑𝑖,𝑡
+̂𝑑𝑖,𝑡
+)
+, ∀𝑖 ∈ , (27)
+where 𝜆 ∈ (0, 1) controls the adaptation speed (Gardner, 2006). The projection operator is deﬁned as 
+Π[𝜅,𝜅](⋅) ∶= min{𝜅, max{𝜅, ⋅}}. (28)
+Such bounded updates align with robust exponential smoothing principles that limit the eﬀect of extreme ratios on the next-period 
+forecast (Gelper et al., 2010). The updated 𝜅𝑖,𝑡+1 is carried in 𝐬𝑡+1 and used inside (⋅) when producing ̂𝐝𝑡+1, thereby closing the loop 
+in Eq. (26). Algorithm 1 provides an algorithmic statement of the whole POU update mechanism.
+Transportation Research Part E 218 (2027) 105379 
+14 
+Y. Xin et al.
+Algorithm 1 The Predict–Optimize–Update (POU) in Service A.
+1: Input:  = {1, … , 𝑇 }, initial state 𝐬1, maps , Φ, , 
+2: Output: { ̂𝐝𝑡, 𝑎𝑡, 𝐯𝑡, 𝐬𝑡+1}𝑇 𝑡=1
+3: procedure PredictOptimizeUpdate(𝐬1,  )
+4: for 𝑡 = 1 to 𝑇 do
+5: (I) Predict
+6: 𝐟 𝐾 𝑡 ← TopK(Feat(𝐬𝑡)) ⊳ Update features and retain the top-𝐾 by importance (Section 4.1.1).
+7: ̂𝐝𝑡 ← (𝐬𝑡) ≡ Pred(𝐟 𝐾 𝑡 ) ⊳ Calibration uses 𝜅𝑖,𝑡 carried in 𝐬𝑡 inside (⋅).
+8: (II) Predict → Optimize
+9: 𝑎𝑡 ← Φ( ̂𝐝𝑡) = 1 || ∑ 𝑖∈ ̂𝑑𝑖,𝑡
+10: (III) Optimize
+11: 𝐯𝑡 ← SolveGameOpt(𝐬𝑡, 𝑎𝑡, 𝑡)
+12: (IV) Optimize → Predict
+13: Observe realized ( ̃𝐝𝑡, ̃𝐪𝑡) after implementing 𝐯𝑡 ⊳ realized demand/sales are observed from the market.
+14: ( ̃𝝅𝑡, ̃𝑡) ← Compute(𝐯𝑡, ̃𝐝𝑡, ̃𝐪𝑡) ⊳ realized proﬁt/emissions by Eqs. (11) and (12).
+15: for all 𝑖 ∈  do
+16: 𝜅𝑖,𝑡+1 ∶= (1 − 𝜆)𝜅𝑖,𝑡 + 𝜆 Π[𝜅,𝜅]
+( ̃𝑑𝑖,𝑡∕ ̂𝑑𝑖,𝑡 ) ⊳ Calibration update Eq. (27).
+17: end for
+18: 𝐬𝑡+1 ←  (𝐬𝑡, 𝐯𝑡, ̃𝐝𝑡, ̃𝐪𝑡) ⊳  appends outcomes and carries {𝜅𝑖,𝑡+1} into 𝐬𝑡+1 for (𝐬𝑡+1) (Section 4.1.3).
+19: end for
+20: return { ̂𝐝𝑡, 𝑎𝑡, 𝐯𝑡, 𝐬𝑡+1}𝑇 𝑡=1
+21: end procedure
+22: procedure SolveGameOpt(𝐬𝑡, 𝑎𝑡, 𝑡)
+23: Demand construction
+24: 𝑑𝑖,𝑡 ← 𝑑cur 𝑖,𝑡 + 𝑑dyn 𝑖,𝑡 + 𝑑mkt 𝑖,𝑡 , ∀𝑖 ∈  ⊳ See Eqs. (2)–(4) in Section 4.1.2.
+25: Game-theoretic optimization
+26: 𝐯𝑡 ∈ arg Pareto
+(
+{max 𝜋𝑖,𝑡, min 𝑖,𝑡}𝑖∈ s.t. Eqs. (13)–(21)
+)
+⊳ Pareto-optimal planned decision.
+27: return 𝐯𝑡
+28: end procedure
+4.2. Service B: eco-eﬃcient logistics ﬂow
+Having obtained the updated manufacturer recommendations from Service A, the 4PL control tower supports translating them 
+into feasible, carbon-aware international fulﬁllment plans. Service B, also known as the EELF service, is designed for this purpose. 
+While Service A updates manufacturer-level strategic decisions, Service B converts these decisions into implementable downstream 
+logistics conﬁgurations.
+Recent studies have shown that 4PL network design can improve logistics performance in the context of customer behavior and 
+carbon regulations (Zhang et al., 2025b). Related work on low-carbon multimodal logistics and heterogeneous-ﬂeet routing also 
+shows that proﬁt and emissions are jointly shaped by route structure, transport mode, and capacity utilization (Çapar et al., 2025). 
+These studies provide an important methodological basis for modeling Service B as a network optimization problem. However, most 
+existing models do not clearly explain how downstream logistics services receive updated strategic decisions from upstream 4PL 
+decision-support services.
+Accordingly, EELF is formulated as a multi-objective MILP embedded within the proposed 4PL control tower architecture. Over 
+the rolling horizon 𝑡 ∈  , Service A outputs an updated manufacturer decision proﬁle 𝐯𝑡 as in Eq. (24). Service B treats 𝐯𝑡 as an 
+operational input that anchors period 𝑡 fulﬁllment requirements and feasible supply. It then integrates this input with logistics data 
+from the 3PL providers and with carbon policy parameters in both the exporting and importing countries. This integration is central 
+to the proposed architecture. It links procurement and production decisions to multimodal logistics execution under a single control 
+tower. The model chooses downstream conﬁgurations, including route selection, 3PL provider choice, inventory allocation, and 
+heterogeneous ﬂeet composition. It is formulated as a multi-objective MILP that balances net proﬁt maximization and total carbon 
+emissions minimization in period 𝑡. The overall structure of the EELF service is illustrated in Fig. 5. We next present its mathematical 
+form, including the objective functions and the associated feasibility constraints.
+4.2.1. Objective functions
+The two objectives follow the standard economic-environmental structure used in green logistics and sustainable supply chain 
+network design. The ﬁrst objective captures the economic value of the 4PL logistics plan after accounting for upstream production, 
+inventory, and transportation costs, as well as carbon allowance settlement. The second objective captures the environmental footprint 
+generated by production, inventory, and multimodal transportation.
+Transportation Research Part E 218 (2027) 105379 
+15 
+Y. Xin et al.
+Fig. 5. EELF model speciﬁcation and decision-support outputs in Service B.
+Objective 1: net proﬁt maximization. Net proﬁt aggregates end-consumer revenue, upstream production costs inherited from Service 
+A, inventory holding costs, ﬁxed and distance-proportional transportation costs, and the settlement of importing-country compliance 
+allowances.
+max Πnet = ∑
+𝑡∈
+∑
+𝑖∈
+∑
+𝑤∈
+∑
+𝑜∈
+∑
+𝑦∈
+𝑃𝑖,𝑡𝑄(𝑤,𝑜) 𝑖,𝑦,𝑡
+⏟⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏟⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏟
+end-consumer revenue
+−
+∑
+𝑡∈
+∑
+𝑖∈
+𝐶prod 𝑖,𝑡
+⏟⏞⏞⏞⏞⏞⏟⏞⏞⏞⏞⏞⏟
+upstream production cost (ﬁxed input)
+− 𝑐inv ∑
+𝑡∈
+∑
+𝑖∈
+(
+𝑍𝑖,𝑡 +
+∑
+𝑤∈
+𝑍𝑖,𝑤,𝑡
+)
+⏟⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏟⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏟
+inventory holding cost
+−
+(
+𝐶fix tr + 𝐶var tr
+)
+⏟⏞⏞⏞⏞⏞⏞⏟⏞⏞⏞⏞⏞⏞⏟
+transportation costs
+−
+∑
+𝑡∈
+(𝛾im 𝑡 𝐶𝑡 + 1 2 Δim 𝑡 |𝐶𝑡|)
+⏟⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏟⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏟
+import-country carbon allowances
+. (29)
+𝐶fix tr = ∑
+𝑡∈
+∑
+𝑦∈
+(
+∑
+(𝕝1,𝕝2)∈L
+∑
+𝑙∈
+𝑐𝑙,𝑦𝑉 (𝕝1,𝕝2) 𝑙,𝑦,𝑡 + ∑
+(𝑔−,𝑔+)∈A
+∑
+𝑚∈
+𝑐𝑚,𝑦𝑉 (𝑔−,𝑔+) 𝑚,𝑦,𝑡 + ∑
+(𝕤1,𝕤2)∈S
+∑
+𝑛∈
+𝑐𝑛,𝑦𝑉 (𝕤1,𝕤2) 𝑛,𝑦,𝑡
+)
+, (30)
+𝐶var tr = ∑
+𝑡∈
+∑
+𝑦∈
+(
+∑
+(𝕝1,𝕝2)∈L
+∑
+𝑙∈
+𝑑(𝕝1,𝕝2)𝑐 𝑦 𝑉 (𝕝1,𝕝2) 𝑙,𝑦,𝑡 + ∑
+(𝑔−,𝑔+)∈A
+∑
+𝑚∈
+𝑑(𝑔−,𝑔+)𝑐 𝑦 𝑉 (𝑔−,𝑔+) 𝑚,𝑦,𝑡
++
+∑
+(𝕤1,𝕤2)∈S
+∑
+𝑛∈
+𝑑(𝕤1,𝕤2)𝑐 𝑦 𝑉 (𝕤1,𝕤2) 𝑛,𝑦,𝑡
+)
+. (31)
+Objective 2: total emissions minimization. The sustainability objective minimizes upstream production emissions attributable to realized 
+sales, as well as emissions from inventory storage and multimodal transportation.
+min 𝐸tot ∶= ∑
+𝑡∈
+∑
+𝑖∈
+𝑒𝑖,𝑡 ̃𝑞𝑖,𝑡
+⏟⏞⏞⏞⏞⏞⏟⏞⏞⏞⏞⏞⏟
+production emissions
++ 𝑒Υ ∑
+𝑡∈
+∑
+𝑖∈
+(
+𝑍𝑖,𝑡 +
+∑
+𝑤∈
+𝑍𝑖,𝑤,𝑡
+)
+⏟⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏟⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏟
+storage emissions
++
+∑
+𝑡∈
+∑
+𝑦∈
+⎛
+⎜
+⎜
+⎜
+⎜
+⎜
+⎜
+⎜⎝
+∑
+(𝕝1,𝕝2)∈L
+∑
+𝑙∈
+𝑑(𝕝1,𝕝2)𝑒𝑙,𝑦𝑉 (𝕝1,𝕝2) 𝑙,𝑦,𝑡
++
+∑
+(𝑔−,𝑔+)∈A
+∑
+𝑚∈
+𝑑(𝑔−,𝑔+)𝑒𝑚,𝑦𝑉 (𝑔−,𝑔+) 𝑚,𝑦,𝑡
++
+∑
+(𝕤1,𝕤2)∈S
+∑
+𝑛∈
+𝑑(𝕤1,𝕤2)𝑒𝑛,𝑦𝑉 (𝕤1,𝕤2) 𝑛,𝑦,𝑡
+⎞
+⎟
+⎟
+⎟
+⎟
+⎟
+⎟
+⎟⎠
+⏟⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏟⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏟
+transport emissions
+. (32)
+4.2.2. Constraints
+Inventory capacity and non-negativity.
+0 ≤ 𝑍𝑖,𝑡 ≤ Υ𝑖, ∀𝑖 ∈ , ∀𝑡 ∈  , (33)
+0 ≤
+∑
+𝑖∈
+𝑍𝑖,𝑤,𝑡 ≤ Υ𝑤, ∀𝑤 ∈ , ∀𝑡 ∈  . (34)
+Transportation Research Part E 218 (2027) 105379 
+16 
+Y. Xin et al.
+Manufacturer inventory ﬂow. Shipments departing from manufacturers deplete manufacturer inventories, while planned production 
+replenishes them. 
+𝑍𝑖,𝑡 =
+⎧
+⎪
+⎪
+⎨
+⎪
+⎪⎩
+𝑍𝑖,0 + 𝑟𝑖,1 −
+∑
+𝑦∈
+∑
+(𝑖,𝜄−)∈L1
+𝑄(𝑖,𝜄−) 𝑖,𝑦,1 , 𝑡 = 1,
+𝑍𝑖,𝑡−1 + 𝑟𝑖,𝑡 −
+∑
+𝑦∈
+∑
+(𝑖,𝜄−)∈L1
+𝑄(𝑖,𝜄−) 𝑖,𝑦,𝑡 , 𝑡 ≥ 2, ∀𝑖 ∈ . (35)
+Distribution center inventory ﬂow. Inbound shipments to a distribution center increase inventory levels, while outbound shipments to 
+retailers deplete them. 
+𝑍𝑖,𝑤,𝑡 =
+⎧
+⎪
+⎪
+⎨
+⎪
+⎪⎩
+𝑍𝑖,𝑤,0 +
+∑
+𝑦∈
+∑
+(𝜄+,𝑤)∈L2
+𝑄(𝜄+,𝑤) 𝑖,𝑦,1 − ∑
+𝑦∈
+∑
+(𝑤,𝑜)∈L3
+𝑄(𝑤,𝑜) 𝑖,𝑦,1 , 𝑡 = 1,
+𝑍𝑖,𝑤,𝑡−1 +
+∑
+𝑦∈
+∑
+(𝜄+,𝑤)∈L2
+𝑄(𝜄+,𝑤) 𝑖,𝑦,𝑡 − ∑
+𝑦∈
+∑
+(𝑤,𝑜)∈L3
+𝑄(𝑤,𝑜) 𝑖,𝑦,𝑡 , 𝑡 ≥ 2, ∀𝑖 ∈ , 𝑤 ∈ . (36)
+Retail demand upper bound and realized-sales fulﬁllment.
+∑
+𝑦∈
+∑
+𝑤∈∶(𝑤,𝑜)∈L3
+𝑄(𝑤,𝑜) 𝑖,𝑦,𝑡 ≤ 𝐷𝑜,𝑖,𝑡, ∀𝑜 ∈ , ∀𝑖 ∈ , ∀𝑡 ∈  , (37)
+∑
+𝑦∈
+∑
+(𝑤,𝑜)∈L3
+𝑄(𝑤,𝑜) 𝑖,𝑦,𝑡 = ̃𝑞𝑖,𝑡, ∀𝑖 ∈ , ∀𝑡 ∈  . (38)
+Flow conservation at transshipment nodes (pooled across 3PLs). For each manufacturer 𝑖 and period 𝑡, inﬂow equals outﬂow at trans-
+shipment nodes after pooling across candidate 3PLs.
+∑
+𝑦∈
+∑
+𝑔+∈IM∶(𝑔−,𝑔+)∈A
+𝑄(𝑔−,𝑔+) 𝑖,𝑦,𝑡 = ∑
+𝑦∈
+𝑄(𝑖,𝑔−) 𝑖,𝑦,𝑡 ,
+∀𝑖 ∈ , ∀𝑔− ∈ EX ∶ (𝑖, 𝑔−) ∈ L1, ∀𝑡 ∈  .
+(39)
+∑
+𝑦∈
+∑
+𝑤∈∶(𝑔+,𝑤)∈L2
+𝑄(𝑔+,𝑤) 𝑖,𝑦,𝑡 = ∑
+𝑦∈
+∑
+𝑔−∈EX∶(𝑔−,𝑔+)∈A
+𝑄(𝑔−,𝑔+) 𝑖,𝑦,𝑡 ,
+∀𝑖 ∈ , ∀𝑔+ ∈ IM, ∀𝑡 ∈  .
+(40)
+∑
+𝑦∈
+(
+∑
+ℎ+∈IM∶(ℎ−,ℎ+)∈S1
+𝑄(ℎ−,ℎ+) 𝑖,𝑦,𝑡 + ∑
+𝑘+∈IM∶(ℎ−,𝑘+)∈S3
+𝑄(ℎ−,𝑘+) 𝑖,𝑦,𝑡
+)
+=
+∑
+𝑦∈
+𝑄(𝑖,ℎ−) 𝑖,𝑦,𝑡 ,
+∀𝑖 ∈ , ∀ℎ− ∈ EX ∶ (𝑖, ℎ−) ∈ L1, ∀𝑡 ∈  .
+(41)
+∑
+𝑦∈
+(
+∑
+𝑘+∈IM∶(𝑘−,𝑘+)∈S2
+𝑄(𝑘−,𝑘+) 𝑖,𝑦,𝑡 + ∑
+ℎ+∈IM∶(𝑘−,ℎ+)∈S4
+𝑄(𝑘−,ℎ+) 𝑖,𝑦,𝑡
+)
+=
+∑
+𝑦∈
+𝑄(𝑖,𝑘−) 𝑖,𝑦,𝑡 ,
+∀𝑖 ∈ , ∀𝑘− ∈ EX ∶ (𝑖, 𝑘−) ∈ L1, ∀𝑡 ∈  .
+(42)
+∑
+𝑦∈
+(
+∑
+ℎ−∈EX∶(ℎ−,ℎ+)∈S1
+𝑄(ℎ−,ℎ+) 𝑖,𝑦,𝑡 + ∑
+𝑘−∈EX∶(𝑘−,ℎ+)∈S4
+𝑄(𝑘−,ℎ+) 𝑖,𝑦,𝑡
+)
+=
+∑
+𝑦∈
+∑
+𝑤∈∶(ℎ+,𝑤)∈L2
+𝑄(ℎ+,𝑤) 𝑖,𝑦,𝑡 ,
+∀𝑖 ∈ , ∀ℎ+ ∈ IM, ∀𝑡 ∈  .
+(43)
+∑
+𝑦∈
+(
+∑
+𝑘−∈EX∶(𝑘−,𝑘+)∈S2
+𝑄(𝑘−,𝑘+) 𝑖,𝑦,𝑡 + ∑
+ℎ−∈EX∶(ℎ−,𝑘+)∈S3
+𝑄(ℎ−,𝑘+) 𝑖,𝑦,𝑡
+)
+=
+∑
+𝑦∈
+∑
+𝑤∈∶(𝑘+,𝑤)∈L2
+𝑄(𝑘+,𝑤) 𝑖,𝑦,𝑡 ,
+∀𝑖 ∈ , ∀𝑘+ ∈ IM, ∀𝑡 ∈  .
+(44)
+Vehicle-capacity linkage (per 3PL and per arc).
+∑
+𝑖∈
+𝑄(𝕝1,𝕝2) 𝑖,𝑦,𝑡 ≤ ∑
+𝑙∈
+Υ𝑙,𝑦 𝑉 (𝕝1,𝕝2) 𝑙,𝑦,𝑡 , ∀(𝕝1, 𝕝2) ∈ L, ∀𝑡 ∈  , ∀𝑦 ∈ , (45)
+∑
+𝑖∈
+𝑄(𝑔−,𝑔+) 𝑖,𝑦,𝑡 ≤ ∑
+𝑚∈
+Υ𝑚,𝑦 𝑉 (𝑔−,𝑔+) 𝑚,𝑦,𝑡 , ∀(𝑔−, 𝑔+) ∈ A, ∀𝑡 ∈  , ∀𝑦 ∈ , (46)
+∑
+𝑖∈
+𝑄(𝕤1,𝕤2) 𝑖,𝑦,𝑡 ≤ ∑
+𝑛∈
+Υ𝑛,𝑦 𝑉 (𝕤1,𝕤2) 𝑛,𝑦,𝑡 , ∀(𝕤1, 𝕤2) ∈ S, ∀𝑡 ∈  , ∀𝑦 ∈ , (47)
+Transportation Research Part E 218 (2027) 105379 
+17 
+Y. Xin et al.
+Per-period availability caps (per 3PL).
+∑
+(𝑖,𝜄−)∈L1
+𝑉 (𝑖,𝜄−) 𝑙,𝑦,𝑡 ≤ Υ L1 𝑖,𝑙,𝑦, ∀𝑖 ∈ , ∀𝑙 ∈ , ∀𝑦 ∈ , ∀𝑡 ∈  , (48)
+∑
+(𝜄+,𝑤)∈L2
+𝑉 (𝜄+,𝑤) 𝑙,𝑦,𝑡 ≤ Υ L2 𝜄+,𝑙,𝑦, ∀𝜄+ ∈ IM ∪ IM ∪ IM, ∀𝑙 ∈ , ∀𝑦 ∈ , ∀𝑡 ∈  , (49)
+∑
+(𝑤,𝑜)∈L3
+𝑉 (𝑤,𝑜) 𝑙,𝑦,𝑡 ≤ Υ L3 𝑤,𝑙,𝑦, ∀𝑤 ∈ , ∀𝑙 ∈ , ∀𝑦 ∈ , ∀𝑡 ∈  . (50)
+∑
+𝑔+∶(𝑔−,𝑔+)∈A
+𝑉 (𝑔−,𝑔+) 𝑚,𝑦,𝑡 ≤ Υ A 𝑔−,𝑚,𝑦, ∀𝑔− ∈ EX, ∀𝑚 ∈ , ∀𝑦 ∈ , ∀𝑡 ∈  , (51)
+∑
+ℎ+∶(ℎ−,ℎ+)∈S1
+𝑉 (ℎ−,ℎ+) 𝑛,𝑦,𝑡 + ∑
+𝑘+∶(ℎ−,𝑘+)∈S3
+𝑉 (ℎ−,𝑘+) 𝑛,𝑦,𝑡 ≤ Υ S ℎ−,𝑛,𝑦, ∀ℎ− ∈ EX, ∀𝑛 ∈  , ∀𝑦 ∈ , ∀𝑡 ∈  , (52)
+∑
+𝑘+∶(𝑘−,𝑘+)∈S2
+𝑉 (𝑘−,𝑘+) 𝑛,𝑦,𝑡 + ∑
+ℎ+∶(𝑘−,ℎ+)∈S4
+𝑉 (𝑘−,ℎ+) 𝑛,𝑦,𝑡 ≤ Υ S 𝑘−,𝑛,𝑦, ∀𝑘− ∈ EX, ∀𝑛 ∈  , ∀𝑦 ∈ , ∀𝑡 ∈  , (53)
+Import-country compliance constraints. The importing-country policy regulates only the importing country’s domestic land legs and 
+distribution center storage. In a cap-and-trade system, the emissions cap and the allowance account have diﬀerent roles. Allowance 
+trading reallocates allowances among regulated ﬁrms or between the participating ﬁrms and the allowance market, but does not 
+enlarge the aggregate emissions cap. These constraints link emissions allowance settlement to compliance and restrict EELF allowance 
+decisions to a limited feasible region.
+𝐸im 𝑡 ∶= ∑
+𝑦∈
+(
+∑
+(𝜄+,𝑤)∈L2
+𝑑(𝜄+,𝑤) ∑
+𝑙∈
+𝑒𝑙,𝑦𝑉 (𝜄+,𝑤) 𝑙,𝑦,𝑡
++
+∑
+(𝑤,𝑜)∈L3
+𝑑(𝑤,𝑜) ∑
+𝑙∈
+𝑒𝑙,𝑦𝑉 (𝑤,𝑜) 𝑙,𝑦,𝑡
+)
++ 𝑒Υ ∑
+𝑖∈
+∑
+𝑤∈
+𝑍𝑖,𝑤,𝑡, ∀𝑡 ∈  . (54)
+∑
+𝑡∈
+𝐸im 𝑡 ≤ Υ cmp . (55)
+𝐵im 0 = Γ0, (56)
+𝐵im 𝑡 = 𝐵im 𝑡−1 + 𝐶𝑡 − 𝐸im 𝑡 , ∀𝑡 ∈  , (57)
+𝐵im 𝑡 ≥ 0, ∀𝑡 ∈  , (58)
+− 𝐶
+sell
+𝑡 ≤ 𝐶𝑡 ≤ 𝐶
+buy
+𝑡 , ∀𝑡 ∈  . (59)
+Domains.
+𝑍𝑖,𝑡 ∈ ℤ+, 𝑍𝑖,𝑤,𝑡 ∈ ℤ+, ∀𝑖 ∈ , ∀𝑤 ∈ , ∀𝑡 ∈  ,
+𝑄(𝑖,𝜄−) 𝑖,𝑦,𝑡 ∈ ℤ+, ∀(𝑖, 𝜄−) ∈ L1, ∀𝑖 ∈ , ∀𝑦 ∈ , ∀𝑡 ∈  ,
+𝑄(𝜄+,𝑤) 𝑖,𝑦,𝑡 ∈ ℤ+, ∀(𝜄+, 𝑤) ∈ L2, ∀𝑖 ∈ , ∀𝑦 ∈ , ∀𝑡 ∈  ,
+𝑄(𝑤,𝑜) 𝑖,𝑦,𝑡 ∈ ℤ+, ∀(𝑤, 𝑜) ∈ L3, ∀𝑖 ∈ , ∀𝑦 ∈ , ∀𝑡 ∈  ,
+𝑄(𝑔−,𝑔+) 𝑖,𝑦,𝑡 ∈ ℤ+, ∀(𝑔−, 𝑔+) ∈ A, ∀𝑖 ∈ , ∀𝑦 ∈ , ∀𝑡 ∈  ,
+𝑄(ℎ−,ℎ+) 𝑖,𝑦,𝑡 ∈ ℤ+, 𝑄(𝑘−,𝑘+) 𝑖,𝑦,𝑡 ∈ ℤ+, 𝑄(ℎ−,𝑘+) 𝑖,𝑦,𝑡 ∈ ℤ+, 𝑄(𝑘−,ℎ+) 𝑖,𝑦,𝑡 ∈ ℤ+, ∀𝑖 ∈ , ∀𝑦 ∈ , ∀𝑡 ∈  ,
+𝑉 (𝑖,𝜄−) 𝑙,𝑦,𝑡 ∈ ℤ+, ∀(𝑖, 𝜄−) ∈ L1, ∀𝑙 ∈ , ∀𝑦 ∈ , ∀𝑡 ∈  ,
+𝑉 (𝜄+,𝑤) 𝑙,𝑦,𝑡 ∈ ℤ+, ∀(𝜄+, 𝑤) ∈ L2, ∀𝑙 ∈ , ∀𝑦 ∈ , ∀𝑡 ∈  ,
+𝑉 (𝑤,𝑜) 𝑙,𝑦,𝑡 ∈ ℤ+, ∀(𝑤, 𝑜) ∈ L3, ∀𝑙 ∈ , ∀𝑦 ∈ , ∀𝑡 ∈  ,
+𝑉 (𝑔−,𝑔+) 𝑚,𝑦,𝑡 ∈ ℤ+, ∀(𝑔−, 𝑔+) ∈ A, ∀𝑚 ∈ , ∀𝑦 ∈ , ∀𝑡 ∈  ,
+𝑉 (ℎ−,ℎ+) 𝑛,𝑦,𝑡 ∈ ℤ+, 𝑉 (𝑘−,𝑘+) 𝑛,𝑦,𝑡 ∈ ℤ+, 𝑉 (ℎ−,𝑘+) 𝑛,𝑦,𝑡 ∈ ℤ+, 𝑉 (𝑘−,ℎ+) 𝑛,𝑦,𝑡 ∈ ℤ+, ∀𝑛 ∈  , ∀𝑦 ∈ , ∀𝑡 ∈  ,
+𝐶𝑡 ∈ ℝ, ∀𝑡 ∈  . (60)
+Transportation Research Part E 218 (2027) 105379 
+18 
+Y. Xin et al.
+5. Experiment results and discussion
+This section evaluates the practical performance of the proposed 4PL control tower framework. The focus is on the coupled 
+operation of the two services introduced in the methodology. Service A updates period by period through a rolling POU loop, guiding 
+upstream manufacturers’ abatement investment and production decisions. Service B takes these decisions as inputs to optimize global 
+supply chain logistics returns while meeting carbon emissions standards. The experiments examine, relative to benchmark methods, 
+whether Service A and Service B, individually and when coupled, can (i) increase total economic return and (ii) reduce carbon 
+emissions.
+5.1. Case study data setting
+The evaluation is grounded in a China–Netherlands electric-vehicle application that instantiates the 4PL-coordinated global supply 
+chain shown in Fig. 2. This lane captures cross-border fulﬁllment with multimodal routing, heterogeneous logistics capacity, and 
+carbon implications. Algorithmic comparisons are conducted under identical case settings. The numerical cases are constructed from 
+two datasets4, which are linked via a shared key and then integrated through cleaning and harmonization steps. The resulting 
+data are used to generate a suite of test cases for controlled comparisons. To obtain a compact yet representative market slice, the 
+constructed cases focus on three prominent battery-electric vehicle brands in the Netherlands, namely Tesla, Volvo, and MG, which 
+span distinct market positions. For readability and to keep the notation consistent with the model, these brands are referred to as 
+manufacturers A, B, and C in what follows. These manufacturers exhibit heterogeneity in baseline unit emissions, with Manufacturer 
+A the most carbon-eﬃcient, Manufacturer B intermediate, and Manufacturer C the least carbon-eﬃcient. The Netherlands market data 
+are used to train and evaluate the ML forecasting module. The behavioral parameters in the game-theoretic optimization, including 
+the demand elasticities, are taken from established studies (Henriques, 1990; Elmachtoub and Grigas, 2022; Fu et al., 2023), aligned 
+with the present model, and set within plausible ranges for the battery electric vehicle market. Their inﬂuence is examined through 
+the sensitivity analysis. All runs were performed in Python on an Intel Core i7-1370P machine (1.90 GHz, 32.0 GB RAM), with Visual 
+Studio Code v1.107.1 as the development environment. Forecast hyperparameters were tuned with Optuna. Service A was solved 
+as a non-convex MIQCP and Service B as an MILP using Gurobi Optimizer v11.0.0. Mathematical derivations, experimental dataset, 
+parameter values, additional analyses, robustness tests, and reproducibility details are provided in the Supplementary File.
+5.2. Demand forecasting
+5.2.1. Data construction
+Service A relies on demand forecasts that can be refreshed repeatedly under a rolling planning period. To align the forecasting 
+layer with this operational requirement, a daily demand panel is constructed by merging the vehicle registration and fuel type records. 
+Each observation records the daily number of newly registered battery-electric vehicles for a given brand. The panel starts on 1 May 
+2020 and runs to the most recent date available in the source data. The series is re-indexed to a complete daily calendar, and any 
+missing day is set to zero.
+5.2.2. Feature engineering design
+Features are grouped into demand history, calendar seasonality, and exogenous drivers. First, demand persistence is represented 
+by lagged registration counts. Second, local level and short-term volatility are represented by rolling means and rolling standard 
+deviations. All lag and rolling features are computed from shifted values, so that each prediction uses only information available at 
+the forecast origin and avoids any leakage from future observations. Third, calendar indicators such as weekday and month-of-year 
+eﬀects are included to capture systematic seasonality in the dataset. Exogenous conditions are incorporated through policy and cost 
+variables. These include the Subsidy Scheme for Electric Passenger Cars for Private Individuals (SEPP) status and the associated 
+subsidy level, as well as fuel price series for Euro 95 petrol and diesel. For the exogenous series, lags, rolling statistics, and percentage 
+changes are added to reﬂect persistence and short-term ﬂuctuations that may co-move with adoption. The rolling POU integration 
+further augments the feature set with lagged optimizer outputs from period 𝑡 − 1. Finally, we perform feature selection within each 
+training window to retain only the most informative predictors.
+5.2.3. Rolling-origin evaluation and tuning
+Evaluation follows a rolling-origin design with a 28-day test horizon implemented as four consecutive weekly windows. Within 
+each training sample, time-series cross-validation is used to deﬁne a tuning objective while preserving temporal order, and early stop-
+ping limits overﬁtting across repeated retraining. Hyperparameters are tuned using Optuna, which eﬃciently searches the mixed and 
+non-convex hyperparameter space and reduces reliance on manual tuning. The tuned hyperparameters are reported in Appendix A.
+4 Data source: Netherlands Vehicle Authority Open Data. Datasets: Gekentekende voertuigen (m9d7-ebf2) and Gekentekende voertuigen brand-
+stof (8ys7-d773). Accessed 17 August 2025. Available at https://opendata.rdw.nl/en/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/
+m9d7-ebf2/about_data and https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen_brandstof/8ys7-d773.
+Transportation Research Part E 218 (2027) 105379 
+19 
+Y. Xin et al.
+Table 6 
+Forecasting accuracy of candidate ML models by manufacturer.
+ Brand (Manufacturer) Model RMSE MAE sMAPE (%) WAPE (%)
+TESLA (A)
+ LightGBM (This work) 24.875 17.426 21.676 24.336
+ Gradient Boosting 24.261 17.649 18.251 24.647
+ Random Forest 22.350 16.446 16.999 22.966
+ Ridge Regression 27.217 22.815 25.430 31.861
+ XGBoost 23.727 18.718 18.829 26.140
+VOLVO (B)
+ LightGBM (This work) 9.312 7.455 22.570 21.653
+ Gradient Boosting 11.597 8.893 21.576 25.830
+ Random Forest 9.709 7.520 20.460 21.843
+ Ridge Regression 11.707 9.930 22.653 28.842
+ XGBoost 10.616 7.633 22.601 22.170
+MG (C)
+ LightGBM (This work) 8.402 6.835 36.304 51.311
+ Gradient Boosting 45.265 21.136 45.160 158.664
+ Random Forest 33.672 15.146 38.901 113.700
+ Ridge Regression 26.308 16.575 54.785 124.421
+ XGBoost 58.598 20.034 39.889 150.389
+5.2.4. Benchmarking candidate forecasting ML models
+Table 6 shows substantial heterogeneity across manufacturers. Random Forest achieves the lowest errors for Tesla, while LightGBM 
+achieves the lowest root mean squared error (RMSE), mean absolute error (MAE), and weighted absolute percentage error (WAPE) 
+for Volvo and the lowest values of all four metrics for MG. Because the rolling POU workﬂow requires a single forecasting engine that 
+can be repeatedly applied across manufacturers with markedly diﬀerent demand densities, model selection is based on cross-brand 
+robustness. LightGBM remains competitive for the relatively dense Tesla series while avoiding the sharp deterioration exhibited by 
+the alternative models on the sparse MG series. It is therefore selected as the most balanced and reliable forecasting engine for the 
+rolling POU workﬂow.
+5.3. Model performance
+To evaluate the robustness of the proposed decision-making model within the focal application, we examine comparable cases 
+with identical network scales and decision dimensions but alternative demand realizations. From the original dataset, we construct 
+one reference case and use TimeGAN, a time-series generative adversarial network proposed by Yoon et al. (2019), to generate 
+four additional cases, labeled Case 1 to Case 5. TimeGAN captures the temporal patterns and cross-manufacturer dependence in the 
+joint demand series. Before constructing the experimental cases, we compared the generated and observed demand series in terms 
+of manufacturer-level means and standard deviations, short-lag autocorrelations, and pairwise cross-manufacturer correlations. The 
+generated sequences preserved the main demand-scale, temporal-dependence, and cross-manufacturer patterns of the observed panel, 
+and were therefore used as controlled alternative demand realizations within the same application. Its input structure and training 
+settings are reported in Appendix B. This design keeps the problem scale ﬁxed and preserves the key statistical structure of the original 
+setting, while introducing controlled variation in the inputs. It therefore supports robustness assessments and enables fair comparisons 
+across cases. Case 1 is used as the focal application for illustrating how the supply chain architecture in Fig. 2 is implemented over 
+the four-period planning horizon. Fig. 6 presents its period-by-period optimal logistics ﬂows and 3PL provider assignments under 
+the rolling integration of the two 4PL services. The ﬁgure shows shipment ﬂows across the global network, including the selected 
+logistics legs and their associated 3PL provider assignments. The numbers on the arcs indicate shipment quantities. The full leg-level 
+and provider-level allocations for Case 1 are reported in Appendix C. The appendix speciﬁes, for each period and logistics leg, the 
+transport mode, the number of vehicles by class, and the split of shipped units between the two 3PL providers. It also reports the 
+by-product composition of each shipment, which complements the aggregated view in Fig. 6.
+To examine where the Case 1 performance gains come from, Table 8 summarizes four representative Case 1 designs from the full 
+ablation analysis. The two forecast-only designs produce similar system outcomes, while rolling independent optimization substan-
+tially improves both net proﬁt and emissions. Under the same rolling information structure, full POU further increases system net 
+proﬁt from € 63.477 M to € 78.267 M. It also improves fulﬁllment by 5.11 percentage points relative to rolling independent optimiza-
+tion. The complete six-design ablation, including the experimental controls and incremental mechanism comparisons, is reported in 
+the Supplementary File.
+We next evaluate the robustness of the proposed model and quantify its decision value using the ﬁve generated cases. Table 7 
+reports period-level optimization decision outcomes for each generated case, together with global supply chain totals over the four 
+periods. Each panel records, by manufacturer and period, the selected supplier, the decision price, the resulting unit emissions after 
+reduction, and the net allowance trade under the ETS. These operational and compliance decisions jointly determine the net proﬁt 
+and emissions outcomes. For these ﬁve cases, we compare the proposed model (POU+EELF) with the traditional 4PL benchmark 
+approach, which consists of a demand forecasting service followed by the same EELF model. Under the benchmark, the ML model 
+is executed once at the beginning of the four-period planning horizon and generates demand forecasts for all four periods from the 
+available historical data. The manufacturers establish their initial plans based on these forecasts before the planning horizon begins. 
+Transportation Research Part E 218 (2027) 105379 
+20 
+Y. Xin et al.
+Table 7 
+Manufacturer decisions by period and supply chain performance across ﬁve cases.
+ Period-level decisions Performances
+ Period Manufacturer A (TESLA) Manufacturer B (VOLVO) Manufacturer C (MG) Net Proﬁt (103€) Emissions (t CO2e)
+ Supplier Price (€) UE∗ (t CO2e) ETS (t CO2e)† Supplier Price (€) UE (t CO2e) ETS (t CO2e) Supplier Price (€) UE (t CO2e) ETS (t CO2e)
+ Panel S1: Case 1
+ 1 S1 29100.0 7.10 +538.45 S1 23080.0 9.00 +733.44 S2 10670.0 13.80 +1075.37 3343.59 3368.39
+ 2 S1 56760.1 5.39 +1973.42 S1 39549.6 7.64 +1958.75 S2 20343.5 12.91 +2128.96 20513.62 5386.58
+ 3 S1 42277.6 5.44 +1225.03 S1 25199.1 7.81 +971.36 S1 6090.2 13.90 −693.61 6301.95 2567.84
+ 4 S1 54869.7 5.30 +1955.08 S1 35062.2 7.74 +1803.72 S2 14522.6 13.07 +218.33 16942.43 5243.37
+ – Supply Chain (Totals over Periods 1–4) 78267.04 20758.06
+ Panel S2: Case 2
+ 1 S1 29100.0 7.10 +538.45 S1 23080.0 9.00 +733.44 S2 10670.0 13.80 +1075.37 3345.13 3368.39
+ 2 S1 56436.4 5.40 +1934.35 S1 39665.3 7.65 +1884.33 S2 19538.6 12.90 +2157.78 19827.88 5217.34
+ 3 S1 40009.5 5.47 +1108.67 S1 23584.1 7.84 +854.39 S1 6090.0 13.21 −744.00 5095.06 2139.11
+ 4 S1 56283.2 5.38 +2079.52 S1 36388.2 7.65 +1885.65 S2 14321.9 13.09 −189.70 18599.53 5507.61
+ – Supply Chain (Totals over Periods 1–4) 77318.14 21013.24
+ Panel S3: Case 3
+ 1 S1 29100.0 7.10 +632.48 S1 23080.0 9.00 +850.38 S2 10670.0 13.80 +1252.58 3641.79 3608.76
+ 2 S1 57158.6 5.38 +2008.91 S1 39954.4 7.64 +1976.46 S1 21379.3 12.91 +1777.19 21087.39 5423.96
+ 3 S1 43058.9 5.42 +1200.72 S1 25059.8 7.83 +995.61 S1 6090.0 13.90 −605.23 6364.13 2709.19
+ 4 S1 56961.9 5.49 +2196.05 S1 36610.7 7.80 +2026.54 S1 17492.4 12.98 +954.78 19974.07 5603.42
+ – Supply Chain (Totals over Periods 1–4) 82167.11 22375.48
+ Panel S4: Case 4
+ 1 S1 29100.0 7.10 +568.51 S1 23080.0 9.00 +770.82 S2 10670.0 13.80 +1132.02 3449.80 3465.24
+ 2 S1 57673.6 5.39 +2043.79 S1 39883.9 7.63 +2054.12 S2 21222.0 12.91 +2136.59 21097.76 5325.44
+ 3 S2 6090.0 7.20 −87.50 S2 10126.4 9.10 −173.33 S1 6090.0 13.23 −736.94 29.51 206.07
+ 4 S1 62109.8 5.36 +2457.37 S1 50376.7 7.43 +3082.97 S2 17692.7 13.03 +240.44 25963.87 5681.33
+ – Supply Chain (Totals over Periods 1–4) 77736.77 18890.06
+ Panel S5: Case 5
+ 1 S1 29100.0 7.10 +436.95 S1 23080.0 9.00 +607.21 S2 10670.0 13.80 +884.07 2960.71 2978.22
+ 2 S1 57327.6 5.35 +1993.04 S1 39906.1 7.67 +2022.49 S2 21419.6 12.93 +2202.51 21037.14 5388.99
+ 3 S1 40456.6 5.46 +1127.14 S1 23887.4 7.84 +764.69 S1 6090.0 13.61 −735.80 5275.99 2150.80
+ 4 S1 54119.4 5.37 +1961.35 S1 35114.0 7.58 +1754.88 S2 13127.2 13.33 −364.44 16291.77 5089.27
+ – Supply Chain (Totals over Periods 1–4) 76102.33 20275.58
+∗UE = unit emissions after reduction.
+†Positive = buy carbon allowances; negative = sell carbon allowances.
+Transportation Research Part E 218 (2027) 105379 
+21 
+Y. Xin et al.
+Fig. 6. Optimized logistics ﬂows and 3PL assignments for Case 1.
+Table 8 
+Compact ablation summary for Case 1.
+ Service A design Net proﬁt Total emissions
+ (million EUR) (t CO2e)
+ Static forecast-only 56.833 33,464.59
+ Rolling forecast-only 55.904 32,913.03
+ Rolling independent optimization 63.477 19,372.28
+ Full POU 78.267 20,758.06
+The benchmark contains no Service A optimization. EELF then optimizes the downstream logistics network using these ﬁxed upstream 
+inputs. By contrast, POU optimizes the manufacturer decisions and updates them as new information becomes available. Because the 
+same EELF model is used in both settings, the comparison measures the value of replacing the traditional forecasting service and ﬁxed 
+manufacturer plans with the complete POU service. For every reported period instance, the operational feasible region is nonempty 
+and bounded, and the objective functions are continuous. The scalarized Service A problem therefore attains an optimum. Under 
+the ﬁxed data, weights, variable ordering, and solver settings used in the numerical study, the non-convex MIQCP returns the single 
+optimal proﬁle reported in Table 7. Each period problem is solved to the prescribed global optimality tolerance before the selected 
+proﬁle and realized outcomes update the next state.
+Table 9 summarizes the average performance across the ﬁve cases. In both settings, EELF solves the same downstream network 
+problem under identical network structures, 3PL provider menus, and carbon constraints. The diﬀerence lies in the upstream service 
+supplied to EELF. The traditional 4PL benchmark uses the initial demand forecasts and ﬁxed manufacturer plans, whereas the complete 
+POU service repeatedly combines forecasting, calibration, optimization, and information updating. Relative to this benchmark, POU 
+increases global supply chain net proﬁt from € 55.997 M to € 78.318 M, representing an increase of € 22.321 M, or 39.86%. At the same 
+time, global emissions decreased from 32,949.43 to 20,662.48 tCO2e, representing a reduction of 12,286.95 tCO2e, or 37.29%. Across 
+the ﬁve controlled demand instances, the corresponding increase in global supply chain net proﬁt ranges from 35.79% to 44.64%, 
+while the reduction in total emissions ranges from 33.07% to 42.47%. The simultaneous improvement in both objectives indicates 
+an overall eﬃciency gain. These results therefore measure the system value of replacing the traditional forecasting service and ﬁxed 
+upstream plans with the complete POU service while holding EELF ﬁxed. They reﬂect the combined contribution of forecasting, 
+calibration, optimization, and information updating. Within the ﬁve cases, the results show that the upstream decisions generated 
+by POU provide more favorable inputs to the same downstream logistics model. The case panels not only show that POU improves 
+system outcomes but also how each manufacturer adapts its competitive levers in response to carbon regulation. As shown in Figs. 7 
+and 8, behavioral diﬀerentiation is pronounced among asymmetric manufacturers. Manufacturer A starts with the highest carbon 
+Transportation Research Part E 218 (2027) 105379 
+22 
+Y. Xin et al.
+Table 9 
+Mean performance comparison between traditional 4PL and POU-based 4PL across ﬁve cases.
+ Panel A: Net Proﬁt (€, ﬁve-case mean)
+ Entity Traditional 4PL 4PL with POU Diﬀerence (Δ) Improvement (%)
+ Manufacturers A 24,331,417.23 30,949,256.29 6,617,839.06 27.20
+ Manufacturers B 11,571,235.90 14,692,982.93 3,121,747.03 26.98
+ Manufacturers C 2,353,416.67 2,586,389.15 232,972.48 9.90
+ Global Supply chain 55,997,483.42 78,318,277.57 22,320,794.16 39.86
+ Panel B: Emissions (t CO2e, ﬁve-case mean)
+ Entity Traditional 4PL 4PL with POU Diﬀerence (Δ) Reduction (%)
+ Manufacturers A 15,912.10 6,234.56 −9,677.54 60.82
+ Manufacturers B 9,456.22 5,903.98 −3,552.23 37.57
+ Manufacturers C 5,359.27 3,947.28 −1,411.98 26.35
+ Global Supply chain 32,949.43 20,662.48 −12,286.95 37.29
+Fig. 7. Net proﬁt comparison across ﬁve cases.
+eﬃciency and therefore has the strongest incentive to widen its advantage by investing in abatement. This is reﬂected in its average 
+emissions reduction of 60.82% across the ﬁve cases. Table 7 also demonstrates that A typically achieves the lowest unit emissions 
+after reduction. In economic terms, the marginal value of further reductions is highest for an already eﬃcient manufacturer because 
+each incremental improvement is more visible to green consumers and more easily monetized through demand and willingness to 
+pay. Manufacturer C starts with the lowest carbon eﬃciency, and its optimal response diﬀers. In Table 7 we can see that, rather than 
+attempting to catch up through heavy abatement investment, C competes by lowering prices to attract consumers with high price 
+sensitivity. Manufacturer B falls in between. Its average emissions reduction is 37.57%, suggesting a balanced posture that mixes 
+moderate abatement with competitive pricing. This diﬀerentiation strengthens the interpretation of Table 9, demonstrating that the 
+eﬃciency gains achieved by our proposed POU do not stem from forcing all manufacturers to adopt a uniform optimization strategy, 
+but rather from enabling each asymmetric manufacturer to tailor the most advantageous strategy to its unique circumstances.
+Despite these gains, the improved decision quality comes with additional computational overhead. Fig. 9 compares the total 
+computational eﬀort required by the two service designs over the same planning horizon. The traditional 4PL forecasting service is 
+executed once at the beginning of the horizon and produces forecasts for all four periods, whereas POU is executed sequentially in each 
+period to incorporate newly realized information and update the subsequent prediction and optimization. The reported POU runtime 
+is therefore cumulative across the four rolling executions. Its 3.31 runtime ratio represents the additional computational burden of 
+the rolling POU service. However, for planning scenarios, the absolute runtime remains low because decisions are updated within the 
+planning period. POU operates for longer durations because it refreshes the predictive information set before the next optimization, 
+including feature updates driven by newly realized outcomes. Thus, the additional computation is best viewed as a manageable cost 
+for improved decision quality. This interpretation is consistent with recent work on recurrent operational planning (Lin et al., 2024b).
+Transportation Research Part E 218 (2027) 105379 
+23 
+Y. Xin et al.
+Fig. 8. Emissions comparison across ﬁve cases.
+Fig. 9. Total runtime of the one-shot traditional 4PL forecasting service and cumulative POU runtime over the same four-period planning horizon.
+5.4. Pareto solution trade-oﬀs
+The previous subsection established the performance gains achieved by Service A (POU) over a traditional 4PL forecasting service 
+in terms of proﬁt and emissions. The key question is not only whether proﬁt and emissions can be improved, but also how costly 
+further improvements become. This subsection therefore shifts the focus to Service B and evaluates how EELF supports decision-
+making under a net proﬁt versus emissions trade-oﬀ.
+For Case 1, Fig. 10 reports the Pareto frontiers generated by EELF under upstream inputs from the traditional 4PL forecasting 
+service and from the proposed POU service, respectively. EELF is formulated as an MILP for the global supply chain network. The 
+Pareto frontier is generated using the weighted-sum method by progressively increasing the weight assigned to net proﬁt from 0 to 1 
+and decreasing the weight assigned to emissions from 1 to 0, with the EELF MILP solved separately for each weight combination. For 
+each objective weighting, the MILP returns an optimized 4PL operating plan, including routing, 3PL selection, and ﬂeet deployment 
+decisions, and yields a pair of outcomes in total net proﬁt and total emissions. Each marker in Fig. 10 therefore corresponds to 
+one non-dominated MILP solution, that is, a feasible 4PL service conﬁguration that cannot be improved in one objective without 
+worsening the other, while the connecting curve traces the eﬃcient frontier. Moving along the frontier reﬂects a progressive shift 
+from emission-oriented solutions to proﬁt-oriented solutions. In Fig. 10a, the eﬃcient set exhibits a clear turning point at an emission 
+level of 32,319.32 with a net proﬁt of 55,546,177.90. Around this point, the slope of the frontier changes visibly. Before this point, a 
+moderate increase in emissions was associated with relatively substantial proﬁt growth. Beyond this point, the net proﬁt curve ﬂattens 
+while emissions continue to rise, indicating diminishing marginal proﬁt gains from allowing additional emissions. In Fig. 10b, two 
+knees are visible at (19904.39, 77641637.57) and (20029.58, 78186085.97). Relative to the knee in Fig. 10a, the ﬁrst POU knee improves 
+net proﬁt by € 22,095,459.67 (about 39.8%) while reducing emissions by 12,414.93 tCO2e (about 38.4%). It marks an ultra-low-
+emission regime in which EELF can still achieve substantial proﬁtability. The second marks the onset of a ﬂatter region in which proﬁt 
+Transportation Research Part E 218 (2027) 105379 
+24 
+Y. Xin et al.
+Fig. 10. Net proﬁt and emissions Pareto frontiers for Case 1.
+gains taper oﬀ. Between these two turning points, an increase of 125.19 in emissions is associated with a proﬁt gain of 544,448.40, 
+indicating a sharp rise in the opportunity cost of further abatement once the system moves past the knee.
+From a managerial perspective, the turning points in the two panels identify feasible and well-balanced compromise operating 
+plans under EELF alone and under the integrated POU+EELF setting. Under the traditional 4PL forecasting model, decision-makers 
+face a more stringent carbon eﬃciency range. With POU, the knee region itself is relocated to a regime that is both more proﬁtable 
+and cleaner, giving decision-makers a larger set of credible compromise plans for internal margin targets and external emissions 
+constraints. More broadly, the frontier representation turns EELF into a menu of implementable 4PL service options. This is valuable in 
+practice because the preferred solution depends on the prevailing carbon policies, internal sustainability targets, and margin pressure. 
+Decision-makers can therefore select a frontier solution that best aligns with the current regulatory and commercial context, while 
+maintaining transparency about the implicit trade-oﬀ between proﬁtability and emissions.
+5.5. Sensitivity and scalability analysis
+This section provides additional evidence on the reliability and practicality of the proposed method. Parametric sensitivity tests 
+whether the reported gains persist under plausible shifts in key parameters. Computational scalability then studies cases of varying 
+problem scales to characterize tractability and the quality of solutions delivered within realistic time limits.
+5.5.1. Parametric sensitivity
+Because the demand elasticities are obtained from the literature, we conduct a local parametric sensitivity analysis to assess the 
+robustness of the decision guidance across plausible values. The price elasticity 𝑏 in Fig. 11 governs how demand responds to the 
+selling price. The emissions elasticity 𝑐 in Fig. 12 captures how demand responds to per-unit emissions. For each parameter setting, 
+we re-solve the POU model for Case 1, holding all other inputs ﬁxed, and record the outcomes for the three manufacturers. Fig. 11a-b 
+report each manufacturer’s four-week net proﬁt and total emissions under changes in 𝑏, while Fig. 12a-b report the same outputs 
+under changes in 𝑐.
+The results show limited sensitivity in proﬁts over the tested ranges. Higher 𝑏 slightly reduces proﬁts for all manufacturers, 
+consistent with a more price-sensitive market that compresses feasible mark-ups. Emissions are also broadly stable under changes in 
+𝑏, with the largest response observed for Manufacturer C. By contrast, increasing 𝑐 leads to a monotone reduction in total emissions 
+across all manufacturers, while proﬁts remain almost unchanged. Overall, the proposed framework preserves decision stability under 
+demand-side perturbations and can translate stronger low-carbon preferences into lower emissions without materially sacriﬁcing 
+proﬁtability.
+5.5.2. Computational scalability
+This subsection evaluates the computational scalability of the proposed dual-service 4PL framework to assess its robustness as the 
+problem size varies. It also identiﬁes which scale drivers aﬀect service quality, thereby generating additional managerial insights. 
+Table 10 reports the scalability tests, where Case S1 corresponds to Case 1 in the preceding experimental analysis. All remaining 
+cases preserve the same dataset, carbon policy settings, and model parameters as S1 and vary only the case design or the frequency 
+of POU execution.
+First, the S1 and S2 cases in Table 10 illustrate the trade-oﬀ between service levels achieved through POU re-optimization frequency 
+and the value generated by the 4PL control tower. When the POU cadence is relaxed from weekly to fortnightly, the POU runtime 
+falls from 644.28 s to 605.19 s, a saving of 39.09 s. However, this saving comes with a loss in outcomes: net proﬁt declines from 
+78,267.04 to 74,802.87 (103 €), emissions rise from 20,758.06 to 21,683.40 tCO2e, and transport distance increases from 1,127.63 
+Transportation Research Part E 218 (2027) 105379 
+25 
+Y. Xin et al.
+Fig. 11. Sensitivity of manufacturer net proﬁt and emissions to the price elasticity parameter.
+Fig. 12. Sensitivity of manufacturer net proﬁt and emissions to the emissions elasticity parameter.
+to 1,200.18 (103 km). It is also worth noting that POU is far more time-consuming than EELF in all cases. The proposed 4PL control 
+tower tool can oﬀer a menu of re-optimization frequencies, enabling supply chains to match service levels to their operational context 
+and time-budget constraints (Table A.1).
+Secondly, expanding the downstream network increases EELF runtime without materially changing the resulting proﬁt and emis-
+sions outcomes over the tested cases. These results support the computational tractability of EELF for the reported network sizes. 
+Additional experiments reported in the Supplementary File further increase the number of manufacturers and the principal dimen-
+sions of the logistics network. They show that POU continues to return feasible solutions with reported optimality bounds, although 
+its computational requirements become more pronounced as the number of manufacturers grows. Speciﬁcally, when distribution 
+centers expand from 1 to 4 (S1 to S5), EELF runtime rises from 0.55 s to 1.32 s, whereas net proﬁt changes by only 37.65 (103 €) and 
+emissions remain within 20,757.10 to 20,765.94 tCO2e. When retailers expand from 4 to 7 (S1 to S8), EELF runtime rises to 1.96 s, 
+yet net proﬁt remains at 78,275.69 (103 €) and emissions at 20,792.36 tCO2e, both close to S1. For the 4PL control tower, this means 
+that expanding the operational network will not lead to unstable logistics decisions, and the service can support additional delivery 
+points and facility options without sacriﬁcing solution consistency (Table B.1).
+Third, the results in S1, S9, and S10 indicate that expanding the set of available 3PL providers improves the execution ﬂexibility 
+of the 4PL control tower’s EELF service. Moving from two 3PL providers to three and four increases EELF runtime to 1.52–2.35 s, 
+but brings lower emissions (20,614.61 and 20,569.37 tCO2e) and shorter transport (1,106.09 and 1,082.01 in 103 km) at virtually 
+unchanged proﬁt. At the same time, the market share of 3PL providers will also be reassigned. This indicates that new 3PL providers 
+can oﬀer greater choice and ﬂexibility for 4PL control towers, but only those capable of improving cost or carbon-emission perfor-
+mance will attract transaction volumes. The proposed EELF service leverages a wide range of 3PL providers to identify routing plans 
+with lower carbon emissions.
+Transportation Research Part E 218 (2027) 105379 
+26 
+Y. Xin et al.
+Table 10 
+Scalability results under diﬀerent POU cadences, network sizes, and 3PL provider sets.
+ Case Case design POU cadence Performance 3PL provider share (%)
+ Distribution centers 3PLs Retailers Frequency of opt. Runtime (s) Net Proﬁt (103€) Emissions (t CO2e) Transport (103km) 3PL1 3PL2 3PL3 3PL4
+ POU EELF
+ S1 1 2 4 7d 644.28 0.55 78,267.04 20,758.06 1,127.63 43.31 56.69 – –
+ S2 1 2 4 14d 605.19 0.64 74,802.87 21,683.40 1,200.18 47.31 52.69 – –
+ S3 2 2 4 7d 644.28 0.67 78,281.45 20,758.45 1,138.80 41.80 58.20 – –
+ S4 3 2 4 7d 644.28 1.09 78,287.41 20,765.94 1,152.56 40.31 59.69 – –
+ S5 4 2 4 7d 644.28 1.32 78,304.69 20,757.10 1,123.27 40.04 59.96 – –
+ S6 1 2 5 7d 644.28 1.40 78,271.06 20,794.82 1,138.69 40.47 59.53 – –
+ S7 1 2 6 7d 644.28 1.46 78,272.37 20,752.16 1,124.71 43.55 56.45 – –
+ S8 1 2 7 7d 644.28 1.96 78,275.69 20,792.36 1,136.23 40.48 59.52 – –
+ S9 1 3 4 7d 644.28 1.52 78,276.51 20,614.61 1,106.09 30.51 57.22 12.27 –
+ S10 1 4 4 7d 644.28 2.35 78,277.22 20,569.37 1,082.01 30.63 54.98 14.11 0.28
+5.6. Discussion
+The experiments clarify how POU advances the existing forecasting–optimization literature. In integrated approaches such 
+as Meneses et al. (2026), demand forecasts enter a centralized planning model, while a rolling-horizon procedure carries opera-
+tional states between consecutive optimization problems. POU introduces a diﬀerent form of dynamics. Through Eqs. (26) and (27), 
+implemented decisions and realized market outcomes update the information used in the next forecasting and optimization period. It 
+also replaces the centralized decision authority commonly assumed in Predict–Then–Optimize models with strategically interacting 
+manufacturers. POU therefore extends this literature not merely by adding periods, but by introducing feedback between prediction 
+and decision-making in a multi-manufacturer setting (Tables C.1 and C.2).
+This feedback also distinguishes the proposed framework from the closest global supply chain model of Xin et al. (2025). Their 
+framework links upstream carbon decisions to downstream multi-objective optimization under heterogeneous carbon policies, but 
+evaluates those decisions based on a given information set. In our framework, the upstream information set and manufacturer strate-
+gies evolve as sales and competitor responses are observed. EELF then uses these revised decisions to select 3PL providers and conﬁgure 
+the logistics network. Forecasting, strategic decision support, and logistics execution are thus connected through their inputs and out-
+puts. This extends the 4PL literature from optimizing individual logistics services toward explaining how an interdependent service 
+portfolio creates value (Tian et al., 2025).
+The performance comparison supports this interpretation. Because both benchmarks use the same EELF network model, the 
+39.86% increase in average net proﬁt and the 37.29% reduction in emissions arise from the strategic decisions supplied to downstream 
+logistics planning. Updating prices, production, sourcing, and abatement before logistics execution reduces the mismatch between 
+market demand and the ﬂows used to serve it. The manufacturer-level results further show that coordination does not require uniform 
+decisions. Manufacturers respond diﬀerently according to their carbon eﬃciency and competitive position, consistent with earlier 
+evidence that heterogeneity shapes abatement and information-sharing incentives (Guo et al., 2024). A 4PL control tower can therefore 
+coordinate a common information environment while still providing manufacturer-speciﬁc decision support (Tables C.3 and C.4).
+The Pareto and scalability analyses broaden this implication. POU shifts the attainable proﬁt–emissions region, indicating that 
+better upstream decisions expand what downstream logistics planning can achieve. The resulting frontier in Section 5.4 provides 
+managers with a transparent set of operating alternatives under diﬀerent commercial and environmental priorities. As shown in 
+Section 5.5, POU cadence and 3PL availability emerge as service conﬁguration choices: more frequent updates are valuable when 
+new information materially changes decisions, while a larger provider pool is useful only when the additional providers improve 
+system-wide performance. Taken together, the results suggest that the main role of a modern 4PL is not simply to optimize logistics 
+ﬂows, but to govern how information and decisions are updated across its service portfolio (Table C.5).
+6. Conclusion
+Traditional 4PL oﬀerings concentrate on logistics execution. The modern 4PL control-tower model is decision-support oriented, 
+and its key challenge in global supply chains is not a single optimization task but the coordination of a coupled portfolio of ser-
+vices with explicit information updating and governance, so that demand prediction, warehousing planning, and logistics choices 
+remain internally consistent, while carbon policy constraints and green consumer preferences require an explicit net proﬁt versus 
+emissions trade-oﬀ. To address this challenge, we propose a novel multi-period, multi-objective two-stage model within a modern 4PL 
+framework. The model integrates forecasting, optimization, and information updating into a single closed loop. It supports dynamic 
+decisions on abatement investment, ﬂow planning, and the selection of cooperative suppliers and 3PL providers across the global 
+supply chain.
+Theoretical contributions. This work advances the theory by modeling a multi-service decision-making system under the modern 4PL 
+framework. First, we propose a novel model embedding multi-service 4PLs within the supply chain decision-making structure, provid-
+ing a new theoretical basis for analyzing how 4PL service portfolios create system-wide value. Second, we propose the POU method, 
+Transportation Research Part E 218 (2027) 105379 
+27 
+Y. Xin et al.
+which links ML-based forecasting with optimization to form a closed-loop update mechanism that propagates realized outcomes and 
+strategic responses across periods. Forecasts guide each optimization round, while the optimization outputs and observed market 
+responses feed back to update the information set used for the next forecasting step. It provides a theoretical contribution to model-
+ing dynamic, multi-period strategic interactions among multiple participants by formalizing, in mathematical terms, the closed-loop 
+update logic between forecasting and optimization. Third, we introduce EELF as a multi-objective MILP that completes the two-stage 
+architecture by translating upstream POU strategies into downstream execution decisions. Through EELF, the 4PL generates recom-
+mendations for multi-period, multimodal routing, heterogeneous ﬂeet deployment, and 3PL provider selection, thereby enabling the 
+service portfolio to operate as a coherent decision-support system under the proﬁt-emissions trade-oﬀ.
+Practical contributions. From a practical perspective, this work provides a novel decision-support tool for modern 4PLs to guide 
+sustainable operations in global supply chains subject to heterogeneous carbon policies across countries. It captures how regulatory 
+incentives in one country can propagate along the chain and reshape operational choices in another, enabling the 4PL control tower 
+to coordinate forecasting, planning, and low-carbon logistics decisions so that the global network remains jointly optimized under 
+cross-border policy interactions. It provides upstream production guidance via POU and translates it into executable downstream 
+logistics plans via EELF. This enables supply chain decision-makers to optimize the trade-oﬀ between proﬁt and emissions across 
+supplier and 3PL selection, abatement investment, inventory positioning, routing, and ﬂeet deployment. Our results show that POU 
+enables asymmetric manufacturers to adopt diﬀerentiated strategies that ﬁt their carbon eﬃciency and market position, while still 
+improving system outcomes. Within the China–Netherlands electric-vehicle application, the ﬁve controlled cases show an average 
+increase in total proﬁt of € 22.321 M relative to the traditional 4PL benchmark, while simultaneously reducing total emissions by 
+12,286.95 tCO2e. EELF complements this by returning Pareto-eﬃcient logistics plans, so decision-makers can choose a plan that 
+matches current margin pressure and emissions limits. Finally, the evidence on sensitivity and scalability translates into operational 
+guidance for service design. The proposed decision model can provide a menu of implementable options, allowing users to balance 
+proﬁt against emissions and decision latency against service quality. It thereby strengthens the practical relevance of the framework 
+and reinforces its contribution.
+Despite the above contributions, this work has several limitations that also motivate future research. First, our main aim is decision 
+modeling and system optimization, with an emphasis on the POU update logic. The forecasting module is trained on Netherlands 
+market data, whereas the behavioral parameters used in the optimization module are obtained from the literature. Future research 
+could estimate these behavioral parameters from richer market data and develop forecasting methods tailored to 4PL scenarios, 
+allowing both parts of POU to be calibrated more closely to the application context. Second, our assessment of 4PL service quality 
+emphasizes net proﬁt, emissions, and demand fulﬁllment. An important extension is to incorporate delivery time and its reliability, 
+since lead time performance aﬀects customer experience and inventory exposure in many 4PL contracts (Zhang et al., 2024b). Third, 
+POU becomes more computationally demanding as the number of manufacturers grows. Future research could develop more eﬃcient 
+exact or matheuristic solution methods for larger instances. Finally, the framework takes the agreed information sharing protocol 
+as given and assumes that the data entering the control tower are reliable. This treatment allows us to isolate the operational value 
+of coordinating POU and EELF, but leaves incentive compatibility in information provision outside the scope of the present model. 
+Future research could endogenize ﬁrms’ reporting decisions and examine how 4PL governance can align truthful information sharing 
+with coordinated supply chain decisions and broader forms of cooperation, such as joint abatement investments.
+CRediT authorship contribution statement
+Yifan Xin: Writing – original draft, Visualization, Software, Methodology, Formal analysis, Conceptualization; Ismail M. Ali:
+Writing – review & editing, Validation, Supervision; Yangyan Shi: Supervision; Ripon K. Chakrabortty: Writing – review & editing, 
+Validation, Supervision, Project administration, Methodology, Conceptualization.
+Declaration of competing interest
+The authors report no conﬂicts of interest related to this manuscript. This study received no speciﬁc funding from public, com-
+mercial, or not-for-proﬁt funding agencies.
+Data availability
+Data will be made available on request.
+Supplementary material
+Supplementary material associated with this article can be found in the online version at 10.1016/j.tre.2026.105379. 
+Transportation Research Part E 218 (2027) 105379 
+28 
+Y. Xin et al.
+Appendix A. Optuna
+Table A.1 
+Optuna-selected LightGBM hyperparameters by manufacturer and rolling week.
+ Week 1
+ Mfr–Brand depth leaves min_child subsample colsample lr n_estim alpha lambda
+ A (TESLA) 8 256 16 0.9 0.7 0.03 1200 0.0 1.0
+ B (VOLVO) 8 256 16 0.9 0.7 0.05 1200 1.0 1.0
+ C (MG) 6 64 64 0.7 0.7 0.05 800 1.0 2.0
+ Week 2
+ Mfr–Brand depth leaves min_child subsample colsample lr n_estim alpha lambda
+ A (TESLA) 6 64 16 0.7 0.7 0.03 800 1.0 5.0
+ B (VOLVO) 6 64 16 0.9 0.7 0.05 1200 0.5 1.0
+ C (MG) 6 64 16 0.7 0.7 0.05 800 0.5 2.0
+ Week 3
+ Mfr–Brand depth leaves min_child subsample colsample lr n_estim alpha lambda
+ A (TESLA) 6 64 16 0.7 0.7 0.03 800 1.0 5.0
+ B (VOLVO) 8 256 16 0.9 0.7 0.08 1200 0.0 2.0
+ C (MG) 6 64 16 0.9 0.7 0.05 1200 0.5 1.0
+ Week 4
+ Mfr–Brand depth leaves min_child subsample colsample lr n_estim alpha lambda
+ A (TESLA) 4 16 16 0.9 0.9 0.03 1200 0.0 1.0
+ B (VOLVO) 8 256 16 0.9 0.7 0.05 1200 0.5 1.0
+ C (MG) 8 256 16 0.9 0.7 0.03 1200 0.0 1.0
+Appendix B. GAN
+Table B.1 
+TimeGAN implementation settings.
+ Parameter Value Parameter Value
+ Input series 3 Sequence length, days 28
+ Scaling range [0, 1] Hidden dimension 24
+ Noise dimension 32 Batch size 128
+ Learning rate 5 × 10−4 Training epochs 200
+Transportation Research Part E 218 (2027) 105379 
+29 
+Y. Xin et al.
+Appendix C. Result
+Table C.1 
+Aggregated optimized transport ﬂows by period, logistics leg, and 3PL 
+provider.
+ P1
+ Leg Mode Units Vehicles (L/S) CR1 CR2
+ M→AirCHN Land (Trucks) 154 19 / 0 10 144
+ M→SeaLCHN Land (Trucks) 168 21 / 0 0 168
+ AirCHN→AirNLD Air (Aircraft) 154 14 / 0 0 154
+ SeaLCHN→SeaLNLD Sea (Ships) 168 7 / 0 168 0
+ AirNLD→DC Land (Trucks) 154 19 / 1 0 154
+ SeaLNLD→DC Land (Trucks) 168 20 / 1 8 160
+ DC→Retail Land (Trucks) 321 36 / 4 42 279
+ P2
+ Leg Mode Units Vehicles (L/S) CR1 CR2
+ M→AirCHN Land (Trucks) 365 41 / 2 140 225
+ M→SeaLCHN Land (Trucks) 336 39 / 0 120 216
+ AirCHN→AirNLD Air (Aircraft) 365 31 / 0 112 253
+ SeaLCHN→SeaLNLD Sea (Ships) 336 14 / 0 336 0
+ AirNLD→DC Land (Trucks) 365 37 / 5 205 160
+ SeaLNLD→DC Land (Trucks) 336 37 / 1 176 160
+ DC→Retail Land (Trucks) 689 44 / 40 409 280
+ P3
+ Leg Mode Units Vehicles (L/S) CR1 CR2
+ M→AirCHN Land (Trucks) 220 26 / 2 30 190
+ M→SeaLCHN Land (Trucks) 192 24 / 0 0 192
+ AirCHN→AirNLD Air (Aircraft) 220 20 / 0 0 220
+ SeaLCHN→SeaLNLD Sea (Ships) 192 8 / 0 192 0
+ AirNLD→DC Land (Trucks) 220 26 / 0 60 160
+ SeaLNLD→DC Land (Trucks) 192 23 / 1 32 160
+ DC→Retail Land (Trucks) 351 35 / 9 72 279
+ P4
+ Leg Mode Units Vehicles (L/S) CR1 CR2
+ M→AirCHN Land (Trucks) 338 38 / 3 120 218
+ M→SeaLCHN Land (Trucks) 240 28 / 1 72 168
+ AirCHN→AirNLD Air (Aircraft) 338 28 / 0 140 198
+ SeaLCHN→SeaLNLD Sea (Ships) 240 10 / 0 240 0
+ AirNLD→DC Land (Trucks) 338 38 / 0 180 158
+ SeaLNLD→DC Land (Trucks) 240 28 / 0 80 160
+ DC→Retail Land (Trucks) 652 41 / 39 372 280
+Transportation Research Part E 218 (2027) 105379 
+30 
+Y. Xin et al.
+Table C.2 
+Detailed optimized transport ﬂows and product composition in Period 1.
+ Leg From→To Carrier Units Vehicles (L/S) By product
+ M→AirCHN M A → AirCHN A2 CR1 10 1 / 0 P1:10
+ M→AirCHN M A → AirCHN A2 CR2 104 13 / 0 P1:104
+ M→AirCHN M B → AirCHN A2 CR2 40 5 / 0 P2:40
+ M→SeaLCHN M B → SeaLCHN H1 CR2 72 9 / 0 P2:72
+ M→SeaLCHN M C → SeaLCHN H2 CR2 96 12 / 0 P3:96
+ AirCHN→AirNLD AirCHN A2 → AirNLD AA1 CR2 154 14 / 0 P1:114, P2:40
+ SeaLCHN→SeaLNLD SeaLCHN H1 → SeaLNLD HH2 CR1 72 3 / 0 P2:72
+ SeaLCHN→SeaLNLD SeaLCHN H2 → SeaLNLD HH2 CR1 96 4 / 0 P3:96
+ AirNLD→DC AirNLD AA1 → DC C1 CR2 154 19 / 1 P1:114, P2:40
+ SeaLNLD→DC SeaLNLD HH2 → DC C1 CR1 8 0 / 1 P3:8
+ SeaLNLD→DC SeaLNLD HH2 → DC C1 CR2 160 20 / 0 P2:72, P3:88
+ DC→Retail DC C1 → Retail R1 CR1 10 1 / 0 P3:10
+ DC→Retail DC C1 → Retail R3 CR1 32 0 / 4 P1:31, P2:1
+ DC→Retail DC C1 → Retail R1 CR2 8 1 / 0 P2:1, P3:7
+ DC→Retail DC C1 → Retail R2 CR2 160 20 / 0 P1:78, P2:58, P3:24
+ DC→Retail DC C1 → Retail R3 CR2 79 10 / 0 P1:1, P2:52, P3:26
+ DC→Retail DC C1 → Retail R4 CR2 32 4 / 0 P1:4, P3:28
+Table C.3 
+Detailed optimized transport ﬂows and product composition in Period 2.
+ Leg From→To Carrier Units Vehicles (L/S) By product
+ M→AirCHN M A → AirCHN A2 CR1 140 14 / 0 P1:140
+ M→AirCHN M A → AirCHN A2 CR2 213 26 / 1 P1:213
+ M→AirCHN M C → AirCHN A2 CR2 12 1 / 1 P3:12
+ M→SeaLCHN M B → SeaLCHN H1 CR1 120 12 / 0 P2:120
+ M→SeaLCHN M B → SeaLCHN H1 CR2 136 17 / 0 P2:136
+ M→SeaLCHN M C → SeaLCHN H1 CR2 8 1 / 0 P3:8
+ M→SeaLCHN M C → SeaLCHN H2 CR2 72 9 / 0 P3:72
+ AirCHN→AirNLD AirCHN A2 → AirNLD AA1 CR1 112 8 / 0 P1:100, P3:12
+ AirCHN→AirNLD AirCHN A2 → AirNLD AA1 CR2 253 23 / 0 P1:253
+ SeaLCHN→SeaLNLD SeaLCHN H1 → SeaLNLD HH2 CR1 264 11 / 0 P2:256, P3:8
+ SeaLCHN→SeaLNLD SeaLCHN H2 → SeaLNLD HH2 CR1 72 3 / 0 P3:72
+ AirNLD→DC AirNLD AA1 → DC C1 CR1 205 17 / 5 P1:193, P3:12
+ AirNLD→DC AirNLD AA1 → DC C1 CR2 160 20 / 0 P1:160
+ SeaLNLD→DC SeaLNLD HH2 → DC C1 CR1 176 17 / 1 P2:96, P3:80
+ SeaLNLD→DC SeaLNLD HH2 → DC C1 CR2 160 20 / 0 P2:160
+ DC→Retail DC C1 → Retail R2 CR1 184 0 / 23 P1:149, P2:11, P3:24
+ DC→Retail DC C1 → Retail R3 CR1 165 3 / 17 P1:91, P2:57, P3:17
+ DC→Retail DC C1 → Retail R4 CR1 60 6 / 0 P2:56, P3:4
+ DC→Retail DC C1 → Retail R1 CR2 160 20 / 0 P1:66, P2:76, P3:18
+ DC→Retail DC C1 → Retail R2 CR2 56 7 / 0 P2:56
+ DC→Retail DC C1 → Retail R3 CR2 48 6 / 0 P1:47, P3:1
+ DC→Retail DC C1 → Retail R4 CR2 16 2 / 0 P3:16
+Transportation Research Part E 218 (2027) 105379 
+31 
+Y. Xin et al.
+Table C.4 
+Detailed optimized transport ﬂows and product composition in Period 3.
+ Leg From→To Carrier Units Vehicles (L/S) By product
+ M→AirCHN M A → AirCHN A2 CR1 30 3 / 0 P1:30
+ M→AirCHN M A → AirCHN A2 CR2 184 23 / 0 P1:184
+ M→AirCHN M B → AirCHN A2 CR2 4 0 / 1 P2:4
+ M→AirCHN M C → AirCHN A2 CR2 2 0 / 1 P3:2
+ M→SeaLCHN M B → SeaLCHN H1 CR2 120 15 / 0 P2:120
+ M→SeaLCHN M C → SeaLCHN H2 CR2 72 9 / 0 P3:72
+ AirCHN→AirNLD AirCHN A2 → AirNLD AA1 CR2 220 20 / 0 P1:214, P2:4, P3:2
+ SeaLCHN→SeaLNLD SeaLCHN H1 → SeaLNLD HH2 CR1 120 5 / 0 P2:120
+ SeaLCHN→SeaLNLD SeaLCHN H2 → SeaLNLD HH2 CR1 72 3 / 0 P3:72
+ AirNLD→DC AirNLD AA1 → DC C1 CR1 60 6 / 0 P1:58, P3:2
+ AirNLD→DC AirNLD AA1 → DC C1 CR2 160 20 / 0 P1:156, P2:4
+ SeaLNLD→DC SeaLNLD HH2 → DC C1 CR1 32 3 / 1 P2:32
+ SeaLNLD→DC SeaLNLD HH2 → DC C1 CR2 160 20 / 0 P2:88, P3:72
+ DC→Retail DC C1 → Retail R2 CR1 72 0 / 9 P1:71, P2:1
+ DC→Retail DC C1 → Retail R2 CR2 88 11 / 0 P1:26, P2:58, P3:4
+ DC→Retail DC C1 → Retail R3 CR2 191 24 / 0 P1:117, P2:65, P3:9
+Table C.5 
+Detailed optimized transport ﬂows and product composition in Period 4.
+ Leg From→To Carrier Units Vehicles (L/S) By product
+ M→AirCHN M A → AirCHN A2 CR1 120 12 / 0 P1:120
+ M→AirCHN M A → AirCHN A2 CR2 213 26 / 1 P1:213
+ M→AirCHN M B → AirCHN A2 CR2 3 0 / 1 P2:3
+ M→AirCHN M C → AirCHN A2 CR2 2 0 / 1 P3:2
+ M→SeaLCHN M B → SeaLCHN H1 CR1 72 7 / 1 P2:72
+ M→SeaLCHN M B → SeaLCHN H1 CR2 144 18 / 0 P2:144
+ M→SeaLCHN M C → SeaLCHN H2 CR2 24 3 / 0 P3:24
+ AirCHN→AirNLD AirCHN A2 → AirNLD AA1 CR1 140 10 / 0 P1:135, P2:3, P3:2
+ AirCHN→AirNLD AirCHN A2 → AirNLD AA1 CR2 198 18 / 0 P1:198
+ SeaLCHN→SeaLNLD SeaLCHN H1 → SeaLNLD HH2 CR1 216 9 / 0 P2:216
+ SeaLCHN→SeaLNLD SeaLCHN H2 → SeaLNLD HH2 CR1 24 1 / 0 P3:24
+ AirNLD→DC AirNLD AA1 → DC C1 CR1 180 18 / 0 P1:180
+ AirNLD→DC AirNLD AA1 → DC C1 CR2 158 20 / 0 P1:153, P2:3, P3:2
+ SeaLNLD→DC SeaLNLD HH2 → DC C1 CR1 80 8 / 0 P2:80
+ SeaLNLD→DC SeaLNLD HH2 → DC C1 CR2 160 20 / 0 P2:136, P3:24
+ DC→Retail DC C1 → Retail R1 CR1 30 3 / 0 P1:1, P3:29
+ DC→Retail DC C1 → Retail R2 CR1 138 1 / 16 P1:52, P2:68, P3:18
+ DC→Retail DC C1 → Retail R3 CR1 194 1 / 23 P1:107, P2:53, P3:34
+ DC→Retail DC C1 → Retail R4 CR1 10 1 / 0 P3:10
+ DC→Retail DC C1 → Retail R1 CR2 152 19 / 0 P1:102, P2:50
+ DC→Retail DC C1 → Retail R2 CR2 64 8 / 0 P1:64
+ DC→Retail DC C1 → Retail R3 CR2 8 1 / 0 P1:7, P3:1
+ DC→Retail DC C1 → Retail R4 CR2 56 7 / 0 P2:48, P3:8
+Transportation Research Part E 218 (2027) 105379 
+32 
+Y. Xin et al.
+ List of abbreviations.
+ Abbreviation Deﬁnition
+ 1PL First-party logistics
+ 2PL Second-party logistics
+ 3PL Third-party logistics
+ 4PL Fourth-party logistics
+ CO2e Carbon dioxide equivalent
+ DC Distribution center
+ EELF Eco-Eﬃcient Logistics Flow
+ ETS Emissions Trading System
+ EU European Union
+ EWMA Exponentially weighted moving average
+ GAN Generative adversarial network
+ LightGBM Light Gradient Boosting Machine
+ MAE Mean absolute error
+ MIQCP Mixed-integer quadratically constrained programming
+ MILP Mixed-integer linear programming
+ ML Machine learning
+ POU Predict–Optimize–Update
+ RAM Random-access memory
+ RMSE Root mean squared error
+ SEPP Subsidy Scheme for Electric Passenger Cars for Private Individuals
+ sMAPE Symmetric mean absolute percentage error
+ TimeGAN Time-series generative adversarial network
+ UE Unit emissions after reduction
+ WAPE Weighted absolute percentage error
+ XGBoost Extreme Gradient Boosting
+References
+Aghamohammadzadeh, E., Malek, M., Valilai, O.F., 2020. A novel model for optimisation of logistics and manufacturing operation service composition in cloud 
+manufacturing system focusing on cloud-entropy. Int. J. Prod. Res. 58 (7), 1987–2015.
+Aloini, D., Benevento, E., Dulmin, R., Guerrazzi, E., Mininno, V., 2025. Unlocking real-time decision-making in warehouses: a machine learning-based forecasting and 
+alerting system for cycle time prediction. Transp. Res. E: Logist. Transp. Rev. 194, 103933.
+Armona, L., Lewis, G., Zervas, G., 2025. Learning product characteristics and consumer preferences from search data. Mark. Sci. 44 (4), 838–855.
+Arora, A., Belenzon, S., Patacconi, A., 2021. Knowledge sharing in alliances and alliance portfolios. Manag. Sci. 67 (3), 1569–1585.
+Babagolzadeh, M., Shrestha, A., Abbasi, B., Zhang, Y., Woodhead, A., Zhang, A., 2020. Sustainable cold supply chain management under demand uncertainty and 
+carbon tax regulation. Transp. Res. D: Transp. Environ. 80, 102245.
+Bechtsis, D., Tsolakis, N., Iakovou, E., Vlachos, D., 2022. Data-driven secure, resilient and sustainable supply chains: gaps, opportunities, and a new generalised data 
+sharing and data monetisation framework. Int. J. Prod. Res. 60 (14), 4397–4417.
+Benjaafar, S., Li, Y., Daskin, M., 2012. Carbon footprint and the management of supply chains: insights from simple models. IEEE Trans. Autom. Sci. Eng. 10 (1), 
+99–116.
+Bhargava, H., Dubus, A., Ronayne, D., Shekhar, S., 2026. The strategic value of data sharing in interdependent markets. Manag. Sci. 72 (2), 1472–1488.
+Bian, J., Zhao, X., 2020. Tax or subsidy? An analysis of environmental policies in supply chains with retail competition. Eur. J. Oper. Res. 283 (3), 901–914.
+Büyüközkan, G., Feyzio˘glu, O., Ersoy, M. ¸S., 2009. Evaluation of 4PL operating models: a decision making approach based on 2-additive choquet integral. Int. J. Prod. 
+Econ. 121 (1), 112–120.
+Candogan, O., Gurkan, H., 2025. The value of information design in supply chain management. Manag. Sci. 71 (8), 6545–6558.
+Chen, X., Cai, G., Song, J.-S., 2019. The cash ﬂow advantages of 3PLs as supply chain orchestrators. Manuf. Serv. Oper. Manag. 21 (2), 435–451.
+Chen, X., Wang, X., Zhang, D., Yang, M., 2023. Selling models for platforms under service-sensitive demand. Omega 115, 102794.
+Chen, Z., Keppo, J., 2025. R&d data sharing in new product development. Manuf. Serv. Oper. Manag. 27 (4), 1275–1294.
+Chikán, A., Czakó, E., Kiss-Dobronyi, B., Losonci, D., 2022. Firm competitiveness: a general model and a manufacturing application. Int. J. Prod. Econ. 243, 108316.
+Choi, J., Yeniyurt, S., 2015. Contingency distance factors and international research and development (r&d), marketing, and manufacturing alliance formations. Int. 
+Bus. Rev. 24 (6), 1061–1071.
+Crainic, T.G., Perboli, G., Rei, W., Rosano, M., Lerma, V., 2024. Capacity planning with uncertainty on contract fulﬁllment. Eur. J. Oper. Res. 314 (1), 152–175.
+Daily, C., 2017. Over 70 percent of Chinese consumers aware of sustainable consumption. China Daily 23, 2017–08.
+Dao, I., Roncalli, T., Semet, R., 2024. An introduction to carbon pricing: carbon tax, cap & trade, ETS and internal carbon price. Cap & Trade, ETS and Internal Carbon 
+Price (August 29, 2024).
+Dobers, K., Ehrler, V.C., Davydenko, I.Y., Rüdiger, D., Clausen, U., 2019. Challenges to standardizing emissions calculation of logistics hubs as basis for decarbonizing 
+transport chains on a global scale. Transp. Res. Rec. 2673 (9), 502–513.
+Duan, C., Yao, F., Guo, X., Yu, H., Wang, Y., 2024. The impact of carbon policies on supply chain network equilibrium: carbon trading price, carbon tax and low-carbon 
+product subsidy perspectives. Int. J. Logist. Res. Appl. 27 (7), 1251–1275.
+Duran, E., Ozturk, C., O’Sullivan, B., 2025. Planning and scheduling shared manufacturing systems: key characteristics, current developments and future trends. Int. 
+J. Prod. Res. 63 (13), 4958–4990.
+Elmachtoub, A.N., Grigas, P., 2022. Smart “predict, then optimize”. Manag. Sci. 68 (1), 9–26.
+Feng, L., Li, X., Zhang, X., Ng, A. K.Y., Jia, P., Kuang, H., 2023. Modelling the roles of fourth-party logistics (4PL) on the improvements of supply chain stability of 
+port logistics services: the case of Ningbo-Zhoushan port in China. Int. J. Syst. Sci.: Oper. Logist. 10 (1), 2239137.
+Fu, K., Li, Y., Mao, H., Miao, Z., 2023. Firms’ production and green technology strategies: the role of emission asymmetry and carbon taxes. Eur. J. Oper. Res. 305 (3), 
+1100–1112.
+Galgana, R., Golrezaei, N., 2025. Learning in repeated multiunit pay-as-bid auctions. Manuf. Serv. Oper. Manag. 27 (1), 200–229.
+Transportation Research Part E 218 (2027) 105379 
+33 
+Y. Xin et al.
+Gardner, Jr, E.S., 2006. Exponential smoothing: the state of the art—Part II. Int. J. Forecast. 22 (4), 637–666.
+Gattorna, J., 2017. Strategic Supply Chain Alignment: Best Practice in Supply Chain Management. Routledge.
+Gelper, S., Fried, R., Croux, C., 2010. Robust forecasting with exponential and Holt–Winters smoothing. J. Forecast. 29 (3), 285–300.
+Ghadge, A., Wurtmann, H., Seuring, S., 2020. Managing climate change risks in global supply chains: a review and research agenda. Int. J. Prod. Res. 58 (1), 44–64.
+Giusti, R., Manerba, D., Bruno, G., Tadei, R., 2019. Synchromodal logistics: an overview of critical success factors, enabling technologies, and open research issues. 
+Transp. Res. E: Logist. Transp. Rev. 129, 92–110.
+Gong, Z., Zhang, F., Liu, W., Graham, D.J., 2023. On the eﬀects of airport capacity expansion under responsive airlines and elastic passenger demand. Transp. Res. B: 
+Methodol. 170, 48–76.
+Govindan, K., Fattahi, M., Keyvanshokooh, E., 2017. Supply chain network design under uncertainty: a comprehensive review and future research directions. Eur. J. 
+Oper. Res. 263 (1), 108–141.
+Govindan, K., Salehian, F., Kian, H., Hosseini, S.T., Mina, H., 2023. A location-inventory-routing problem to design a circular closed-loop supply chain network with 
+carbon tax policy for achieving circular economy: an augmented epsilon-constraint approach. Int. J. Prod. Econ. 257, 108771.
+Guchhait, R., Sarkar, B., 2025. Economic evaluation of an outsourced fourth-party logistics (4PL) under a ﬂexible production system. Int. J. Prod. Econ. 279, 109440.
+Guerrieri, V., Lorenzoni, G., Straub, L., Werning, I., 2022. Macroeconomic implications of COVID-19: can negative supply shocks cause demand shortages? Am. Econ. 
+Rev. 112 (5), 1437–1474.
+Guo, L., Zhang, Q., Wu, J., Gonzalez, E. D.R.S., 2024. An evolutionary game model of manufacturers and consumers’ behavior strategies for green technology and 
+government subsidy in supply chain platform. Comput. Ind. Eng. 189, 109918.
+Hassan, L. A.H., Mahmassani, H.S., Chen, Y., 2020. Reinforcement learning framework for freight demand forecasting to support operational planning decisions. 
+Transp. Res. E: Logist. Transp. Rev. 137, 101926.
+He, L., Bai, W., Liu, F., Yue, X., 2025. Blockchain technology implementation and sustainable operations in platform supply chains across diverse channel modes. 
+Omega 138, 103394.
+He, P., Wang, Z., Shi, V., Liao, Y., 2021. The direct and cross eﬀects in a supply chain with consumers sensitive to both carbon emissions and delivery time. Eur. J. 
+Oper. Res. 292 (1), 172–183.
+Henriques, I., 1990. Cooperative and noncooperative r&d in duopoly with spillovers: comment. Am. Econ. Rev. 80 (3), 638–640.
+Huang, C., Du, S., Wang, B., Tang, W., 2023. Accelerate or hinder it? Manufacturer transformation under competition and carbon emission trading. Int. J. Prod. Res. 
+61 (18), 6230–6250.
+Huang, M., Dong, L., Kuang, H., Jiang, Z.-Z., Lee, L.H., Wang, X., 2021. Supply chain network design considering customer psychological behavior-a 4PL perspective. 
+Comput. Ind. Eng. 159, 107484.
+Huang, M., Tu, J., Chao, X., Jin, D., 2019. Quality risk in logistics outsourcing: a fourth party logistics perspective. Eur. J. Oper. Res. 276 (3), 855–879.
+Hunter, J.S., 1986. The exponentially weighted moving average. J. Qual. Technol. 18 (4), 203–210.
+Jackson, I., Ivanov, D., 2023. A beautiful shock? exploring the impact of pandemic shocks on the accuracy of AI forecasting in the beauty care industry. Transp. Res. 
+E: Logist. Transp. Rev. 180, 103360.
+Jayanthi, S., Roth, A.V., Kristal, M.M., Venu, L. C.-R., 2009. Strategic resource dynamics of manufacturing ﬁrms. Manag. Sci. 55 (6), 1060–1076.
+Jiang, S., Huang, M., Liu, Y., Zhang, Y., Wang, X., 2025. Capacity planning to cope with demand surges in fourth-party logistics networks under chance-constrained 
+service levels. Comput. Oper. Res. 176, 106956.
+Joglekar, N., Anderson, Jr, E.G., Lee, K., Parker, G., Settanni, E., Srai, J.S., 2022. Conﬁguration of digital and physical infrastructure platforms: private and public 
+perspectives. Prod. Oper. Manag. 31 (12), 4515–4528.
+Kam, B., Ahsan, K., Deng, H., Duan, S., 2026. Digital platforms in supply chain and logistics management: a systematic literature review. Transp. Res. E: Logist. Transp. 
+Rev. 209, 104737.
+Kouvelis, P., Tan, X., Tang, S.Y., 2025. Flexibility value of reshoring capacity under policy uncertainty and domestic competition. Manuf. Serv. Oper. Manag. 27 (4), 
+1164–1182.
+Li, J., Sun, X., Cong, W., Miyoshi, C., Ying, L.C., Wandelt, S., 2024. On the air-HSR mode substitution in china: from the carbon intensity reduction perspective. Transp. 
+Res. A: Policy Pract. 180, 103977.
+Li, L., Guo, Q., Li, Y., Wang, C., Hou, P., 2025. Information sharing in platform supply chains under manufacturer competition and cap-and-trade. Transp. Res. E: 
+Logist. Transp. Rev. 203, 104361.
+Lin, X., Chen, Y.-J., Xiong, H., 2024a. Manufacturers’ eﬀorts and platform’s demand information sharing in eco-friendly actions. Transp. Res. E: Logist. Transp. Rev. 
+192, 103775.
+Lin, Y.H., Yin, X.F., Tian, Q., 2024b. Unlocking eﬃciency: end-to-end optimization learning for recurrent facility operational planning. Transp. Res. E: Logist. Transp. 
+Rev. 189, 103683. https://doi.org/10.1016/j.tre.2024.103683
+Lin, Z., 2025. Carbon emission reduction driven by a non-mandatory emission reduction target in a supply chain. J. Clean. Prod. 499, 145236.
+Meneses, M., Santos, D., Barbosa-Póvoa, A., 2026. Tactical planning in blood supply chain: an integrated demand forecasting and optimization approach. Transp. Res. 
+E: Logist. Transp. Rev. 205, 104429.
+Mogale, D.G., Xian, D., Sanchez Rodrigues, V., 2025. Managing logistics risks in pharmaceutical supply chain: a 4PL perspective. Prod. Plan. Control 36 (10), 1414–1429.
+Niu, Y., Wu, J., Jiang, S., Jiang, Z., 2025. The bullwhip eﬀect in servitized manufacturers. Manag. Sci. 71 (1), 1–20.
+Otsuki, T., Shibata, Y., Matsuo, Y., Obane, H., Morimoto, S., 2024. Role of carbon dioxide capture and storage in energy systems for net-zero emissions in Japan. Int. 
+J. Greenh. Gas Control 132, 104065.
+Pan, X., Li, M., Xu, H., Guo, S., Guo, R., Lee, C.T., 2021. Simulation on the eﬀectiveness of carbon emission trading policy: a system dynamics approach. J. Oper. Res. 
+Soc. 72 (7), 1447–1460.
+Parilina, E., Yao, F., Zaccour, G., 2024. Pricing and investment in manufacturing and logistics when environmental reputation matters. Transp. Res. E: Logist. Transp. 
+Rev. 184, 103468.
+Pun, H., Ghamat, S., 2025. Cap-and-trade under a dual-channel setting in the presence of information asymmetry. Eur. J. Oper. Res. 322 (2), 500–510.
+Rajesh, R., Pugazhendhi, S., Ganesh, K., Muralidharan, C., Sathiamoorthy, R., 2011. Inﬂuence of 3PL service oﬀerings on client performance in india. Transp. Res. E: 
+Logist. Transp. Rev. 47 (2), 149–165.
+Sadana, U., Chenreddy, A., Delage, E., Forel, A., Frejinger, E., Vidal, T., 2025. A survey of contextual optimization methods for decision-making under uncertainty. 
+Eur. J. Oper. Res. 320 (2), 271–289.
+Salehi, F., Kamran, M.A., Al-E-Hashem, S.M., Mohammadi, H., 2026. Sustainability in organic and non-organic agricultural supply chain: an integrated planning-pricing 
+model with demand dynamics and hybrid metaheuristic optimization. Transp. Res. E: Logist. Transp. Rev. 206, 104545.
+Sarkar, B., Guchhait, R., 2025. A sustainable random paradigm of centralized multi-customized facility with fourth-party logistics (4PL) and cleaner production with 
+remanufacturing. J. Clean. Prod. 525, 146530.
+Shekhar, S., Bansode, A., Salim, A., 2021. A comparative study of hyper-parameter optimization tools. In: 2021 IEEE Asia-Paciﬁc Conference on Computer Science 
+and Data Engineering (CSDE). IEEE, pp. 1–6.
+Sonnleitner, B., Kourentzes, N., Ehrig, C., Pﬂaum, A., 2025. Forecasting for optimization in road freight transport: a review. Transp. Res. E: Logist. Transp. Rev. 204, 
+104378.
+Tian, R., Chang, L., Sun, Z., Zhao, G., Lu, X., 2025. PTB: a deep reinforcement learning method for ﬂexible logistics service combination problem with spatial-temporal 
+constraint. Transp. Res. E: Logist. Transp. Rev. 195, 103978.
+Trapp, A.C., Harris, I., Rodrigues, V.S., Sarkis, J., 2020. Maritime container shipping: does coopetition improve cost and environmental eﬃciencies? Transp. Res. D: 
+Transp. Environ. 87, 102507.
+Urata, T., Yamada, T., Itsubo, N., Inoue, M., 2017. Global supply chain network design and Asian analysis with material-based carbon emissions and tax. Comput. Ind. 
+Eng. 113, 779–792.
+Transportation Research Part E 218 (2027) 105379 
+34 
+Y. Xin et al.
+Van Valkengoed, A.M., Van der Werﬀ, E., 2022. Are subsidies for climate action eﬀective? Two case studies in the Netherlands. Environ. Sci. Policy 127, 137–145.
+Voeten, E., 2025. The energy transition and support for the radical right: evidence from the Netherlands. Comp. Polit. Stud. 58 (2), 394–428.
+Waltho, C., Elhedhli, S., Gzara, F., 2019. Green supply chain network design: a review focused on policy adoption and emission quantiﬁcation. Int. J. Prod. Econ. 208, 
+305–318.
+Xin, Y., Ali, I.M., Shi, Y., Chakrabortty, R.K., 2026a. Integrating scenario analyses and risk preferences into carbon-regulated supply chains: a dynamic repeated 
+game-theoretic optimisation approach. Int. J. Prod. Res. 73, 1–27.
+Xin, Y., Ali, I.M., Shi, Y., Chakrabortty, R.K., 2026b. Multiperiod dynamic optimization framework for manufacturers’ green strategy under carbon policies. IEEE Trans. 
+Eng. Manag. 73, 3931–3946. https://doi.org/10.1109/TEM.2026.3707144
+Xin, Y., Ali, I.M., Shi, Y., Essam, D.L., Chakrabortty, R.K., 2025. Optimizing multinational manufacturing supply chains under diverse carbon policies using carbon 
+gaming. Transp. Res. E: Logist. Transp. Rev. 198, 104091.
+Xu, F., Wang, X., Zhang, F., 2025. Consumer privacy in online retail supply chains. Manag. Sci. 71 (10), 8371–8389.
+Yaghin, R.G., Farmani, Z., 2023. Planning a low-carbon, price-diﬀerentiated supply chain with scenario-based capacities and eco-friendly customers. Int. J. Prod. Econ. 
+265, 108986.
+Yang, J., Hosseinpanahi, D., Zou, B., Lin, J., 2026. Powering long haul freight: hydrogen refueling station siting using pipeline infrastructure. Transp. Res. D: Transp. 
+Environ. 154, 105226.
+Yang, Y., Goodarzi, S., Jabbarzadeh, A., Fahimnia, B., 2022. In-house production and outsourcing under diﬀerent emissions reduction regulations: an equilibrium 
+decision model for global supply chains. Transp. Res. E: Logist. Transp. Rev. 157, 102446.
+Yin, M., Zhou, Y., Qian, X., Liu, Q., Guo, X., 2026. Optimizing multi-period green electric vehicle battery recycling network: integrating winner determination within 
+a 4PL framework. IEEE Trans. Eng. Manag. 73, 1769–1783.
+Yoon, J., Jarrett, D., Van der Schaar, M., 2019. Time-series generative adversarial networks. Adv. Neural Inf. Process. Syst. 32.
+Yu, Y., Han, X., Hu, G., 2016. Optimal production for manufacturers considering consumer environmental awareness and green subsidies. Int. J. Prod. Econ. 182, 
+397–408.
+Zhang, X., Zha, X., Dan, B., Liu, Y., Sui, R., 2024a. Logistics mode selection and information sharing in a cross-border e-commerce supply chain with competition. Eur. 
+J. Oper. Res. 314 (1), 136–151.
+Zhang, Y., Gao, Z., Huang, M., Jiang, S., Yin, M., Fang, S.-C., 2024b. Multi-period distribution network design with boundedly rational customers for the service-oriented 
+manufacturing supply chain: a 4PL perspective. Int. J. Prod. Res. 62 (20), 7412–7431.
+Zhang, Y., Huang, M., Gao, Z., Jiang, S., Fang, S.-C., Wang, X., 2025a. Multi-period fourth-party logistics network design from the viability perspective: a collaborative 
+hyper-heuristic embedded with double-layer q-learning algorithm. Int. J. Prod. Res. 63 (9), 3300–3330.
+Zhang, Y., Huang, M., Wu, Y., Cao, Z., Lin, Y., Zhang, J., Wang, X., 2025b. Green fourth-party logistics network design under carbon cap-and-trade policy. Int. J. Prod. 
+Econ. 282, 109540.
+Zhang, Y., Yi, Y., 2024. Sustainable production strategies of loss-averse competitive manufacturers with reference dependence under cap-and-trade policy. Transp. 
+Res. E: Logist. Transp. Rev. 192, 103809.
+Zhou, X., Wei, X., Lin, J., Tian, X., Lev, B., Wang, S., 2021. Supply chain management under carbon taxes: a review and bibliometric analysis. Omega 98, 102295.
+Zhu, X., Ninh, A., Zhao, H., Liu, Z., 2021. Demand forecasting with supply-chain information and machine learning: evidence in the pharmaceutical industry. Prod. 
+Oper. Manag. 30 (9), 3231–3252.
+Zhu, Z., Zhao, H., Xian, Y., Sun, H., Chen, Y.-H., Ma, J., 2025. Cooperative game-theoretic optimization of adaptive robust constraint-following control for fuzzy 
+mechanical systems under inequality constraints. Nonlinear Dyn. 113 (5), 4703.
+˙Ibrahim, C. M., Rump, C.M., Sawaya, W., Mohamed, Z., Alves (Mysyk), J., 2025. Green supply chain evolution: a multimodal logistics strategy for capping carbon 
+emissions. Transp. Res. E: Logist. Transp. Rev. 202, 104250. https://doi.org/10.1016/j.tre.2025.104250
+Transportation Research Part E 218 (2027) 105379 
+35 

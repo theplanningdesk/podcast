@@ -1000,10 +1000,10 @@ a ∈ A(st) a scalar output za t , which can be interpreted
 as an unnormalised action score or logit. These logits 
 are transformed into a probability distribution over the 
 feasible actions by means of the softmax function:
-πθ (a|st) = exp(za t )∑︁
-a′∈A(st ) exp(za′ t ) , a ∈ A(st),
-where πθ (a|st) denotes the probability of selecting action 
-a in state st under policy parameters θ . This transfor-
+πθ(a|st) = exp(za t )∑︁
+a′∈A(st) exp(za′ t ) , a ∈ A(st),
+where πθ(a|st) denotes the probability of selecting action 
+a in state st under policy parameters θ. This transfor-
 mation serves two important purposes. First, it converts 
 the raw network outputs into normalised probabilities, 
 which allows the model to compare admissible alterna-
@@ -1015,7 +1015,7 @@ In application mode, the learned policy can then be used
 either stochastically or by selecting the action with the 
 highest probability.
 The critic network complements this mechanism by 
-estimating the state value function Vφ (st), parameterised 
+estimating the state value function Vφ(st), parameterised 
 by φ, which approximates the expected cumulative return 
 starting from system state st. This estimate is used dur-
 ing training to evaluate how favourable a state is under 
@@ -1029,11 +1029,11 @@ ity of a selected dispatching decision can be assessed. It
 is trained by minimising the discrepancy between pre-
 dicted values and empirical return estimates by means of 
 the loss
-LCRIT (φ) = ˆEt[(Vφ (st) − ˆRt) 2 ]
+LCRIT(φ) = ˆEt[(Vφ(st) − ˆRt) 2 ]
 where ˆRt denotes the return estimate associated with 
 state st. This value-based baseline is used to compute the 
 advantage
-ˆAt = ˆRt − Vφ (st),
+ˆAt = ˆRt − Vφ(st),
 which indicates whether a selected scheduling action 
 performed better or worse than expected given the cur-
 rent state. In operational terms, the critic therefore helps 
@@ -1052,9 +1052,9 @@ INTERNATIONAL JOURNAL OF PRODUCTION RESEARCH
 environment is highly dynamic and unstable updates 
 may otherwise lead to deteriorating performance. The 
 corresponding objective can be written as
-LCLIP(θ ) = ˆEt[min(rt(θ ) ˆAt, clip(rt(θ ), 1 − ε, 1 + ε) ˆAt)],
+LCLIP(θ) = ˆEt[min(rt(θ) ˆAt, clip(rt(θ), 1 − ε, 1 + ε) ˆAt)],
 with
-rt(θ ) = πθ (at|st) πθold (at|st)
+rt(θ) = πθ(at|st) πθold(at|st)
 where ˆAt denotes the estimated advantage at time step 
 t, θold are the policy parameters before the update, 
 and ε is a clipping parameter that limits the update 
@@ -1078,17 +1078,17 @@ terns before the policy becomes more concentrated by
 pushing the individual probabilities of actions to be more 
 uniform. The entropy H of the action distribution is 
 given by
-H(πθ (·|st)) = −
+H(πθ(·|st)) = −
 ∑︂
-a∈A(st )
-πθ (a|st) log πθ (a|st),
+a∈A(st)
+πθ(a|st) log πθ(a|st),
 and encourages the policy to maintain sufficient diversity 
 in the selection of feasible actions during training.
 Accordingly, the overall optimisation objective com-
 bines actor improvement, critic learning, and entropy 
 regularisation, for example in the form
-LPPO(θ , φ) = LCLIP(θ ) − αLCRIT (φ)
-+ β ˆEt[H(πθ (·|st))],
+LPPO(θ, φ) = LCLIP(θ) − αLCRIT(φ)
++ β ˆEt[H(πθ(·|st))],
 where α and β control the relative influence of value 
 learning and entropy regularisation.
 Training is carried out through repeated rollouts in 
@@ -1125,7 +1125,7 @@ be expressed as
 Repisode =
 T∑︂
 t=1
-γ t−1Rat + γ T Rfinal,
+γ t−1Rat + γ TRfinal,
 where Rat denotes the reward assigned to action at at 
 decision point t, Rfinal denotes an additional terminal 
 reward at the end of the episode, T is the number of 
@@ -1797,7 +1797,7 @@ out the entire reward structure. The intermediate reward
 is therefore defined as
 rint t = (1 − ω)rint,time t + ωrint,energy t
 while the terminal reward is given by
-rterm T = wf [(1 − ω)rmk T + ωrE T ]
+rterm T = wf [(1 − ω)rmk T + ωrE T]
 where rint,time t and rint,energy t denote the time-oriented and 
 energy-oriented intermediate components, rmk T and rE T
 denote the makespan-based and energy-based terminal 
@@ -1841,9 +1841,9 @@ point in time. Its purpose is to make the scheduler sen-
 sitive to both machine-dependent power demand and 
 time-dependent electricity prices. In an aggregated form, 
 this component can be written as
-rint,energy t = − Pm,t
-∑︁t+dt −1
-τ =t cτ
+rint,energy t = −Pm,t
+∑︁t+dt−1
+τ=t cτ
 Pmaxcmaxdt
 where Pm,t denotes the action-dependent power demand 
 of the selected machine, dt is the duration of the selected 
@@ -3430,4 +3430,4 @@ Ambrogio, G., Guido, R., Palaia, D. and Filice, L. 2020.
 “Job shop scheduling model for a sustainable manufacturing.” 
 Paper presented at Procedia Manufacturing. https://www.sco-
 pus.com/inward/record.uri?eid=2-s2.0-85084213558&doi=10
-.101
+.1016%2fj.promfg.2020.02.034&pa
