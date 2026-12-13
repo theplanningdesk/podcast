@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-13 16:38 UTC
-72 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2026-12-13 19:34 UTC
+74 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 144, freight 41, management 23, companies 13
+Items per lane: planning 142, freight 46, management 23, companies 13
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -98,6 +98,8 @@ Items per lane: planning 144, freight 41, management 23, companies 13
   Due to the holiday’s early start in 2027, shippers will have less time to build critical buffer stock, potentially leading to demand and rate increases.
 
 ## SDCExec
+- 2026-12-13 17:30 | Why AI-Driven Automation Threatens Supply Chain Talent Development | https://www.sdcexec.com/software-technology/ai-ar/article/22979132/gartner-inc-ai-supply-chain-talent-why-entrylevel-roles-matter
+  Entry-level jobs have traditionally given employees the operational experience they need to take on greater responsibility later...
 - 2026-12-12 17:30 | From Blind Spots to Full Visibility: Supply Chain Threat Detection Strategy | https://www.sdcexec.com/safety-security/risk-compliance/article/22979128/paessler-gmbh-early-threat-detection-for-supply-chain-networks
   Lean teams will never fix everything, so the goal is to see the full picture and act on what matters most. Fighting threat quantity...
 - 2026-12-11 17:30 | Balancing Net-Zero Goals and Grid Capacity: A Roadmap for Terminal Energy Diversification | https://www.sdcexec.com/sustainability/fuel-efficiency/article/22974017/propane-education-research-council-perc-balancing-netzero-goals-and-grid-capacity-a-roadmap-for-terminal-energy-diversification
@@ -116,12 +118,10 @@ Items per lane: planning 144, freight 41, management 23, companies 13
   Nicole Lee, senior director, client success, Saddle Creek Logistics Services, was named a recipient of this year's Women in Supply...
 - 2026-12-07 07:00 | AI-Powered Innovation: Meet This Year's Top Tech Startups | https://www.sdcexec.com/software-technology/ai-ar/article/22975939/top-supply-chain-startups-using-ai-automation
   This award spotlights top software and technology startups in the supply chain and logistics space.
-- 2026-12-06 17:30 | How AI-Powered Item-Level Tracking Transforms Logistics | https://www.sdcexec.com/software-technology/emerging-technologies/article/22979121/reelables-give-cargo-a-voice-realtime-supply-chain-visibility
-  The next evolution of Industry 4.0 is about giving cargo a voice. Here's how.
 
 ## Manufacturing Dive
 - 2026-12-11 16:56 | FY 2027 NDAA restricts exports of advanced semiconductors | https://www.manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996/
-  Both the House and the Senate versions of the National Defense Authorization Act have identical language to limit chip sales to China and other countries of concern in the wake of the Nvidia scandal.
+  In the wake of the Nvidia scandal, both the House and the Senate versions of the National Defense Authorization Act have identical language to limit chip sales to China and other countries of concern.
 - 2026-12-11 16:48 | Raytheon boosts radar production; General Matter adds uranium facility | https://www.manufacturingdive.com/news/raytheon-general-matter-uranium-expansion-bassett-mechanical-ses-radix/877079/
   Additionally, Bassett Mechanical, Stored Energy Systems and Radix Wire & Cable announced manufacturing expansions.
 - 2026-12-10 17:08 | Metals are the new fuel, Phoenix Tailings CEO says | https://www.manufacturingdive.com/news/phoenix-tailings-ceo-nick-myers-rare-earth-metals-st-george-mining-brazil/876577/
@@ -257,23 +257,29 @@ Items per lane: planning 144, freight 41, management 23, companies 13
 (nothing in the window)
 
 ## produktion.de
-- no date | Facturee - Smarte Beschaffung von Zeichnungsteilen | https://www.produktion.de/smarte-beschaffung-von-zeichnungsteilen-by-facturee [planning terms]
-- no date | Sicherheitspolitische Zeitenwende und Industrie Resiliente Defence-Lieferketten: Wie der europäische Maschinenbau die Rüstungsproduktion skaliert Geld allein produziert keine Munition: Ohne CNC-Maschinen, 3D-Druck und Automatisierung bleibt die Zeitenwende Theorie. Warum der Maschinenbau jetzt zum… | https://www.produktion.de/ruestung-aerospace/resiliente-defence-lieferketten-wie-der-europaeische-maschinenbau-die-ruestungsproduktion-skaliert/2771402 [planning terms]
-- no date | Maschinenbau: VDMA-Jahrespressekonferenz 2026 Maschinenbau: Reformstau gefährdet Standort Deutschland Claus Wilk 7. Dezember 2026 | https://www.produktion.de/wirtschaft/maschinenbau-reformstau-gefaehrdet-standort-deutschland/2779561 [planning terms]
-- no date | Infrastrukturelles Facility Management Facility Management: Strabag erhält Funke-Auftrag Strabag Property and Facility Services übernimmt das infrastrukturelle Facility Management für 89 Standorte der Funke Mediengruppe. Der Dienstleister setzt dabei auf einheitliche Prozesse, digitale Lösungen… | https://www.produktion.de/instandhaltung/facility-management-strabag-erhaelt-funke-auftrag/2779889 [planning terms]
-- no date | Sponsored Betriebsmittelbau Reinraum-Lösungen und Intralogistik für die Pharmaindustrie Verbinden Sie mit den modularen Betriebsmitteln von item eine flexible Gestaltung mit der Erfüllung hoher Branchenstandards. item Redaktion 8. Dezember 2026 | https://www.produktion.de/technik/reinraum-loesungen-und-intralogistik-fuer-die-pharmaindustrie/2780368
-- no date | PLM und durchgängiges Datenmanagement PLM neu gedacht: Wie Stadt und Industrie voneinander lernen Eine finnische Stadt verwaltet Dienstleistungen mit PLM, ein britischer Maschinenbauer steuert damit auch Finanzen und Lagerlogistik. Beide Beispiele zeigen, welches Potenzial Product Lifecycle… | https://www.produktion.de/ruestung-aerospace/plm-neu-gedacht-wie-stadt-und-industrie-voneinander-lernen/2782315
-- no date | Podcast Industry Insights mit Sparetech Ersatzteilmanagement: Wie KI Lagerbestände reduzieren kann Wie lassen sich Ersatzteilbestände reduzieren? Sparetech-Mitgründer Lukas Biedermann spricht im Podcast Industry Inisghts über KI, Kosten und Ersatzteillager. Anja Ringel 18. November 2026 | https://www.produktion.de/mediathek/ersatzteilmanagement-wie-ki-lagerbestaende-reduzieren-kann/2769671
-- no date | Industry Insights: Podcast mit DMG Mori DMG Mori: Irene Bader über die Zukunft der Industrie Deutschland bleibt für DMG Mori ein wichtiger Produktions- und Entwicklungsstandort. Im Podcast Industry Insights spricht Vorständin Dr. Irene Bader unter anderem über Wettbewerbsfähigkeit, Automatisierung… | https://www.produktion.de/mediathek/dmg-mori-irene-bader-ueber-die-zukunft-der-industrie/2752180
+- 2026-12-11 06:00 | Sicherheitspolitische Zeitenwende und Industrie Resiliente Defence-Lieferketten: Wie der europäische Maschinenbau die Rüstungsproduktion skaliert Geld allein produziert keine Munition: Ohne CNC-Maschinen, 3D-Druck und Automatisierung bleibt die Zeitenwende Theorie. Warum der Maschinenbau jetzt zum… | https://www.produktion.de/ruestung-aerospace/resiliente-defence-lieferketten-wie-der-europaeische-maschinenbau-die-ruestungsproduktion-skaliert/2771402 [planning terms]
+  Geld allein produziert keine Munition: Ohne CNC-Maschinen, 3D-Druck und Automatisierung bleibt die Zeitenwende Theorie. Warum der Maschinenbau jetzt zum entscheidenden Rückgrat der Verteidigungsfähigkeit wird – und welche Hürden noch bremsen. Vom Einzelstück zur Massenproduktion: Durch die sicherheitspolitische Zeitenwende muss die europäische Wehrtechnik von kleinteiliger Manufakturfertigung auf skalierbare Großserien – etwa von wenigen tausend auf Millionen 155-Millimeter-Artilleriegranaten…
+- 2026-12-07 14:53 | Infrastrukturelles Facility Management Facility Management: Strabag erhält Funke-Auftrag Strabag Property and Facility Services übernimmt das infrastrukturelle Facility Management für 89 Standorte der Funke Mediengruppe. Der Dienstleister setzt dabei auf einheitliche Prozesse, digitale Lösungen… | https://www.produktion.de/instandhaltung/facility-management-strabag-erhaelt-funke-auftrag/2779889 [planning terms]
+  Strabag Property and Facility Services übernimmt das infrastrukturelle Facility Management für 89 Standorte der Funke Mediengruppe. Der Dienstleister setzt dabei auf einheitliche Prozesse, digitale Lösungen und Reinigungsrobotik. Der Auftrag umfasst 89 Standorte in vier Bundesländern mit rund 104.000 Quadratmetern Gesamtgrundfläche. Einheitliche Prozesse und gebündelte Dienstleistungen sollen die Effizienz steigern.
+- 2026-12-07 09:00 | Maschinenbau: VDMA-Jahrespressekonferenz 2026 Maschinenbau: Reformstau gefährdet Standort Deutschland Claus Wilk 7. Dezember 2026 | https://www.produktion.de/wirtschaft/maschinenbau-reformstau-gefaehrdet-standort-deutschland/2779561 [planning terms]
+  Hohe Kosten, Bürokratie und fehlende Reformen treiben den deutschen Maschinenbau mit seinen Investitionen ins Ausland. Trotz besserer Konjunkturaussichten für 2027 warnt der VDMA vor strukturellen Defiziten am Industriestandort Deutschland. Rund 65 % der befragten Maschinenbauer wollen 2027 ihre Investitionen außerhalb Europas erhöhen. Nur rund 20 % der Unternehmen investieren in zusätzliche Kapazitäten in Deutschland.
+- 2026-12-11 14:57 | PLM und durchgängiges Datenmanagement PLM neu gedacht: Wie Stadt und Industrie voneinander lernen Eine finnische Stadt verwaltet Dienstleistungen mit PLM, ein britischer Maschinenbauer steuert damit auch Finanzen und Lagerlogistik. Beide Beispiele zeigen, welches Potenzial Product Lifecycle… | https://www.produktion.de/ruestung-aerospace/plm-neu-gedacht-wie-stadt-und-industrie-voneinander-lernen/2782315
+  Eine finnische Stadt verwaltet Dienstleistungen mit PLM, ein britischer Maschinenbauer steuert damit auch Finanzen und Lagerlogistik. Beide Beispiele zeigen, welches Potenzial Product Lifecycle Management jenseits der Produktentwicklung bietet. Die finnische Stadt Turku organisiert kommunale Dienstleistungen mithilfe einer PLM-Plattform. Der britische Maschinenbauer CarnaudMetalbox Engineering nutzt PLM auch für Auftragsabwicklung, Finanzen und Lagerlogistik.
+- 2026-12-08 12:00 | Sponsored Betriebsmittelbau Reinraum-Lösungen und Intralogistik für die Pharmaindustrie Verbinden Sie mit den modularen Betriebsmitteln von item eine flexible Gestaltung mit der Erfüllung hoher Branchenstandards. item Redaktion 8. Dezember 2026 | https://www.produktion.de/technik/reinraum-loesungen-und-intralogistik-fuer-die-pharmaindustrie/2780368
+  Verbinden Sie mit den modularen Betriebsmitteln von item eine flexible Gestaltung mit der Erfüllung hoher Branchenstandards. Die Prozesskette in der pharmazeutischen Produktion reicht von der Bereitstellung der Ausgangsstoffe und Packmittel über Herstellung und Abfüllung bis zur Prüfung und Verpackung von Arzneimitteln. Alle Betriebsmittel müssen dabei zum jeweiligen Prozess passen und strenge Hygieneanforderungen erfüllen. Für die anspruchsvollen Bedingungen in der Pharmaindustrie bietet der…
 
 ## Ny Teknik
-(failed: https://www.nyteknik.se/rss: no feed and no article links; https://www.nyteknik.se/rss: HTTPError; https://www.nyteknik.se/: no feed and no article links)
+(nothing in the window)
 
 ## Dagens Industri
 - 2026-12-13 15:55 | Di avslöjar: Talga skrotar planer på Luleå-fabrik | https://www.di.se/nyheter/di-avslojar-talga-skrotar-planer-pa-lulea-fabrik/ [planning terms]
   LULEÅ. Mycket pekar på att Talgas planerade anodfabrik i Luleå inte blir av. Di kan nu avslöja att bolaget har sagt upp elavtalet för fabriken – som EU anser är strategiskt viktig. ”Det är inte förmånligt att behålla reservationen”, säger Talgas presschef Cen Rolfsson.
-- 2026-12-13 12:42 | Dödssiffran stiger i Serbien efter explosionerna | https://www.di.se/nyheter/dodssiffran-stiger-i-serbien-efter-explosionerna/
-  Dagen efter explosionerna i en sprängmedelsfabrik i Serbien är orsaken fortfarande inte fastställd. Tre dagars landssorg har utlysts med start i dag.
+- 2026-12-13 19:07 | Säkerheten höjs efter katastrofen i Baric | https://www.di.se/nyheter/sakerheten-hojs-efter-katastrofen-i-baric/
+  Dagen efter explosionerna i en sprängmedelsfabrik i Serbien är orsaken fortfarande inte fastställd. Några få boende börjar återvända till katastrofplatsen, samtidigt som säkerhetsarrangemang kring försvarsindustrin förstärks.
+- 2026-12-13 18:42 | Investeringschefen: Köpläge i mellanstora försvarsbolag | https://www.di.se/nyheter/investeringschefen-koplage-i-mellanstora-forsvarsbolag/
+  Det råder köpläge i lönsamma, medelstora försvarsbolag, enligt Anton Wester, investmentbankir och försvarsspecialist på SB1 Markets. Jättar som Saab och BAE Systems har i regel sprängfyllda orderböcker – och fullvärderade aktier. Men deras underleverantörer har mer att ge, menar han.
+- 2026-12-13 18:02 | Försvarsboom lyfter börsen – oavsett fred i Ukraina | https://www.di.se/nyheter/forsvarsboom-lyfter-borsen-oavsett-fred-i-ukraina/
+  Ökade försvarsanslag lyfter mängder av börsbolag under många decennier framöver. Det gäller oavsett när kriget i Ukraina tar slut, enligt Patrik Brimedahl, Sverigeansvarig för försvarssektorn på Swedbank. ”Upprustningen innebär en historisk möjlighet för försvarsindustrin, dess underleverantörer och samarbetspartners”, säger han.
 - 2026-12-13 10:58 | Expert om serieexplosionen: Bör inte kunna ske | https://www.di.se/nyheter/expert-om-serieexplosionen-bor-inte-kunna-ske/
   Kedjereaktionen av explosioner i fabriken utanför Belgrad kan tyda på att något inte lagrats eller hanterats rätt, enligt sprängämnesexperten Henric Östmark. Bilder visar också skador på skyddsvallar – som bör kunna stå emot en explosion. ”En av de här vallarna är till hälften borta”, säger han.
 
@@ -304,8 +310,7 @@ Items per lane: planning 144, freight 41, management 23, companies 13
   As shippers look ahead to 2027, they face a number of transportation challenges, including controlling costs, securing capacity, and meeting customer service expectations. For companies operating private fleets, there are also the challenges of managing drivers, equipment, and day-to-day operations. What role can dedicated transportation services play in addressing these challenges? And how can…
 
 ## Supply Chain Shaman
-- 2026-12-05 18:06 | Building Resilience. Start with Dynamic Lead Time. Sync to Market Data. | https://www.supplychainshaman.com/building-resilience-start-with-dynamic-lead-time-sync-to-market-data/ [planning terms]
-  Most supply chains rely on outdated, static lead times in an increasingly variable world. Streaming market data and AI can continuously update lead times to improve replenishment, inventory, and service decisions. The opportunity is to connect real-world lead times to planning processes and build more resilient, responsive supply chains.
+(nothing in the window)
 
 ## SAP News
 - 2026-12-09 12:15 | Promocean Puts AI to Work on Procurement with SAP Business AI | https://news.sap.com/2026/12/promocean-puts-ai-to-work-on-procurement-with-sap-business-ai/ [planning terms]
@@ -519,6 +524,8 @@ Items per lane: planning 144, freight 41, management 23, companies 13
 # Freight desk (capped: for the Freight dashboard and genuine score-5 events, not routine items)
 
 ## The Loadstar
+- 2026-12-13 17:00 | News in Brief Podcast | Week 49 | AI advantages and air cargo factors | https://theloadstar.com/news-in-brief-podcast-week-49-ai-advantages-and-air-cargo-factors/
+  https://youtu.be/gNY2Uaao88E In this week’s episode of The Loadstar’s News in Brief Podcast, we explore how AI could level the playing field for smaller freight forwarders and examine the factors shaping the air cargo market as the year draws to a close. Freightmate CEO and co-founder Bryan Lacaillade discusses the competitive advantages AI can offer smaller forwarders, the balance between…
 - 2026-12-11 15:00 | ‘Peak season that just won’t stop’ piles pressure on US intermodal system | https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/
   Elevated retail predictions, tariffs, and a shorter window for pre-Chinese New Year shipping all point to continuing pressure on a strained US intermodal system, auguring more congestion at gateways and rail hubs. The port complex of Los Angeles and Long Beach, which accounts for over 40% of US imports, keeps breaking volume records. A 9.8% year-on-year surge in container traffic in November…
 - 2026-12-11 12:49 | Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’ | https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/
@@ -527,8 +534,6 @@ Items per lane: planning 144, freight 41, management 23, companies 13
   All three of the world’s largest container lines have qualified to compete for concessions to develop two new transhipment terminals on either side of the Panama Canal, which are expected to add 6m teu of annual capacity. Through CMA Terminals, APM Terminals, and Terminal Investment (TiL) respectively, carriers CMA CGM, Maersk, and MSC are all represented in the next phase of the Panama Canal…
 - 2026-12-11 11:54 | Transnet eyes CapeTown port back online Monday, as trucker anger grows | https://theloadstar.com/transnet-eyes-capetown-port-back-online-monday-as-trucker-anger-grows/
   Harbour carriers at the port of Cape Town are waiting up to three days to access cargo in the stack, following last weekend’s cyber-attack on Transnet’s Navis N4 operating system – just as a heatwave grips the city with temperatures exceeding 40°C. Transnet Port Terminals (TPT) has confirmed that the recovery process necessitated a temporary transition to a manual system while the state-owned…
-- 2026-12-11 11:43 | Demand the greatest threat to airlines serving Asia-Europe in 2027 | https://theloadstar.com/demand-the-greatest-threat-to-airlines-serving-asia-europe-in-2027/
-  General cargo shippers hoping to benefit from the collapse in Chinese ecommerce volumes into Europe have been disappointed, with airfreight rates rising 30% between September and November as airlines redeployed capacity. But the trade could be facing a significant correction next year, with recovering Gulf carrier capacity and the potential for a substantial shift of cargo back to ocean.…
 
 ## FreightWaves
 - 2026-12-10 19:08 | Factory reshoring push draws $64M to metals supplier Nox | https://www.freightwaves.com/news/nox-metals-64m-series-a-khosla-reindustrialization [planning terms]
@@ -590,7 +595,7 @@ Items per lane: planning 144, freight 41, management 23, companies 13
 
 ## VerkehrsRundschau
 - 2026-12-11 09:00 | Logistik-Ausblick 2027: Kleine Lichtblicke | https://www.verkehrsrundschau.de/nachrichten/transport-logistik/kleine-lichtblicke-3944416 [planning terms]
-  Prognosen sagen für 2027 nur ein mageres Prozent Wachstum vorher. Doch in manchen Bereichen ist auch mehr möglich, meinen Profis aus Transport und Logistik. Wo die Chancen im kommenden Jahr liegen. Das Wachstum bleibt 2027 bescheiden, verteilt sich aber sehr unterschiedlich. Logistiker sehen Potenzial in Kontraktlogistik, Hafenhinterland- und Osteuropaverkehren, spezialisierten Transportlösungen sowie neuen Geschäften durch KI. Nicht jede Meldung einer Privatperson via Falschparker-App oder…
+  Prognosen sagen für 2027 nur ein mageres Prozent Wachstum vorher. Doch in manchen Bereichen ist auch mehr möglich, meinen Profis aus Transport und Logistik. Wo die Chancen im kommenden Jahr liegen. Das Wachstum bleibt 2027 bescheiden, verteilt sich aber sehr unterschiedlich. Logistiker sehen Potenzial in Kontraktlogistik, Hafenhinterland- und Osteuropaverkehren, spezialisierten Transportlösungen sowie neuen Geschäften durch KI. Auch wenn die deutsche Wirtschaft in diesem Jahr wächst, ändere…
 - 2026-12-11 14:24 | AMÖ: Neuer Aufsichtsrat und Abschied vom Vorstand 11.12.2026, 14:24 Uhr | https://www.verkehrsrundschau.de/nachrichten/transport-logistik/amoe-neuer-aufsichtsrat-und-abschied-vom-vorstand-3955719
   Der Möbelspeditionsverband AMÖ hat einen neuen Aufsichtsrat gewählt. Lukas Brüggemann übernimmt den Vorsitz. Auch Vorstand Andreas Eichinger scheidet aus. Beim Bundesverband Möbelspedition und Logistik (AMÖ) gibt es Veränderungen in der Führung. Die Delegiertenversammlung hat Lukas Brüggemann zum neuen Aufsichtsratsvorsitzenden gewählt. Seine Stellvertreterin wird Martina Kohlhepp. Gleichzeitig endet die Amtszeit des bisherigen hauptamtlichen Vorstands Andreas Eichinger. Der Aufsichtsrat…
 - 2026-12-11 13:48 | Spritpreisdeckel kommt: 12-Uhr-Regel soll fallen 11.12.2026, 13:48 Uhr | https://www.verkehrsrundschau.de/nachrichten/recht-geld/spritpreisdeckel-kommt-12-uhr-regel-soll-fallen-3955703
@@ -619,12 +624,21 @@ Items per lane: planning 144, freight 41, management 23, companies 13
   Den 1 januari 2027 tillträder Peter Ericson som ny vd för Volvo Lastvagnar Sverige och Volvo Truck Center. Peter har 33 års erfarenhet från koncernen och kommer närmast från vd-rollen på Volvo Lastvagnar i Danmark. Han efterträder Stefan Strand som går vidare till Borås Bil Personbil.
 
 ## MT Logistikk
-(failed: https://www.mtlogistikk.no/: no feed and no article links)
+- 2026-12-11 23:14 | Helgebrief uke 50: Hvor avhengige tør vi være? | https://www.mtlogistikk.no/helgebrief-kronikk-ukerapport/helgebrief-uke-50-hvor-avhengige-tor-vi-vaere/1378548
+  Budsjettavtalen gir tungtransporten nye muligheter. Samtidig viser ukas saker fra Telemark, EU og Ukraina hvorfor flere leverandører og alternative transportveier kan være verdt å betale for. Det måtte en dramatisk helg og forhandlinger gjennom natten til. Mandag morgen landet budsjettpartnerne en avtale med tre milliarder kroner ekstra til elektriske lastebiler og anleggsmaskiner , sammenlignet med regjeringens opprinnelige forslag. Grønt Landtransportprogram jubler . Enova skal også vurdere…
+- 2026-12-09 08:16 | Abax satser på sporing av returemballasje | https://www.mtlogistikk.no/abax-eu-regelverk-returemballasje/abax-satser-pa-sporing-av-returemballasje/1376767
+  Teknologiselskapet Abax integrerer nye sensorer i sin plattform for å møte EUs kommende emballasjekrav. Løsningen skal gjøre det billigere å spore paller og kasser. I første kvartal neste år slipper Abax nye sporingstjenester for logistikkaktører. Løsningene utvikles i samarbeid med teknologileverandøren Sensize, ifølge en pressemelding. Ambisjonen er å forenkle dokumentasjonen som kreves under EUs nye regelverk for emballasje og emballasjeavfall. Fra 2030 strammer unionen inn kravene til…
+- 2026-12-09 08:09 | Trapper opp integreringen av Frigoscandia | https://www.mtlogistikk.no/dachser-frigoscandia-temperaturkontrollert-transport/trapper-opp-integreringen-av-frigoscandia/1376699
+  Dachser kjøpte opp Frigoscandia for å styrke seg på temperaturkontrollert transport. Nå går sammenslåingen over i en ny fase med felles systemer over landegrensene. Dachsers oppkjøp av Frigoscandia ble gjennomført i 2024, og siden da har jobben med å integreringen pågått. Logistikkselskapene jobber mot en fullført integrasjon i løpet av 2027 eller 2028, ifølge en pressemelding. Oppkjøpet gir det tyske konsernet tilgang til over 75 års erfaring innen frakt av matvarer. Det samlede tilbudet…
+- 2026-12-09 07:18 | Fra nyttår får transport­kjøpere større ansvar | https://www.mtlogistikk.no/arbeidstilsynet-hms-kort-lett-varetransport/fra-nyttar-far-transportkjopere-storre-ansvar/1376502
+  Fra 1. januar 2027 får virksomheter som kjøper varetransporttjenester utført med person- eller varebil, et selvstendig ansvar for å kontrollere at sjåfører og medhjelpere hos leverandørene har gyldige HMS-kort. Kravet om HMS-kort innen lett varetransport ble innført 1. januar 2026. Fra kommende nyttår utvides ansvaret til også å omfatte transportkjøperne, opplyser Arbeidstilsynet. Regelverksendringen innebærer at virksomheter som kjøper transporttjenester, må stille krav om HMS-kort i…
+- 2026-12-08 10:20 | Teknologibedrift kuttet plukktiden med opptil fem timer | https://www.mtlogistikk.no/erp-integrasjon-hydx-lagerautomater/teknologibedrift-kuttet-plukktiden-med-opptil-fem-timer/1376249
+  Ved å bytte ut tradisjonelle pallereoler med nye lagerautomater, har svenske HydX redusert tidsbruken på store ordrer kraftig. Plukktiden falt fra åtte til under tre timer. Da teknologibedriften HydX i svenske Ystad skulle flytte til nye lokaler, valgte de å skrote de tradisjonelle pallereolene. I stedet investerte bedriften i fire lagerautomater. Grepet har ført til at tidsbruken for plukking av store produksjonsordrer er mer enn halvert, ifølge en pressemelding. Selskapet leverer løsninger…
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 498.0 cm, measured 2026-12-13T17:30:00+01:00
-- KAUB (Rhine km 546.23): 228.0 cm, measured 2026-12-13T17:30:00+01:00
-- KÖLN (Rhine km 688.0): 258.0 cm, measured 2026-12-13T17:30:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 319.0 cm, measured 2026-12-13T17:30:00+01:00
-- EMMERICH (Rhine km 851.9): 139.0 cm, measured 2026-12-13T17:30:00+01:00
+- MAXAU (Rhine km 362.327): 493.0 cm, measured 2026-12-13T20:30:00+01:00
+- KAUB (Rhine km 546.23): 232.0 cm, measured 2026-12-13T20:30:00+01:00
+- KÖLN (Rhine km 688.0): 269.0 cm, measured 2026-12-13T20:30:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 326.0 cm, measured 2026-12-13T20:30:00+01:00
+- EMMERICH (Rhine km 851.9): 144.0 cm, measured 2026-12-13T20:30:00+01:00

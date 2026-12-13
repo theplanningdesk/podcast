@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-13T16:38:07.981542+00:00",
+ "fetched_at": "2026-12-13T19:34:20.525543+00:00",
  "window_days": 8,
- "sources_ok": 72,
+ "sources_ok": 74,
  "sources_total": 75,
  "sources": [
   {
@@ -11,7 +11,7 @@
    "method": "feed https://www.supplychainbrain.com/rss/articles",
    "items": 20,
    "error": null,
-   "raw_items": 38,
+   "raw_items": 37,
    "lane": "planning"
   },
   {
@@ -129,18 +129,19 @@
    "url": "https://www.produktion.de/",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 8,
+   "items": 5,
    "error": null,
    "raw_items": 31,
    "lane": "planning"
   },
   {
    "source": "Ny Teknik",
-   "url": "https://www.nyteknik.se/rss",
-   "ok": false,
-   "method": null,
+   "url": "https://www.nyteknik.se/",
+   "ok": true,
+   "method": "page links (articles opened for dates)",
    "items": 0,
-   "error": "https://www.nyteknik.se/rss: no feed and no article links; https://www.nyteknik.se/rss: HTTPError; https://www.nyteknik.se/: no feed and no article links",
+   "error": "no matching posts in the window (normal for this source)",
+   "raw_items": 40,
    "lane": "planning"
   },
   {
@@ -148,7 +149,7 @@
    "url": "https://www.di.se/rss",
    "ok": true,
    "method": "feed https://www.di.se/rss",
-   "items": 3,
+   "items": 5,
    "error": null,
    "raw_items": 20,
    "lane": "planning"
@@ -198,9 +199,9 @@
    "url": "https://www.supplychainshaman.com/",
    "ok": true,
    "method": "feed https://www.supplychainshaman.com/feed/",
-   "items": 1,
+   "items": 0,
    "error": null,
-   "raw_items": 1,
+   "raw_items": 0,
    "lane": "planning"
   },
   {
@@ -735,10 +736,11 @@
   {
    "source": "MT Logistikk",
    "url": "https://www.mtlogistikk.no/",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://www.mtlogistikk.no/: no feed and no article links",
+   "ok": true,
+   "method": "page links (articles opened for dates)",
+   "items": 5,
+   "error": null,
+   "raw_items": 40,
    "lane": "freight"
   },
   {
