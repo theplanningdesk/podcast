@@ -2,7 +2,7 @@
  "generated": "2026-12-13",
  "since": "2026-09-29",
  "lanes": {
-  "Journals": 271,
+  "Journals": 272,
   "arXiv": 400
  },
  "papers": [
@@ -344,7 +344,7 @@
    "publisher": "Elsevier BV",
    "authors": [
     "Yifan Xin",
-    "Ismail Mohamed Ali",
+    "Ismail Ali",
     "Yangyan Shi",
     "Ripon Kumar Chakrabortty"
    ],
@@ -986,44 +986,43 @@
    "text_file": ""
   },
   {
-   "openalex": "W7237122767",
-   "doi": "https://doi.org/10.1177/10591478261511731",
-   "title": "Estimating censored demand in family planning supply chains: Forecast accuracy, inventory implications, and public health outcomes",
-   "date": "2026-11-20",
+   "openalex": "W7241573517",
+   "doi": "https://doi.org/10.1080/00207543.2026.2767846",
+   "title": "Circular economy strategies as resilience levers in supply chains: how operational control parameters modulate the impact on resilience capacities",
+   "date": "2026-11-30",
    "type": "article",
-   "venue": "Production and Operations Management",
-   "publisher": "SAGE Publishing",
+   "venue": "International Journal of Production Research",
+   "publisher": "Taylor & Francis",
    "authors": [
-    "Harsha Chamara Hewage",
-    "Bahman Rostami-Tabar",
-    "Aris Syntetos",
-    "Federico Liberatore",
-    "G. Milano"
+    "Rachele Fussone",
+    "Rebecca Fussone",
+    "Salvatore Cannella",
+    "José M. Framiñán"
    ],
    "institutions": [
-    "Cardiff University",
-    "United States Agency for International Development"
+    "University of Catania",
+    "Universidad de Sevilla"
    ],
    "countries": [
-    "GB",
-    "US"
+    "ES",
+    "IT"
    ],
    "licence": "cc-by",
-   "landing": "https://doi.org/10.1177/10591478261511731",
+   "landing": "https://doi.org/10.1080/00207543.2026.2767846",
    "pdfs": [
-    "https://orca.cardiff.ac.uk/id/eprint/190917/1/POM_Main-Paper-and-E-companion.pdf"
+    "https://www.tandfonline.com/doi/pdf/10.1080/00207543.2026.2767846"
    ],
    "cited_by": 0,
    "language": "en",
-   "abstract": "Lost sales due to stockouts and service interruptions create a major challenge for demand forecasting in family planning supply chains. When demand is censored, forecasts become biased, reinforcing cycles of understocking and unmet need. Existing models often ignore this distortion or treat all censoring mechanisms uniformly, limiting their decision relevance in operational settings. We propose the truncated conformal Kalman filter (TCKF), a novel forecasting framework that integrates a Tobit Kalman filter with conformal prediction. Unlike existing approaches, TCKF explicitly distinguishes between partial censoring (stockouts) and full censoring (interruptions or no-stock-received periods), enabling context-sensitive state updates. It also adapts to prolonged uncertainty through dynamic process-noise inflation and generates distribution-free prediction intervals, avoiding restrictive assumptions about error distributions. We evaluate performance using both synthetic and real-world data from the family planning program in Côte d’Ivoire, and we assess the impact on public health outcomes. Across both settings, TCKF consistently outperforms benchmark methods in forecast accuracy, considering both point and probabilistic forecasts, as well as in downstream inventory performance. Moreover, our results show how improvements in forecast accuracy can translate into better product availability and enhanced public health outcomes. This work bridges a critical gap between forecasting and inventory control and offers a scalable solution for supply chains facing censored demand.",
+   "abstract": "Nowadays, disruptive events increasingly affect supply-chain resilience and performance, while limited raw material availability drives global adoption of the circular economy paradigm. This study assesses how circular economy practices influence supply-chain resilience by investigating the joint effect of structural design and operational control parameters through simulation-based analysis integrated with design of experiments. We examine five sourcing configurations, i.e. single-sourcing, double-sourcing, symbiotic-sourcing, closed-loop and circular-sourcing, under two disruption types: supply interruption and demand surge. Results show that structural redesign dominates in mitigating supply disruptions, while operational parameter tuning (safety factor and exponential smoothing parameter) is critical for demand-disruption resilience. Circular Economy implementation enhances absorptive capacity against supply shocks, enabling service continuity without high safety stocks. For demand surges, all configurations achieve comparable time-to-recover through appropriate parameter settings, with circular practices primarily supporting absorptive capacity by slowing performance degradation.",
    "lanes": [
-    "Forecasting",
-    "Inventory"
+    "Inventory",
+    "Resilience and risk"
    ],
    "score": 4.2,
    "why": [
     "established journal",
-    "practice signals: real-world"
+    "practice signals: implementation"
    ],
    "text_file": ""
   }
