@@ -1,0 +1,1390 @@
+{
+  "stem": "2026-12-13",
+  "cues": [
+    {
+      "line": 0,
+      "kicker": "Mercedes-Benz, Germany",
+      "headline": "Every German plant stays open to 2031",
+      "kpis": [
+        {
+          "value": 7,
+          "prefix": "over €",
+          "suffix": " bn",
+          "decimals": 0,
+          "label": "invested in German plants"
+        },
+        {
+          "value": 2.5,
+          "prefix": "",
+          "suffix": " h",
+          "decimals": 1,
+          "label": "unpaid extra hours a week",
+          "accent": true
+        }
+      ],
+      "source": "ecomento"
+    },
+    {
+      "line": 1,
+      "kicker": "Week 50 in review",
+      "headline": "Footprints judged on cost per hour, not capacity"
+    },
+    {
+      "line": 2,
+      "kicker": "The Planning Desk",
+      "headline": "The week in review, week 50",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Footprints kept, cut and called off",
+              "detail": "Mercedes, Thule, PepsiCo",
+              "say": "footprints kept, cut and called off"
+            },
+            {
+              "label": "Cyberattacks on plants and ports",
+              "detail": "LG Energy Solution, Transnet, Nestlé",
+              "say": "cyberattacks"
+            },
+            {
+              "label": "Destocking into 2027",
+              "detail": "STEICO, ifo, OECD",
+              "say": "running stock down"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 4,
+      "keep": true,
+      "kicker": "Made with AI",
+      "headline": "AI agents gather the news, and the voices are synthetic"
+    },
+    {
+      "line": 5,
+      "keep": true,
+      "kicker": "Threads two and three",
+      "headline": "Cyberattacks and destocking"
+    },
+    {
+      "line": 6,
+      "kicker": "Mercedes-Benz, Germany",
+      "headline": "Plant deal approved by union members and the board",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "Mid-Nov",
+              "detail": "German investment frozen, two closures on the table",
+              "say": "mid-November"
+            },
+            {
+              "label": "10 Dec",
+              "detail": "IG Metall members and supervisory board approve",
+              "say": "On Thursday"
+            },
+            {
+              "label": "End-2031",
+              "detail": "All measures end at the latest",
+              "say": "the end of 2031"
+            }
+          ]
+        }
+      },
+      "source": "ecomento"
+    },
+    {
+      "line": 7,
+      "keep": true,
+      "kicker": "Mercedes-Benz",
+      "headline": "Seven billion euros in, longer unpaid hours in return",
+      "kpis": [
+        {
+          "value": 7,
+          "prefix": "over €",
+          "suffix": " bn",
+          "decimals": 0,
+          "label": "invested in German plants"
+        },
+        {
+          "value": 2.5,
+          "prefix": "",
+          "suffix": " h",
+          "decimals": 1,
+          "label": "extra hours a week, unpaid",
+          "accent": true
+        }
+      ],
+      "source": "ecomento"
+    },
+    {
+      "line": 8,
+      "keep": true,
+      "kicker": "Mercedes-Benz",
+      "headline": "Suppliers can plan German volumes to 2031 again",
+      "sub": "In mid-November Mercedes had frozen German investment and put two plant closures on the table.",
+      "source": "ZDFheute"
+    },
+    {
+      "line": 9,
+      "keep": true,
+      "kicker": "For suppliers",
+      "headline": "Pressure on component prices, not on volumes",
+      "sub": "Every German site now carries binding cost and development targets."
+    },
+    {
+      "line": 10,
+      "kicker": "VDMA survey, Germany",
+      "headline": "German machine builders invest outside Europe",
+      "kpis": [
+        {
+          "value": 65,
+          "prefix": "about ",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "plan more investment outside Europe",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 10,
+          "points": [
+            {
+              "name": "Germany",
+              "lat": 51.0,
+              "lon": 10.0,
+              "muted": true
+            },
+            {
+              "name": "Gurgaon",
+              "lat": 28.46,
+              "lon": 77.03,
+              "alert": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "produktion.de"
+    },
+    {
+      "line": 10,
+      "at": "and Aumovio set",
+      "keep": true,
+      "kicker": "Aumovio, India",
+      "headline": "Aumovio plans a brake and sensor plant near Gurgaon",
+      "sub": "Construction starts in 2027, production targeted by 2030.",
+      "kpis": [
+        {
+          "value": 180,
+          "prefix": "about €",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "new plant near Gurgaon"
+        }
+      ],
+      "source": "produktion.de"
+    },
+    {
+      "line": 11,
+      "kicker": "Thule Group, Seymour, Connecticut",
+      "headline": "Thule closes its Seymour plant at the end of 2027",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Thule North America, million dollars",
+          "items": [
+            {
+              "label": "Yearly savings",
+              "value": 5
+            },
+            {
+              "label": "Capital released",
+              "value": 10
+            },
+            {
+              "label": "One-off cost",
+              "value": 12,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "Thule Group via MFN"
+    },
+    {
+      "line": 12,
+      "keep": true,
+      "kicker": "Thule Group",
+      "headline": "Savings from 2028, and a write-down on the way out",
+      "kpis": [
+        {
+          "value": 5,
+          "prefix": "about $",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "yearly savings, full effect 2028"
+        },
+        {
+          "value": 12,
+          "prefix": "about $",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "one-off cost",
+          "accent": true
+        }
+      ],
+      "source": "Thule Group via MFN"
+    },
+    {
+      "line": 13,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Plan the transition stock, not just the plant exit"
+    },
+    {
+      "line": 14,
+      "kicker": "PepsiCo, North America",
+      "headline": "PepsiCo stops merging snack and beverage distribution",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "Year-long Texas pilot",
+              "detail": "One distribution model for food and drinks",
+              "say": "pilot in Texas"
+            },
+            {
+              "label": "Fewer trucks and miles",
+              "say": "delivery miles"
+            },
+            {
+              "label": "Complexity outweighs gains",
+              "say": "added complexity"
+            }
+          ]
+        }
+      },
+      "source": "Supply Chain Dive"
+    },
+    {
+      "line": 15,
+      "keep": true,
+      "kicker": "PepsiCo",
+      "headline": "Gains outweighed by complexity, the company says",
+      "sub": "North America CEO Ram Krishnan, in an internal letter.",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "line": 16,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Test consolidation cases on cost per hour and complexity"
+    },
+    {
+      "line": 17,
+      "kicker": "LG Energy Solution",
+      "headline": "A cyberattack stops all 15 battery plants",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "6 Dec",
+              "detail": "Attack detected, all 15 plants stop",
+              "say": "early last Sunday"
+            },
+            {
+              "label": "7 Dec",
+              "detail": "Seven US plants restart",
+              "say": "thirty-two hours"
+            },
+            {
+              "label": "9 Dec",
+              "detail": "All 15 plants running",
+              "say": "Wednesday evening"
+            }
+          ]
+        }
+      },
+      "source": "just-auto"
+    },
+    {
+      "line": 18,
+      "keep": true,
+      "kicker": "LG Energy Solution",
+      "headline": "About 87 hours until every plant ran again",
+      "kpis": [
+        {
+          "value": 87,
+          "prefix": "about ",
+          "suffix": " h",
+          "decimals": 0,
+          "label": "until all plants ran again",
+          "accent": true
+        },
+        {
+          "value": 15,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "plants stopped at once"
+        }
+      ],
+      "source": "just-auto"
+    },
+    {
+      "line": 19,
+      "keep": true,
+      "kicker": "LG Energy Solution",
+      "headline": "No direct damage found so far, the company says",
+      "sub": "Output may rise in the coming weeks to recover lost production.",
+      "source": "just-auto"
+    },
+    {
+      "line": 20,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "The second source has to be a second company"
+    },
+    {
+      "line": 21,
+      "kicker": "Nestlé",
+      "headline": "Nestlé confirms hackers accessed data",
+      "sub": "Employee, consumer and partner data. Operations are unaffected, the company says.",
+      "kpis": [
+        {
+          "value": 80,
+          "prefix": "$",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "ransom demanded"
+        }
+      ],
+      "source": "Nestlé"
+    },
+    {
+      "line": 22,
+      "kicker": "Transnet, South Africa",
+      "headline": "Container terminals run on manual systems",
+      "kpis": [
+        {
+          "value": 3,
+          "prefix": "up to ",
+          "suffix": " days",
+          "decimals": 0,
+          "label": "wait to reach cargo in Cape Town",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 4,
+          "points": [
+            {
+              "name": "Cape Town",
+              "lat": -33.92,
+              "lon": 18.42,
+              "alert": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "The Loadstar"
+    },
+    {
+      "line": 23,
+      "keep": true,
+      "kicker": "DHL Group",
+      "headline": "DHL discloses a hacked system",
+      "sub": "No detail yet on which system or on operational effects.",
+      "source": "FreightWaves"
+    },
+    {
+      "line": 24,
+      "kicker": "European Commission",
+      "headline": "DiversifyEU targets single-supplier dependencies",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Permanent magnets",
+              "say": "magnets"
+            },
+            {
+              "label": "Inverters",
+              "say": "inverters"
+            },
+            {
+              "label": "Lithium batteries",
+              "say": "lithium batteries"
+            },
+            {
+              "label": "Port cranes",
+              "say": "port cranes"
+            },
+            {
+              "label": "Semiconductors",
+              "say": "semiconductors"
+            }
+          ]
+        }
+      },
+      "source": "EUobserver"
+    },
+    {
+      "line": 25,
+      "keep": true,
+      "kicker": "For sourcing teams",
+      "headline": "Map single Chinese suppliers of magnets, inverters and cells",
+      "sub": "Parliament and Council still have to agree. No application date is set."
+    },
+    {
+      "line": 26,
+      "kicker": "STEICO, Germany",
+      "headline": "Retailers run year-end stock down harder than expected",
+      "sub": "The insulation maker cut its 2026 profit forecast. Lower orders hurt capacity use.",
+      "source": "STEICO via finanznachrichten"
+    },
+    {
+      "line": 27,
+      "kicker": "ifo survey, Germany",
+      "headline": "27% of German firms expect worse business in 2027",
+      "sub": "Retail, construction and services are the gloomiest.",
+      "kpis": [
+        {
+          "value": 27,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "expect worse business in 2027",
+          "accent": true
+        }
+      ],
+      "source": "ifo via VerkehrsRundschau"
+    },
+    {
+      "line": 28,
+      "kicker": "OECD",
+      "headline": "Global investment falls, EV factories most of all",
+      "kpis": [
+        {
+          "value": 16,
+          "prefix": "-",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "global FDI this year"
+        },
+        {
+          "value": 75,
+          "prefix": "-",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "EV factory investment",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "bars",
+        "props": {
+          "title": "Fall in investment this year, %",
+          "items": [
+            {
+              "label": "Global foreign direct investment",
+              "value": 16
+            },
+            {
+              "label": "Electric vehicle factories",
+              "value": 75,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "OECD via Placera"
+    },
+    {
+      "line": 29,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Plan January S&OP on sell-out, not December sell-in"
+    },
+    {
+      "line": 30,
+      "kicker": "American Outdoor Brands, US",
+      "headline": "Tariffs priced into new products from launch",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "line": 31,
+      "kicker": "For planners",
+      "headline": "The sourcing country becomes a planning choice again",
+      "sub": "CEO Brian Murphy says it eases supplier cost pressure and adds sourcing flexibility."
+    },
+    {
+      "line": 32,
+      "kicker": "Non-food consumer goods",
+      "headline": "Margins protected through the supply chain",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Closer supplier ties",
+              "say": "closer supplier ties"
+            },
+            {
+              "label": "Simpler packaging",
+              "say": "simpler packaging"
+            },
+            {
+              "label": "Freight at fixed prices",
+              "say": "freight bought at fixed prices"
+            }
+          ]
+        }
+      },
+      "source": "Supply Chain Dive"
+    },
+    {
+      "line": 33,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Fewer packaging variants, fewer items to forecast"
+    },
+    {
+      "line": 34,
+      "kicker": "Dollar General, US",
+      "headline": "SKU cuts reach about 1,600",
+      "kpis": [
+        {
+          "value": 1600,
+          "prefix": "about ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "SKUs cut to lower inventory",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "SKUs cut",
+          "items": [
+            {
+              "label": "Reported earlier",
+              "value": 1500
+            },
+            {
+              "label": "Now",
+              "value": 1600,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "Supply Chain Dive"
+    },
+    {
+      "line": 35,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Store-level range cuts need store-level demand data"
+    },
+    {
+      "line": 36,
+      "kicker": "arXiv preprint",
+      "headline": "Test reorder policies offline on your own history",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "Observed demand and lead times",
+              "say": "observed demand and lead times"
+            },
+            {
+              "label": "Offline simulator",
+              "say": "offline simulator"
+            },
+            {
+              "label": "Candidate reorder policies",
+              "say": "reorder policies"
+            }
+          ]
+        }
+      },
+      "source": "arXiv 2612.09479"
+    },
+    {
+      "line": 37,
+      "keep": true,
+      "kicker": "No fitted distribution",
+      "headline": "The simulator replays history, error shrinks with data"
+    },
+    {
+      "line": 38,
+      "keep": true,
+      "kicker": "Not peer reviewed",
+      "headline": "Faster convergence and smaller final gaps",
+      "sub": "The abstract gives no percentages."
+    },
+    {
+      "line": 39,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Replay a new safety stock rule before it goes live"
+    },
+    {
+      "line": 40,
+      "kicker": "arXiv preprint, LoCo",
+      "headline": "Neural schedulers go wrong at only a few steps",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "Neural scheduler",
+              "say": "neural scheduler"
+            },
+            {
+              "label": "Fine-tune on the bad steps",
+              "say": "fine-tunes the model"
+            },
+            {
+              "label": "Checker and refiner",
+              "say": "a checker and a refiner"
+            }
+          ]
+        }
+      },
+      "source": "arXiv 2612.11039"
+    },
+    {
+      "line": 42,
+      "keep": true,
+      "kicker": "arXiv preprint, LoCo",
+      "headline": "A targeted fix for the few bad steps",
+      "sub": "Gains across several leading neural schedulers. No figures given. Not peer reviewed."
+    },
+    {
+      "line": 43,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Near solver quality at rescheduling speed"
+    },
+    {
+      "line": 44,
+      "kicker": "SAP and Prior Labs",
+      "headline": "SAP takes tabular AI research to NeurIPS",
+      "kpis": [
+        {
+          "value": 1,
+          "prefix": "over €",
+          "suffix": " bn",
+          "decimals": 0,
+          "label": "committed to scale Prior Labs"
+        }
+      ],
+      "source": "SAP News"
+    },
+    {
+      "line": 45,
+      "kicker": "For planners",
+      "headline": "Planning data is tables",
+      "sub": "The model predicts from raw table data without training, for cash-flow forecasts and supplier risk scores."
+    },
+    {
+      "line": 46,
+      "kicker": "SAP and Palantir",
+      "headline": "Data migration tool now generally available",
+      "sub": "About a quarter later than the Q3 date SAP set in May. No time or cost savings given.",
+      "source": "SAP News"
+    },
+    {
+      "line": 47,
+      "kicker": "For planners",
+      "headline": "Check items, lead times and BOMs in the migration plan"
+    },
+    {
+      "line": 48,
+      "kicker": "S&P Global 451 Research",
+      "headline": "Robotics takes most manufacturing tech deal money",
+      "kpis": [
+        {
+          "value": 86,
+          "prefix": "over ",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "share of deal capital in 2026",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Share of manufacturing tech deal capital, %",
+          "suffix": "%",
+          "items": [
+            {
+              "label": "2024",
+              "value": 38
+            },
+            {
+              "label": "2026 so far",
+              "value": 86,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "S&P Global"
+    },
+    {
+      "line": 49,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "New capacity the planning model doesn't know yet"
+    },
+    {
+      "line": 50,
+      "kicker": "Nvidia",
+      "headline": "Nvidia keeps ownership of chips shipped abroad",
+      "sub": "A move against smuggling. US lawmakers still criticised it.",
+      "source": "SupplyChainBrain"
+    },
+    {
+      "line": 51,
+      "kicker": "For planners",
+      "headline": "Treat compute supply like a single-sourced part"
+    },
+    {
+      "line": 52,
+      "kicker": "OpenAI, China",
+      "headline": "OpenAI sets up its first mainland China subsidiary",
+      "sub": "A spokesperson says the unit supports supply chain operations.",
+      "source": "SupplyChainBrain"
+    },
+    {
+      "line": 54,
+      "kicker": "China export controls",
+      "headline": "Robot and robotic joint exports need approval",
+      "sub": "From 29 December. Design and simulation software included.",
+      "kpis": [
+        {
+          "value": 80,
+          "prefix": "",
+          "suffix": " kg",
+          "decimals": 0,
+          "label": "legged or wheeled robots above"
+        }
+      ],
+      "source": "Manufacturing Dive"
+    },
+    {
+      "line": 55,
+      "kicker": "For planners",
+      "headline": "Check 2027 deliveries of Chinese actuators and hands"
+    },
+    {
+      "line": 56,
+      "kicker": "VDMA, Germany",
+      "headline": "Only one in five adds capacity in Germany",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Share of German machine builders, %",
+          "suffix": "%",
+          "items": [
+            {
+              "label": "More investment outside Europe",
+              "value": 65
+            },
+            {
+              "label": "Adding capacity in Germany",
+              "value": 20,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "produktion.de"
+    },
+    {
+      "line": 57,
+      "keep": true,
+      "kicker": "For buyers",
+      "headline": "German brands, shipped from US and Asian plants"
+    },
+    {
+      "line": 58,
+      "kicker": "Dürr, Germany",
+      "headline": "Dürr cuts its 2026 order intake forecast",
+      "sub": "Margin forecast and 2030 targets adjusted too.",
+      "source": "Dürr via finanznachrichten"
+    },
+    {
+      "line": 59,
+      "kicker": "BBS Automation",
+      "headline": "Extra costs found in running customer projects",
+      "sub": "Surfaced in a review under Dürr's efficiency programme.",
+      "source": "Dürr via finanznachrichten"
+    },
+    {
+      "line": 59,
+      "at": "Buyers of automation lines",
+      "kicker": "For buyers",
+      "headline": "Check project milestones with stretched integrators"
+    },
+    {
+      "line": 60,
+      "kicker": "BME study, Germany",
+      "headline": "When AI agents buy, procurement must redesign",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "New roles",
+              "say": "new roles"
+            },
+            {
+              "label": "Different processes",
+              "say": "different processes"
+            },
+            {
+              "label": "Governance",
+              "say": "governance"
+            },
+            {
+              "label": "Higher data demands",
+              "say": "higher data demands"
+            }
+          ]
+        }
+      },
+      "source": "BME"
+    },
+    {
+      "line": 61,
+      "keep": true,
+      "kicker": "BME study",
+      "headline": "It starts with who is accountable when an agent buys"
+    },
+    {
+      "line": 62,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Approval rules and master data before tool choice"
+    },
+    {
+      "line": 63,
+      "kicker": "Rohde & Schwarz, Munich",
+      "headline": "Orders run well ahead of revenue",
+      "kpis": [
+        {
+          "value": 3.6,
+          "prefix": "€",
+          "suffix": " bn",
+          "decimals": 1,
+          "label": "revenue 2025/26"
+        },
+        {
+          "value": 5,
+          "prefix": "over €",
+          "suffix": " bn",
+          "decimals": 0,
+          "label": "order intake",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Billion euros, fiscal 2025/26",
+          "decimals": 1,
+          "items": [
+            {
+              "label": "Revenue",
+              "value": 3.6
+            },
+            {
+              "label": "Orders, well above",
+              "value": 5,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "produktion.de"
+    },
+    {
+      "line": 64,
+      "keep": true,
+      "kicker": "For suppliers",
+      "headline": "A backlog that has to become capacity"
+    },
+    {
+      "line": 65,
+      "kicker": "OECD",
+      "headline": "Chips and batteries buck the investment slump",
+      "kpis": [
+        {
+          "value": 35,
+          "prefix": "+",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "semiconductor investment",
+          "accent": true
+        },
+        {
+          "value": 20,
+          "prefix": "+",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "battery manufacturing"
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Change in investment this year, %",
+          "suffix": "%",
+          "items": [
+            {
+              "label": "Semiconductors",
+              "value": 35,
+              "highlight": true
+            },
+            {
+              "label": "Battery manufacturing",
+              "value": 20
+            }
+          ]
+        }
+      },
+      "source": "OECD via Placera"
+    },
+    {
+      "line": 66,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "The car plant pipeline for 2027 is thinner than announced"
+    },
+    {
+      "line": 67,
+      "kicker": "STEICO, Germany",
+      "headline": "Costs up, orders down, capacity use hit",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Logistics costs",
+              "say": "Logistics"
+            },
+            {
+              "label": "Energy costs",
+              "say": "energy"
+            },
+            {
+              "label": "Wood costs",
+              "say": "wood costs"
+            },
+            {
+              "label": "Fewer retail orders",
+              "say": "drop in orders"
+            }
+          ]
+        }
+      },
+      "source": "STEICO via finanznachrichten"
+    },
+    {
+      "line": 68,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Separate sell-out from sell-in before cutting capacity"
+    },
+    {
+      "line": 69,
+      "kicker": "SSAB, Luleå, Sweden",
+      "headline": "Third construction stop this year at Luleå",
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 3,
+          "points": [
+            {
+              "name": "Luleå",
+              "lat": 65.58,
+              "lon": 22.15,
+              "alert": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "SSAB via Inderes"
+    },
+    {
+      "line": 71,
+      "keep": true,
+      "kicker": "SSAB, Luleå",
+      "headline": "Contractor staff sought medical care",
+      "sub": "Low nitrogen dioxide readings, below exposure limits. No link to the symptoms established.",
+      "source": "SSAB via Inderes"
+    },
+    {
+      "line": 72,
+      "keep": true,
+      "kicker": "SSAB, Luleå",
+      "headline": "Timeline review due on 28 January",
+      "sub": "Existing Luleå steel production runs as normal."
+    },
+    {
+      "line": 73,
+      "keep": true,
+      "kicker": "For buyers",
+      "headline": "Keep conventional grades in the 2027 and 2028 plan"
+    },
+    {
+      "line": 74,
+      "kicker": "Ahlsell, Eidsvoll, Norway",
+      "headline": "Ahlsell moves into a highly automated warehouse",
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 3,
+          "points": [
+            {
+              "name": "Eidsvoll",
+              "lat": 60.33,
+              "lon": 11.26,
+              "alert": true
+            }
+          ],
+          "routes": []
+        }
+      },
+      "source": "Dagens Logistik"
+    },
+    {
+      "line": 75,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "One site's throughput now limits replenishment"
+    },
+    {
+      "line": 76,
+      "kicker": "Saab, Sweden",
+      "headline": "Saab books a fire-control order for the CV90",
+      "kpis": [
+        {
+          "value": 2.9,
+          "prefix": "about ",
+          "suffix": " bn SEK",
+          "decimals": 1,
+          "label": "order from BAE Systems",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "11 Dec",
+              "detail": "Order booked",
+              "say": "booked an order"
+            },
+            {
+              "label": "2028",
+              "detail": "Deliveries start",
+              "say": "from 2028"
+            },
+            {
+              "label": "2032",
+              "detail": "Deliveries end",
+              "say": "to 2032"
+            }
+          ]
+        }
+      },
+      "source": "Placera / Direkt"
+    },
+    {
+      "line": 77,
+      "keep": true,
+      "kicker": "For suppliers",
+      "headline": "Defence volumes locked in through 2032"
+    },
+    {
+      "line": 78,
+      "kicker": "Crushgrind, Denmark",
+      "headline": "Customers asked for proof, so it mapped its chain",
+      "source": "SCM.dk"
+    },
+    {
+      "line": 79,
+      "kicker": "For planners",
+      "headline": "The chain map is a sales requirement",
+      "sub": "And the starting point for any dual-sourcing plan."
+    },
+    {
+      "line": 80,
+      "kicker": "Aumovio, Gurgaon, India",
+      "headline": "Brake and sensor plant targeted for 2030",
+      "kpis": [
+        {
+          "value": 180,
+          "prefix": "about €",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "investment over three years"
+        },
+        {
+          "value": 800,
+          "prefix": "up to ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "jobs"
+        }
+      ],
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "7 Dec",
+              "detail": "VDMA: 65% invest more outside Europe",
+              "say": "V D M A survey"
+            },
+            {
+              "label": "2027",
+              "detail": "Construction starts",
+              "say": "starts construction"
+            },
+            {
+              "label": "2030",
+              "detail": "Production targeted, up to 800 jobs",
+              "say": "targets production"
+            }
+          ]
+        }
+      },
+      "source": "produktion.de"
+    },
+    {
+      "line": 81,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "New capacity follows the growth market"
+    },
+    {
+      "line": 82,
+      "visual": {
+        "template": "voice",
+        "props": {
+          "name": "Erik Nieves",
+          "role": "CEO, Plus One Robotics",
+          "where": "Manufacturing Dive, 9 December",
+          "text": "China's new controls bite less on the robots than on the parts US firms import, such as hands and actuators."
+        }
+      }
+    },
+    {
+      "line": 83,
+      "kicker": "China's robot export controls",
+      "headline": "The parts matter more than the robots",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Robot hands",
+              "say": "robot hands"
+            },
+            {
+              "label": "Actuators",
+              "say": "actuators"
+            },
+            {
+              "label": "Waiver for third countries",
+              "say": "Chinese waiver"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 84,
+      "keep": true,
+      "kicker": "Third countries",
+      "headline": "A Chinese waiver is needed even without local rules"
+    },
+    {
+      "line": 85,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "European buyers are in scope too"
+    },
+    {
+      "line": 87,
+      "kicker": "For planners",
+      "headline": "Check the bill of materials, not just the robot"
+    },
+    {
+      "line": 88,
+      "kicker": "Freight desk",
+      "headline": "The Rhine rebounds as Asia-Europe rates climb",
+      "kpis": [
+        {
+          "value": 188,
+          "prefix": "",
+          "suffix": " cm",
+          "decimals": 0,
+          "label": "Rhine at Kaub, 13 Dec",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Rhine at Kaub 188 cm",
+              "detail": "Up from 91 cm on Friday",
+              "say": "Kaub"
+            },
+            {
+              "label": "Shanghai-Rotterdam +6% in a week",
+              "say": "Shanghai to Rotterdam"
+            },
+            {
+              "label": "Transpacific rates edge down",
+              "say": "transpacific"
+            },
+            {
+              "label": "East-west capacity +30% on last year",
+              "say": "east-west"
+            }
+          ]
+        }
+      },
+      "source": "Pegelonline, Drewry, Sea-Intelligence"
+    },
+    {
+      "line": 89,
+      "keep": true,
+      "kicker": "Freight desk",
+      "headline": "Asia-Europe rates up while capacity floods in",
+      "kpis": [
+        {
+          "value": 6,
+          "prefix": "+",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "Shanghai-Rotterdam, week on week"
+        },
+        {
+          "value": 30,
+          "prefix": "about +",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "east-west capacity, December y/y"
+        }
+      ],
+      "source": "The Loadstar, Sea-Intelligence"
+    },
+    {
+      "line": 90,
+      "kicker": "Transnet, South Africa",
+      "headline": "Add a week to South African arrival plans this month",
+      "sub": "Cape Town is expected back online on Monday 14 December.",
+      "source": "The Loadstar"
+    },
+    {
+      "line": 91,
+      "kicker": "Calendar",
+      "headline": "Four dates for the planning calendar",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "29 Dec",
+              "detail": "China's robot export controls",
+              "say": "twenty-ninth of December"
+            },
+            {
+              "label": "30 Dec",
+              "detail": "EU deforestation regulation applies",
+              "say": "A day later"
+            },
+            {
+              "label": "28 Jan",
+              "detail": "SSAB year-end report, Luleå timeline",
+              "say": "twenty-eighth of January"
+            },
+            {
+              "label": "6 Feb",
+              "detail": "Chinese New Year",
+              "say": "sixth of February",
+              "alert": true
+            }
+          ]
+        }
+      },
+      "source": "Manufacturing Dive"
+    },
+    {
+      "line": 92,
+      "keep": true,
+      "kicker": "EU deforestation regulation",
+      "headline": "Due-diligence statements required from 30 December",
+      "sub": "Soy, cattle, palm oil, wood, cocoa, coffee, rubber and their products.",
+      "source": "European Commission"
+    },
+    {
+      "line": 93,
+      "keep": true,
+      "kicker": "EU deforestation regulation",
+      "headline": "Small firms follow from 30 June 2027",
+      "source": "BME"
+    },
+    {
+      "line": 94,
+      "keep": true,
+      "kicker": "SSAB, Stockholm",
+      "headline": "Year-end report with the Luleå timeline review"
+    },
+    {
+      "line": 95,
+      "keep": true,
+      "kicker": "Chinese New Year",
+      "headline": "An early holiday shortens the buffer window",
+      "source": "Supply Chain Dive"
+    },
+    {
+      "line": 96,
+      "keep": true,
+      "kicker": "One thing to watch",
+      "headline": "Set your China order cut-off before the holidays"
+    },
+    {
+      "line": 97,
+      "kicker": "The Planning Desk",
+      "headline": "Daily briefing back tomorrow, weekly review next Sunday"
+    }
+  ]
+}

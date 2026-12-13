@@ -1,0 +1,758 @@
+{
+  "show": "The Planning Desk",
+  "episode_title": "Mercedes Plants, Cyberattacks, Retail Destocking",
+  "week": "2026-W50",
+  "run_date": "2026-12-13",
+  "brief_file": "news-brief-2026-12-13.md",
+  "target_runtime_sec": 900,
+  "word_count": 2562,
+  "hosts": {
+    "F": {
+      "name": "Anna",
+      "voice": "female, senior news anchor, calm, quick, warm"
+    },
+    "M": {
+      "name": "Erik",
+      "voice": "male, senior news anchor, calm, quick, dry"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 10
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-W50-01",
+        "2026-W50-T1"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Mercedes-Benz keeps every German plant open to 2031, and its staff pay for that with two and a half unpaid hours a week."
+        },
+        {
+          "speaker": "M",
+          "text": "It was a week of footprint calls made on cost per hour, not on capacity. This is The Planning Desk, the week in review."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-W50-T1",
+        "2026-W50-T2",
+        "2026-W50-T3"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, this is The Planning Desk and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic. Our first thread is footprints kept, cut and called off, from Mercedes to Thule to PepsiCo."
+        },
+        {
+          "speaker": "M",
+          "text": "The second is cyberattacks that stopped a whole battery network and slowed South African ports. The third is retailers running stock down hard into a gloomy 2027."
+        }
+      ]
+    },
+    {
+      "id": "week_threads",
+      "type": "speech",
+      "items": [
+        "2026-W50-T1",
+        "2026-W50-01",
+        "2026-W50-16",
+        "2026-W50-08",
+        "2026-W50-02",
+        "2026-W50-03",
+        "2026-W50-T2",
+        "2026-W50-28",
+        "2026-W50-26",
+        "2026-W50-27",
+        "2026-W50-25",
+        "2026-W50-T3",
+        "2026-W50-18",
+        "2026-W50-21",
+        "2026-W50-22"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "First thread, footprints kept, cut and called off. On Thursday the Mercedes deal to keep all German plants open cleared its last hurdles, with IG Metall members and the supervisory board both approving it."
+        },
+        {
+          "speaker": "M",
+          "text": "The company invests more than seven billion euros in its German plants. In return, staff work two and a half hours more a week without extra pay, until the end of 2031 at the latest."
+        },
+        {
+          "speaker": "F",
+          "text": "Back in mid-November Mercedes had frozen German investment and put two plant closures on the table. Now suppliers can plan German volumes to 2031 again."
+        },
+        {
+          "speaker": "M",
+          "text": "The catch is that every site now carries cost targets. Expect the pressure to land on component prices rather than on volumes."
+        },
+        {
+          "speaker": "F",
+          "text": "Others are building elsewhere. On Monday the V D M A said about sixty-five percent of German machine builders plan to raise investment outside Europe next year, and Aumovio set a hundred and eighty million euro plant near Gurgaon in India."
+        },
+        {
+          "speaker": "M",
+          "text": "Then came two network consolidations. On Tuesday Thule said it will close its plant in Seymour, Connecticut at the end of 2027, and run its North American volume from fewer sites."
+        },
+        {
+          "speaker": "F",
+          "text": "Thule expects about five million dollars a year in savings and ten million of capital released. Half of the twelve million dollar one-off cost is restructuring, and the other half writes down fixed assets and inventory."
+        },
+        {
+          "speaker": "M",
+          "text": "That write-down is the lesson, because transition stock has to be planned as carefully as the plant exit. Shared product platforms are what make the move possible, according to Thule."
+        },
+        {
+          "speaker": "F",
+          "text": "And on Thursday PepsiCo stopped combining snack and beverage distribution in North America, after a year-long pilot in Texas."
+        },
+        {
+          "speaker": "M",
+          "text": "The pilot did cut trucks and delivery miles. But North America chief Ram Krishnan wrote that the added complexity and resources outweighed those gains."
+        },
+        {
+          "speaker": "F",
+          "text": "Every decision this week turned on cost per hour and complexity, not capacity, and that's the test to run on your own consolidation cases."
+        },
+        {
+          "speaker": "M",
+          "text": "Second thread, cyberattacks that stopped plants. LG Energy Solution shut all fifteen battery plants after detecting a suspected ransomware attack early last Sunday."
+        },
+        {
+          "speaker": "F",
+          "text": "Seven U S plants restarted after about thirty-two hours, and all fifteen were running by Wednesday evening, about eighty-seven hours after the stop."
+        },
+        {
+          "speaker": "M",
+          "text": "The company says it found no direct damage so far, and that it may step up output in the coming weeks to make up lost production."
+        },
+        {
+          "speaker": "F",
+          "text": "A precautionary shutdown stops every plant at once. Dual sourcing across one supplier's sites gives no cover, so the second source has to be a second company."
+        },
+        {
+          "speaker": "M",
+          "text": "Nestlé confirmed on Thursday that hackers accessed employee, consumer and partner data after an eighty million dollar ransom demand. The company says operations are unaffected."
+        },
+        {
+          "speaker": "F",
+          "text": "In South Africa, Transnet's container terminals have run on manual systems since the attack last weekend, and harbour carriers in Cape Town wait up to three days to reach cargo."
+        },
+        {
+          "speaker": "M",
+          "text": "And on Friday D H L disclosed that an outside party had hacked one of its systems, with no detail yet on which system or on the impact."
+        },
+        {
+          "speaker": "F",
+          "text": "The policy answer also came on Wednesday. The European Commission proposed DiversifyEU, with new powers against risky single-supplier dependencies in magnets, inverters, lithium batteries, port cranes and semiconductors."
+        },
+        {
+          "speaker": "M",
+          "text": "Parliament and Council still have to agree it, and there's no start date. Sourcing teams with one Chinese supplier for magnets, inverters or cells should map that dependency now."
+        },
+        {
+          "speaker": "F",
+          "text": "Third thread, destocking at the shelf. On Tuesday STEICO, the German wood-fibre insulation maker, cut its 2026 profit forecast because retailers ran year-end stock down harder than expected."
+        },
+        {
+          "speaker": "M",
+          "text": "The same day an ifo survey found twenty-seven percent of German firms expect worse business in 2027, with retail and construction the gloomiest."
+        },
+        {
+          "speaker": "F",
+          "text": "And the O E C D sees global foreign direct investment down sixteen percent this year, with investment in electric vehicle factories down seventy-five percent."
+        },
+        {
+          "speaker": "M",
+          "text": "When the channel destocks into a gloomy year, order books understate end demand. January's sales and operations planning, or S and OP, should plan on sell-out data, not December's sell-in."
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "type": "speech",
+      "items": [
+        "2026-W50-06",
+        "2026-W50-07",
+        "2026-W50-09",
+        "2026-W50-23"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "On the planning desk, three U S companies managing cost through the range and the price list. American Outdoor Brands now builds tariff costs into the price of new products from launch."
+        },
+        {
+          "speaker": "M",
+          "text": "Chief executive Brian Murphy says that takes cost pressure off suppliers and gives the company more freedom in where it sources. With the tariff already in the price, the sourcing country becomes a planning choice again."
+        },
+        {
+          "speaker": "F",
+          "text": "Supply Chain Dive looked at non-food consumer goods makers like Procter and Gamble and Estée Lauder. They protect margins through the supply chain as well as through price."
+        },
+        {
+          "speaker": "M",
+          "text": "The levers are closer supplier ties, simpler packaging and freight bought at fixed prices. Fewer packaging variants means fewer items to forecast, and fixed freight keeps landed-cost plans valid for longer."
+        },
+        {
+          "speaker": "F",
+          "text": "Dollar General has now cut about sixteen hundred stock-keeping units, or S K Us, to lower inventory, up from about fifteen hundred reported earlier."
+        },
+        {
+          "speaker": "M",
+          "text": "The discount retailer has also started trimming the range store by store. That turns assortment into a local planning decision, and it needs demand data at store level."
+        },
+        {
+          "speaker": "F",
+          "text": "One preprint for the inventory planners. Researchers tested reorder policies in an offline simulator built from observed demand and lead times, instead of trying them live in a warehouse."
+        },
+        {
+          "speaker": "M",
+          "text": "They fit no demand distribution, the simulator simply replays history. For a standard reorder-point policy with backorders, they prove the evaluation error shrinks as data builds up."
+        },
+        {
+          "speaker": "F",
+          "text": "The policy also converged faster than with live testing, with smaller final gaps to the optimum. The abstract gives no percentages, and it's a preprint, not yet peer reviewed."
+        },
+        {
+          "speaker": "M",
+          "text": "Most teams already hold the history to replay a new safety stock rule before it touches a real warehouse. That's a cheap test to run first."
+        }
+      ]
+    },
+    {
+      "id": "ai_tech",
+      "type": "speech",
+      "items": [
+        "2026-W50-11",
+        "2026-W50-13",
+        "2026-W50-12",
+        "2026-W50-14",
+        "2026-W50-15",
+        "2026-W50-E1"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "On the A I desk, a scheduling preprint. Researchers found that a trained neural scheduler for the flexible job shop keeps the best solution within reach at most steps, and goes wrong at only a few."
+        },
+        {
+          "speaker": "F",
+          "text": "What does the fix look like?"
+        },
+        {
+          "speaker": "M",
+          "text": "Their framework, called LoCo, fine-tunes the model on those few steps and adds a checker and a refiner when it builds the schedule. The abstract reports gains across several leading neural schedulers, but gives no figures."
+        },
+        {
+          "speaker": "F",
+          "text": "If learned schedulers fail at a few steps you can find, a targeted fix could bring them close to solver quality at shop-floor rescheduling speed."
+        },
+        {
+          "speaker": "M",
+          "text": "S A P will present research with Prior Labs, its tabular A I unit, at the NeurIPS conference. S A P bought Prior Labs in July and committed more than a billion euros to scale it."
+        },
+        {
+          "speaker": "F",
+          "text": "Its model forecasts straight from raw table data without training, for uses like cash-flow forecasting and supplier risk scoring. Planning data is tables, so this is the A I thread planners should watch."
+        },
+        {
+          "speaker": "M",
+          "text": "S A P's data migration tool built with Palantir is now generally available, about a quarter later than the third-quarter date S A P set in May. There are no figures on time or cost saved."
+        },
+        {
+          "speaker": "F",
+          "text": "Cloud E R P migrations are where planning master data gets cleaned or broken, so item, lead-time and bill of materials checks belong in the migration plan."
+        },
+        {
+          "speaker": "M",
+          "text": "Money is going to the shop floor. S and P Global's four fifty-one Research says robotics and automation took more than eighty-six percent of manufacturing tech deal capital this year, up from about thirty-eight percent in 2024."
+        },
+        {
+          "speaker": "F",
+          "text": "Disclosed acquisitions since 2022 top eighty-five billion dollars. All that money brings new capacity whose real throughput the planning model doesn't know yet."
+        },
+        {
+          "speaker": "M",
+          "text": "Nvidia says it will keep ownership of A I chips even after shipping them to some foreign customers, to fight smuggling. U S lawmakers still criticised the move."
+        },
+        {
+          "speaker": "F",
+          "text": "A I hardware is becoming a controlled, leased asset. If your planning runs on that compute, treat its supply like a single-sourced component."
+        },
+        {
+          "speaker": "M",
+          "text": "Also in China, OpenAI set up its first mainland subsidiary, and a spokesperson said the unit supports supply chain operations."
+        },
+        {
+          "speaker": "F",
+          "text": "There's no detail yet on what that unit does, so it's one to file under watch rather than act."
+        },
+        {
+          "speaker": "M",
+          "text": "And from the twenty-ninth of December, China requires approval to export legged or wheeled robots above eighty kilograms, robotic joints and the related design software."
+        },
+        {
+          "speaker": "F",
+          "text": "Manufacturers buying Chinese actuators or robot hands for automation projects should check their 2027 deliveries now."
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "type": "speech",
+      "items": [
+        "2026-W50-16",
+        "2026-W50-19",
+        "2026-W50-20",
+        "2026-W50-24",
+        "2026-W50-22",
+        "2026-W50-18"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "In management and operations, more from the V D M A survey. Machine builders expect a better 2027, but only about one in five is adding capacity in Germany."
+        },
+        {
+          "speaker": "M",
+          "text": "The association blames high costs, bureaucracy and missing reforms. Buyers of German machinery should expect more supply from the same brands' plants in the U S and Asia."
+        },
+        {
+          "speaker": "F",
+          "text": "Dürr lowered its forecast for this year's order intake, and adjusted its margin forecast and its 2030 targets."
+        },
+        {
+          "speaker": "M",
+          "text": "The cause is extra operating costs at its B B S Automation unit, found when it reviewed running customer projects under its efficiency programme. Buyers of automation lines from a stretched integrator should check project milestones now."
+        },
+        {
+          "speaker": "F",
+          "text": "The German procurement association B M E published a study with purchasing chiefs on A I agents that buy on their own."
+        },
+        {
+          "speaker": "M",
+          "text": "It finds the change goes beyond efficiency, to new roles, different processes, governance and higher data demands. It starts with who is accountable when an agent buys."
+        },
+        {
+          "speaker": "F",
+          "text": "Approval rules and master data quality come before the choice of tool when an agent places a call-off."
+        },
+        {
+          "speaker": "M",
+          "text": "Munich electronics group Rohde and Schwarz reported revenue of three point six billion euros for its last fiscal year. Orders came in well above five billion."
+        },
+        {
+          "speaker": "F",
+          "text": "That's a backlog that has to become capacity, at Rohde and Schwarz and at its electronics suppliers. The company is investing from its own funds in its sites."
+        },
+        {
+          "speaker": "M",
+          "text": "Not every sector is cutting back. The O E C D sees investment in semiconductors up thirty-five percent this year, and battery manufacturing up twenty."
+        },
+        {
+          "speaker": "F",
+          "text": "Electric vehicle plants are the sore spot, so the car supply chain's 2027 plant pipeline is thinner than the announcements of two years ago suggested."
+        },
+        {
+          "speaker": "M",
+          "text": "One more detail from STEICO. Logistics, energy and wood costs also came in higher than expected, on top of the drop in orders that hurt capacity use."
+        },
+        {
+          "speaker": "F",
+          "text": "When the trade destocks harder than end demand falls, separate sell-out from sell-in before you cut 2027 capacity."
+        }
+      ]
+    },
+    {
+      "id": "nordics_dach",
+      "type": "speech",
+      "items": [
+        "2026-W50-04",
+        "2026-W50-05",
+        "2026-W50-17",
+        "2026-W50-10",
+        "2026-W50-08",
+        "2026-W50-16"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "Over to the Nordics. SSAB has stopped work on the main site of its new steel mill in Luleå, the third stop this year."
+        },
+        {
+          "speaker": "F",
+          "text": "Why this time?"
+        },
+        {
+          "speaker": "M",
+          "text": "Several contractor staff sought medical care. Low nitrogen dioxide readings, below exposure limits, have been seen on site since late November, with no link to the symptoms established."
+        },
+        {
+          "speaker": "F",
+          "text": "SSAB will present a review of the timeline on the twenty-eighth of January, and its existing Luleå steel production runs as normal."
+        },
+        {
+          "speaker": "M",
+          "text": "Buyers who wrote fossil-free Luleå steel into their 2027 and 2028 plans should treat the start date as open, and keep conventional grades in the volume plan."
+        },
+        {
+          "speaker": "F",
+          "text": "Ahlsell has moved into a new highly automated warehouse in Eidsvoll, Norway. The building-materials distributor's systems there coordinate manual and automated flows."
+        },
+        {
+          "speaker": "M",
+          "text": "That's a network decision first. Replenishment for that Norwegian stock now has to work around one site's throughput limits."
+        },
+        {
+          "speaker": "F",
+          "text": "Saab booked an order from BAE Systems worth about two point nine billion kronor for fire-control systems on the C V ninety combat vehicle, with deliveries from 2028 to 2032."
+        },
+        {
+          "speaker": "M",
+          "text": "Saab says it has already raised production capacity for the system. A five-year delivery window booked now locks Swedish optics and electronics suppliers into defence volumes through 2032."
+        },
+        {
+          "speaker": "F",
+          "text": "And in Denmark, kitchenware maker Crushgrind found it lacked a joined-up view of its value chain when customers began asking for more documentation."
+        },
+        {
+          "speaker": "M",
+          "text": "It has built that map, and close ties with its Chinese producers are now part of its talks with customers. For a small brand sourcing in China, the chain map is a sales requirement and the start of any dual-sourcing plan."
+        },
+        {
+          "speaker": "F",
+          "text": "Over in DACH, more on Aumovio's India plant. The auto supplier, spun off from Continental, starts construction in 2027 and targets production by 2030, with up to about eight hundred jobs."
+        },
+        {
+          "speaker": "M",
+          "text": "New capacity goes where the growth market is. That's the V D M A survey in practice, one German supplier at a time."
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "type": "speech",
+      "items": [
+        "2026-W50-V1",
+        "2026-W50-E1"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "One expert voice this week, on the robot export controls. Erik Nieves, founder and chief executive of Plus One Robotics, told Manufacturing Dive on Wednesday that the impact is less about the robots themselves."
+        },
+        {
+          "speaker": "M",
+          "text": "He said it's more about the parts U S companies import from China, such as robot hands and actuators."
+        },
+        {
+          "speaker": "F",
+          "text": "He also noted that even countries without their own import restrictions will now need a Chinese waiver before those robots and components can be exported to them."
+        },
+        {
+          "speaker": "M",
+          "text": "That reaches buyers well beyond the U S, Europe included, whatever their own import rules say."
+        },
+        {
+          "speaker": "F",
+          "text": "It's the parts side of the single-supplier question we raised with DiversifyEU earlier."
+        },
+        {
+          "speaker": "M",
+          "text": "Check the bill of materials, not just the finished robot, because the joints and hands are where the approval bites."
+        }
+      ]
+    },
+    {
+      "id": "week_ahead",
+      "type": "speech",
+      "items": [
+        "2026-W50-F1",
+        "2026-W50-F2",
+        "2026-W50-F3",
+        "2026-W50-26",
+        "2026-W50-E1",
+        "2026-W50-E2",
+        "2026-W50-E3",
+        "2026-W50-E4"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Here's the week ahead, starting with the freight desk. The Rhine at Kaub jumped to one hundred eighty-eight centimetres this morning, more than double Friday's reading and well above the level a full channel needs."
+        },
+        {
+          "speaker": "M",
+          "text": "Drewry's Shanghai to Rotterdam rate rose six percent in a week, while transpacific rates edged down. December capacity on east-west trades is about thirty percent above last year."
+        },
+        {
+          "speaker": "F",
+          "text": "A quick note on ports. Cape Town's terminal system should be back online tomorrow, but shipments through South African ports this month should carry an extra week in their arrival plans."
+        },
+        {
+          "speaker": "M",
+          "text": "On the calendar, China's robot export controls take effect on the twenty-ninth of December, the date behind the warning we just heard."
+        },
+        {
+          "speaker": "F",
+          "text": "A day later, the E U deforestation regulation applies to large and medium operators and traders. Importers of soy, cattle, palm oil, wood, cocoa, coffee, rubber and their products must file due-diligence statements from the thirtieth."
+        },
+        {
+          "speaker": "M",
+          "text": "The B M E called this the final preparation phase on Friday, and small firms follow next June."
+        },
+        {
+          "speaker": "F",
+          "text": "On the twenty-eighth of January SSAB publishes its year-end report, with the revised timeline for Luleå."
+        },
+        {
+          "speaker": "M",
+          "text": "And Chinese New Year falls on the sixth of February. The early date leaves less time to build buffer stock before Chinese factories close."
+        },
+        {
+          "speaker": "F",
+          "text": "January is the last window for pre-holiday orders, so the one thing to watch is your China order cut-off. Set it before our own holidays, not after them."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-W50-T2",
+        "2026-W50-T3"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the week in review on The Planning Desk. The daily briefing is back tomorrow morning, and the next weekly review comes next Sunday."
+        },
+        {
+          "speaker": "M",
+          "text": "Plan January on sell-out, and make your second source a second company. We'll see you tomorrow morning."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 10
+    }
+  ],
+  "linkedin": {
+    "page_post": "Mercedes keeps every German plant open to 2031, and suppliers now face cost targets instead of closure threats.\n\nIG Metall members and the Mercedes-Benz supervisory board approved the deal on Thursday. More than 7 billion euros go into German plants, and staff work 2.5 extra hours a week unpaid until 2031. German volumes are plannable again, but expect the pressure to move to component prices. Meanwhile the VDMA says 65% of machine builders will raise investment outside Europe next year.\n\nA cyberattack stopped all 15 LG Energy Solution battery plants for about 87 hours. A precautionary shutdown hits every site at once, so dual sourcing across one supplier's plants gives no cover. The second source has to be a second company.\n\nRetailers ran year-end stock down harder than STEICO expected, 27% of German firms expect a worse 2027, and the OECD sees global FDI down 16%. Order books understate end demand now, so plan January S&OP on sell-out, not December sell-in.\n\nWhich of your critical parts has a second source that is really a second company?\n\nWatch or listen: The Planning Desk, the week in review every Sunday.\n#supplychain #supplychainplanning #cybersecurity",
+    "tags": [
+      "Mercedes-Benz",
+      "VDMA",
+      "OECD"
+    ]
+  },
+  "newsletter": {
+    "subject": "Mercedes Plants Stay Open, LG Energy Solution Hack, Retail Destocking",
+    "body_md": "Three things shaped the planning week: footprint decisions made on cost per hour, cyberattacks that stopped whole plant networks, and retailers destocking into a cautious 2027. Here is what each means for your January plan.\n\n**Mercedes keeps its German plants, at a price**\nIG Metall members and the supervisory board [approved the Mercedes-Benz deal](https://ecomento.de/2026/12/11/mercedes-benz-zukunftspaket-sichert-alle-deutschen-produktionsstandorte/) on 10 December: more than 7 billion euros for German plants, 2.5 extra unpaid hours a week, valid until the end of 2031. Suppliers can plan German volumes to 2031 again, but each site now has cost targets, so expect the pressure on component prices. The [VDMA says](https://www.produktion.de/wirtschaft/maschinenbau-reformstau-gefaehrdet-standort-deutschland/2779561) 65% of German machine builders plan to raise investment outside Europe in 2027.\n\n**Two consolidations, one called off**\nThule [will close its Seymour, Connecticut plant](https://mfn.se/a/thule-group/thule-steps-up-growth-investments-and-optimizes-the-supply-chain-in-north-america) at the end of 2027, saving about 5 million dollars a year. Half of the 12 million dollar one-off cost is restructuring, the other half writes down fixed assets and inventory, a reminder that transition stock needs a plan of its own. PepsiCo [stopped combining snack and beverage distribution](https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/) after a Texas pilot: fewer trucks and miles, but more complexity than the gains were worth.\n\n**One attack, fifteen plants**\nLG Energy Solution [shut all 15 battery plants](https://www.just-auto.com/newsletters/lges-returns-to-full-production-after-cyberattack) after a suspected ransomware attack and needed about 87 hours to get them all running. Dual sourcing across one supplier's sites gives no cover when it shuts its whole network as a precaution. Transnet's terminals [ran on manual systems](https://theloadstar.com/transnet-eyes-capetown-port-back-online-monday-as-trucker-anger-grows/) all week, with Cape Town due back on 14 December. In Brussels, [DiversifyEU](https://euobserver.com/254872/new-plan-to-end-supply-chain-reliance-on-china-will-not-cause-trade-war-says-eu/) proposes new powers against single-supplier dependencies in magnets, inverters, batteries, port cranes and chips.\n\n**Destocking into a gloomy year**\nSTEICO [cut its 2026 profit forecast](https://www.finanznachrichten.de/nachrichten-2026-12/70328118-eqs-adhoc-steico-se-anpassung-der-ergebnisprognose-fuer-2026-022.htm) because retailers ran year-end stock down harder than expected. An [ifo survey](https://www.verkehrsrundschau.de/nachrichten/vermischtes/ifo-umfrage-2027-27-prozent-erwarten-schlechtere-geschaefte-3951160) found 27% of German firms expect worse business in 2027. When the channel destocks, order books understate end demand, so build January S&OP on sell-out data.\n\n**On the AI desk**\nA preprint on [learned job-shop schedulers](https://arxiv.org/abs/2612.11039v1) finds they go wrong at only a few steps, which a targeted fix can correct. Another shows how to [test reorder policies offline](https://arxiv.org/abs/2612.09479v1) on your own demand and lead-time history before they reach a warehouse.\n\nNext week: China's robot export controls take effect on 29 December, and the EU deforestation regulation applies from 30 December."
+  },
+  "show_notes": {
+    "summary": "Mercedes-Benz keeps all German plants open to 2031 in return for longer unpaid hours, as Thule and PepsiCo rethink their networks. A cyberattack stopped all 15 LG Energy Solution battery plants for about 87 hours, and retailers destocked hard into a gloomy 2027.",
+    "sources": [
+      {
+        "title": "ecomento: Mercedes-Benz Zukunftspaket sichert alle deutschen Produktionsstandorte",
+        "url": "https://ecomento.de/2026/12/11/mercedes-benz-zukunftspaket-sichert-alle-deutschen-produktionsstandorte/"
+      },
+      {
+        "title": "ZDFheute: Einigung im Tarifstreit, Mercedes-Werke erhalten",
+        "url": "https://www.zdfheute.de/wirtschaft/unternehmen/einigung-tarifstreik-mercedes-werke-erhalten-100.html"
+      },
+      {
+        "title": "Mercedes-Benz Group: Zukunftspaket",
+        "url": "https://group.mercedes-benz.com/unternehmen/news/zukunftspaket.html"
+      },
+      {
+        "title": "produktion.de: Maschinenbau, Reformstau gefährdet Standort Deutschland",
+        "url": "https://www.produktion.de/wirtschaft/maschinenbau-reformstau-gefaehrdet-standort-deutschland/2779561"
+      },
+      {
+        "title": "produktion.de: Aumovio plant neues Werk nahe Gurgaon",
+        "url": "https://www.produktion.de/wirtschaft/aumovio-plant-neues-werk-nahe-gurgaon-fuer-bremssysteme-sensoren-und-bis-zu-800-jobs/2779685"
+      },
+      {
+        "title": "Thule Group via MFN: Thule steps up growth investments and optimizes the supply chain in North America",
+        "url": "https://mfn.se/a/thule-group/thule-steps-up-growth-investments-and-optimizes-the-supply-chain-in-north-america"
+      },
+      {
+        "title": "Supply Chain Dive: PepsiCo puts food and beverage supply chain combination on ice",
+        "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/"
+      },
+      {
+        "title": "Transport Topics: PepsiCo ends combo delivery",
+        "url": "https://www.ttnews.com/articles/pepsico-end-combo-delivery"
+      },
+      {
+        "title": "just-auto: LGES returns to full production after cyberattack",
+        "url": "https://www.just-auto.com/newsletters/lges-returns-to-full-production-after-cyberattack"
+      },
+      {
+        "title": "Money Today: LG Energy Solution cyberattack",
+        "url": "https://www.mt.co.kr/en/industry/2026/12/09/2026120922380929079"
+      },
+      {
+        "title": "Nestlé: Cyber security incident",
+        "url": "https://nestle.com/ask-nestle/our-company/answers/cyber-security-incident"
+      },
+      {
+        "title": "The Loadstar: Transnet eyes Cape Town port back online Monday",
+        "url": "https://theloadstar.com/transnet-eyes-capetown-port-back-online-monday-as-trucker-anger-grows/"
+      },
+      {
+        "title": "Splash247: Transnet declares force majeure after cyberattack",
+        "url": "https://splash247.com/transnet-declares-force-majeure-after-cyberattack-hits-five-terminals/"
+      },
+      {
+        "title": "FreightWaves: DHL discloses system hacked by outside party",
+        "url": "https://www.freightwaves.com/news/dhl-discloses-system-hacked-by-outside-party"
+      },
+      {
+        "title": "EUobserver: New plan to end supply chain reliance on China",
+        "url": "https://euobserver.com/254872/new-plan-to-end-supply-chain-reliance-on-china-will-not-cause-trade-war-says-eu/"
+      },
+      {
+        "title": "Edge Consultancy: EU proposes provisional trade duties two months earlier",
+        "url": "https://edgeconsultancykw.com/eu-proposes-provisional-trade-duties-two-months-earlier-diversifyeu/"
+      },
+      {
+        "title": "STEICO SE ad hoc via finanznachrichten: Anpassung der Ergebnisprognose 2026",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70328118-eqs-adhoc-steico-se-anpassung-der-ergebnisprognose-fuer-2026-022.htm"
+      },
+      {
+        "title": "VerkehrsRundschau: ifo-Umfrage 2027",
+        "url": "https://www.verkehrsrundschau.de/nachrichten/vermischtes/ifo-umfrage-2027-27-prozent-erwarten-schlechtere-geschaefte-3951160"
+      },
+      {
+        "title": "Placera: Globala direktinvesteringar väntas minska med 16 procent",
+        "url": "https://www.placera.se/nyheter/globala-direktinvesteringar-vantas-minska-med-16-i-ar-2026-12-08"
+      },
+      {
+        "title": "Supply Chain Dive: American Outdoor Brands prices tariffs into new products",
+        "url": "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/"
+      },
+      {
+        "title": "Supply Chain Dive: How non-food CPGs are reworking supply chains to absorb rising costs",
+        "url": "https://www.supplychaindive.com/news/how-non-food-cpgs-are-reworking-supply-chains-to-absorb-rising-costs/876040/"
+      },
+      {
+        "title": "Supply Chain Dive: Dollar General's SKU cuts hit 1,600",
+        "url": "https://www.supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/"
+      },
+      {
+        "title": "arXiv 2612.09479: Offline evaluation of replenishment policies",
+        "url": "https://arxiv.org/abs/2612.09479v1"
+      },
+      {
+        "title": "arXiv 2612.11039: LoCo for neural job-shop schedulers",
+        "url": "https://arxiv.org/abs/2612.11039v1"
+      },
+      {
+        "title": "SAP News: SAP's research at NeurIPS 2026",
+        "url": "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/"
+      },
+      {
+        "title": "SAP News: Prior Labs background, September 2026",
+        "url": "https://news.sap.com/?p=247503"
+      },
+      {
+        "title": "SAP News: SAP Data Migration Acceleration by Palantir generally available",
+        "url": "https://news.sap.com/2026/12/sap-data-migration-acceleration-by-palantir-generally-available-sap-solution-extensions/"
+      },
+      {
+        "title": "SAP News: Palantir background, May 2026",
+        "url": "https://news.sap.com/?p=242258"
+      },
+      {
+        "title": "Manufacturing Dive: Physical AI funding surge in 2026",
+        "url": "https://www.manufacturingdive.com/news/physical-ai-funding-surge-2026-bezos-prometheus-startup/876554/"
+      },
+      {
+        "title": "S&P Global 451 Research: Manufacturing technology investment enters a new cycle",
+        "url": "https://www.spglobal.com/energy/en/technology-ai-research-insights/blogs/manufacturing-technology-investment-enters-a-new-cycle-as-physical-ai-reshapes-funding-and-m-and-a"
+      },
+      {
+        "title": "SupplyChainBrain: US lawmakers blast Nvidia despite its new move to fight chip smuggling",
+        "url": "https://www.supplychainbrain.com/industries/high-tech-electronics/article/16581242/us-lawmakers-blast-nvidia-despite-its-new-move-to-fight-chip-smuggling"
+      },
+      {
+        "title": "Manufacturing Dive: How China's tightened robot restrictions impact US manufacturing",
+        "url": "https://www.manufacturingdive.com/news/how-chinas-tightened-robot-restrictions-impact-us-manufacturing-humanoids-parts/876807/"
+      },
+      {
+        "title": "Dürr AG ad hoc via finanznachrichten: Prognose für Auftragseingang angepasst",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70326151-eqs-adhoc-duerr-aktiengesellschaft-prognose-fuer-auftragseingang-und-ebit-marge-2026-sowie-mittelfristziele-fuer-2030-angepasst-022.htm"
+      },
+      {
+        "title": "BME: Wenn KI-Agenten einkaufen",
+        "url": "https://www.bme.de/news/wenn-ki-agenten-einkaufen-warum-cpos-ihr-operating-model-neu-denken-muessen/"
+      },
+      {
+        "title": "produktion.de: Rohde & Schwarz steigert Umsatz und Auftragseingang zweistellig",
+        "url": "https://www.produktion.de/wirtschaft/rohde-amp-schwarz-steigert-umsatz-und-auftragseingang-zweistellig-und-investiert-in-6g-sowie-space/2781874"
+      },
+      {
+        "title": "SSAB via Inderes: SSAB pauses work at the construction site in Luleå",
+        "url": "https://www.inderes.fi/en/releases/ssab-pauses-work-at-the-construction-site-in-lulea"
+      },
+      {
+        "title": "Daily Northern: SSAB halts Luleå steelworks construction again",
+        "url": "https://www.dailynorthern.com/42123/ssab-halts-lulea-steelworks-construction-again-after-workers-fall-ill/"
+      },
+      {
+        "title": "Dagens Logistik: Ahlsell utökar samarbetet i nya lagret",
+        "url": "https://dagenslogistik.se/ahlsell-utokar-samarbetet-med-consafe-i-nya-lagret/"
+      },
+      {
+        "title": "Placera: Saab får miljardorder från BAE Systems",
+        "url": "https://www.placera.se/nyheter/saab-far-miljardorder-fran-bae-systems-2026-12-11"
+      },
+      {
+        "title": "SCM.dk: Tætte leverandørrelationer i Kina styrker Crushgrinds forretning",
+        "url": "https://www.scm.dk/taette-leverandorrelationer-i-kina-styrker-crushgrinds-forretning"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "The Loadstar: Spot rates diverge but costs set to rise",
+        "url": "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/"
+      },
+      {
+        "title": "Sea-Intelligence: East-west capacity breaks historical ceilings",
+        "url": "https://www.sea-intelligence.com/press-room/428-east-west-capacity-breaks-historical-ceilings"
+      },
+      {
+        "title": "European Commission Access2Markets: EUDR timeline",
+        "url": "https://trade.ec.europa.eu/access-to-markets/de/news/verzoegerung-bis-dezember-2026-und-weitere-entwicklungen-bei-der-umsetzung-der-eudr-verordnung"
+      },
+      {
+        "title": "Supply Chain Dive: Transpacific ocean rates could rebound as Lunar New Year nears",
+        "url": "https://www.supplychaindive.com/news/transpacific-ocean-rates-could-rebound-as-lunar-new-year-nears/876708/"
+      }
+    ]
+  }
+}
