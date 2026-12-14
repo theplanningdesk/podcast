@@ -1,0 +1,113 @@
+{
+  "stem": "2026-12-14",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Chip lead times",
+        "title": "Some chips now take a full year to arrive"
+      }
+    },
+    {
+      "line": 1,
+      "template": "stat",
+      "props": {
+        "kicker": "Microprocessors and microcontrollers",
+        "value": 26,
+        "label": "weeks or more lead time",
+        "source": "Avnet Silica via SCMR"
+      }
+    },
+    {
+      "line": 1,
+      "at": "fifty-two weeks",
+      "template": "bars",
+      "props": {
+        "kicker": "November data",
+        "title": "Lead time in weeks",
+        "items": [
+          {
+            "label": "MPUs and MCUs",
+            "value": 26
+          },
+          {
+            "label": "Programmable logic",
+            "value": 52,
+            "highlight": true
+          }
+        ],
+        "source": "Avnet Silica via SCMR"
+      }
+    },
+    {
+      "line": 2,
+      "template": "headline",
+      "props": {
+        "kicker": "What suppliers may ask",
+        "title": "Demand visibility for all of 2027",
+        "detail": "Adriana Virginia Lobo, Supply Chain Management Review"
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "Before suppliers ration",
+        "title": "Agree terms before allocation starts"
+      }
+    },
+    {
+      "line": 3,
+      "at": "such as",
+      "template": "list",
+      "props": {
+        "kicker": "Terms to agree",
+        "items": [
+          {
+            "label": "Forecast priority",
+            "say": "committed forecasts"
+          },
+          {
+            "label": "Alternate parts",
+            "say": "alternate parts"
+          },
+          {
+            "label": "Indexed prices",
+            "say": "index-linked prices"
+          },
+          {
+            "label": "Point-of-use stock",
+            "say": "point of use"
+          }
+        ]
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "At a one-year lead time, the forecast becomes part of the contract"
+      }
+    },
+    {
+      "line": 4,
+      "at": "negotiating table",
+      "template": "headline",
+      "props": {
+        "kicker": "For planners",
+        "title": "Get a seat at the negotiating table"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}

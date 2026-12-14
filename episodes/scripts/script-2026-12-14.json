@@ -1,0 +1,309 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "Battery Supply Chain: Talga's Luleå Plant in Doubt",
+  "week": "2026-W51",
+  "run_date": "2026-12-14",
+  "brief_file": "news-brief-daily-2026-12-14.md",
+  "target_runtime_sec": 318,
+  "word_count": 847,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-12-14-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Talga has cancelled the power contract for its planned battery anode plant in Luleå, and Dagens Industri says much suggests the factory won't be built."
+        },
+        {
+          "speaker": "M",
+          "text": "A strategic European plant that may never open, that's our top story. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-12-14-01",
+        "2026-12-14-02",
+        "2026-12-14-05"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, it's Monday the fourteenth of December, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "Over the weekend, Talga's plant in Luleå looks to be off, chip lead times stretch toward a full year, and Gartner warns about the junior jobs A I leaves behind."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2026-12-14-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Dagens Industri reported on Sunday that Talga has terminated the electricity agreement for its planned anode factory in Luleå, in the north of Sweden."
+        },
+        {
+          "speaker": "M",
+          "text": "The plant was meant to make graphite anodes for batteries, and the E U counts it as strategically important."
+        },
+        {
+          "speaker": "F",
+          "text": "Dropping the power contract is the signal here. The paper says much suggests the factory won't be built, so this isn't the final word yet."
+        },
+        {
+          "speaker": "M",
+          "text": "Talga's press officer told D I that keeping the power reservation isn't favourable, which is hardly a vote of confidence."
+        },
+        {
+          "speaker": "F",
+          "text": "This matters for anyone buying cell components in Europe. Some cell makers were counting on graphite anodes made in Sweden for their next supply plans."
+        },
+        {
+          "speaker": "M",
+          "text": "Our advice is simple. Keep your Asian anode sources in the supply plan for twenty twenty-seven and twenty twenty-eight, and don't plan a switch you can't yet see."
+        },
+        {
+          "speaker": "F",
+          "text": "And a plant on the E U's strategic list can still fall away, so a local source only counts in the plan once it's built and qualified."
+        },
+        {
+          "speaker": "M",
+          "text": "Until Talga says more, treat Luleå as a maybe, not a supplier."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2026-12-14-02",
+        "2026-12-14-03",
+        "2026-12-14-04",
+        "2026-12-14-05",
+        "2026-12-14-06",
+        "2026-12-14-F1",
+        "2026-12-14-F2",
+        "2026-12-14-F3"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "To chips, and a planning problem with a long fuse. Writing in Supply Chain Management Review, Adriana Virginia Lobo, chief executive of Alsea Trading Group, cites Avnet Silica's November data on lead times."
+        },
+        {
+          "speaker": "M",
+          "text": "Microprocessors and microcontrollers now generally take twenty-six weeks or more, and many programmable logic parts take around fifty-two weeks."
+        },
+        {
+          "speaker": "F",
+          "text": "She adds that some suppliers may want demand visibility for all of twenty twenty-seven. At that lead time, your forecast stops being an internal number and becomes part of the contract."
+        },
+        {
+          "speaker": "M",
+          "text": "Lobo lists six terms to agree before allocation starts. The first two are allocation priority tied to committed forecasts, and two-way demand visibility in exchange for reserved capacity."
+        },
+        {
+          "speaker": "F",
+          "text": "Then come last-time-buy and obsolescence notices, pre-approved alternate parts, prices linked to an index with caps and floors, and stock held at the point of use, through consignment or supplier-held safety stock."
+        },
+        {
+          "speaker": "M",
+          "text": "Planners need a seat at that table. If buying signs a forecast commitment that nobody in planning has checked, the allocation priority rests on a guess."
+        },
+        {
+          "speaker": "F",
+          "text": "Packaging maker DS Smith has completed its separation from U S based International Paper, and it's back on the London Stock Exchange as a stand-alone European packaging company."
+        },
+        {
+          "speaker": "M",
+          "text": "Dagens Logistik reports that its investment in Sweden continues, including an expansion in Värnamo, with no capacity figures given."
+        },
+        {
+          "speaker": "F",
+          "text": "If you buy corrugated packaging in southern Sweden, that's more local capacity from a supplier now run from Europe, worth a look before your twenty twenty-seven contracts. Erik, the A I desk is yours."
+        },
+        {
+          "speaker": "M",
+          "text": "An analysis on A R C Advisory Group's Logistics Viewpoints argues that enterprise systems need to know when a piece of information was true, as well as what happened."
+        },
+        {
+          "speaker": "F",
+          "text": "That means keeping three moments apart, when an event happened, when it was reported and when someone made a decision on it."
+        },
+        {
+          "speaker": "M",
+          "text": "It sounds academic until a planning agent treats a stock count that came in late as if it were live, and then makes confident wrong moves. Check the time stamps in your data before any agent runs on its own."
+        },
+        {
+          "speaker": "F",
+          "text": "Gartner warns that automation driven by A I is hollowing out entry-level supply chain jobs, in a piece published by S D C Exec."
+        },
+        {
+          "speaker": "M",
+          "text": "Those jobs are where people pick up the operational experience they need for bigger roles later. Back in May, Gartner predicted that supply chain teams pausing junior hiring because of A I will face higher costs by twenty thirty."
+        },
+        {
+          "speaker": "F",
+          "text": "If agents take over the routine planning tasks juniors used to learn on, someone has to design how the next generation of planners learns the business."
+        },
+        {
+          "speaker": "M",
+          "text": "In Germany, the Bundestag has voted for a cap on petrol and diesel prices, VerkehrsRundschau reports, and the rule that lets filling stations raise prices only once a day at noon is set to go at the turn of the year."
+        },
+        {
+          "speaker": "F",
+          "text": "The Bundesrat still has to agree. Until it does, keep the fuel surcharge scenario open in your twenty twenty-seven road freight budgets for German lanes."
+        },
+        {
+          "speaker": "M",
+          "text": "On the freight desk, the Rhine at Kaub climbed to two hundred and thirty-seven centimetres this morning, far above what full barges need. U S warehousing prices are at highs not seen since the pandemic, and Los Angeles and Long Beach moved almost ten percent more containers in November than a year earlier."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-12-14-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Monday."
+        },
+        {
+          "speaker": "M",
+          "text": "We're back with the desk tomorrow morning."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "Chip Lead Times Hit 52 Weeks: Six Terms to Agree Now",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "Some chips now take a full year to arrive."
+      },
+      {
+        "speaker": "M",
+        "text": "Microprocessors and microcontrollers generally take twenty-six weeks or more, and many programmable logic parts around fifty-two weeks, based on November data from Avnet Silica."
+      },
+      {
+        "speaker": "F",
+        "text": "Some suppliers may want demand visibility for all of twenty twenty-seven, Adriana Virginia Lobo writes in Supply Chain Management Review."
+      },
+      {
+        "speaker": "M",
+        "text": "Her advice is to agree terms before allocation starts, such as allocation priority tied to committed forecasts, pre-approved alternate parts, index-linked prices with caps and floors, and stock held at the point of use."
+      },
+      {
+        "speaker": "F",
+        "text": "At that lead time, your demand forecast becomes part of the contract, so planners need a seat at the negotiating table."
+      },
+      {
+        "speaker": "M",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "Chip lead times now run 26 weeks or more for microprocessors and around 52 weeks for many programmable logic parts, and some suppliers may want demand visibility for all of 2027. Agree allocation priority, alternate parts and price terms before the next allocation. Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "demandplanning",
+      "semiconductors",
+      "procurement"
+    ]
+  },
+  "linkedin": {
+    "page_post": "Talga has cancelled the power contract for its planned Luleå anode plant. Don't plan a switch to Swedish anodes yet.\n\nDagens Industri reports that Talga has terminated the electricity agreement for its battery anode factory in Luleå, a plant the EU considers strategically important. DI says much suggests it won't be built.\n\nFor European cell makers, keep Asian anode sources in the 2027 and 2028 supply plan. A local source counts once it's built and qualified, not when it's announced.\n\nAlso on today's desk:\nChip lead times run 26 to 52 weeks, and some suppliers may want demand visibility for all of 2027.\nGartner warns that AI automation is hollowing out the entry-level roles where planners learn the business.\n\nWhich supplier in your 2027 plan hasn't built the plant you're counting on yet?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #batteries #sourcing",
+    "tags": [
+      "Talga",
+      "Dagens Industri",
+      "Gartner"
+    ]
+  },
+  "show_notes": {
+    "summary": "Battery supply chain: Talga cancels the power contract for its Luleå anode plant, and Dagens Industri says the factory may not be built. Also: chip lead times of 26 to 52 weeks and six contract terms to agree, DS Smith's split from International Paper and its Värnamo expansion, why event time matters for planning agents, Gartner on entry-level roles, Germany's fuel price cap and the freight desk.",
+    "sources": [
+      {
+        "title": "Dagens Industri: Talga skrotar planer på Luleå-fabrik",
+        "url": "https://www.di.se/nyheter/di-avslojar-talga-skrotar-planer-pa-lulea-fabrik/"
+      },
+      {
+        "title": "Supply Chain Management Review: Six contract terms to negotiate before the next chip allocation",
+        "url": "https://www.scmr.com/article/industrial-automation-contracts-chip-shortage"
+      },
+      {
+        "title": "Dagens Logistik: DS Smith blir självständigt, bygger ut i Värnamo",
+        "url": "https://dagenslogistik.se/ds-smith-blir-sjalvstandigt-bygger-ut-i-varnamo/"
+      },
+      {
+        "title": "Logistics Viewpoints: Your enterprise software knows what happened. Does it know when the information was true?",
+        "url": "https://logisticsviewpoints.com/2026/12/11/your-enterprise-software-knows-what-happened-does-it-know-when-the-information-was-true/"
+      },
+      {
+        "title": "SDCExec: Gartner on AI and supply chain talent, why entry-level roles matter",
+        "url": "https://www.sdcexec.com/software-technology/ai-ar/article/22979132/gartner-inc-ai-supply-chain-talent-why-entrylevel-roles-matter"
+      },
+      {
+        "title": "Gartner: Supply chain organizations pausing entry-level hiring for AI will face higher costs by 2030",
+        "url": "https://www.gartner.com/en/newsroom/press-releases/2026-05-05-gartner-predicts-supply-chain-organizations-pausing-entry-level-hiring-for-ai-will-face-higher-costs-by-2030"
+      },
+      {
+        "title": "VerkehrsRundschau: Spritpreisdeckel kommt, 12-Uhr-Regel soll fallen",
+        "url": "https://www.verkehrsrundschau.de/nachrichten/recht-geld/spritpreisdeckel-kommt-12-uhr-regel-soll-fallen-3955703"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "FreightWaves: Warehousing prices hit COVID-era highs as capacity shrinks",
+        "url": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks"
+      },
+      {
+        "title": "The Loadstar: Peak season that just won't stop piles pressure on US intermodal system",
+        "url": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/"
+      }
+    ]
+  }
+}
