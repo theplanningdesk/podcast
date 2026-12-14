@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-16",
+  "publish_local": "12:00",
+  "topic": "AI scheduling",
+  "kicker": "Research",
+  "series": "Research",
+  "viz": "paper",
+  "source": {
+    "cite": "Hermann, Schröttle, Kaupp, Benfer & Lanza (2026). Plug and schedule: scalable and modular architecture for integrated and dynamic scheduling based on graph neural networks and reinforcement learning. International Journal of Production Research. Open access, CC BY.",
+    "card": "Hermann et al. (2026), International Journal of Production Research. Open access, CC BY.",
+    "title": "Plug and schedule: scalable and modular architecture for integrated and dynamic scheduling based on graph neural networks and reinforcement learning",
+    "authors": [
+      "Yannik Hermann",
+      "Vincent Schröttle",
+      "Benedikt Kaupp",
+      "Martin Benfer",
+      "Gisela Lanza"
+    ],
+    "institutions": [
+      "Karlsruhe Institute of Technology (wbk Institute of Production Science)"
+    ],
+    "venue": "International Journal of Production Research",
+    "year": 2026,
+    "doi": "https://doi.org/10.1080/00207543.2026.2741380",
+    "openalex": "W7221014894",
+    "licence": "cc-by",
+    "fulltext": "Published version, saved full text papers/W7221014894.txt on the sources branch (theplanningdesk/podcast)",
+    "checked": [
+      "German medium-sized machine tool maker producing woodworking machinery; 59 manufacturing machines, 39 employees, about 400 operations per shift, ~70% of orders batch size 1 to 5: Section 'Integration of enhanced SMAS at machinery manufacturer'",
+      "Average throughput times of more than ten days although processing time per order is only a few hours; operators pick parts from their own buffer: Introduction, pp. 1-2",
+      "A priority rule such as MWR optimises a single implicit criterion and offers no lever for adjusting the objective: Results, p. 24",
+      "Seven dispatching baselines (SPT, LPT, random, FIFO, MOR, MWR, MAF) re-evaluated in the same simulation; 18 day instances each for small-part, large-part and combined production, deterministic and stochastic machine failures (failure models fitted to the plant's MES logs): Results, pp. 22-23",
+      "Makespan vs mean of the seven rules on industrial instances: -2.93% to -6.76% across six cells, significant in every cell: Table 2, Conclusion",
+      "Energy-aware configuration puts 10% of the reward weight on energy, 90% on throughput time: Results, p. 22",
+      "Energy-aware config, combined plant: energy cost -2.45% (deterministic), -2.62% (stochastic) vs rule mean; makespan -3.23% (deterministic): Table 2. 'About 2.5%' is our rounding",
+      "KPI indices (average of seven rules = 100): makespan 100 - 3.23 = 96.8, energy cost 100 - 2.45 = 97.6, combined plant, deterministic, energy-aware: Table 2, our arithmetic (Table 2 reports instance-wise mean deviations, so the index is approximate)",
+      "Compare chart, combined plant, deterministic, energy-aware, learned scheduler = 100: SPT makespan -4.53% -> 104.7, FIFO -3.37% -> 103.5, MWR -0.88% -> 100.9; energy cost SPT -3.19% -> 103.3, FIFO -1.88% -> 101.9, MWR -1.55% -> 101.6: Table 3, our arithmetic (100 / (1 - deviation))",
+      "Against the strongest rule MWR, learned policy ahead by 0.70% (makespan-oriented) and 0.65% (energy-aware) on average over industrial instances: Results, p. 24",
+      "Value argued as configurability: objective shifted via reward weighting without changing the architecture: Results p. 25, Conclusion",
+      "Limits: single production system (proprietary data); breakdown robustness only shown for failure models calibrated from this plant's logs; energy effect modest and not uniform; differences below about 2 percentage points not robust on single instances: Conclusion",
+      "Results are simulation evaluations on the plant's daily order lists; no live deployment reported: Results"
+    ]
+  },
+  "acts": [
+    {
+      "start": 0,
+      "head": "Orders take 10 days for a few hours of work.",
+      "sub": "At a German woodworking machinery maker, 59 machines and 39 staff run about 400 operations a shift. Orders still take over 10 days to get through."
+    },
+    {
+      "start": 210,
+      "head": "Simple priority rules follow one goal.",
+      "sub": "Operators pick the next job from their own buffer. A rule like first-in-first-out follows one criterion, with no lever for setups, skills or energy."
+    },
+    {
+      "start": 420,
+      "head": "A learned scheduler cut schedules 3 to 7%.",
+      "sub": "Trained in a simulation of the plant, it beat the average of seven rules in all six test settings, breakdowns included. An energy setting cut energy cost about 2.5%."
+    },
+    {
+      "start": 630,
+      "head": "Against the best simple rule, the edge is under 1%.",
+      "sub": "Most-work-remaining-first came within 0.7%. The gain is the dial: change the goal without new logic. Tested on one plant, in simulation."
+    }
+  ],
+  "endStart": 810,
+  "total": 900,
+  "endTitle": "Small edge, adjustable goal",
+  "endTag": "3 to 7% faster than the average rule, under 1% ahead of the best one, with a dial for energy.",
+  "footnote": "Source: Hermann et al. (2026), Int J Prod Res, Tables 2 and 3, combined plant. Index values our arithmetic.",
+  "cta": "New research explainer every Wednesday · Paper link in the post",
+  "goodFrom": 434,
+  "kpis": [
+    {
+      "label": "Day's orders done, rules avg = 100",
+      "decimals": 1,
+      "steps": [
+        [
+          40,
+          100
+        ],
+        [
+          434,
+          96.8
+        ]
+      ]
+    },
+    {
+      "label": "Energy cost, rules avg = 100",
+      "decimals": 1,
+      "steps": [
+        [
+          40,
+          100
+        ],
+        [
+          434,
+          97.6
+        ]
+      ]
+    }
+  ],
+  "model": {
+    "flow": {
+      "title": "How the learned scheduler works",
+      "steps": [
+        "Orders, staff, machines, prices",
+        "Plant mapped as a graph",
+        "AI trained in a plant simulation",
+        "Picks the next job at each event",
+        "Goal weights: time vs energy"
+      ],
+      "reveal": [
+        0,
+        2,
+        2,
+        2,
+        3
+      ],
+      "lit": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    "compare": {
+      "title": "Time to finish a day's orders, learned = 100",
+      "rightTitle": "Energy cost, learned = 100",
+      "decimals": 1,
+      "rightDecimals": 1,
+      "unit": "",
+      "rightUnit": "",
+      "rightWorse": false,
+      "best": 3,
+      "rows": [
+        {
+          "label": "Shortest processing time first",
+          "value": 104.7,
+          "right": 103.3,
+          "act": 1
+        },
+        {
+          "label": "First in, first out",
+          "value": 103.5,
+          "right": 101.9,
+          "act": 1
+        },
+        {
+          "label": "Most work remaining first",
+          "value": 100.9,
+          "right": 101.6,
+          "act": 3
+        },
+        {
+          "label": "Learned scheduler",
+          "value": 100.0,
+          "right": 100.0,
+          "act": 2
+        }
+      ]
+    }
+  },
+  "post": {
+    "linkedin": "A learned scheduler finished a German machinery plant's daily orders 3 to 7% faster than standard priority rules in a new study. Against the best simple rule, its edge was under 1%.\n\nNew open-access research in the International Journal of Production Research, from authors at Karlsruhe Institute of Technology, tests it on a woodworking machinery maker: 59 machines, 39 staff, about 400 operations a shift, and orders that take over 10 days for a few hours of work.\n\nThe scheduler is trained in a simulation of the plant and picks the next job each time something changes, weighing setups, staff skills, maintenance and breakdowns. On the plant's daily order lists it beat the average of seven common rules in all six test settings. With 10% of its goal on energy, energy cost for the whole plant fell about 2.5%.\n\nThe catch: \"most work remaining first\" came within 0.7%. The authors argue the value is the dial: change the goal without rewriting the logic. Results come from one plant, in simulation.\n\nIs your shop one where a well-chosen rule already does the job?\n\nPaper link in the first comment. A new research explainer every Wednesday.\n\nFull show: The Planning Desk, supply chain news every weekday on Apple Podcasts and Spotify.\n\n#productionplanning #scheduling #AI #manufacturing",
+    "comment_paper": "Paper (open access): Hermann, Schröttle, Kaupp, Benfer & Lanza (2026). Plug and schedule: scalable and modular architecture for integrated and dynamic scheduling based on graph neural networks and reinforcement learning. International Journal of Production Research. https://doi.org/10.1080/00207543.2026.2741380",
+    "short_title": "3 to 7% Faster Schedules, Best Rule Close Behind | Research",
+    "short_caption": "In simulations of a German machinery plant, a learned scheduler finished daily orders 3 to 7% faster than the average of seven priority rules, but only 0.7% faster than the best one. Hermann, Schröttle, Kaupp, Benfer & Lanza (2026), International Journal of Production Research, open access. AI-generated explainer.",
+    "hashtags": [
+      "productionplanning",
+      "scheduling",
+      "AI",
+      "manufacturing"
+    ],
+    "tags": [
+      "Karlsruhe Institute of Technology (KIT)",
+      "wbk Institute of Production Science",
+      "International Journal of Production Research"
+    ]
+  }
+}
