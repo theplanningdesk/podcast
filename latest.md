@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-13 19:34 UTC
-74 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2026-12-14 03:12 UTC
+75 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 142, freight 46, management 23, companies 13
+Items per lane: planning 140, freight 46, management 27, companies 13
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -121,7 +121,7 @@ Items per lane: planning 142, freight 46, management 23, companies 13
 
 ## Manufacturing Dive
 - 2026-12-11 16:56 | FY 2027 NDAA restricts exports of advanced semiconductors | https://www.manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996/
-  In the wake of the Nvidia scandal, both the House and the Senate versions of the National Defense Authorization Act have identical language to limit chip sales to China and other countries of concern.
+  Both the House and the Senate versions of the National Defense Authorization Act have identical language to limit chip sales to China and other countries of concern in the wake of the Nvidia scandal.
 - 2026-12-11 16:48 | Raytheon boosts radar production; General Matter adds uranium facility | https://www.manufacturingdive.com/news/raytheon-general-matter-uranium-expansion-bassett-mechanical-ses-radix/877079/
   Additionally, Bassett Mechanical, Stored Energy Systems and Radix Wire & Cable announced manufacturing expansions.
 - 2026-12-10 17:08 | Metals are the new fuel, Phoenix Tailings CEO says | https://www.manufacturingdive.com/news/phoenix-tailings-ceo-nick-myers-rare-earth-metals-st-george-mining-brazil/876577/
@@ -240,8 +240,6 @@ Items per lane: planning 142, freight 46, management 23, companies 13
   Mehr als 250 Vertreterinnen und Vertreter aus Industrie, Bundeswehr und Beschaffungswesen kamen am 9. Dezember in Kassel zum 2. BME Netzwerktreffen Defence zusammen. Im Mittelpunkt standen die Herausforderungen des Defence-Hochlaufs, die Beschleunigung der Beschaffung und der Aufbau… Wie kann es gelingen, die Sicherheits- und Verteidigungsindustrie schneller und leistungsfähiger aufzustellen? Welche Voraussetzungen braucht es, um industrielle Kapazitäten auszubauen, zusätzliche Lieferanten…
 - 2026-12-09 00:00 | 09.12.2026 Einblicke in internationale Beschaffungsmärkte: BME startet Sourcing-Webinar-Reihe Von Indien über Portugal bis zum Westbalkan: Die kostenfreie Webinar-Reihe „Sourcing-Spotlights“ des BME bietet Einkaufsmanagern 2026/2027 Einblicke in regionale Lieferantennetzwerke und Marktpotenziale… | https://www.bme.de/news/einblicke-in-internationale-beschaffungsmaerkte-bme-startet-sourcing-webinar-reihe/ [planning terms]
   Von Indien über Portugal bis zum Westbalkan: Die kostenfreie Webinar-Reihe „Sourcing-Spotlights“ des BME bietet Einkaufsmanagern 2026/2027 Einblicke in regionale Lieferantennetzwerke und Marktpotenziale und optimiert die internationalen Sourcing-Möglichkeiten für Global Player und KMU. Welche internationalen Beschaffungsmärkte bieten dem industriellen Einkauf große Potenziale? Wo finden sich interessante Lieferantennetzwerke und welche regionalen Besonderheiten gilt es zu beachten? Antworten…
-- 2026-12-06 00:00 | 06.12.2026 Global Sourcing Forum in München stärkt internationales Netzwerk Am 2. März 2027 veranstaltet der BME als Partner der IHK für München und Oberbayern erstmals ein Global Sourcing Forum in der bayrischen Hauptstadt. Einkaufsverantwortliche können im Rahmen des Events in der IHK München… | https://www.bme.de/news/global-sourcing-forum-in-muenchen-staerkt-internationales-netzwerk/ [planning terms]
-  Am 2. März 2027 veranstaltet der BME als Partner der IHK für München und Oberbayern erstmals ein Global Sourcing Forum in der bayrischen Hauptstadt. Einkaufsverantwortliche können im Rahmen des Events in der IHK München globale Risiken einordnen, persönliche Kontakte knüpfen und sich zu den… Wie halten Unternehmen ihre Lieferketten stabil, wenn geopolitische Spannungen, Handelskonflikte, regulatorische Anforderungen und Cyberrisiken die internationale Beschaffung erschweren? Der BME und die…
 - 2026-12-11 00:00 | 11.12.2026 Mit der AHK und dem BME ins Silicon Valley: KI und Innovation für die Supply Chain Vom 7. bis 11. Juni 2027 veranstaltet die AHK San Francisco ein exklusives Innovationsprogramm im Silicon Valley. Der BME unterstützt die Initiative als Partner. Zwölf Mitglieder der Geschäftsleitung und… | https://www.bme.de/news/mit-der-ahk-und-dem-bme-ins-silicon-valley-ki-und-innovation-fuer-die-supply-chain/
   Vom 7. bis 11. Juni 2027 veranstaltet die AHK San Francisco ein exklusives Innovationsprogramm im Silicon Valley. Der BME unterstützt die Initiative als Partner. Zwölf Mitglieder der Geschäftsleitung und Führungskräfte deutscher Mittelstandsunternehmen erhalten dabei Einblicke in zukunftsweisende… Künstliche Intelligenz verändert grundlegend, wie Unternehmen planen, einkaufen und Waren transportieren. Im Silicon Valley entstehen Innovationen, die auch die Zukunft von Einkauf und Supply Chain…
 - 2026-12-11 00:00 | 11.12.2026 EUDR: Anwendungsbeginn rückt näher Betroffene Unternehmen befinden sich in der letzten Vorbereitungsphase auf die EU-Entwaldungsverordnung (EUDR). Dabei gilt es, interne Prozesse zu überprüfen, sich im EU-Informationssystem TRACES zu registrieren und die Abgabe der erforderlichen… | https://www.bme.de/news/eudr-anwendungsbeginn-rueckt-naeher/
@@ -280,8 +278,6 @@ Items per lane: planning 142, freight 46, management 23, companies 13
   Det råder köpläge i lönsamma, medelstora försvarsbolag, enligt Anton Wester, investmentbankir och försvarsspecialist på SB1 Markets. Jättar som Saab och BAE Systems har i regel sprängfyllda orderböcker – och fullvärderade aktier. Men deras underleverantörer har mer att ge, menar han.
 - 2026-12-13 18:02 | Försvarsboom lyfter börsen – oavsett fred i Ukraina | https://www.di.se/nyheter/forsvarsboom-lyfter-borsen-oavsett-fred-i-ukraina/
   Ökade försvarsanslag lyfter mängder av börsbolag under många decennier framöver. Det gäller oavsett när kriget i Ukraina tar slut, enligt Patrik Brimedahl, Sverigeansvarig för försvarssektorn på Swedbank. ”Upprustningen innebär en historisk möjlighet för försvarsindustrin, dess underleverantörer och samarbetspartners”, säger han.
-- 2026-12-13 10:58 | Expert om serieexplosionen: Bör inte kunna ske | https://www.di.se/nyheter/expert-om-serieexplosionen-bor-inte-kunna-ske/
-  Kedjereaktionen av explosioner i fabriken utanför Belgrad kan tyda på att något inte lagrats eller hanterats rätt, enligt sprängämnesexperten Henric Östmark. Bilder visar också skador på skyddsvallar – som bör kunna stå emot en explosion. ”En av de här vallarna är till hälften borta”, säger han.
 
 ## MIT Sloan Management Review
 (nothing in the window)
@@ -352,7 +348,14 @@ Items per lane: planning 142, freight 46, management 23, companies 13
   Logistics costs remain elevated even as the holiday inventory buildup winds down, with the warehousing price index climbing to its highest reading since summer 2022, according to researchers at Florida Atlantic University and four other schools.
 
 ## idw-online (DACH research)
-(failed: https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP)
+- 2026-12-11 11:35 | In Zeiten der Paketflut: Forscher suchen nach passenden Versandkartons für eine effiziente Logistik | http://idw-online.de/de/news882602
+  Wie müssen Versandkartons im Onlinehandel gestaltet sein, damit möglichst wenig Luft transportiert wird und Lieferfahrzeuge trotzdem schnell und platzsparend beladen werden können? Dieser Frage gehen Forschende der Universität Augsburg und der Katholischen Universität Eichstätt-Ingolstadt in einem von der Deutschen Forschungsgemeinschaft (DFG) geförderten Projekt nach.
+- 2026-12-10 09:44 | Die Zukunft der KI-Robotik für die Logistik entsteht in Dortmund | http://idw-online.de/de/news882435
+  Mit KIRO.NRW entsteht in Dortmund eine durchgängige Forschungs- und Testlandschaft für KI-basierte Robotik in Produktion und Logistik. Die Technische Universität Dortmund und das Fraunhofer-Institut für Materialfluss und Logistik IML verbinden Labore, Forschungshallen, Campusflächen, Outdoor-Testfelder und mobile Erprobungsumgebungen. So sollen intelligente Robotersysteme für die Logistik unter…
+- 2026-12-09 07:11 | Digital Product Passports for the Food Industry: DiPP Research Project Draws to a Successful Close | http://idw-online.de/de/news882304
+  After three and a half years of research, the DiPP project (Digital Product Passport for Reliable Information Exchange in the Supply Chain) draws to a successful close. Together with industry partners, the Interconnected Automation Systems research group at inIT, OWL University of Applied Sciences and Arts, developed practical and scalable solutions for Digital Product Passports in the food…
+- 2026-12-09 07:08 | Digitaler Produktpass für die Lebensmittelindustrie: Forschungsprojekt DiPP zieht positive Abschlussbilanz | http://idw-online.de/de/news882303
+  Nach dreieinhalb Jahren Forschungsarbeit zieht das Projekt DiPP (Digitaler Produktpass für zuverlässigen Informationsaustausch in der Supply Chain) eine positive Bilanz. Die Arbeitsgruppe Vernetzte Automatisierungssysteme des inIT der Technischen Hochschule Ostwestfalen-Lippe entwickelte gemeinsam mit Industriepartnern praxisnahe und skalierbare Lösungen für den Einsatz Digitaler Produktpässe in…
 
 ## KLU newsroom
 - 2026-12-11 10:51 | Kühne Logistics University Launches Two New Master’s Programs in 2027 | https://www.klu.org/article/kuehne-logistics-university-launches-two-new-masters-programs-in-2027
@@ -524,6 +527,8 @@ Items per lane: planning 142, freight 46, management 23, companies 13
 # Freight desk (capped: for the Freight dashboard and genuine score-5 events, not routine items)
 
 ## The Loadstar
+- 2026-12-14 00:01 | What to do when a buyer asks to pay in stablecoins | https://theloadstar.com/what-to-do-when-a-buyer-asks-to-pay-in-stablecoins/
+  Why your buyer is asking More buyers in global markets now hold their dollars as stablecoins such as USDT, and they want to pay their suppliers the same way. Stablecoins are going mainstream: global payments giant Stripe announced in 2025 that Shopify merchants in 34 countries could accept them at checkout. Regulators are setting clear rules for these payments too. Hong Kong’s Stablecoins…
 - 2026-12-13 17:00 | News in Brief Podcast | Week 49 | AI advantages and air cargo factors | https://theloadstar.com/news-in-brief-podcast-week-49-ai-advantages-and-air-cargo-factors/
   https://youtu.be/gNY2Uaao88E In this week’s episode of The Loadstar’s News in Brief Podcast, we explore how AI could level the playing field for smaller freight forwarders and examine the factors shaping the air cargo market as the year draws to a close. Freightmate CEO and co-founder Bryan Lacaillade discusses the competitive advantages AI can offer smaller forwarders, the balance between…
 - 2026-12-11 15:00 | ‘Peak season that just won’t stop’ piles pressure on US intermodal system | https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/
@@ -532,8 +537,6 @@ Items per lane: planning 142, freight 46, management 23, companies 13
   Container spot rates on the main east-west trades travelled in opposite directions this week, with Asia-Europe trades continuing the gains from last week, and Transpacific prices edging downwards. This week’s World Container Index (WCI) by Drewry recorded rates on its Shanghai-Rotterdam corridor up 6% week on week, to end at $4,244 per 40ft, while the Shanghai-Genoa leg grew 4%, to end at $5,793…
 - 2026-12-11 12:38 | Carriers in line to develop new Panama Canal transhipment terminals | https://theloadstar.com/carriers-in-line-to-develop-new-panama-canal-transhipment-terminals/
   All three of the world’s largest container lines have qualified to compete for concessions to develop two new transhipment terminals on either side of the Panama Canal, which are expected to add 6m teu of annual capacity. Through CMA Terminals, APM Terminals, and Terminal Investment (TiL) respectively, carriers CMA CGM, Maersk, and MSC are all represented in the next phase of the Panama Canal…
-- 2026-12-11 11:54 | Transnet eyes CapeTown port back online Monday, as trucker anger grows | https://theloadstar.com/transnet-eyes-capetown-port-back-online-monday-as-trucker-anger-grows/
-  Harbour carriers at the port of Cape Town are waiting up to three days to access cargo in the stack, following last weekend’s cyber-attack on Transnet’s Navis N4 operating system – just as a heatwave grips the city with temperatures exceeding 40°C. Transnet Port Terminals (TPT) has confirmed that the recovery process necessitated a temporary transition to a manual system while the state-owned…
 
 ## FreightWaves
 - 2026-12-10 19:08 | Factory reshoring push draws $64M to metals supplier Nox | https://www.freightwaves.com/news/nox-metals-64m-series-a-khosla-reindustrialization [planning terms]
@@ -595,7 +598,7 @@ Items per lane: planning 142, freight 46, management 23, companies 13
 
 ## VerkehrsRundschau
 - 2026-12-11 09:00 | Logistik-Ausblick 2027: Kleine Lichtblicke | https://www.verkehrsrundschau.de/nachrichten/transport-logistik/kleine-lichtblicke-3944416 [planning terms]
-  Prognosen sagen für 2027 nur ein mageres Prozent Wachstum vorher. Doch in manchen Bereichen ist auch mehr möglich, meinen Profis aus Transport und Logistik. Wo die Chancen im kommenden Jahr liegen. Das Wachstum bleibt 2027 bescheiden, verteilt sich aber sehr unterschiedlich. Logistiker sehen Potenzial in Kontraktlogistik, Hafenhinterland- und Osteuropaverkehren, spezialisierten Transportlösungen sowie neuen Geschäften durch KI. Auch wenn die deutsche Wirtschaft in diesem Jahr wächst, ändere…
+  Prognosen sagen für 2027 nur ein mageres Prozent Wachstum vorher. Doch in manchen Bereichen ist auch mehr möglich, meinen Profis aus Transport und Logistik. Wo die Chancen im kommenden Jahr liegen. Das Wachstum bleibt 2027 bescheiden, verteilt sich aber sehr unterschiedlich. Logistiker sehen Potenzial in Kontraktlogistik, Hafenhinterland- und Osteuropaverkehren, spezialisierten Transportlösungen sowie neuen Geschäften durch KI. Hier finden Sie weitere Informationen zur Mitgliederversammlung…
 - 2026-12-11 14:24 | AMÖ: Neuer Aufsichtsrat und Abschied vom Vorstand 11.12.2026, 14:24 Uhr | https://www.verkehrsrundschau.de/nachrichten/transport-logistik/amoe-neuer-aufsichtsrat-und-abschied-vom-vorstand-3955719
   Der Möbelspeditionsverband AMÖ hat einen neuen Aufsichtsrat gewählt. Lukas Brüggemann übernimmt den Vorsitz. Auch Vorstand Andreas Eichinger scheidet aus. Beim Bundesverband Möbelspedition und Logistik (AMÖ) gibt es Veränderungen in der Führung. Die Delegiertenversammlung hat Lukas Brüggemann zum neuen Aufsichtsratsvorsitzenden gewählt. Seine Stellvertreterin wird Martina Kohlhepp. Gleichzeitig endet die Amtszeit des bisherigen hauptamtlichen Vorstands Andreas Eichinger. Der Aufsichtsrat…
 - 2026-12-11 13:48 | Spritpreisdeckel kommt: 12-Uhr-Regel soll fallen 11.12.2026, 13:48 Uhr | https://www.verkehrsrundschau.de/nachrichten/recht-geld/spritpreisdeckel-kommt-12-uhr-regel-soll-fallen-3955703
@@ -637,8 +640,8 @@ Items per lane: planning 142, freight 46, management 23, companies 13
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 493.0 cm, measured 2026-12-13T20:30:00+01:00
-- KAUB (Rhine km 546.23): 232.0 cm, measured 2026-12-13T20:30:00+01:00
-- KÖLN (Rhine km 688.0): 269.0 cm, measured 2026-12-13T20:30:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 326.0 cm, measured 2026-12-13T20:30:00+01:00
-- EMMERICH (Rhine km 851.9): 144.0 cm, measured 2026-12-13T20:30:00+01:00
+- MAXAU (Rhine km 362.327): 489.0 cm, measured 2026-12-14T04:00:00+01:00
+- KAUB (Rhine km 546.23): 237.0 cm, measured 2026-12-14T04:00:00+01:00
+- KÖLN (Rhine km 688.0): 300.0 cm, measured 2026-12-14T04:00:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 347.0 cm, measured 2026-12-14T04:00:00+01:00
+- EMMERICH (Rhine km 851.9): 155.0 cm, measured 2026-12-14T04:00:00+01:00

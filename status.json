@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-13T19:34:20.525543+00:00",
+ "fetched_at": "2026-12-14T03:12:47.817423+00:00",
  "window_days": 8,
- "sources_ok": 74,
+ "sources_ok": 75,
  "sources_total": 75,
  "sources": [
   {
@@ -109,7 +109,7 @@
    "url": "https://www.bme.de/news/",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 9,
+   "items": 8,
    "error": null,
    "raw_items": 24,
    "lane": "planning"
@@ -149,7 +149,7 @@
    "url": "https://www.di.se/rss",
    "ok": true,
    "method": "feed https://www.di.se/rss",
-   "items": 5,
+   "items": 4,
    "error": null,
    "raw_items": 20,
    "lane": "planning"
@@ -247,10 +247,11 @@
   {
    "source": "idw-online (DACH research)",
    "url": "https://idw-online.de/de/pressreleasesrss",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP",
+   "ok": true,
+   "method": "feed https://idw-online.de/de/pressreleasesrss",
+   "items": 4,
+   "error": null,
+   "raw_items": 484,
    "lane": "management"
   },
   {
