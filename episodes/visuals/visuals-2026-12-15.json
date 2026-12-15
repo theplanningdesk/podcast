@@ -1,0 +1,117 @@
+{
+  "stem": "2026-12-15",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Volvo EX60",
+        "title": "Volvo can't build the EX60 fast enough"
+      }
+    },
+    {
+      "line": 1,
+      "template": "stat",
+      "props": {
+        "kicker": "Volvo EX60",
+        "value": 40000,
+        "label": "orders, as of October",
+        "source": "Volvo Cars"
+      }
+    },
+    {
+      "line": 1,
+      "at": "Now its chief executive",
+      "template": "headline",
+      "props": {
+        "kicker": "CEO to staff",
+        "title": "The situation is critical",
+        "detail": "Email from Håkan Samuelsson on Friday"
+      }
+    },
+    {
+      "line": 2,
+      "template": "route",
+      "props": {
+        "kicker": "Sweden",
+        "title": "Hundreds of faults at Torslanda",
+        "points": [
+          {
+            "name": "Torslanda",
+            "lat": 57.72,
+            "lon": 11.83,
+            "alert": true
+          }
+        ],
+        "pad": 4
+      }
+    },
+    {
+      "line": 2,
+      "at": "such as",
+      "template": "list",
+      "props": {
+        "kicker": "What goes wrong",
+        "items": [
+          {
+            "label": "Chafed cables",
+            "say": "chafed cables"
+          },
+          {
+            "label": "Loose screws",
+            "say": "loose screws"
+          },
+          {
+            "label": "Equipment stops",
+            "say": "equipment that stops"
+          }
+        ]
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "Weak spot, October",
+        "title": "Uptime of one automated line",
+        "detail": "It fixes the battery to the car body"
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "The constraint",
+        "text": "Demand isn't holding this car back, line uptime is"
+      }
+    },
+    {
+      "line": 4,
+      "at": "If you supply",
+      "template": "headline",
+      "props": {
+        "kicker": "For planners",
+        "title": "Plan on the weekly output shown",
+        "detail": "For anyone supplying a production ramp-up"
+      }
+    },
+    {
+      "line": 4,
+      "at": "leave the order book",
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Leave the order book and the launch plan out of it"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}

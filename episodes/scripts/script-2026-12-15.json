@@ -1,0 +1,355 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "Production Ramp-Up: Volvo's EX60 Line Keeps Stopping",
+  "week": "2026-W51",
+  "run_date": "2026-12-15",
+  "brief_file": "news-brief-daily-2026-12-15.md",
+  "target_runtime_sec": 353,
+  "word_count": 955,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-12-15-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Volvo Cars has tens of thousands of orders for its electric E X sixty, and it can't build the car fast enough."
+        },
+        {
+          "speaker": "M",
+          "text": "Loose screws, chafed cables and equipment that stops. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-12-15-01",
+        "2026-12-15-02",
+        "2026-12-15-03"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, it's Tuesday the fifteenth of December, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "Today, Volvo's chief executive calls the situation critical, Nissan puts more than a billion dollars into its U S plants, and a coding agent writes its own scheduling algorithm."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2026-12-15-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Volvo Cars chief executive Håkan Samuelsson emailed staff on Friday to say the situation is critical. He pointed to weak autumn sales and to the troubled production of the E X sixty at Torslanda."
+        },
+        {
+          "speaker": "M",
+          "text": "On Monday he met thousands of employees by webcast. He describes hundreds of faults, such as chafed cables, loose screws and equipment that stops."
+        },
+        {
+          "speaker": "F",
+          "text": "There's a known weak point on the line. Back in October, Volvo pointed to the uptime of the automated equipment that fixes the battery to the car body."
+        },
+        {
+          "speaker": "M",
+          "text": "Volvo said then that it had forty thousand orders for the car. Automotive News reported in October that output was about two hundred cars a week, against a target of roughly two thousand, and Volvo hasn't confirmed those figures."
+        },
+        {
+          "speaker": "F",
+          "text": "The timing is bad for the wider business. Volvo's global sales fell seventeen percent in September to November, and the plant stops for Christmas from this Friday until the evening of the sixth of January."
+        },
+        {
+          "speaker": "M",
+          "text": "For this model, demand isn't the constraint, line uptime is. An order book tells you what customers want, and it says very little about what the line will pull next week."
+        },
+        {
+          "speaker": "F",
+          "text": "So if you supply parts for the E X sixty, plan your call-offs on the weekly output the plant has actually shown. Leave the order book and the original ramp curve out of it."
+        },
+        {
+          "speaker": "M",
+          "text": "The same goes for any launch in your own plan. Hold the next step up in volume until the line has run the current one steadily for a few weeks."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2026-12-15-02",
+        "2026-12-15-03",
+        "2026-12-15-04",
+        "2026-12-15-F1",
+        "2026-12-15-F2",
+        "2026-12-15-F3"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Nissan is investing one point four billion dollars in three U S plants, split roughly evenly between Tennessee and Canton, Mississippi. It expects to add about fifteen hundred jobs through twenty thirty."
+        },
+        {
+          "speaker": "M",
+          "text": "Canton becomes the hub for five S U Vs and trucks, starting with a new Xterra in the summer of twenty twenty-nine. That's the plant where Nissan had planned to build electric cars, before it dropped the idea."
+        },
+        {
+          "speaker": "F",
+          "text": "Tennessee will support the Rogue Hybrid and an Infiniti hybrid in twenty twenty-eight. Nissan says it wants its footprint to match customer demand, with more assembly done locally."
+        },
+        {
+          "speaker": "M",
+          "text": "Canton went from electric cars to V six and hybrid trucks within four years. If you're planning a plant investment, pay for flexibility first and lock in the product mix last."
+        },
+        {
+          "speaker": "F",
+          "text": "That's a fair rule for any site. Erik, the A I desk is yours."
+        },
+        {
+          "speaker": "M",
+          "text": "Nvidia has published a method that lets a coding agent run its own experiments and write a reusable planning algorithm on top of Nvidia's solver. The test was a classic one, deciding lot sizes and the production schedule together."
+        },
+        {
+          "speaker": "F",
+          "text": "The measure is the optimality gap, roughly how far a plan might be from the best one possible. With default settings, Nvidia says the average gap was about eighty-six percent."
+        },
+        {
+          "speaker": "M",
+          "text": "The agent's program brought it down to under one percent on four test cases it hadn't seen. It took about two and a half hours and thirty-two dollars of model usage."
+        },
+        {
+          "speaker": "F",
+          "text": "These are Nvidia's own tests, on a small problem with twenty items and ten periods. The company also warns that agents can get the bounds wrong, can overfit, and give different results from run to run."
+        },
+        {
+          "speaker": "M",
+          "text": "Fitting a solver to one plant's schedule used to be specialist work. If this holds on real data, the scarce skill becomes checking the agent's answer, so keep a set of old schedules aside to test it on."
+        },
+        {
+          "speaker": "F",
+          "text": "To Norway, and a supplier that stopped supplying. Norsk Hydro says its alumina refinery in Brazil, Alunorte, has had no contracted gas from its supplier CELBA since August."
+        },
+        {
+          "speaker": "M",
+          "text": "Alunorte is buying on the spot market instead. Hydro puts the extra cost at ninety to a hundred and ten million dollars for the first quarter of next year, with three quarters of that period's gas needs hedged."
+        },
+        {
+          "speaker": "F",
+          "text": "Alunorte is taking legal steps and says work on a new long-term supply deal is progressing, with no date given."
+        },
+        {
+          "speaker": "M",
+          "text": "A long-term contract protects your plan only while the supplier delivers. Take your biggest single-source energy or material contract, and put a price on the spot-market fallback before you need it."
+        },
+        {
+          "speaker": "F",
+          "text": "On the freight desk, the Rhine at Kaub slipped to two hundred and fourteen centimetres, still far above what barges need."
+        },
+        {
+          "speaker": "M",
+          "text": "U S container imports were up ten percent in November from a year earlier. And in the Red Sea, the Houthis have called for Saudi Arabia's Jeddah port to be evacuated, though no closure is reported."
+        }
+      ]
+    },
+    {
+      "id": "quick_hits",
+      "type": "speech",
+      "items": [
+        "2026-12-15-05",
+        "2026-12-15-06",
+        "2026-12-15-E2"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "A new preprint, not yet peer reviewed, teaches a replenishment algorithm which past order caused which stockout. In simulations with a single item, it learned with almost three times fewer interactions than a standard method."
+        },
+        {
+          "speaker": "F",
+          "text": "Swedish industrial group Atlas Copco has taken its internet-facing applications offline after a cyber incident. If you order parts or service through its portal, confirm open orders by phone or email today."
+        },
+        {
+          "speaker": "M",
+          "text": "And next Monday, Swedish industry's employers and unions exchange their formal wage demands. That's your first real input for twenty twenty-seven labour costs and strike risk in Sweden."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-12-15-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Tuesday."
+        },
+        {
+          "speaker": "M",
+          "text": "We're back tomorrow morning, with the next round of planning news."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "Volvo EX60: 40,000 Orders and a Line That Keeps Stopping",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "Volvo can't build its electric E X sixty fast enough."
+      },
+      {
+        "speaker": "M",
+        "text": "In October, the company said it had forty thousand orders for the car. Now its chief executive has told staff the situation is critical."
+      },
+      {
+        "speaker": "F",
+        "text": "He describes hundreds of faults at the Torslanda plant, such as chafed cables, loose screws and equipment that stops."
+      },
+      {
+        "speaker": "M",
+        "text": "In October, Volvo pointed to one weak spot, the uptime of the automated line that fixes the battery to the car body."
+      },
+      {
+        "speaker": "F",
+        "text": "So demand for this car isn't the constraint, line uptime is. If you supply a production ramp-up, plan on the weekly output the plant has actually shown, and leave the order book and the launch plan out of it."
+      },
+      {
+        "speaker": "M",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "Volvo's EX60 production ramp-up is stuck: the company reported 40,000 orders in October, and its CEO now calls the situation critical. He describes hundreds of faults at Torslanda, from chafed cables to loose screws. Suppliers should plan on the weekly output the plant has shown. Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "productionplanning",
+      "volvo",
+      "ex60",
+      "automotive"
+    ]
+  },
+  "linkedin": {
+    "page_post": "Volvo has 40,000 orders for the EX60 and a line that keeps stopping. Suppliers can't plan on the order book.\n\nVolvo Cars CEO Håkan Samuelsson told staff on Friday that the situation is critical. He describes hundreds of faults in EX60 production at Torslanda, from chafed cables to loose screws. The 40,000 orders are Volvo's own figure from October.\n\nIf you supply a ramp-up like this, set call-offs on the weekly output the plant has shown. Move to the next volume step once the line has held the current one.\n\nAlso on today's desk:\nNissan is investing $1.4bn in three US plants, and Canton, once meant for EVs, becomes a hub for trucks and SUVs.\nNorsk Hydro expects $90m to $110m of extra gas cost in one quarter because a contracted supplier in Brazil stopped delivering.\n\nWhat do you plan call-offs on when a customer's ramp-up slips: orders, forecast or actual output?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #productionplanning #automotive",
+    "tags": [
+      "Volvo Cars",
+      "Nissan",
+      "Norsk Hydro"
+    ]
+  },
+  "show_notes": {
+    "summary": "Production ramp-up trouble at Volvo Cars: the CEO calls the situation critical as faults and line stops hold back the electric EX60 at Torslanda. Also: Nissan's $1.4bn for flexible US plants, Nvidia's test of a coding agent that writes lot-sizing and scheduling algorithms, Norsk Hydro's extra gas cost after a supplier stopped delivering, a preprint on replenishment, Atlas Copco's cyber incident, Sweden's wage round and the freight desk.",
+    "sources": [
+      {
+        "title": "Motor-Magasinet: Håkan Samuelsson, det är hundratals fel",
+        "url": "https://www.motormagasinet.se/article/view/1262091/hakan_samuelsson_det_ar_hundratals_fel"
+      },
+      {
+        "title": "Tidningen Näringslivet: Volvo Cars om mötet, inga nya varsel",
+        "url": "https://tn.se/arbetsmarknad/50495/volvo-cars-om-motet-inga-nya-varsel"
+      },
+      {
+        "title": "Carup: Volvo, situationen är kritisk",
+        "url": "https://carup.se/volvo-kallar-till-akut-krismote-situationen-ar-kritisk/"
+      },
+      {
+        "title": "Boosted: Volvo on sales and the Christmas stop at its Swedish plant",
+        "url": "https://www.boosted.dk/bilbranchen/volvo-afviser-lukning-af-svensk-bilfabrik/"
+      },
+      {
+        "title": "AutoNext: Volvo EX60 production delay at Torslanda",
+        "url": "https://www.autonext.co/news/volvo-ex60-production-delay-torslanda"
+      },
+      {
+        "title": "Manufacturing Mag: Volvo's EX60 ramp",
+        "url": "https://www.manufacturingmag.com/article/volvos-ex60-ramp-is-a-warning-on-megacasting-risk"
+      },
+      {
+        "title": "WardsAuto: Nissan invests $1.4B in US-made hybrids, next-gen SUVs",
+        "url": "https://www.wardsauto.com/news/nissan-invests-14b-in-us-made-hybrids-next-gen-suvs/877095/"
+      },
+      {
+        "title": "Reuters via Yahoo Finance: Japan's Nissan to invest $1.4 billion",
+        "url": "https://uk.finance.yahoo.com/news/japans-nissan-invest-1-4-183505633.html"
+      },
+      {
+        "title": "Manufacturing Dive: Nissan invests $1.4B in US-made hybrids, next-gen SUVs",
+        "url": "https://www.manufacturingdive.com/news/nissan-invests-14b-in-us-made-hybrids-next-gen-suvs/877123/"
+      },
+      {
+        "title": "NVIDIA Technical Blog: Discover reusable MIP algorithms with coding agents and cuOpt",
+        "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt"
+      },
+      {
+        "title": "Norsk Hydro: Update on Alunorte gas supply",
+        "url": "https://www.globenewswire.com/news-release/2026/12/14/3420985/0/en/norsk-hydro-update-on-alunorte-gas-supply.html"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "DC Velocity: US container imports posted second-highest November on record",
+        "url": "https://www.dcvelocity.com/transportation/maritime-ocean/ports/u-s-container-imports-posted-second-highest-november-on-record"
+      },
+      {
+        "title": "Middle East Monitor: Houthis call for immediate evacuation of Saudi Arabia's Jeddah port",
+        "url": "https://www.middleeastmonitor.com/20261214-houthis-call-for-immediate-evacuation-of-saudi-arabias-jeddah-port/"
+      },
+      {
+        "title": "arXiv 2612.20187: preprint on learning-based replenishment with long lead times",
+        "url": "https://arxiv.org/abs/2612.20187v1"
+      },
+      {
+        "title": "Atlas Copco Group: press release on cyber security incident",
+        "url": "https://www.atlascopcogroup.com/en/media/press-releases/2026/20261214-cyber"
+      },
+      {
+        "title": "Cooling Post: Atlas Copco under cyber attack",
+        "url": "https://www.coolingpost.com/world-news/atlas-copco-under-cyber-attack/"
+      },
+      {
+        "title": "Teknikföretagen: Industrins avtalskrav 21 december",
+        "url": "https://via.tt.se/pressmeddelande/4686989/pressinbjudan-industrins-avtalskrav-21-december?lang=sv"
+      }
+    ]
+  }
+}
