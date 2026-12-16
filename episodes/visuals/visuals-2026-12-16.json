@@ -1,0 +1,129 @@
+{
+  "stem": "2026-12-16",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Jeep inventory",
+        "title": "Jeep is sitting on 180 days of stock"
+      }
+    },
+    {
+      "line": 1,
+      "template": "stat",
+      "props": {
+        "kicker": "Jeep, end of November",
+        "value": 180,
+        "label": "days of supply",
+        "source": "Cox Automotive"
+      }
+    },
+    {
+      "line": 1,
+      "at": "the industry average",
+      "template": "bars",
+      "props": {
+        "title": "Days of supply, end of November",
+        "items": [
+          {
+            "label": "Jeep",
+            "value": 180,
+            "highlight": true
+          },
+          {
+            "label": "Industry average",
+            "value": 92
+          }
+        ],
+        "source": "Cox Automotive"
+      }
+    },
+    {
+      "line": 2,
+      "template": "headline",
+      "props": {
+        "kicker": "Stellantis",
+        "title": "All nine North American plants will pause",
+        "detail": "Assembly plants, first quarter of 2027"
+      }
+    },
+    {
+      "line": 2,
+      "at": "nine of its",
+      "template": "stat",
+      "props": {
+        "kicker": "Stellantis, North America",
+        "value": 9,
+        "label": "assembly plants pausing",
+        "source": "CBS News Detroit"
+      }
+    },
+    {
+      "line": 2,
+      "at": "starting the week",
+      "template": "headline",
+      "props": {
+        "kicker": "First stops",
+        "title": "Starting the week of 4 January"
+      }
+    },
+    {
+      "line": 3,
+      "template": "bars",
+      "props": {
+        "title": "Planned stop, weeks",
+        "items": [
+          {
+            "label": "Sterling Heights",
+            "value": 1
+          },
+          {
+            "label": "Detroit Mack",
+            "value": 6
+          },
+          {
+            "label": "Windsor, Ontario",
+            "value": 8,
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "line": 4,
+      "template": "headline",
+      "props": {
+        "kicker": "For suppliers",
+        "title": "One flat forecast cut won't work"
+      }
+    },
+    {
+      "line": 4,
+      "at": "Redo your January",
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Redo January to March call-offs plant by plant"
+      }
+    },
+    {
+      "line": 4,
+      "at": "because a one-week",
+      "template": "headline",
+      "props": {
+        "kicker": "One week or eight",
+        "title": "Different stock and staffing plans"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
