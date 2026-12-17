@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-17 03:12 UTC
-71 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2026-12-17 08:50 UTC
+69 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 147, freight 37, management 26, companies 20
+Items per lane: planning 138, freight 39, management 19, companies 17
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -12,6 +12,12 @@ Items per lane: planning 147, freight 37, management 26, companies 20
   Going digital doesn’t always make for better procurement. In some cases, it creates dependencies that businesses do not fully...
 - 2026-12-11 08:00 | Three Documents to Get From a Chinese Factory Before You Pay a Deposit | https://www.supplychainbrain.com/blogs/think-tank/article/16425357/three-documents-to-get-from-a-chinese-factory-before-you-pay-a-deposit [planning terms]
   Three documents tell you most of what you need to know before a deposit leaves the account.
+- 2026-12-17 08:23 | U.K. Serious Fraud Office Arrest Two for Fraud Against Delivery Drivers | https://www.supplychainbrain.com/logistics/last-mile-delivery/article/16581806/uk-serious-fraud-office-arrest-two-for-fraud-against-delivery-drivers
+  The accusation is that senior executives deliberately categorized parcels incorrectly so that drivers got paid less than they...
+- 2026-12-17 08:00 | 2027 Could Be a Year of Reckoning for Global Supply Chains | https://www.supplychainbrain.com/scb-feature/article/16581721/2027-could-be-a-year-of-reckoning-for-global-supply-chains
+  For businesses that spent much of 2026 navigating a world of uncertainty, some long-awaited answers could finally be on the horizon...
+- 2026-12-17 08:00 | Does Your Property Tax Bill Include Non-Taxable Intangibles? | https://www.supplychainbrain.com/blogs/think-tank/blog/16581819/does-your-property-tax-bill-include-nontaxable-intangibles
+  Not every asset will yield a result, but those that do may produce defensible savings backed by documentation that can withstand...
 - 2026-12-16 19:30 | Australia’s Woolworths’ Online Services Suspended Until 2027 | https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16581773/australias-woolworths-online-services-suspended-until-2027
   Two December cyber-attacks have affected the high street giant’s customer-facing websites as well as systems used to coordinate...
 - 2026-12-16 17:27 | Dave’s ‘Killer’ Bread Pulled from Shelves | https://www.supplychainbrain.com/industries/food-beverage/article/16581731/daves-killer-bread-pulled-from-shelves
@@ -40,12 +46,6 @@ Items per lane: planning 147, freight 37, management 26, companies 20
   Dubbed the 'Promoting Resilient Supply Chains Act,' the bill would establish a federal supply chain working group led by the Commerce...
 - 2026-12-15 08:00 | BP to Sell Off Remaining North Sea Assets | https://www.supplychainbrain.com/industries/chemicals-energy/article/16581438/bp-to-sell-off-remaining-north-sea-assets
   BP first started operating in the North Sea in the 1960s, but has since turned its attention elsewhere as the region's oil reserves...
-- 2026-12-14 19:51 | EU Sanctions Iran in Response to Supermarket Cyberattacks | https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16581407/eu-sanctions-iran-in-response-to-supermarket-cyberattacks
-  The sanctions will freeze assets held within the EU by certain Iran Revolutionary Guard commanders, as well as by the leaders...
-- 2026-12-14 17:27 | India and Canada Agree to Gut Bilateral Tariffs | https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581367/india-and-canada-agree-to-gut-bilateral-tariffs
-  Canada has been actively seeking improved trading relationships with nations other than the U.S.
-- 2026-12-14 14:25 | China Summons GM, Other U.S. Automakers over Connected-Vehicle Security Bill | https://www.supplychainbrain.com/industries/automotive/article/16581316/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill
-  The bill would effectively bar Chinese cars from the lucrative U.S. market until at least 2042.
 
 ## SCMR
 - 2026-12-10 15:27 | First Shift: EU sourcing rules and U.S. import pressure ramps up | https://www.scmr.com/article/first-shift-eu-sourcing-rules-and-u.s-import-pressure-ramps-up [planning terms]
@@ -161,16 +161,24 @@ Items per lane: planning 147, freight 37, management 26, companies 20
   As operational applications consume increasingly continuous information, the ability to distinguish event time, reporting time and decision time becomes an essential enterprise capability. The post Your Enterprise Software Knows What Happened. Does It Know When the Information Was True? appeared first on Logistics Viewpoints .
 
 ## SCM.dk
+- 2026-12-17 08:14 | Dokumenterede resultater og nye muligheder med AI i lagerstyringen | https://www.scm.dk/dokumenterede-resultater-og-nye-muligheder-med-ai-i-lagerstyringen [planning terms]
+  Danske og internationale virksomheder har allerede opnået markante resultater med specialiseret lageroptimering. Generativ AI åbner nu nye muligheder for at bygge videre på disse resultater med løsninger, der er skræddersyet til den enkelte virksomheds behov.
 - 2026-12-16 11:00 | ESG i forsyningskæden er sprællevende – der er blot mindre larm | https://www.scm.dk/esg-i-forsyningskaeden-er-spraellevende-der-er-blot-mindre-larm [planning terms]
   83 procent prioriterer bæredygtighed højt, og 59 procent melder om stigende engagement på trods af stor politisk modstand. Det er konklusionen på MIT’s store årlige undersøgelse af ESG i supply chain. En anden undersøgelse konkluderer, at der er en tendens til, at ’handle mere og tale mindre’.
 - 2026-12-16 08:00 | Peak Technologies og Lyngsoe går sammen om at skabe realtidsoverblik i komplekse forsyningskæder | https://www.scm.dk/peak-technologies-europe-og-lyngsoe-gar-sammen-om-at-skabe-realtidsoverblik-i-komplekse-forsyningskaeder [planning terms]
   Samarbejdet kombinerer Peak Technologies’ ekspertise inden for hardware, integration og nøglefærdige projekter med Lyngsoe LIVE og Lyngsoes driftstjenester. Det hjælper kunderne med at omsætte data indsamlet i realtid til bedre overblik og styring af driften
+- 2026-12-17 08:30 | To nye robotkolleger fortjener en ordentlig introduktion | https://www.scm.dk/to-nye-robotkolleger-fortjener-en-ordentlig-introduktion
+  Bispebjerg til administratortræning i AGILOX ONE hos os.
+- 2026-12-17 07:51 | Körber og Infios aftaler overdragelse af Global Solutions-forretningen og skærper det strategiske fokus for begge virksomheder | https://www.scm.dk/korber-og-infios-aftaler-overdragelse-af-global-solutions-forretningen-og-skaerper-det-strategiske-fokus-for-begge-virksomheder
+  Hamborg, Tyskland / Minneapolis, USA, 16. december 2026 - Den internationale teknologivirksomhed Körber og Infios, en global softwarevirksomhed og joint venture mellem Körber og KKR, har underskrevet en bindende aftale om, at Körber overtager Infios' Global Solutions-forretning. Forretningen bliver integreret i Körbers forretningsområde Supply Chain. Transaktionen positionerer begge virksomheder…
+- 2026-12-17 07:03 | En julegave til dit 2027 budget 🎁 | https://www.scm.dk/en-julegave-til-dit-2027-budget
+  Brian Rasmussen undgik en regning på mindst 250.000 kroner i opgradering af gamle trucks
+- 2026-12-17 07:00 | Erhvervsstyrelsen skal håndhæve EU’s forbud mod tvangsarbejde | https://www.scm.dk/erhvervsstyrelsen-skal-handhaeve-eus-forbud-mod-tvangsarbejde
+  Fra 14. december 2027 forbyder EU salg og eksport af produkter fremstillet helt eller delvist ved tvangsarbejde. I Danmark bliver tilsynet rettet mod de største risici i forsyningskæderne.
 - 2026-12-16 11:24 | Nyt webinar gør dig klar til batteripasset | https://www.scm.dk/nyt-webinar-gor-dig-klar-til-batteripasset
   Allerede fra den 18. februar 2027 stiller EU's batteriforordning krav om QR-mærkning af batterier og digitale batteripas for udvalgte batterityper. Er du klar? Kom med på et webinar med Syntakk og GS1 Denmark.
 - 2026-12-16 11:00 | Sen dialog og lange godkendelser bremser forsvarsleverandører | https://www.scm.dk/sen-dialog-og-lange-godkendelser-bremser-forsvarsleverandorer
   En rapport blandt 92 virksomheder peger på, at sene udbudsdialoger og lange godkendelser gør det sværere for nye leverandører at komme ind på forsvarsmarkedet.
-- 2026-12-16 10:31 | Har du styr på dine skjulte driftsomkostninger? | https://www.scm.dk/har-du-styr-pa-dine-skjulte-driftsomkostninger
-  Den Usynlige Faktura" - superskurken i din drift
 - 2026-12-16 07:00 | Danske leverandører venter i gennemsnit 61 dage på betaling | https://www.scm.dk/danske-leverandorer-venter-i-gennemsnit-61-dage-pa-betaling
   Seks ud af ti adspurgte danske virksomheder har accepteret længere betalingsfrister, end de ønskede, af hensyn til kundeforholdet. SMVdanmark vil have et loft på 30 dage.
 - 2026-12-16 06:59 | Rigtige priser på hylden, hver gang: SPAR Rørvig går digitalt fra start | https://www.scm.dk/rigtige-priser-pa-hylden-hver-gang-spar-rorvig-gar-digitalt-fra-start
@@ -193,14 +201,6 @@ Items per lane: planning 147, freight 37, management 26, companies 20
   Maersk-ejede APM Terminals og tyske Eurogate har fået de sidste nødvendige godkendelser til en omfattende modernisering af deres fælles containerterminal i Bremerhaven. Investeringen på omkring 7,5 milliarder kroner skal øge kapaciteten med en tredjedel og gøre terminaldriften fuldt elektrisk.
 - 2026-12-14 11:07 | DFDS vokser på fragt i Middelhavet | https://www.scm.dk/dfds-vokser-pa-fragt-i-middelhavet
   DFDS kunne i november notere en mindre fremgang på fragtmængderne i Middelhavet, sammenlignet med samme måned sidste år. Fremgangen var drevet af, at længere ventetid ved grænserne i Tyrkiet flyttede transport fra vej til færge,
-- 2026-12-14 11:00 | Robot fra Odense plukker varer direkte fra AutoStore-kasser | https://www.scm.dk/robot-fra-odense-plukker-varer-direkte-fra-autostore-kasser
-  ARLOG automatiserer varepluk ved porten på AutoStore og andre automatiske lagre. Løsningen er i daglig drift på danske lagre og tilbydes også til lagre med ét skift.
-- 2026-12-14 07:06 | Din guide til pakkemaskiner: Byg din egen pakkeproces | https://www.scm.dk/din-guide-til-pakkemaskiner-byg-din-egen-pakkeproces
-  I maskinguiden gennemgår vi de mest almindelige pakkemaskiner, og de flaskehalse de løser.
-- 2026-12-14 07:00 | IoT-udstyr kan kræve udskiftning før tid af sikkerhedshensyn | https://www.scm.dk/iot-udstyr-kan-kraeve-udskiftning-for-tid-af-sikkerhedshensyn
-  Overgangen til kvantesikker kryptering kan forkorte levetiden for elmålere, ladestandere og industrielle styringsenheder. For indkøbere gør det muligheden for at opdatere udstyret til et vigtigt krav.
-- 2026-12-14 06:00 | Top 5 mest læste artikler i 2026: Fra EU’s fortrydelsesknap til lagerrobotter | https://www.scm.dk/top-5-mest-laeste-artikler-i-2026-fra-eus-fortrydelsesknap-til-lagerrobotter
-  Hvad sker der på lageret, når en kunde klikker på »fortryd«? Og hvor længe skal der egentlig være ekstra ressourcer på lageret og hos transportørerne efter Black Friday? Det var nogle af de spørgsmål, der trak flest læsere til nShifts artikler på SCM.dk i 2026. Her er årets fem mest læste artikler fra nShift:
 
 ## SC Effect
 - no date | Körber Acquires the Global Solutions Business from Infios | https://sceffect.se/en/korber-koper-verksamheten-global-solutions-av-infios/
@@ -228,7 +228,7 @@ Items per lane: planning 147, freight 37, management 26, companies 20
 (nothing in the window)
 
 ## BME
-- 2026-12-16 00:00 | 16.12.2026 Vom Balkan bis ASEAN: Global Sourcing mit dem BME im Jahr 2027 Mit mehr als 9.000 B2B-Gesprächen seit 2015, Beschaffungsmärkten in Südostasien, Europa und Indien sowie Lieferantenkontakten in weit über 30 Ländern sind die Matchmaking-Veranstaltungen des BME für mittelständische… | https://www.bme.de/news/vom-balkan-bis-asean-global-sourcing-mit-dem-bme-im-jahr-2027/ [planning terms]
+- 2026-12-17 00:00 | 17.12.2026 Vom Balkan bis ASEAN: Global Sourcing mit dem BME im Jahr 2027 Mit mehr als 9.000 B2B-Gesprächen seit 2015, Beschaffungsmärkten in Südostasien, Europa und Indien sowie Lieferantenkontakten in weit über 30 Ländern sind die Matchmaking-Veranstaltungen des BME für mittelständische… | https://www.bme.de/news/vom-balkan-bis-asean-global-sourcing-mit-dem-bme-im-jahr-2027/ [planning terms]
   Mit mehr als 9.000 B2B-Gesprächen seit 2015, Beschaffungsmärkten in Südostasien, Europa und Indien sowie Lieferantenkontakten in weit über 30 Ländern sind die Matchmaking-Veranstaltungen des BME für mittelständische Unternehmen und Konzerne gleichermaßen zu einem festen Bestandteil ihrer… Auch 2027 unterstützt der BME deutsche Unternehmen dabei, unterschiedliche Beschaffungsregionen zu erschließen. Die Veranstaltungen sind gezielt und effizient gestaltet, damit Einkaufsverantwortliche bei…
 - 2026-12-10 00:00 | 10.12.2026 Sourcing in Indien: Neue Lieferanten und Chancen für den Einkauf Vom Marktüberblick im kostenfreien Webinar bis zu passgenau vorbereiteten B2B-Gesprächen mit qualifizierten indischen Lieferanten. | https://www.bme.de/news/sourcing-in-indien-finden-sie-lieferanten-die-zu-ihrem-bedarf-passen/ [planning terms]
   Vom Marktüberblick im kostenfreien Webinar bis zu passgenau vorbereiteten B2B-Gesprächen mit qualifizierten indischen Lieferanten. Globale Lieferketten brauchen heute mehr als günstige Preise: Entscheidend sind belastbare Alternativen, technische Kompetenz und ein strukturierter Zugang zu neuen Liefermärkten. Indien gewinnt dabei für deutsche Einkaufsorganisationen deutlich an Bedeutung. Wachsende industrielle Kapazitäten, wettbewerbsfähige Kostenstrukturen sowie steigende…
@@ -250,26 +250,21 @@ Items per lane: planning 147, freight 37, management 26, companies 20
   Die dritte Ausgabe der BVL Supply Chain CX als Leitevent für Logistik und Supply Chain-Management im Estrel Berlin ist erfolgreich gelaufen. Rund 1.800 Teilnehmende erlebten an zwei Veranstaltungstagen über 160 Speaker und eine ausgebuchte Expo-Area mit rund 130 Ausstellern und Partnern. Netzwerkmöglichkeiten, viele Mitmachaktionen und Karaoke rundeten das Angebot ab. Das traditionelle Highlight…
 
 ## produktion.de
-- no date | Facturee - Smarte Beschaffung von Zeichnungsteilen | https://www.produktion.de/smarte-beschaffung-von-zeichnungsteilen-by-facturee [planning terms]
-- no date | Sicherheitspolitische Zeitenwende und Industrie Resiliente Defence-Lieferketten: Wie der europäische Maschinenbau die Rüstungsproduktion skaliert Stefan Weinzierl 11. Dezember 2026 | https://www.produktion.de/ruestung-aerospace/resiliente-defence-lieferketten-wie-der-europaeische-maschinenbau-die-ruestungsproduktion-skaliert/2771402 [planning terms]
-- no date | Konjunkturausblick für den Standort Deutschland Deutsche Wirtschaft 2027: Zwischen 1,0 Prozent Wachstum, Reformstau und KI-Chance Nach dem überraschenden Plus von 2026 steht die deutsche Wirtschaft 2027 vor der Bewährungsprobe: 1,0 Prozent Wachstum treffen auf 3,3 Prozent Inflation, Reformstau und… | https://www.produktion.de/wirtschaft/deutsche-wirtschaft-2027-zwischen-10-prozent-wachstum-reformstau-und-ki-chance/2783850 [planning terms]
-- no date | Tarifkonflikt bei Volkswagen VW-Tarifstreit eskaliert: Warnstreiks drohen – Werke plötzlich auf dem Verhandlungstisch Eskalation im VW-Tarifstreit: Nach der zweiten Verhandlungsrunde in Zwickau steuern Volkswagen und die IG Metall auf Warnstreiks zu. Während VW massive Einschnitte fordert, steht… | https://www.produktion.de/wirtschaft/vw-tarifstreit-eskaliert-warnstreiks-drohen-werke-ploetzlich-auf-dem-verhandlungstisch/2783869
-- no date | Autonome Montageversorgung Trolley Move automatisiert die Montageversorgung Neura Mobile Robots hat die Serienfertigung des Trolley Move gestartet. Der autonome Transportroboter übernimmt die Montageversorgung mit Bodenrollern. Er navigiert per digitaler Hallenkarte und trägt bis zu 260 Kilogramm.… | https://www.produktion.de/technik/trolley-move-automatisiert-die-montageversorgung/2782829
-- no date | Sponsored Betriebsmittelbau Reinraum-Lösungen und Intralogistik für die Pharmaindustrie Verbinden Sie mit den modularen Betriebsmitteln von item eine flexible Gestaltung mit der Erfüllung hoher Branchenstandards. item Redaktion 8. Dezember 2026 | https://www.produktion.de/technik/reinraum-loesungen-und-intralogistik-fuer-die-pharmaindustrie/2780368
-- no date | Luft- und Raumfahrt | Fertigung & Kapazitäten Airbus baut Werk in Kinston aus: 365.000 Quadratfuß mehr Fläche und 300 neue Jobs für den A350 Ein Jahr nach Betriebsstart erweitert Airbus das Werk in Kinston um 365.000 Quadratfuß, schafft 300 neue Vollzeitstellen und treibt den Hochlauf des… | https://www.produktion.de/ruestung-aerospace/airbus-baut-werk-in-kinston-aus-365000-quadratfuss-mehr-flaeche-und-300-neue-jobs-fuer-den-a350/2783891
-- no date | Industry Insights: Podcast mit DMG Mori DMG Mori: Irene Bader über die Zukunft der Industrie Deutschland bleibt für DMG Mori ein wichtiger Produktions- und Entwicklungsstandort. Im Podcast Industry Insights spricht Vorständin Dr. Irene Bader unter anderem über Wettbewerbsfähigkeit, Automatisierung… | https://www.produktion.de/mediathek/dmg-mori-irene-bader-ueber-die-zukunft-der-industrie/2752180
+(failed: https://www.produktion.de/rss: HTTPError: 403 Client Error: Forbidden for url: https://www.produktion.de/rss; https://www.produktion.de/: HTTPError: 403 Client Error: Forbidden for url: https://www.produktion.de/)
 
 ## Ny Teknik
-- no date | ANALYS ”Efter krismötet: Hur mycket Volvo har Volvo råd att vara?” Felix Björklund: I Kina och USA sviker kunderna och där det finns köpare hackar produktionen. Problemen blottar en svaghet som var lätt att missa när Volvo slog rekord. | https://www.nyteknik.se/kroenikor/efter-krismoetet-hur-mycket-volvo-har-volvo-rad-att-vara/4522737
+(failed: https://www.nyteknik.se/rss: HTTPError: 403 Client Error: Forbidden for url: https://www.nyteknik.se/rss; https://www.nyteknik.se/: HTTPError: 403 Client Error: Forbidden for url: https://www.nyteknik.se/)
 
 ## Dagens Industri
-- 2026-12-16 16:58 | Gäller att Geely slantar upp | https://www.di.se/analys/galler-att-geely-slantar-upp/
-  Volvo Cars försäljning av fabriker är högst rimlig eftersom bolaget dras med kraftig överkapacitet. Geely måste dock betala bra så att inte Volvo Cars redan sura minoritet blir ännu surare.
+- 2026-12-17 08:24 | Klassiska bolaget byter namn: ”Nästa kapitel” | https://www.di.se/live/klassiska-bolaget-byter-namn-nasta-kapitel/
+  Ett av börsens mest klassiska namn överges när fordonsunderleverantören Bulten byter namn till Nodevik.
 
 ## MIT Sloan Management Review
 (nothing in the window)
 
 ## arXiv (planning and OR preprints)
+- 2026-12-16 17:11 | PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination | https://arxiv.org/abs/2612.26977v1 [planning terms]
+  Neural approaches to shop scheduling, especially those handling multiple problem variants, are gaining increasing attention. However, existing methods are only general at the framework level: they still train a separate model for each problem type. To address this limitation, we propose PAWM+, a plug-and-play universal world model that solves a wide range of shop scheduling problems with a single set of trained weights. First, we build the first world model for shop scheduling: on top of an existing base policy, it imagines the consequences of candidate actions in a latent space and grounds them in the exact scheduling environment, coupling virtual prediction with real simulation; this lends the base policy foresight and lets PAWM+ slot in as a plug-in. Second, we design a generalized disjunctive graph that unifies the operations, machines, and constraints of all problem types, so that one set of weights processes any problem type and size. Third, we introduce a relative comparator that weighs each candidate against the base action in the imagined future, letting virtual foresight steer real execution: PAWM+ departs from the base policy only when the imagined outcome is better. Extensive experiments on JSSP, FJSP, FFSP, and PFSP show that a single PAWM+ model outperforms dispatching rules and state-of-the-art neural models designed for specific variants across problem types, scales, and distributions. Furthermore, as a plug-in, PAWM+ enhances diverse neural schedulers…
 - 2026-12-16 08:44 | DiffuSchEd: Encoder-only Diffusion for Job Shop Scheduling in Latent Solution Space | https://arxiv.org/abs/2612.26156v1 [planning terms]
   The Job Shop Scheduling Problem (JSSP) is a classical combinatorial optimization task characterized by heavily coupled precedence and machine capacity constraints. While recent learning-based methods in scheduling follow either sequential construction or iterative improvement paradigms, they are typically implemented with decoder-only or encoder-decoder frameworks that interleave step-wise neural decisions with scheduling environment interactions, limiting efficient refinement of complete solutions. In this paper, we address this limitation by proposing DiffuSchEd for JSSP. We formalize its underlying encoder-only learning pipeline, which predicts complete solution representations in a latent solution space and maps them to feasible solution space through decoding. We instantiate this framework using the operation relations of a disjunctive graph and jointly design three interdependent components around this representation (solution encoding, decoding strategy, and training objective). For this instantiation, we adopt discrete diffusion with a denoiser parameterized by an edge-aware Transformer to progressively refine these representations over multiple inference steps. Across open benchmarks, DiffuSchEd consistently outperforms strong learning-based baselines and achieves state-of-the-art performance.
 - 2026-12-16 03:52 | Initial Inventory Decisions Without Demand History: An Empirical Study of Cross-Product Transfer | https://arxiv.org/abs/2612.25843v1 [planning terms]
@@ -333,8 +328,6 @@ Items per lane: planning 147, freight 37, management 26, companies 20
   Joint customers have a production-ready path to accelerate their migration programs.
 - 2026-12-09 09:00 | Techem Leverages SAP to Build Next-Generation AI-Powered Building Energy Intelligence Solutions | https://news.sap.com/2026/12/techem-sap-next-generation-ai-powered-building-energy-intelligence-solutions/
   WALLDORF — The European leader in building energy services will scale AI-driven innovation.
-- 2026-12-09 07:00 | Innovation Creates the Opportunity and Adoption Creates the Value: What’s New in SAP Services and Support | https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/
-  The Autonomous Enterprise creates new opportunities across SAP solutions. SAP Services and Support helps customers turn them into business outcomes.
 
 # Management, operations research and planning research sources
 
@@ -369,12 +362,7 @@ Items per lane: planning 147, freight 37, management 26, companies 20
 (nothing in the window)
 
 ## Consultancy.eu
-- 2026-12-09 05:05 | Joanne Berntsen on her journey into sustainable logistics and driving impact | https://www.consultancy.eu/news/14801/joanne-berntsen-on-her-journey-into-sustainable-logistics-and-driving-impact
-  After more than two years at AllChiefs, Joanne Berntsen has embarked on a new chapter within the consulting firm, moving from the Sustainable Workforce team to the Sustainable Logistics practice. We spoke with her about the transition, the challenges of decarbonising logistics, and how AllChiefs helps clients turn sustainability ambitions into measurable impact.
-- 2026-12-09 05:04 | European banks can transform their FINREP reporting through data automation | https://www.consultancy.eu/news/14804/european-banks-can-transform-their-finrep-reporting-through-data-automation
-  European banks are facing growing pressure to improve the quality, consistency, and efficiency of their regulatory reporting. A new white paper from Firm C outlines how financial institutions can transform their FINREP reporting processes through data-driven automation, without having to overhaul their existing IT infrastructure.
-- 2026-12-09 05:01 | VKG partners with OHROS Consulting Group to advance strategic asset management | https://www.consultancy.eu/news/14779/vkg-partners-with-ohros-consulting-group-to-advance-strategic-asset-management
-  Estonian industrial energy company VKG is working with OHROS Consulting Group to strengthen its asset management capabilities. The programme aims to improve operational efficiency, reliability and long-term resilience as the company navigates an evolving European energy landscape.
+(nothing in the window)
 
 ## CFO Dive
 (nothing in the window)
@@ -382,8 +370,6 @@ Items per lane: planning 147, freight 37, management 26, companies 20
 ## Industriemagazin
 - 2026-12-15 13:33 | Was Beschaffung heute leisten muss | https://industriemagazin.at/artikel/was-beschaffung-heute-leisten-muss/ [planning terms]
   45.000 Euro pro Jahr könnten Industrieunternehmen im Durchschnitt bei ihren Beschaffungsprozessen einsparen. Zu diesem Ergebnis kommt REXEL Austria mit einem eigens entwickelten Rechentool für „Total Cost of Ownership“, das nicht nur den Artikelpreis, sondern die Kosten des gesamten Beschaffungsprozesses betrachtet.
-- 2026-12-09 07:30 | Das Playbook für transparente Lieferketten | https://industriemagazin.at/logistik/supply-chain-planung/ [planning terms]
-  Kaum eine Sportart hat ein so umfangreiches Regelwerk wie American Football, und kaum eines ändert sich so oft. Was Lieferketten von Football lernen können.
 - 2026-12-15 10:02 | Stellantis: Wenn zu viele Autos die Werke zum Stillstand bringen | https://industriemagazin.at/automobil/stellantis-produktionsstopp-zu-hohe-fahrzeugbestaende/
   Stellantis will Anfang 2027 die Produktion an neun nordamerikanischen Standorten vorübergehend aussetzen. Die Fahrzeugbestände sind zu hoch, der Absatz schwächelt. Ausgerechnet jener Markt, auf dem der Autobauer seine milliardenschwere Wachstumsstrategie aufbaut, bereitet ihm nun Schwierigkeiten.
 - 2026-12-15 08:56 | Humanoide Roboter: Warum sie 2027 noch nicht das Lager erobern | https://industriemagazin.at/logistik/humanoide-roboter-logistik-marktreife-studien/
@@ -396,8 +382,7 @@ Items per lane: planning 147, freight 37, management 26, companies 20
   Batteriespeicher werden immer günstiger – doch ihre Lagerung wird aufwendiger und teurer. Lithium-Ionen-Batterien gelten als Gefahrgut, herkömmliche Lagerhallen stoßen an ihre Grenzen. In Oberösterreich hat SKE deshalb ein 20.000 Quadratmeter großes Speziallager errichtet. Doch der Branche steht noch eine weitere Aufgabe bevor: die Rücknahme all jener Batterien, die heute installiert werden.
 
 ## Placera (Swedish business news)
-- 2026-12-15 16:39 | Volvo Cars uppges vilja sälja fabriksdelar till Geelysfären | https://www.placera.se/nyheter/volvo-cars-uppges-vilja-salja-fabriksdelar-till-geelysfaren-2026-12-15 [planning terms]
-  Enligt uppgifterna arbetar styrelsen med att bilda ett samriskbolag med flera bolag inom Geelykoncernen. Fabriken ska fortsätta tillverka Volvobilar, men även bilar av andra Geelymärken. Ett liknande upplägg planeras för fabriken i kinesiska Chengdu. Försäljningen skulle innebära ett tillskott på miljardbelopp till Volvo Cars kassa och minska bolagets kostnadsbörda. Volvo Cars har varken…
+(nothing in the window)
 
 ## Teknikföretagen
 - 2026-12-15 05:30 | Skyhögt elpris lamslår industrin | https://via.tt.se/pressmeddelande/4689910/skyhogt-elpris-lamslar-industrin?lang=sv
@@ -416,10 +401,6 @@ Items per lane: planning 147, freight 37, management 26, companies 20
   Highlights: Dezember 2026 - Der Vorstand der DATRON AG (WKN A0V9LA), Anbieter von innovativen CNC Fräsmaschinen, Dosiermaschinen und Fräswerkzeugen mit Sitz in Ober-Ramstadt bei Darmstadt, hat heute eine Ersteinschätzung der Umsatz- und Ergebnisprognose für das Geschäftsjahr 2027 vorgenommen. Die Prognose sieht für den DATRON Konzern im Geschäftsjahr 2027 sowohl einen Umsatz als auch einen Auftragseingang in einer Spanne von EUR 77 Mio. Die Prognose beruht im Wesentlichen darauf, dass sich die gesamtwirtschaftliche Lage nicht eintrübt, die globalen Lieferketten trotz bekannter und gegebenenfalls neuer geopolitischer Risiken oder Verknappungen aufrechterhalten bleiben und die Materialpreisentwicklung von bezogenen Gütern und Rohmaterialien stabil bleibt. Die DATRON AG entwickelt, produziert und vertreibt innovative High-Speed-CNC-Fräsmaschinen, hochwertige Fräswerkzeuge sowie hochpräzise Dosiermaschinen. Die Fräs- und Dosierlösungen von DATRON zeichnen sich durch hohe Energieeffizienz, Qualität und Wirtschaftlichkeit aus. Das Unternehmen erwartet einen Umsatz sowie einen Auftragseingang zwischen 77 und 81 Millionen Euro. Diese Einschätzung setzt eine stabile gesamtwirtschaftliche Lage, funktionierende Lieferketten sowie konstante Materialpreise voraus.
 - 2026-12-16 09:21 | EQS-Adhoc: GRAMMER Aktiengesellschaft: GRAMMER AG passt Prognose für das operative EBIT im Geschäftsjahr 2026 an | https://www.finanznachrichten.de/nachrichten-2026-12/70400291-eqs-adhoc-grammer-aktiengesellschaft-grammer-ag-passt-prognose-fuer-das-operative-ebit-im-geschaeftsjahr-2026-an-022.htm [planning terms]
   Highlights: Dieser bleibt hinter den im Rahmen der Prognoseanpassung im Oktober getroffenen Erwartungen zurück, sodass die Anlaufkosten weiterhin deutlich über dem bislang prognostizierten Niveau liegen. Kundenbeiträge zur Kompensation gestiegener Kosten konnten nicht im erwarteten Umfang gesichert werden, entsprechende Gespräche werden… Kontakt: GRAMMER Aktiengesellschaft Katerina Koch Tel.: 09621 66 2222 investor-relations@grammer.com 16.12.2026 CET/CEST Die EQS Distributionsservices umfassen gesetzliche Meldepflichten, Corporate News/Finanznachrichten und Pressemitteilungen. Grund für die Anpassung ist eine schwächere Entwicklung im vierten Quartal, bedingt durch hohe Anlaufkosten neuer Projekte in der Region AMERICAS sowie nicht ausreichend gesicherte Kundenbeiträge.
-- 2026-12-15 17:03 | EQS-Adhoc: HELLA GmbH & Co. KGaA: Anpassung der Prognose für die Operating Income-Marge für das Geschäftsjahr 2026 | https://www.finanznachrichten.de/nachrichten-2026-12/70394685-eqs-adhoc-hella-gmbh-co-kgaa-anpassung-der-prognose-fuer-die-operating-income-marge-fuer-das-geschaeftsjahr-2026-022.htm [planning terms]
-  Highlights: Zurückzuführen ist dies erstens auf den deutlichen Anstieg der Materialkosten in den vergangenen Monaten, insbesondere für Elektronikbauteile, der bisher in einem geringer als erwarteten Umfang von Kunden erstattet wurde. Drittens führen komplexe Neuanläufe im Lichtsegment trotz laufender Verbesserungsmaßnahmen im Rahmen… FORVIA HELLA geht auf Grundlage der aktualisierten Bewertung davon aus, dass diese Effekte in ihrer Gesamtheit trotz intensiviertem Kostenmanagement und weiterer Gegenmaßnahmen nicht bis zum Jahresende ausgeglichen werden können. Gründe sind gestiegene Materialkosten für Elektronikbauteile, geringere Umsatzvolumina bei Serienprojekten (insbesondere in China) sowie Zusatzkosten durch komplexe Neuanläufe im Lichtsegment.
-- 2026-12-15 13:57 | EQS-Adhoc: Schulte-Schlagbaum AG: Schulte-Schlagbaum nimmt Jahresprognose zurück | https://www.finanznachrichten.de/nachrichten-2026-12/70392530-eqs-adhoc-schulte-schlagbaum-ag-schulte-schlagbaum-nimmt-jahresprognose-zurueck-022.htm [planning terms]
-  Highlights: Ursachen für die Korrektur sind ein deutlicher Umsatzrückgang im vierten Quartal aufgrund von Projektverschiebungen sowie steigende Energie- und Rohstoffpreise bei einer ohnehin angespannten Kostensituation.
 - 2026-12-16 15:09 | PTA-Adhoc: Biofrontera AG: Biofrontera AG hebt Liquiditätsprognose zum Jahresende 2026 an | https://www.finanznachrichten.de/nachrichten-2026-12/70404577-pta-adhoc-biofrontera-ag-biofrontera-ag-hebt-liquiditaetsprognose-zum-jahresende-2026-an-015.htm
   DJ PTA-Adhoc: Biofrontera AG: Biofrontera AG hebt Liquiditätsprognose zum Jahresende 2026 an Veröffentlichung von Insiderinformationen gemäß Artikel 17 MAR Schlagwort(e): Sonstiges Veröffentlichung einer Insiderinformation gemäß Artikel 17 der Marktmissbrauchsverordnung (MAR)
 
@@ -441,8 +422,6 @@ Items per lane: planning 147, freight 37, management 26, companies 20
 ## Atlas Copco
 - 2026-12-14 06:00 | Atlas Copco: Cyber security incident remediation actions have been activated | https://mfn.se/cis/a/atlas-copco/atlas-copco-cyber-security-incident-remediation-actions-have-been-activated-8e0c91ae
   Nacka, Sweden, December 14, 2026: An ongoing cyber security incident has been detected in Atlas Copco Group. Remediation actions have been activated. Relevant resources are working to mitigate the incident in order to regain complete integrity and functionality. As a part of the remediation actions, internet-facing applications are being temporarily disconnected. Once functionality and full…
-- 2026-12-09 07:30 | South Korean vacuum valve company has become part of Atlas Copco Group | https://mfn.se/cis/a/atlas-copco/south-korean-vacuum-valve-company-has-become-part-of-atlas-copco-group-02795ed6
-  Nacka, Sweden, December 9, 2026: It has previously been communicated that Novasen Co., Ltd. ("Novasen"), a South Korean company developing and manufacturing pressure control valves for the semiconductor and flat panel display industry, was to become part of Atlas Copco Group. The acquisition has now been finalized. Novasen is based in Busan, South Korea, and also has operations in China. The…
 
 ## Epiroc
 (nothing in the window)
@@ -454,8 +433,7 @@ Items per lane: planning 147, freight 37, management 26, companies 20
 (nothing in the window)
 
 ## Alfa Laval
-- 2026-12-09 07:00 | Alfa Laval delivers first product from its investment in electrolyzer and fuel cell technologies | https://mfn.se/cis/a/alfa-laval/alfa-laval-delivers-first-product-from-its-investment-in-electrolyzer-and-fuel-cell-technologies-796f6388
-  Highlights: With its optimized thermal and hydraulic performance, the new gas-to-gas heat exchanger Alfa Laval FBG100 is designed to manage that heat and help improve overall system efficiency. Alfa Laval FBG heat exchangers recover heat to reduce losses and improve efficiency in applications such as data centers. As a leading global provider of solutions in heat transfer, separation, and fluid handling, the company collaborates closely with many industries to optimize efficiency, reduce emissions and increase yields.
+(nothing in the window)
 
 ## Husqvarna
 (nothing in the window)
@@ -480,8 +458,7 @@ Items per lane: planning 147, freight 37, management 26, companies 20
 (nothing in the window)
 
 ## SCA
-- 2026-12-09 07:00 | SCA and Hector Rail extend partnership - strengthening timber rail transport in northern Sweden | https://mfn.se/cis/a/sca/sca-and-hector-rail-extend-partnership-strengthening-timber-rail-transport-in-northern-sweden-a4d429af
-  Highlights: "Rail is an important part of our industrial supply chain. A well-functioning rail system provides both capacity and flexibility in our wood supply, making it important to the competitiveness of our industries," says Magnus Wikström, Head of Industrial Supply at SCA. Among other things, new purpose-built wagons with increased load capacity and improved efficiency will be introduced. By combining efficient rail transport solutions with operational stability and flexibility, we help ensure reliable timber flows, adapt to changing transport needs and support a more efficient and sustainable supply chain," says Carsten Hinne, Group CEO of Hector Rail. Previous increases in volumes, driven by the development of SCA's industrial operations, have also required the gradual adaptation and expansion of transport capacity.
+(nothing in the window)
 
 ## Holmen
 (nothing in the window)
@@ -573,6 +550,8 @@ Items per lane: planning 147, freight 37, management 26, companies 20
 ## DC Velocity
 - 2026-12-14 15:04 | Inventory tops supply chain concerns in 2026 earnings calls | https://www.dcvelocity.com/logistics/inventory/inventory-tops-supply-chain-concerns-in-2026-earnings-calls [planning terms]
   Researchers at Cleo, a supply chain orchestration software company, have a theory: One of the best ways to identify what supply chain trends and issues are top of mind at major companies is to listen in on their earnings calls. What did the company learn after analyzing 286 earnings calls from January through mid-November 2026 ? For one thing, while tariffs are still top of mind, they are not as…
+- 2026-12-16 21:30 | Trucking industry fuels Wreaths Across America | https://www.dcvelocity.com/editorial/featured/trucking-industry-fuels-wreaths-across-america
+  A convoy of semi-trailer trucks loaded with Christmas wreaths is making its way to Arlington National Cemetery this week as part of Wreaths Across America Day, an annual event sponsored by the Maine-based non-profit group Wreaths Across America (WAA). This Saturday, volunteers will place wreaths on the graves of soldiers buried in Arlington as well as at cemeteries and memorials nationwide,…
 - 2026-12-16 17:17 | Closing the gap on shipping charges | https://www.dcvelocity.com/closing-the-gap-on-shipping-charges
   Shipping operations at Safeware Inc. , a national distributor of safety, security, and emergency response products serving government, industrial, and first-responder organizations, appeared to be running smoothly a few years back. Packages moved down the line, labels printed on demand, and orders left the warehouse on schedule. But beneath that efficiency was a costly blind spot. The cause? The…
 - 2026-12-15 22:30 | Gartner: geopolitical risks threaten warehouse robotics investments | https://www.dcvelocity.com/transportation/regulation-government/gartner-geopolitical-risks-threaten-warehouse-robotics-investments
@@ -581,8 +560,6 @@ Items per lane: planning 147, freight 37, management 26, companies 20
   Boston Dynamics today said its “Spot” model of four-legged robotic dog could soon be carrying packages to customers’ doorsteps, thanks to a partnership with parcel delivery platform Veho. The two companies will integrate the Spot robots into Veho’s delivery network, working alongside driver partners to autonomously deliver packages from the vehicle to the doorstep. Testing of that plan has…
 - 2026-12-15 21:47 | ASCM releases list of top 10 trends in supply chain | https://www.dcvelocity.com/supply-chain/other-services/supply-chain-strategy/ascm-releases-list-of-top-10-trends-in-supply-chain
   Industry leaders are facing a unique dual challenge, as they are pinned between two powerful trends—first, persistent geopolitical fragmentation and trade volatility; and second, rapid, transformative technology adoption. That assessment comes from the Association for Supply Chain Management (ASCM), which today released its “2027 Top 10 Trends in Supply Chain” report. According to ASCM, its…
-- 2026-12-15 21:46 | Healthcare software firm Tecsys to be acquired by private equity firm for $622 million | https://www.dcvelocity.com/technology/supply-chain-it/healthcare-software-firm-tecsys-to-be-acquired-by-private-equity-firm-for-622-million
-  The Canadian supply chain management software vendor Tecsys has agreed to be acquired by a Texas private equity firm for about $622 million , and to leverage that support to expand its position in the healthcare supply chain ecosystem through product innovation and potential future acquisitions of its own. The Austin, Texas-based financial firm, Haveli Investments L.P. , said that it plans to…
 
 ## Sea-Intelligence
 - 2026-12-16 14:51 | Oct 2026 Asia Reliability Improves to 34.3% | https://www.sea-intelligence.com/press-room/429-oct-2026-asia-reliability-improves-to-34-3
@@ -603,44 +580,43 @@ Items per lane: planning 147, freight 37, management 26, companies 20
   Air freight demand growth cooled to +3% year-on-year in November, potentially signalling a weaker 2027 market and lower Q1 rates, says Xeneta. The growth in global air freight volumes cooled in November, potentially signalling a weaker market outlook heading into 2027 and the prospect of lower rates for shippers negotiating capacity agreements in Q1, according to industry analysts Xeneta. The growth in global air freight volumes cooled in November, potentially signalling a weaker market…
 
 ## VerkehrsRundschau
+- 2026-12-17 09:15 | Kühne+Nagel will Freja übernehmen und Landverkehr ausbauen 17.12.2026, 09:15 Uhr | https://www.verkehrsrundschau.de/nachrichten/transport-logistik/kuehne-nagel-will-freja-uebernehmen-und-landverkehr-ausbauen-3964397
+  Kühne+Nagel will den dänischen Logistiker Freja übernehmen und sein Landverkehrsnetz in Nordeuropa ausbauen. Freja erzielt 715 Millionen Franken Umsatz. Kühne+Nagel plant die Übernahme des dänischen Logistikdienstleisters Freja. Der Zukauf soll das Landverkehrsnetz in Nordeuropa stärken. Kühne+Nagel baut sein europäisches Landverkehrsgeschäft aus: Der Schweizer Logistikkonzern hat eine Vereinbarung zur vollständigen Übernahme der dänischen Freja Transport & Logistics Holding A/S unterzeichnet.…
 - 2026-12-16 16:11 | Digitaler Führerschein gestartet 16.12.2026, 16:11 Uhr | https://www.verkehrsrundschau.de/nachrichten/vermischtes/digitaler-fuehrerschein-gestartet-3959099
   In Deutschland ist der digitale Führerschein gestartet. Er ist in der i-Kfz-App des Kraftfahrt-Bundesamts verfügbar. Bundesverkehrsminister Steffen Bilger ( CDU ) sprach von einem großen Schritt in der Digitalisierung rund ums Fahrzeugwesen. Innerhalb weniger Stunden seien bereits 150.000 Führerscheine digitalisiert worden. Der digitale Führerschein war bereits am Vorabend verfügbar. Der digitale Führerschein sei ein vollwertiger Nachweis der Fahrerlaubnis, so dass er auch bei…
 - 2026-12-16 15:35 | Nutzfahrzeuge kommen in Städten langsamer voran 16.12.2026, 15:35 Uhr | https://www.verkehrsrundschau.de/nachrichten/transport-logistik/nutzfahrzeuge-kommen-in-staedten-langsamer-voran-3958887
   Laut dem Commercial Trip Monitor von Webfleet, kommen Nutzfahrzeuge in deutschen Städten langsamer voran als im Vorjahr. Von Januar bis November 2026 ging die sogenannte 15-Minuten-Reichweite in allen fünf untersuchten deutschen Städten gegenüber dem gleichen Zeitraum 2025 zurück, teilte Webfleet mit. Die Kennzahl beschreibt, welche Strecke ein typischer Transporter oder Lkw innerhalb von 15 Minuten zurücklegt. Ein höherer Wert bedeutet, dass Fahrzeuge innerhalb derselben Zeit eine größere…
 - 2026-12-16 13:51 | Neuer Spritpreisdeckel soll ab dem 6. Januar greifen | https://www.verkehrsrundschau.de/nachrichten/transport-logistik/neuer-spritpreisdeckel-soll-ab-dem-6-januar-greifen-3958317
   Ende Dezember läuft der Tankrabatt aus und auch die 12-Uhr-Regel wird abgeschafft, der sogenannte Spritpreisdeckel soll dann ein paar Tage später greifen. Der Spritpreisdeckel soll zum ersten Mal am 6. Januar greifen, erklärte eine Sprecherin des Bundeswirtschaftsministeriums. Das Bundeskabinett beschloss erneut eine Verordnung zum Höchstpreis. Dies war notwendig, weil es bei der gesetzlichen Grundlage noch Änderungen gab. Dabei geht es um die Geltungsdauer. Die bundesweiten Höchstpreise…
-- 2026-12-16 13:20 | Klimaanlage am Arbeitsplatz: Diese Regeln gelten | https://www.verkehrsrundschau.de/nachrichten/transport-logistik/kuehle-auf-antrag-3944402
-  Wer sich ein Bürogebäude mit weiteren Eigentümern teilt, kann nicht einfach eine Klimaanlage einbauen. Ein BGH-Urteil verbessert die Verhandlungsposition. Der BGH hat geurteilt, dass der Antrag eines Miteigentümers zum Einbau eines Klima-Splitgeräts nicht grundlos von der Eigentümergemeinschaft des Gebäudes abgelehnt werden kann. Was Bürobesitzer vor einem Einbau beachten sollten und was für Mieter gilt. Die BMA-Gruppe übernimmt zum 1. Februar 2027 das Speditionsgeschäft von Sprint in Alsdorf.
-- 2026-12-16 13:05 | DSV plant neues Distributionszentrum in Pforzheim 16.12.2026, 13:05 Uhr | https://www.verkehrsrundschau.de/nachrichten/transport-logistik/dsv-plant-neues-distributionszentrum-in-pforzheim-3958066
-  Mit einem neuen Verteilzentrum bei Pforzheim will DSV weitere Kapazitäten in seinem deutschen Netzwerk schaffen. Das internationale Logistikunternehmen DSV baut seine Logistikkapazitäten in Deutschland aus und plant gemeinsam mit dem Logistikentwickler Prologis ein neues europäisches Distributionszentrum auf dem ehemaligen Klingel-Areal in Pforzheim. „Mit Pforzheim errichten wir eine Multi-User-Anlage, die uns neue Wachstumsperspektiven in der Region eröffnet, für unsere Bestandskunden ebenso…
+- 2026-12-16 13:20 | Klimaanlage am Arbeitsplatz: Diese Regeln gelten 16.12.2026, 13:20 Uhr | https://www.verkehrsrundschau.de/nachrichten/transport-logistik/kuehle-auf-antrag-3944402
+  Wer sich ein Bürogebäude mit weiteren Eigentümern teilt, kann nicht einfach eine Klimaanlage einbauen. Ein BGH-Urteil verbessert die Verhandlungsposition. Der BGH hat geurteilt, dass der Antrag eines Miteigentümers zum Einbau eines Klima-Splitgeräts nicht grundlos von der Eigentümergemeinschaft des Gebäudes abgelehnt werden kann. Was Bürobesitzer vor einem Einbau beachten sollten und was für Mieter gilt. Ob bei Menschenrechten oder Umweltstandards – das Lieferkettengesetz nimmt alle Firmen in…
 
 ## Logistik Journal
-- 2026-12-15 09:10 | Auftragserfassung automatisieren: So landen Kundenaufträge fehlerfrei im ERP-System | https://www.logistik-journal.de/auftragserfassung-automatisieren/
-  Ein Zahlendreher in der Artikelnummer, und drei Tage später steht die falsche Palette an der Rampe. Solche Fehllieferungen beginnen selten im Lager. Meist entstehen sie viel früher, nämlich beim Abtippen einer Bestellung ins ERP-System (Enterprise Resource Planning, die zentrale Unternehmenssoftware). Wer die Auftragserfassung automatisiert, nimmt dem Innendienst genau diese Tipparbeit ab. Wie…
-- 2026-12-14 09:22 | Welche Domainendung stärkt Ihre Transportmarke online? | https://www.logistik-journal.de/domainendung-starkt-ihre-transportmarke-online/
-  Auf der Lkw-Plane, im Frachtbrief und in jeder E-Mail an Auftraggeber steht sie mit drauf, die Webadresse. Für die meisten Speditionen und Kurierdienste in Deutschland ist .de die naheliegende Wahl. Wer europaweit fährt, schaut sich zusätzlich .eu und .com an. Branchenendungen wie .express sind eher eine Ergänzung. Welche Domainendung passt zu welchem Transportbetrieb? Am schnellsten [...]
-- 2026-12-09 12:48 | Schwerlastregale im Lager: Fachlast, Bodenart und Prüfung richtig planen | https://www.logistik-journal.de/schwerlastregale-fachlast-pruefung/
-  Schwerlastregale planen: Was ein Fachboden trägt, welcher Boden zu welcher Ware passt ✓ wie oft Regale geprüft werden ► Planungshilfe für Lager & Werkstatt
+(failed: https://www.logistik-journal.de/: ConnectTimeout: HTTPSConnectionPool(host='www.logistik-journal.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host=')
 
 ## Dagens Logistik
+- 2026-12-17 07:53 | Storebrand köper XXL-lager i Örebro | https://dagenslogistik.se/storebrand-koper-xxl-lager-i-orebro/
+  Kapitalförvaltaren Storebrand förvärvar XXL:s svenska centrallager i Örebro, med en yta om ca 43 200 kvm. Förvärvet görs inom fonden SNRE II, som tillsammans med SNRE I nu förvaltar en en svensk logistikportfölj om ca 150 000 kvm.
+- 2026-12-17 07:31 | Rekordhöga paketvolymer i årets julhandel | https://dagenslogistik.se/julhandeln-driver-upp-paketvolymerna/
+  Logistikföretaget Bring släpper ny statistik som visar att paketleveranseran under årets julhandel har ökat med drygt 13 procent jämfört med förra året. Kalmar län leder tillväxten, där har paketvolymerna stigit med 19 procent.
+- 2026-12-17 07:09 | SLP storhandlar logistik i Göteborg och Malmö | https://dagenslogistik.se/slp-storhandlar-logistik-i-goteborg-och-malmo/
+  Sex fullt uthyrda logistikfastigheter i Göteborg, Kungsbacka och Malmö har bytt ägare i en affär värd 1,32 miljarder kronor. – Det här är fullt uthyrda fastigheter i strategiska logistiklägen, i områden där vi redan finns och gärna vill växa, kommenterar Filip Persson, vd på SLP.
 - 2026-12-16 12:14 | Wibax tar fyra nya tunga ellastbilar i drift | https://dagenslogistik.se/wibax-tar-fyra-nya-tunga-ellastbilar-i-drift/
   Kemiföretaget Wibax tar fyra nya tunga ellastbilar från Scania i drift under fjärde kvartalet. Två av lastbilarna placeras i Norrköping, en i Gävle och en i Hamina, Finland. Lastbilarna i Norrköping kommer med en snabbladdningsanläggning vid utlastningen.
 - 2026-12-16 08:33 | Elpriserna pressar sydsvenska företag – Falkenklev satsar på batterilager | https://dagenslogistik.se/elpriserna-pressar-sydsvenska-foretag-falkenklev-satsar-pa-batterilager/
   De rusande elpriserna pressar de sydsvenska företagen. Enligt en debattartikel i Di skriven av elva skånska företagsledare krävs en mix av energipolitiska åtgärder för att elpriserna inte ska slå ut konkurrenskraft och tillväxt. Ett av företagen är Falkenklev Logistik, som försöker råda bot på problemet genom att använda uttjänta lastbilsbatterier i ett nytt batterilager.
-- 2026-12-16 07:39 | Corem säljer i Stockholm och Norrköping | https://dagenslogistik.se/corem-saljer-i-stockholm-och-norrkoping/
-  Fastighetsbolaget Corem säljer en fastighet och två tomträtter i två affärer för totalt 87 miljoner kronor. Totalt säljs drygt 20 000 kvadratmeter kontors- och lagerlokaler.
-- 2026-12-16 07:15 | Eldriven bogserbåt ska öka effektiviteten i Göteborg | https://dagenslogistik.se/eldriven-bogserbat-ska-oka-effektiviteten-i-goteborg/
-  I veckan anlöpte världens största eldrivna bogserbåt Göteborgs hamn, redo att börja jobba. Enligt hamnbolaget väntar man sig fler fördelar än ”bara” klimatmässiga. – Utöver sin eldrift är Svitzer Balders kombination av ny teknik och mångsidig eskortkapacitet ett välkommet tillskott rent operativt, kommenterar Pontus Bengtsson, hamnkapten på Göteborgs Hamn.
-- 2026-12-15 11:00 | Debatt: De höga elpriserna riskerar att bromsa den ekonomiska återhämtningen | https://dagenslogistik.se/debatt-de-hoga-elpriserna-riskerar-att-bromsa-den-ekonomiska-aterhamtningen/
-  Branschorganisationen Svensk Handel skriver i ett pressmeddelande att man kräver tydliga, snabba och effektiva åtgärder för att mildra effekterna av de höga elpriserna samt att rädda jobb och tillväxt. Svensk Handel släppte i dag, 15 december, ett pressmeddelande där de varnar för att de höga elpriserna riskerar att bromsa hela
 
 ## MT Logistikk
-(failed: https://www.mtlogistikk.no/: no feed and no article links)
+- no date | INSIDE INSIDE Kuehne+Nagel kjøper FREJA | https://www.mtlogistikk.no/freja-transport-logistics-kuehnenagel-mergers-and-acquisitions/kuehnenagel-kjoper-freja/1381959
+- no date | Etablerer ny ekspressrute til Norge for svenske og danske nettbutikker | https://www.mtlogistikk.no/instabee-group-netthandel-pakkebokser/etablerer-ny-ekspressrute-til-norge-for-svenske-og-danske-nettbutikker/1382074
+- no date | Samordner manuell og automatisert vareflyt på Eidsvoll | https://www.mtlogistikk.no/ahlsell-consafe-logistics-eidsvoll/samordner-manuell-og-automatisert-vareflyt-pa-eidsvoll/1379254
+- no date | Bring kutter dieselforbruket på Oslo havn med ny maskin | https://www.mtlogistikk.no/bring-konecranes-nc-nielsen/bring-kutter-dieselforbruket-pa-oslo-havn-med-ny-maskin/1381278
+- no date | Dansk utfordrer innen robotplukk fra AutoStore | https://www.mtlogistikk.no/arlog-autostore-kunstig-intelligens/dansk-utfordrer-innen-robotplukk-fra-autostore/1380526
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 450.0 cm, measured 2026-12-17T04:00:00+01:00
-- KAUB (Rhine km 546.23): 196.0 cm, measured 2026-12-17T04:00:00+01:00
-- KÖLN (Rhine km 688.0): 296.0 cm, measured 2026-12-17T04:00:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 409.0 cm, measured 2026-12-17T04:00:00+01:00
-- EMMERICH (Rhine km 851.9): 252.0 cm, measured 2026-12-17T04:00:00+01:00
+- MAXAU (Rhine km 362.327): 445.0 cm, measured 2026-12-17T09:45:00+01:00
+- KAUB (Rhine km 546.23): 192.0 cm, measured 2026-12-17T09:45:00+01:00
+- KÖLN (Rhine km 688.0): 293.0 cm, measured 2026-12-17T09:45:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 405.0 cm, measured 2026-12-17T09:45:00+01:00
+- EMMERICH (Rhine km 851.9): 248.0 cm, measured 2026-12-17T09:45:00+01:00

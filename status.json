@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-17T03:12:47.188638+00:00",
+ "fetched_at": "2026-12-17T08:50:21.426370+00:00",
  "window_days": 8,
- "sources_ok": 71,
+ "sources_ok": 69,
  "sources_total": 75,
  "sources": [
   {
@@ -11,7 +11,7 @@
    "method": "feed https://www.supplychainbrain.com/rss/articles",
    "items": 20,
    "error": null,
-   "raw_items": 45,
+   "raw_items": 44,
    "lane": "planning"
   },
   {
@@ -80,7 +80,7 @@
    "method": "feed https://scm.dk/feeds/articles",
    "items": 20,
    "error": null,
-   "raw_items": 38,
+   "raw_items": 39,
    "lane": "planning"
   },
   {
@@ -125,22 +125,20 @@
   },
   {
    "source": "produktion.de",
-   "url": "https://www.produktion.de/",
-   "ok": true,
-   "method": "page links (articles opened for dates)",
-   "items": 8,
-   "error": null,
-   "raw_items": 31,
+   "url": "https://www.produktion.de/rss",
+   "ok": false,
+   "method": null,
+   "items": 0,
+   "error": "https://www.produktion.de/rss: HTTPError: 403 Client Error: Forbidden for url: https://www.produktion.de/rss; https://www.produktion.de/: HTTPError: 403 Client Error: Forbidden for url: https://www.produktion.de/",
    "lane": "planning"
   },
   {
    "source": "Ny Teknik",
-   "url": "https://www.nyteknik.se/",
-   "ok": true,
-   "method": "page links (articles opened for dates)",
-   "items": 1,
-   "error": null,
-   "raw_items": 40,
+   "url": "https://www.nyteknik.se/rss",
+   "ok": false,
+   "method": null,
+   "items": 0,
+   "error": "https://www.nyteknik.se/rss: HTTPError: 403 Client Error: Forbidden for url: https://www.nyteknik.se/rss; https://www.nyteknik.se/: HTTPError: 403 Client Error: Forbidden for url: https://www.nyteknik.se/",
    "lane": "planning"
   },
   {
@@ -168,9 +166,9 @@
    "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22supply%20chain%22%20OR%20ti%3Ainventory%20OR%20ti%3A%22lot%20sizing%22%20OR%20ti%3A%22production%20planning%22%20OR%20ti%3A%22production%20scheduling%22%20OR%20ti%3A%22demand%20forecasting%22%20OR%20ti%3A%22sales%20and%20operations%22%20OR%20ti%3A%22job%20shop%22%20OR%20ti%3A%22network%20design%22%20OR%20ti%3A%22facility%20location%22%20OR%20ti%3Areplenishment%20OR%20ti%3Anewsvendor%20OR%20ti%3A%22safety%20stock%22%20OR%20ti%3A%22capacity%20planning%22%20OR%20ti%3A%22multi-echelon%22%20OR%20ti%3Aprocurement%29%20AND%20%28cat%3Amath.OC%20OR%20cat%3Acs.AI%20OR%20cat%3Acs.LG%20OR%20cat%3Acs.MA%20OR%20cat%3Astat.ML%20OR%20cat%3Astat.AP%20OR%20cat%3Aecon.GN%20OR%20cat%3Aecon.EM%20OR%20cat%3Aeess.SY%20OR%20cat%3Aq-fin.RM%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
    "ok": true,
    "method": "feed https://export.arxiv.org/api/query?search_query=%28ti%3A%22supply%20chain%22%20OR%20ti%3Ainventory%20OR%20ti%3A%22lot%20sizing%22%20OR%20ti%3A%22production%20planning%22%20OR%20ti%3A%22production%20scheduling%22%20OR%20ti%3A%22demand%20forecasting%22%20OR%20ti%3A%22sales%20and%20operations%22%20OR%20ti%3A%22job%20shop%22%20OR%20ti%3A%22network%20design%22%20OR%20ti%3A%22facility%20location%22%20OR%20ti%3Areplenishment%20OR%20ti%3Anewsvendor%20OR%20ti%3A%22safety%20stock%22%20OR%20ti%3A%22capacity%20planning%22%20OR%20ti%3A%22multi-echelon%22%20OR%20ti%3Aprocurement%29%20AND%20%28cat%3Amath.OC%20OR%20cat%3Acs.AI%20OR%20cat%3Acs.LG%20OR%20cat%3Acs.MA%20OR%20cat%3Astat.ML%20OR%20cat%3Astat.AP%20OR%20cat%3Aecon.GN%20OR%20cat%3Aecon.EM%20OR%20cat%3Aeess.SY%20OR%20cat%3Aq-fin.RM%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
-   "items": 12,
+   "items": 13,
    "error": null,
-   "raw_items": 14,
+   "raw_items": 15,
    "lane": "planning"
   },
   {
@@ -208,9 +206,9 @@
    "url": "https://news.sap.com/",
    "ok": true,
    "method": "feed https://news.sap.com/feed/",
-   "items": 11,
+   "items": 10,
    "error": null,
-   "raw_items": 11,
+   "raw_items": 10,
    "lane": "planning"
   },
   {
@@ -277,9 +275,9 @@
    "url": "https://www.consultancy.eu/rss/consultancy_rssfeed.xml",
    "ok": true,
    "method": "feed https://www.consultancy.eu/rss/consultancy_rssfeed.xml",
-   "items": 3,
-   "error": null,
-   "raw_items": 13,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
+   "raw_items": 6,
    "lane": "management"
   },
   {
@@ -297,9 +295,9 @@
    "url": "https://industriemagazin.at/rss.xml",
    "ok": true,
    "method": "feed https://industriemagazin.at/rss.xml",
-   "items": 7,
+   "items": 6,
    "error": null,
-   "raw_items": 24,
+   "raw_items": 23,
    "lane": "management"
   },
   {
@@ -307,8 +305,8 @@
    "url": "https://www.placera.se/artiklar/rss.xml",
    "ok": true,
    "method": "feed https://www.placera.se/artiklar/rss.xml",
-   "items": 1,
-   "error": null,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
    "raw_items": 30,
    "lane": "management"
   },
@@ -347,7 +345,7 @@
    "url": "https://www.finanznachrichten.de/rss-aktien-adhoc/",
    "ok": true,
    "method": "feed https://www.finanznachrichten.de/rss-aktien-adhoc/",
-   "items": 5,
+   "items": 3,
    "error": null,
    "raw_items": 20,
    "lane": "management"
@@ -387,9 +385,9 @@
    "url": "https://mfn.se/all/a/atlas-copco.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/atlas-copco.rss",
-   "items": 2,
+   "items": 1,
    "error": null,
-   "raw_items": 4,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -427,9 +425,9 @@
    "url": "https://mfn.se/all/a/alfa-laval.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/alfa-laval.rss",
-   "items": 1,
-   "error": null,
-   "raw_items": 2,
+   "items": 0,
+   "error": "no releases in the window (normal off-season)",
+   "raw_items": 0,
    "lane": "companies"
   },
   {
@@ -449,7 +447,7 @@
    "method": "feed https://mfn.se/all/a/essity.rss",
    "items": 0,
    "error": "no releases in the window (normal off-season)",
-   "raw_items": 2,
+   "raw_items": 4,
    "lane": "companies"
   },
   {
@@ -507,9 +505,9 @@
    "url": "https://mfn.se/all/a/sca.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/sca.rss",
-   "items": 1,
-   "error": null,
-   "raw_items": 2,
+   "items": 0,
+   "error": "no releases in the window (normal off-season)",
+   "raw_items": 0,
    "lane": "companies"
   },
   {
@@ -619,7 +617,7 @@
    "method": "feed https://mfn.se/all/a/orkla.rss",
    "items": 1,
    "error": null,
-   "raw_items": 3,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -678,7 +676,7 @@
    "method": "feed https://www.dcvelocity.com/feeds/feed.rss",
    "items": 6,
    "error": null,
-   "raw_items": 20,
+   "raw_items": 21,
    "lane": "freight"
   },
   {
@@ -714,11 +712,10 @@
   {
    "source": "Logistik Journal",
    "url": "https://www.logistik-journal.de/",
-   "ok": true,
-   "method": "feed https://www.logistik-journal.de/feed/",
-   "items": 3,
-   "error": null,
-   "raw_items": 3,
+   "ok": false,
+   "method": null,
+   "items": 0,
+   "error": "https://www.logistik-journal.de/: ConnectTimeout: HTTPSConnectionPool(host='www.logistik-journal.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
    "lane": "freight"
   },
   {
@@ -734,10 +731,11 @@
   {
    "source": "MT Logistikk",
    "url": "https://www.mtlogistikk.no/",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://www.mtlogistikk.no/: no feed and no article links",
+   "ok": true,
+   "method": "page links (articles opened for dates)",
+   "items": 5,
+   "error": null,
+   "raw_items": 40,
    "lane": "freight"
   },
   {
