@@ -1,0 +1,139 @@
+{
+  "stem": "2026-12-17",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Volkswagen, Germany",
+        "title": "3 VW plants, no agreed product for the 2030s"
+      }
+    },
+    {
+      "line": 1,
+      "template": "route",
+      "props": {
+        "kicker": "Volkswagen",
+        "title": "Zwickau, Emden, Hannover",
+        "points": [
+          {
+            "name": "Zwickau",
+            "lat": 50.72,
+            "lon": 12.49,
+            "alert": true
+          },
+          {
+            "name": "Emden",
+            "lat": 53.37,
+            "lon": 7.21,
+            "alert": true
+          },
+          {
+            "name": "Hannover",
+            "lat": 52.37,
+            "lon": 9.73,
+            "alert": true
+          }
+        ],
+        "pad": 2
+      }
+    },
+    {
+      "line": 1,
+      "at": "No closure",
+      "template": "headline",
+      "props": {
+        "kicker": "Status",
+        "title": "No closure has been decided"
+      }
+    },
+    {
+      "line": 2,
+      "template": "headline",
+      "props": {
+        "kicker": "Wage talks",
+        "title": "The plants' future joins the pay round",
+        "detail": "According to the union, IG Metall"
+      }
+    },
+    {
+      "line": 2,
+      "at": "The company wants",
+      "template": "list",
+      "props": {
+        "title": "The pay gap",
+        "items": [
+          {
+            "label": "VW: 2-year freeze",
+            "say": "pay freeze for two years"
+          },
+          {
+            "label": "Union: 5% more",
+            "say": "asking for five percent"
+          }
+        ]
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "31 December",
+        "title": "The no-strike period ends"
+      }
+    },
+    {
+      "line": 3,
+      "at": "talks resume",
+      "template": "headline",
+      "props": {
+        "kicker": "7 January",
+        "title": "Talks resume in Hannover"
+      }
+    },
+    {
+      "line": 3,
+      "at": "From the first",
+      "template": "takeaway",
+      "props": {
+        "kicker": "From 1 January",
+        "text": "Warning strikes are possible"
+      }
+    },
+    {
+      "line": 4,
+      "template": "headline",
+      "props": {
+        "kicker": "For suppliers",
+        "title": "You need two plans"
+      }
+    },
+    {
+      "line": 4,
+      "at": "a January call-off",
+      "template": "takeaway",
+      "props": {
+        "kicker": "Plan one",
+        "text": "January call-offs that survive short stoppages"
+      }
+    },
+    {
+      "line": 4,
+      "at": "a long-term volume",
+      "template": "takeaway",
+      "props": {
+        "kicker": "Plan two",
+        "text": "A volume scenario with no next model at one plant"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
