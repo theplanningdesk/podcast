@@ -1,0 +1,123 @@
+{
+  "stem": "2026-12-18",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Brazos County, Texas",
+        "title": "TSMC makes a $22.6B Texas chip fab official"
+      }
+    },
+    {
+      "line": 1,
+      "template": "route",
+      "props": {
+        "kicker": "TSMC in the US",
+        "title": "Third US manufacturing site",
+        "points": [
+          {
+            "name": "Camas",
+            "lat": 45.59,
+            "lon": -122.4,
+            "muted": true
+          },
+          {
+            "name": "Phoenix",
+            "lat": 33.45,
+            "lon": -112.07,
+            "muted": true
+          },
+          {
+            "name": "Brazos County",
+            "lat": 30.66,
+            "lon": -96.3,
+            "alert": true
+          }
+        ],
+        "pad": 6
+      }
+    },
+    {
+      "line": 1,
+      "at": "more than two thousand",
+      "template": "stat",
+      "props": {
+        "kicker": "2-nanometre fab",
+        "value": 2000,
+        "label": "skilled jobs, at least",
+        "source": "TSMC"
+      }
+    },
+    {
+      "line": 2,
+      "template": "headline",
+      "props": {
+        "kicker": "Past the announcement",
+        "title": "Land being bought now"
+      }
+    },
+    {
+      "line": 2,
+      "at": "has already ordered",
+      "template": "list",
+      "props": {
+        "title": "Already ordered",
+        "items": [
+          {
+            "label": "Custom equipment",
+            "say": "custom equipment"
+          },
+          {
+            "label": "Long-lead parts",
+            "say": "long-lead facility parts"
+          }
+        ]
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "Production date",
+        "title": "Not given by TSMC",
+        "detail": "Treat first output as an open question"
+      }
+    },
+    {
+      "line": 4,
+      "template": "headline",
+      "props": {
+        "kicker": "For European buyers",
+        "title": "Newest chips keep going to the US"
+      }
+    },
+    {
+      "line": 4,
+      "at": "Assume U S customers",
+      "template": "takeaway",
+      "props": {
+        "kicker": "Plan for it",
+        "text": "US customers likely get first call on the capacity"
+      }
+    },
+    {
+      "line": 4,
+      "at": "set your chip buffers",
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Set chip buffers and second sources now"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
