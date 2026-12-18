@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-18T03:12:37.247564+00:00",
+ "fetched_at": "2026-12-18T08:44:18.705346+00:00",
  "window_days": 8,
- "sources_ok": 75,
+ "sources_ok": 70,
  "sources_total": 75,
  "sources": [
   {
@@ -11,7 +11,7 @@
    "method": "feed https://www.supplychainbrain.com/rss/articles",
    "items": 20,
    "error": null,
-   "raw_items": 49,
+   "raw_items": 50,
    "lane": "planning"
   },
   {
@@ -57,11 +57,10 @@
   {
    "source": "demand-planning.com (IBF)",
    "url": "https://demand-planning.com/feed/",
-   "ok": true,
-   "method": "feed https://demand-planning.com/feed/",
+   "ok": false,
+   "method": null,
    "items": 0,
-   "error": null,
-   "raw_items": 0,
+   "error": "https://demand-planning.com/feed/: no feed and no article links; https://demand-planning.com/: no feed and no article links",
    "lane": "planning"
   },
   {
@@ -81,7 +80,7 @@
    "method": "feed https://scm.dk/feeds/articles",
    "items": 20,
    "error": null,
-   "raw_items": 36,
+   "raw_items": 35,
    "lane": "planning"
   },
   {
@@ -109,7 +108,7 @@
    "url": "https://www.bme.de/news/",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 4,
+   "items": 5,
    "error": null,
    "raw_items": 24,
    "lane": "planning"
@@ -129,19 +128,18 @@
    "url": "https://www.produktion.de/",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 6,
+   "items": 7,
    "error": null,
    "raw_items": 31,
    "lane": "planning"
   },
   {
    "source": "Ny Teknik",
-   "url": "https://www.nyteknik.se/",
-   "ok": true,
-   "method": "page links (articles opened for dates)",
+   "url": "https://www.nyteknik.se/rss",
+   "ok": false,
+   "method": null,
    "items": 0,
-   "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 40,
+   "error": "https://www.nyteknik.se/rss: HTTPError: 403 Client Error: Forbidden for url: https://www.nyteknik.se/rss; https://www.nyteknik.se/: HTTPError: 403 Client Error: Forbidden for url: https://www.nyteknik.se/",
    "lane": "planning"
   },
   {
@@ -188,10 +186,10 @@
    "source": "Talking Logistics",
    "url": "https://talkinglogistics.com/",
    "ok": true,
-   "method": "feed https://talkinglogistics.com/feed/",
+   "method": "page links (articles opened for dates)",
    "items": 3,
    "error": null,
-   "raw_items": 3,
+   "raw_items": 40,
    "lane": "planning"
   },
   {
@@ -247,11 +245,10 @@
   {
    "source": "idw-online (DACH research)",
    "url": "https://idw-online.de/de/pressreleasesrss",
-   "ok": true,
-   "method": "feed https://idw-online.de/de/pressreleasesrss",
-   "items": 8,
-   "error": null,
-   "raw_items": 434,
+   "ok": false,
+   "method": null,
+   "items": 0,
+   "error": "https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP",
    "lane": "management"
   },
   {
@@ -301,7 +298,7 @@
    "method": "feed https://industriemagazin.at/rss.xml",
    "items": 6,
    "error": null,
-   "raw_items": 24,
+   "raw_items": 22,
    "lane": "management"
   },
   {
@@ -331,7 +328,7 @@
    "method": "feed https://mfn.se/all/a/swedbank.rss",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 0,
+   "raw_items": 2,
    "lane": "management"
   },
   {
@@ -339,8 +336,8 @@
    "url": "https://www.sttinfo.fi/rss/releases/latest",
    "ok": true,
    "method": "feed https://www.sttinfo.fi/rss/releases/latest",
-   "items": 1,
-   "error": null,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
    "raw_items": 25,
    "lane": "management"
   },
@@ -349,7 +346,7 @@
    "url": "https://www.finanznachrichten.de/rss-aktien-adhoc/",
    "ok": true,
    "method": "feed https://www.finanznachrichten.de/rss-aktien-adhoc/",
-   "items": 4,
+   "items": 3,
    "error": null,
    "raw_items": 20,
    "lane": "management"
@@ -401,7 +398,7 @@
    "method": "feed https://mfn.se/all/a/epiroc.rss",
    "items": 0,
    "error": "no releases in the window (normal off-season)",
-   "raw_items": 0,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -609,9 +606,9 @@
    "url": "https://mfn.se/all/a/stora-enso.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/stora-enso.rss",
-   "items": 5,
+   "items": 6,
    "error": null,
-   "raw_items": 12,
+   "raw_items": 14,
    "lane": "companies"
   },
   {
@@ -667,11 +664,10 @@
   {
    "source": "Splash247",
    "url": "https://splash247.com/",
-   "ok": true,
-   "method": "feed https://splash247.com/feed/",
-   "items": 5,
-   "error": null,
-   "raw_items": 10,
+   "ok": false,
+   "method": null,
+   "items": 0,
+   "error": "https://splash247.com/rss: HTTPError; https://splash247.com/: no feed and no article links",
    "lane": "freight"
   },
   {
@@ -737,11 +733,10 @@
   {
    "source": "MT Logistikk",
    "url": "https://www.mtlogistikk.no/",
-   "ok": true,
-   "method": "page links (articles opened for dates)",
-   "items": 5,
-   "error": null,
-   "raw_items": 40,
+   "ok": false,
+   "method": null,
+   "items": 0,
+   "error": "https://www.mtlogistikk.no/: HTTPError: 403 Client Error: Forbidden for url: https://www.mtlogistikk.no/",
    "lane": "freight"
   },
   {
