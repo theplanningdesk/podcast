@@ -1,6 +1,6 @@
 # The Planning Desk: engagement scorecard
 
-Updated 2026-12-18. Numbers refresh every morning; the full data is in the CSV files on this branch.
+Updated 2026-12-19. Numbers refresh every morning; the full data is in the CSV files on this branch.
 
 OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 
@@ -9,7 +9,7 @@ OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 | Channel | Metric | Now |
 |---|---|---|
 | instagram | followers | 6 |
-| instagram | posts | 52 |
+| instagram | posts | 53 |
 | newsletter | last email | Mercedes Plants Stay Open, LG Energy Solution Hack, Retail Destocking |
 | newsletter | last email clicks | 0 |
 | newsletter | last email deliveries | 2 |
@@ -18,11 +18,11 @@ OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 | newsletter | last email recipients | 2 |
 | newsletter | last email unsubscriptions | 0 |
 | newsletter | subscribers | 2 |
-| podcast | github mp3 fetches all episodes | 1994 |
-| podcast | op3 downloads all episodes | 89 |
+| podcast | github mp3 fetches all episodes | 2052 |
+| podcast | op3 downloads all episodes | 93 |
 | youtube | subscribers | 8 |
-| youtube | total views | 1064 |
-| youtube | videos | 68 |
+| youtube | total views | 1082 |
+| youtube | videos | 70 |
 | spotify (typed in 2026-10-30) | followers | 1 |
 | spotify (typed in 2026-10-30) | plays | 8 |
 | linkedin (typed in 2026-10-30) | followers | 3 |
@@ -37,15 +37,16 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 
 | Date | Format | Episode | Podcast 7d | Raw | YouTube | Short | IG |
 |---|---|---|---|---|---|---|---|
-| 2026-12-18 | daily | Chip Supply: TSMC's Texas Fab Moves to Orders |  | 14 |  | 4 | 0 |
-| 2026-12-17 | daily | Volkswagen Plants: Strikes Possible From January |  | 18 |  | 0 | 69 |
-| 2026-12-16 | daily | Volvo Ghent Plant: Geely Talks Confirmed |  | 23 |  | 6 | 3 |
-| 2026-12-15 | daily | Production Ramp-Up: Volvo's EX60 Line Keeps Stopping |  | 36 |  | 40 | 155 |
-| 2026-12-14 | daily | Battery Supply Chain: Talga's Luleå Plant in Doubt |  | 39 |  | 7 |  |
-| 2026-12-13 | weekly | Supply Chain News, Week 50: Mercedes Plants, Cyberattacks, Retail Destocking |  | 88 | 7 |  |  |
-| 2026-12-12 | saturday | Thinking, Fast and Slow by Kahneman: Book Summary |  | 46 | 1 | 6 | 23 |
-| 2026-12-11 | daily | Distribution Networks: PepsiCo Shelves the Merger |  | 44 |  | 10 | 5 |
-| 2026-12-10 | daily | Fossil-Free Steel: SSAB Luleå Timeline Under Review |  | 39 |  | 8 | 18 |
+| 2026-12-19 | saturday | This Is Lean by Modig and Åhlström: Book Summary |  | 13 | 1 | 1 | 9 |
+| 2026-12-18 | daily | Chip Supply: TSMC's Texas Fab Moves to Orders |  | 24 |  | 14 | 3 |
+| 2026-12-17 | daily | Volkswagen Plants: Strikes Possible From January |  | 29 |  | 0 | 69 |
+| 2026-12-16 | daily | Volvo Ghent Plant: Geely Talks Confirmed |  | 25 |  | 6 | 6 |
+| 2026-12-15 | daily | Production Ramp-Up: Volvo's EX60 Line Keeps Stopping |  | 37 |  | 42 | 155 |
+| 2026-12-14 | daily | Battery Supply Chain: Talga's Luleå Plant in Doubt |  | 40 |  | 7 |  |
+| 2026-12-13 | weekly | Supply Chain News, Week 50: Mercedes Plants, Cyberattacks, Retail Destocking |  | 94 | 7 |  |  |
+| 2026-12-12 | saturday | Thinking, Fast and Slow by Kahneman: Book Summary |  | 47 | 1 | 6 | 23 |
+| 2026-12-11 | daily | Distribution Networks: PepsiCo Shelves the Merger |  | 45 |  | 10 | 5 |
+| 2026-12-10 | daily | Fossil-Free Steel: SSAB Luleå Timeline Under Review |  | 39 |  | 9 | 18 |
 | 2026-12-09 | daily | Manufacturing Footprint: Thule Closes Connecticut Plant |  | 41 |  | 18 | 6 |
 | 2026-12-08 | daily | Manufacturing Footprint: Mercedes Keeps All German Plants |  | 41 |  | 10 | 16 |
 | 2026-12-07 | daily | Network Design: J&J Snack Foods Fights Freight Costs |  | 43 |  | 8 | 11 |
@@ -58,9 +59,9 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 | 2026-11-30 | daily | German Auto Suppliers: Business Slips to 1.6 |  | 38 |  | 2 |  |
 | 2026-11-29 | weekly | Supply Chain News, Week 48: Section 301 Tariffs, AI Agents, Defence Capacity |  | 42 | 13 |  |  |
 | 2026-11-28 | saturday | S&OP: The How-To Handbook by Wallace and Stahl: Book Summary |  | 45 | 8 | 7 | 9 |
-| 2026-11-27 | daily | Defence Supply Chain: Rheinmetall Breaks Ground in Kassel |  | 40 |  | 9 | 17 |
+| 2026-11-27 | daily | Defence Supply Chain: Rheinmetall Breaks Ground in Kassel |  | 41 |  | 9 | 17 |
 | 2026-11-26 | daily | Capacity Planning: ams OSRAM Reserves Fab for Samsung |  | 38 |  | 1 | 32 |
-| 2026-11-25 | daily | Critical Raw Materials: German Industry Pools Buying |  | 42 |  | 10 | 1 |
+| 2026-11-25 | daily | Critical Raw Materials: German Industry Pools Buying |  | 43 |  | 10 | 1 |
 | 2026-11-24 | daily | Black Week Sweden: 34 Billion Kronor Tests Forecasts |  | 41 |  | 6 | 89 |
 | 2026-11-23 | daily | Swedish Sawmills: Closures Spread, More Expected |  | 41 |  | 18 | 20 |
 | 2026-11-22 | weekly | Supply Chain News, Week 47: Plant Closures, IG Metall Strikes, AI Capacity |  | 46 | 18 |  |  |
@@ -68,7 +69,7 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 | 2026-11-20 | daily | Production Planning: Jim Beam Idles Clermont |  | 39 |  | 14 | 28 |
 | 2026-11-19 | daily | Inventory Planning: Wrangler's Owner Restocks |  | 36 |  | 10 | 2 |
 | 2026-11-18 | daily | Network Design: Conagra Shuts a Missouri Plant |  | 34 |  | 7 | 17 |
-| 2026-11-17 | daily | Mars Kellanova: $1.4bn Into US Snack Plants |  | 41 |  | 21 | 62 |
+| 2026-11-17 | daily | Mars Kellanova: $1.4bn Into US Snack Plants |  | 43 |  | 21 | 62 |
 | 2026-11-16 | daily | Mercedes Plant Review: The Five-to-One Labour Gap |  | 38 |  | 13 | 122 |
 | 2026-11-15 | weekly | Supply Chain News, Week 46: Mercedes Plants, Cyberattacks, AI Optimisation | 10 | 40 | 20 |  |  |
 | 2026-11-14 | saturday | The Box by Levinson: Book Summary |  | 35 | 14 | 26 | 23 |
@@ -77,32 +78,32 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 | 2026-11-11 | daily | Cold Chain Cyberattacks: Danfoss Names Its Own |  | 31 |  | 25 | 110 |
 | 2026-11-10 | daily | Container Freight Rates: Fleet Heads for 50m TEU |  | 34 |  | 5 | 9 |
 | 2026-11-09 | daily | Rhine Low Water: Kaub Falls to 13 cm |  | 41 |  | 37 | 51 |
-| 2026-11-08 | weekly | Supply Chain News, Week 45: Suez Return, Schaeffler Cuts, Memory Chip Prices |  | 34 | 29 |  |  |
-| 2026-11-07 | saturday | The Signal and the Noise by Silver: Book Summary |  | 29 | 3 | 34 | 25 |
+| 2026-11-08 | weekly | Supply Chain News, Week 45: Suez Return, Schaeffler Cuts, Memory Chip Prices |  | 35 | 29 |  |  |
+| 2026-11-07 | saturday | The Signal and the Noise by Silver: Book Summary |  | 30 | 3 | 34 | 25 |
 | 2026-11-06 | daily | Suez Canal: Evergreen Returns, Lead Times Shift |  | 30 |  | 15 | 127 |
-| 2026-11-05 | daily | BMW Q3 Results: China Deliveries Drop a Quarter |  | 50 |  | 10 | 23 |
+| 2026-11-05 | daily | BMW Q3 Results: China Deliveries Drop a Quarter |  | 52 |  | 10 | 23 |
 | 2026-11-04 | daily | Warehouse Network Design: Hitachi Energy Goes Big |  | 30 |  | 52 | 8 |
 | 2026-11-03 | daily | Manufacturing PMI: Factories Start Stocking Up |  | 23 |  | 19 | 108 |
 | 2026-11-02 | daily | German Road Logistics: LIT Buys Duvenbeck |  | 31 |  | 47 | 18 |
 | 2026-11-01 | weekly | Supply Chain News, Week 44: AI Agents, Suez Freight Rates, Rhine Low Water |  | 29 | 16 |  |  |
-| 2026-10-31 | saturday | Book of the week: The Goal, Goldratt and Cox |  | 25 | 6 | 30 | 15 |
+| 2026-10-31 | saturday | Book of the week: The Goal, Goldratt and Cox |  | 26 | 6 | 30 | 15 |
 | 2026-10-30 | daily | Fri 30 Oct: Robot Tariffs on Hold |  | 37 |  | 52 | 24 |
-| 2026-10-29 | daily | Thu 29 Oct: Lunar New Year Comes Early |  | 25 |  | 8 | 11 |
-| 2026-10-28 | daily | Wed 28 Oct: Audi Builds Past the Tariff |  | 20 |  | 8 | 24 |
-| 2026-10-27 | daily | Tue 27 Oct: Who Signs Off on AI |  | 20 |  | 9 | 128 |
+| 2026-10-29 | daily | Thu 29 Oct: Lunar New Year Comes Early |  | 26 |  | 8 | 11 |
+| 2026-10-28 | daily | Wed 28 Oct: Audi Builds Past the Tariff |  | 21 |  | 8 | 24 |
+| 2026-10-27 | daily | Tue 27 Oct: Who Signs Off on AI |  | 21 |  | 9 | 128 |
 | 2026-10-26 | daily | Mon 26 Oct: Bring's New Border Hub |  | 26 |  | 15 | 90 |
 | 2026-10-25 | weekly | Week 43: Low Water, Hot Chips, Working Agents |  | 1 | 30 |  |  |
 
 ## Top podcast episodes so far
 
-1. Supply Chain News, Week 50: Mercedes Plants, Cyberattacks, Retail Destocking (weekly, Sun): 32
+1. Supply Chain News, Week 50: Mercedes Plants, Cyberattacks, Retail Destocking (weekly, Sun): 39
 2. BMW Q3 Results: China Deliveries Drop a Quarter (daily, Thu): 24
-3. Tue 27 Oct: Who Signs Off on AI (daily, Tue): 20
+3. Chip Supply: TSMC's Texas Fab Moves to Orders (daily, Fri): 24
 
 ## Source status
 
 - buttondown: ok
-- carried: ok: 99 numbers kept from the previous run where today's lookup came back empty
+- carried: ok: 102 numbers kept from the previous run where today's lookup came back empty
 - github: ok
 - instagram: ok
 - op3: ok
