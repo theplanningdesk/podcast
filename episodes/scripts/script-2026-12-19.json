@@ -1,0 +1,441 @@
+{
+  "show": "The Planning Desk",
+  "format": "saturday",
+  "episode_title": "This Is Lean by Modig and Åhlström",
+  "week": "2026-W51",
+  "run_date": "2026-12-19",
+  "target_runtime_sec": 516,
+  "word_count": 1517,
+  "book": {
+    "key": "thisislean",
+    "title": "This Is Lean",
+    "author": "Niklas Modig and Pär Åhlström",
+    "year": 2012,
+    "edition": "English paperback, Rheologica Publishing, 2012 (about 170 pages)"
+  },
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "N": {
+      "name": "Narrator"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "book_intro",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "It's Saturday, the nineteenth of December. I'm Anna, and this is the book of the week on The Planning Desk."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents research the book, and the voices are synthetic."
+        },
+        {
+          "speaker": "F",
+          "text": "Today it's This Is Lean, by Niklas Modig and Pär Åhlström, a short Swedish business book on flow and efficiency from two thousand and twelve, and here's our narrator."
+        }
+      ]
+    },
+    {
+      "id": "book_open",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Two women find a lump in the breast and need the same tests. One waits about six weeks for an answer, the other gets it in about two hours, and this book explains the gap."
+        }
+      ]
+    },
+    {
+      "id": "book_context",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "This Is Lean is a short business book built on research, written for managers rather than academics, about what it means to run an organisation for flow."
+        },
+        {
+          "speaker": "N",
+          "text": "Both authors come from the Stockholm School of Economics. Pär Åhlström is a professor of operations management there, and Niklas Modig was a researcher who did field studies at Toyota in Japan."
+        },
+        {
+          "speaker": "N",
+          "text": "Modig has since become a full-time speaker and adviser, and he has given more than a thousand talks in over forty countries."
+        },
+        {
+          "speaker": "N",
+          "text": "The book came out in Swedish as Detta är lean, and in English in two thousand and twelve, through a small Swedish publisher called Rheologica."
+        },
+        {
+          "speaker": "N",
+          "text": "The book travelled far. Åhlström's school profile puts it at more than a quarter of a million copies in circulation."
+        },
+        {
+          "speaker": "N",
+          "text": "Its main gift is vocabulary, two words for efficiency that make an old argument between departments much easier to have."
+        },
+        {
+          "speaker": "N",
+          "text": "It's an easy read. The English paperback runs to about one hundred and seventy pages, with plain language and very little maths."
+        }
+      ]
+    },
+    {
+      "id": "big_ideas",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "The first big idea is that efficiency has two meanings, and most companies measure only one of them."
+        },
+        {
+          "speaker": "N",
+          "text": "Resource efficiency asks how busy your people and machines are, the utilisation number on every dashboard."
+        },
+        {
+          "speaker": "N",
+          "text": "Flow efficiency asks something else. Follow one unit of work from start to finish, and count how much of that time someone actually adds value to it."
+        },
+        {
+          "speaker": "N",
+          "text": "The authors call that unit the flow unit. It can be a product, an order, a claim or a patient."
+        },
+        {
+          "speaker": "N",
+          "text": "The patient story shows the gap. On the usual route the patient waits about forty-two days for an answer, and only a couple of hours of that is actual care."
+        },
+        {
+          "speaker": "N",
+          "text": "That's a flow efficiency of about zero point two percent. The one-stop clinic runs the same steps in a single visit and gives her the answer in about two hours."
+        },
+        {
+          "speaker": "N",
+          "text": "Take an example from planning practice. An order might spend ten days from entry to shipment and get well under a day of real work."
+        },
+        {
+          "speaker": "N",
+          "text": "For planners, measure both numbers. Utilisation reports tell you who is busy, and only a timestamped flow unit tells you how long the customer waits."
+        },
+        {
+          "speaker": "N",
+          "text": "The second idea is that flow follows a few laws of process physics, and the authors set out three of them."
+        },
+        {
+          "speaker": "N",
+          "text": "Little's Law says throughput time equals the units in process times the cycle time. More work in the system means a longer wait."
+        },
+        {
+          "speaker": "N",
+          "text": "Here's an example from planning practice. If forty orders sit in a queue and one leaves every fifteen minutes, the last one waits ten hours."
+        },
+        {
+          "speaker": "N",
+          "text": "The law of bottlenecks says the slowest step sets the pace, and fixing one moves the constraint somewhere else."
+        },
+        {
+          "speaker": "N",
+          "text": "The third law is about variation. The more variation in arrivals and in the work itself, the longer things take, and the effect grows sharply as people and machines get close to full."
+        },
+        {
+          "speaker": "N",
+          "text": "For planners, this is the case for slack. A plant loaded to the limit with uncertain demand gets long, unpredictable lead times."
+        },
+        {
+          "speaker": "N",
+          "text": "Little's Law also gives you the fastest lever. Cut the open orders, the big batches and the change requests, and lead time falls."
+        },
+        {
+          "speaker": "N",
+          "text": "The third idea gives the book its subtitle, the efficiency paradox. Chasing resource efficiency creates extra work that wouldn't exist otherwise."
+        },
+        {
+          "speaker": "N",
+          "text": "The authors find three sources. The first is long throughput times, because waiting creates what they call secondary needs."
+        },
+        {
+          "speaker": "N",
+          "text": "A patient who waits for weeks calls the clinic to ask where things stand. A customer whose order is late emails sales, who chase planning, who expedite."
+        },
+        {
+          "speaker": "N",
+          "text": "None of that is work the customer asked for. The process made it for itself."
+        },
+        {
+          "speaker": "N",
+          "text": "The second source is too many flow units at once. Everything in progress has to be stored, tracked, prioritised and discussed."
+        },
+        {
+          "speaker": "N",
+          "text": "The third source is restarts. Every stop, start or handover means someone has to get back up to speed."
+        },
+        {
+          "speaker": "N",
+          "text": "Take an example from planning practice. A weekly meeting to decide which of ninety late orders to expedite helps none of them, and it only exists because there are ninety."
+        },
+        {
+          "speaker": "N",
+          "text": "For planners, count this hidden work. Status calls, expedite requests and replans in a normal week are the cost of poor flow, a number any finance director understands."
+        },
+        {
+          "speaker": "N",
+          "text": "So the busier an organisation gets, the slower it gets."
+        },
+        {
+          "speaker": "N",
+          "text": "The fourth idea is a simple grid, the efficiency matrix, with resource efficiency on one axis and flow efficiency on the other."
+        },
+        {
+          "speaker": "N",
+          "text": "Low on both is the wasteland. High resource efficiency with low flow gives efficient islands, where every department looks busy and work queues between them."
+        },
+        {
+          "speaker": "N",
+          "text": "High flow with lower resource use is the efficient ocean, where work moves and some capacity sits free."
+        },
+        {
+          "speaker": "N",
+          "text": "High on both is what the authors call the perfect state. Variation puts it out of practical reach, so it's a direction rather than a destination."
+        },
+        {
+          "speaker": "N",
+          "text": "That leads to their definition of lean. It's an operations strategy that puts flow efficiency first, and then works on resource efficiency."
+        },
+        {
+          "speaker": "N",
+          "text": "They trace it to Toyota. Short of land, money, materials and technology after the war, Toyota built a system around flow, with just in time and jidoka, stopping to fix a problem the moment it shows."
+        },
+        {
+          "speaker": "N",
+          "text": "The word lean came later, and from outside. John Krafcik coined it in a nineteen eighty-eight article, and The Machine That Changed the World made it famous in nineteen ninety."
+        },
+        {
+          "speaker": "N",
+          "text": "The authors argue that many companies copied Toyota's tools without its choice. For planners, pick a direction on the grid before you pick a method."
+        }
+      ]
+    },
+    {
+      "id": "for_planners",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Why read it now? Most planning dashboards show utilisation and service level, and very few show how long an order or a plan spends waiting."
+        },
+        {
+          "speaker": "N",
+          "text": "This book gives a plain way to see that time. It also explains why adding planners or machines often doesn't shorten lead times."
+        },
+        {
+          "speaker": "N",
+          "text": "Many of the settings that decide where you sit on the grid are planning parameters. Batch sizes, lot sizing rules, frozen horizons and planning buckets all trade resource efficiency against flow."
+        },
+        {
+          "speaker": "N",
+          "text": "Network designers can use it too. Consolidating sites raises utilisation, and the matrix is a reminder to price the extra queues and transport time that come with it."
+        },
+        {
+          "speaker": "N",
+          "text": "The core ideas hold up well. Little's Law and the link between utilisation, variation and waiting come from queueing theory, which is much older than the book."
+        },
+        {
+          "speaker": "N",
+          "text": "It has weak spots. Reader reviews often call it repetitive, and experienced lean practitioners say there's little new for them."
+        },
+        {
+          "speaker": "N",
+          "text": "The examples mostly follow a single process, a clinic visit or an order. It says little about multi-echelon networks, supplier lead times or inventory policy, where planners spend much of their day."
+        },
+        {
+          "speaker": "N",
+          "text": "And the matrix is a simplification. A company can sit in different corners for different products, so use it to start a discussion rather than to grade a business."
+        }
+      ]
+    },
+    {
+      "id": "reading_guide",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Who should read it? Supply planners, sales and operations planning leads, S and OP for short, and anyone who has just been handed a lean programme."
+        },
+        {
+          "speaker": "N",
+          "text": "It also works well for colleagues in finance and sales who only ever see the utilisation report."
+        },
+        {
+          "speaker": "N",
+          "text": "Read the chapters on the two kinds of efficiency, the three laws and the paradox closely, because that's most of the value."
+        },
+        {
+          "speaker": "N",
+          "text": "The chapters on Toyota's history and on how lean gets defined can be read faster if you know the background."
+        },
+        {
+          "speaker": "N",
+          "text": "Get the English paperback from Rheologica, which is easy to find. At about one hundred and seventy pages, it's a weekend."
+        },
+        {
+          "speaker": "N",
+          "text": "For a short start, Niklas Modig's TEDx talk, The Efficiency Paradox, is free to watch online."
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Also on the shelf, three books that pair well with today's."
+        },
+        {
+          "speaker": "N",
+          "text": "The Machine That Changed the World, by James Womack, Daniel Jones and Daniel Roos, from nineteen ninety. It came out of five years of research at M I T on the world's car makers, and it made lean production famous."
+        },
+        {
+          "speaker": "N",
+          "text": "Competing Against Time, by George Stalk and Thomas Hout of the Boston Consulting Group, also from nineteen ninety. It argues that speed drives advantage next to cost and quality, a close cousin of flow efficiency."
+        },
+        {
+          "speaker": "N",
+          "text": "Factory Physics for Managers, by Edward Pound, Jeffrey Bell and Mark Spearman, from two thousand and fourteen. It takes the science of queues, capacity and variation further, with the trade-offs between inventory, capacity and service at its centre."
+        }
+      ]
+    },
+    {
+      "id": "book_sign_off",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Next Saturday it's The Travels of a T-Shirt in the Global Economy, by Pietra Rivoli."
+        },
+        {
+          "speaker": "F",
+          "text": "News is back Monday morning, and the week in review is out tomorrow. I'm Anna, thanks for listening."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "This Is Lean: Why Busy Organisations Get Slower",
+    "lines": [
+      {
+        "speaker": "N",
+        "text": "Same tests, six weeks at one clinic, two hours at another."
+      },
+      {
+        "speaker": "N",
+        "text": "This Is Lean, by Niklas Modig and Pär Åhlström, explains the gap. Most firms measure how busy their people are, not how long the work waits."
+      },
+      {
+        "speaker": "N",
+        "text": "Load people and machines close to full and queues grow fast, because every real process has some variation."
+      },
+      {
+        "speaker": "N",
+        "text": "Long waits also create extra work, status calls, expedites and replans, so a busy organisation gets slower."
+      },
+      {
+        "speaker": "N",
+        "text": "Read it if you plan supply, run sales and operations planning, or have just been handed a lean programme to deliver."
+      },
+      {
+        "speaker": "F",
+        "text": "A book every Saturday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "Book of the week: This Is Lean by Niklas Modig and Pär Åhlström (2012). It shows why chasing utilisation makes lead times longer, and why long waits create extra work like status calls and expedites. At about 170 pages, it's the quickest way to understand flow efficiency, Little's Law and the efficiency paradox. Full episode: The Planning Desk, every Saturday on Apple Podcasts and Spotify. AI-generated: AI agents research the book and the voices are synthetic.",
+    "hashtags": [
+      "books",
+      "supplychain",
+      "lean",
+      "operations",
+      "flowefficiency"
+    ]
+  },
+  "linkedin": {
+    "page_post": "A breast exam answer took six weeks on one route and two hours on another, with the same tests.\n\nBook of the week: This Is Lean by Niklas Modig and Pär Åhlström, 2012.\n\nEfficiency has two meanings. Resource efficiency asks how busy people and machines are. Flow efficiency asks how much of an order's time anyone works on it. Most planning dashboards show only the first.\n\nRun close to full load with real variation and queues explode. Little's Law makes work in process your fastest lever on lead time.\n\nLong waits create their own work: status calls, expedites, replans. Count them in a normal week and you have the price of poor flow.\n\nFor planners, S&OP leads and anyone just handed a lean programme.\n\nHow long does a typical customer order wait in your process before anyone works on it?\n\nListen: The Planning Desk, a book every Saturday on Apple Podcasts and Spotify.\n\n#Lean #SupplyChain #OperationsManagement",
+    "tags": [
+      "Niklas Modig",
+      "Pär Åhlström"
+    ]
+  },
+  "show_notes": {
+    "summary": "This Is Lean by Niklas Modig and Pär Åhlström, summarised for supply chain planners. It covers resource efficiency against flow efficiency, Little's Law, bottlenecks and variation, the efficiency paradox and the efficiency matrix, with what each means for lead times and S&OP. For planners and anyone handed a lean programme.",
+    "sources": [
+      {
+        "title": "Stockholm School of Economics research portal: This is Lean (Rheologica, 2012)",
+        "url": "https://research.hhs.se/esploro/outputs/book/This-is-Lean-Resolving-the-Efficiency/991001480652606056"
+      },
+      {
+        "title": "SSES: Pär Åhlström profile (copies in circulation)",
+        "url": "https://www.sses.se/?p=1278"
+      },
+      {
+        "title": "A-Speakers: Niklas Modig profile (Toyota field studies, talks)",
+        "url": "https://a-speakers.com/speakers/niklas-modig"
+      },
+      {
+        "title": "Goodreads: This Is Lean, page count and reader reviews",
+        "url": "https://www.goodreads.com/book/show/25208450"
+      },
+      {
+        "title": "Bookey: This Is Lean chapter summary (patient example, three laws, sources of extra work)",
+        "url": "https://www.bookey.app/book/this-is-lean"
+      },
+      {
+        "title": "Håkan Forss: Lean LEGO, the red brick cancer (adaptation of the book's patient example)",
+        "url": "https://hakanforss.wordpress.com/2012/09/14/lean-lego-the-red-brick-cancer/"
+      },
+      {
+        "title": "Hans Samios: notes on This Is Lean (laws, efficiency matrix, lean definition)",
+        "url": "https://www.hanssamios.com/dokuwiki/this_is_lean_-_resolving_the_efficiency_paradox_-_niklas_modig"
+      },
+      {
+        "title": "Business Wales: This Is Lean, chapter 5 (Toyota history)",
+        "url": "https://businesswales.gov.wales/sites/maingel2/files/documents/This%20is%20Lean%20Chapter%205.pdf"
+      },
+      {
+        "title": "Business Wales: This Is Lean, chapter 6 (Krafcik and the word lean)",
+        "url": "https://businesswales.gov.wales/sites/maingel2/files/documents/This%20is%20Lean%20Chapter%206.pdf"
+      },
+      {
+        "title": "Lean Blog: John Krafcik and the 1988 article that coined lean production",
+        "url": "https://www.leanblog.org/2013/09/evolution-of-lean-production-25-years/"
+      },
+      {
+        "title": "Blog post on Niklas Modig's TEDxUmeå talk, The Efficiency Paradox",
+        "url": "https://mucantu.blogspot.com/2020/11/the-efficiency-paradox-niklas-modig.html"
+      },
+      {
+        "title": "Wikipedia: The Machine That Changed the World (1990)",
+        "url": "https://en.wikipedia.org/wiki/The_Machine_That_Changed_the_World_(book)"
+      },
+      {
+        "title": "BCG: Classics revisited, time-based competition (Competing Against Time, 1990)",
+        "url": "https://www.bcg.com/fr-fr/publications/2013/bcg-classics-revisited-time-based-competition"
+      },
+      {
+        "title": "O'Reilly: Factory Physics for Managers (McGraw-Hill, 2014)",
+        "url": "https://oreilly.com/library/view/factory-physics-for/9780071822503"
+      }
+    ]
+  }
+}

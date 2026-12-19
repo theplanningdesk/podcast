@@ -1,0 +1,748 @@
+{
+  "stem": "2026-12-19",
+  "cues": [
+    {
+      "line": 0,
+      "kicker": "Book of the week",
+      "headline": "This Is Lean, by Niklas Modig and Pär Åhlström",
+      "sub": "A short business book on flow and efficiency, 2012",
+      "source": "Rheologica Publishing"
+    },
+    {
+      "line": 1,
+      "kicker": "AI disclosure",
+      "headline": "Researched by AI agents, read by synthetic voices"
+    },
+    {
+      "line": 3,
+      "kicker": "The big idea",
+      "headline": "Same tests, six weeks or two hours",
+      "sub": "The difference is what the organisation optimises"
+    },
+    {
+      "line": 4,
+      "kicker": "The book",
+      "headline": "A short research-based book for managers",
+      "sub": "What it means to run an organisation for flow"
+    },
+    {
+      "line": 5,
+      "kicker": "The authors",
+      "headline": "Two researchers from the Stockholm School of Economics",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "The authors",
+          "items": [
+            {
+              "label": "Pär Åhlström",
+              "detail": "Professor of operations management",
+              "say": "Pär Åhlström"
+            },
+            {
+              "label": "Niklas Modig",
+              "detail": "Researcher, field studies at Toyota",
+              "say": "Niklas Modig"
+            }
+          ]
+        }
+      },
+      "source": "SSES, A-Speakers"
+    },
+    {
+      "line": 6,
+      "keep": true,
+      "kicker": "Niklas Modig",
+      "headline": "Now a full-time speaker and adviser",
+      "kpis": [
+        {
+          "value": 1000,
+          "prefix": "over ",
+          "label": "talks"
+        },
+        {
+          "value": 40,
+          "prefix": "over ",
+          "label": "countries"
+        }
+      ],
+      "source": "A-Speakers"
+    },
+    {
+      "line": 7,
+      "kicker": "Editions",
+      "headline": "Swedish original, English edition in 2012",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Editions",
+          "items": [
+            {
+              "label": "Detta är lean",
+              "detail": "Swedish original",
+              "say": "Detta är lean"
+            },
+            {
+              "label": "This Is Lean",
+              "detail": "English, Rheologica, 2012",
+              "say": "in English"
+            }
+          ]
+        }
+      },
+      "source": "SSE research portal"
+    },
+    {
+      "line": 8,
+      "keep": true,
+      "kicker": "Reach",
+      "headline": "More than a quarter of a million copies",
+      "kpis": [
+        {
+          "value": 250000,
+          "prefix": "over ",
+          "label": "copies in circulation",
+          "accent": true
+        }
+      ],
+      "source": "SSES"
+    },
+    {
+      "line": 10,
+      "kicker": "How demanding",
+      "headline": "An easy read in plain language",
+      "kpis": [
+        {
+          "value": 170,
+          "prefix": "about ",
+          "label": "pages, English paperback"
+        }
+      ],
+      "source": "Goodreads"
+    },
+    {
+      "line": 11,
+      "kicker": "Big idea 1",
+      "headline": "Efficiency has two meanings",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Two kinds of efficiency",
+          "items": [
+            {
+              "label": "Resource efficiency",
+              "detail": "How busy people and machines are",
+              "say": "Resource efficiency asks"
+            },
+            {
+              "label": "Flow efficiency",
+              "detail": "Share of time the work gets value",
+              "say": "Flow efficiency asks"
+            }
+          ]
+        }
+      },
+      "source": "This Is Lean (2012)"
+    },
+    {
+      "line": 14,
+      "keep": true,
+      "kicker": "The flow unit",
+      "headline": "Follow a product, an order or a patient"
+    },
+    {
+      "line": 15,
+      "kicker": "The patient story",
+      "headline": "Forty-two days for an answer, a couple of hours of care",
+      "kpis": [
+        {
+          "value": 42,
+          "suffix": " days",
+          "label": "usual route",
+          "accent": true
+        },
+        {
+          "value": 2,
+          "suffix": " hours",
+          "label": "one-stop clinic"
+        }
+      ],
+      "source": "Bookey summary"
+    },
+    {
+      "line": 16,
+      "kicker": "Flow efficiency",
+      "headline": "About 0.2 percent on the usual route",
+      "kpis": [
+        {
+          "value": 0.2,
+          "decimals": 1,
+          "suffix": "%",
+          "label": "flow efficiency, usual route",
+          "accent": true
+        }
+      ]
+    },
+    {
+      "line": 17,
+      "kicker": "Planning practice",
+      "headline": "Ten days in the system, under a day of real work",
+      "sub": "An illustration, not a figure from the book"
+    },
+    {
+      "line": 18,
+      "kicker": "For planners",
+      "headline": "Measure both numbers, not just utilisation"
+    },
+    {
+      "line": 19,
+      "kicker": "Big idea 2",
+      "headline": "Three laws of process physics",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Three laws",
+          "items": [
+            {
+              "label": "Little's Law",
+              "detail": "Work in process times cycle time",
+              "say": "Little's Law says"
+            },
+            {
+              "label": "Bottlenecks",
+              "detail": "The slowest step sets the pace",
+              "say": "law of bottlenecks"
+            },
+            {
+              "label": "Variation",
+              "detail": "Waits grow sharply near full load",
+              "say": "third law is about variation"
+            }
+          ]
+        }
+      },
+      "source": "This Is Lean (2012)"
+    },
+    {
+      "line": 20,
+      "keep": true,
+      "kicker": "Little's Law",
+      "headline": "Throughput time = units in process × cycle time"
+    },
+    {
+      "line": 21,
+      "kicker": "Planning practice",
+      "headline": "Forty orders, one every fifteen minutes",
+      "kpis": [
+        {
+          "value": 40,
+          "label": "orders in the queue"
+        },
+        {
+          "value": 10,
+          "suffix": " hours",
+          "label": "wait for the last one",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "flow",
+        "props": {
+          "kicker": "Little's Law",
+          "title": "How the wait builds",
+          "steps": [
+            {
+              "label": "40 orders queued",
+              "say": "forty orders"
+            },
+            {
+              "label": "1 leaves every 15 min",
+              "say": "fifteen minutes"
+            },
+            {
+              "label": "Last waits 10 hours",
+              "say": "ten hours"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 22,
+      "keep": true,
+      "kicker": "Bottlenecks",
+      "headline": "Fix one bottleneck and the constraint moves"
+    },
+    {
+      "line": 23,
+      "keep": true,
+      "kicker": "Variation",
+      "headline": "Close to full load, waits grow sharply"
+    },
+    {
+      "line": 24,
+      "kicker": "For planners",
+      "headline": "The case for slack"
+    },
+    {
+      "line": 25,
+      "kicker": "For planners",
+      "headline": "Cut work in process first",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Fastest levers on lead time",
+          "items": [
+            {
+              "label": "Open orders",
+              "say": "open orders"
+            },
+            {
+              "label": "Big batches",
+              "say": "big batches"
+            },
+            {
+              "label": "Change requests",
+              "say": "change requests"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 26,
+      "kicker": "Big idea 3",
+      "headline": "The efficiency paradox",
+      "sub": "Chasing resource efficiency creates extra work",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Three sources of extra work",
+          "items": [
+            {
+              "label": "Long throughput times",
+              "detail": "Waiting creates secondary needs",
+              "say": "long throughput times"
+            },
+            {
+              "label": "Too many flow units",
+              "detail": "Stored, tracked, prioritised",
+              "say": "too many flow units"
+            },
+            {
+              "label": "Restarts",
+              "detail": "Getting back up to speed",
+              "say": "restarts"
+            }
+          ]
+        }
+      },
+      "source": "This Is Lean (2012)"
+    },
+    {
+      "line": 28,
+      "keep": true,
+      "kicker": "Secondary needs",
+      "headline": "Late orders breed emails, chasing and expediting"
+    },
+    {
+      "line": 30,
+      "keep": true,
+      "kicker": "Source two",
+      "headline": "Everything in progress needs handling"
+    },
+    {
+      "line": 31,
+      "keep": true,
+      "kicker": "Source three",
+      "headline": "Every restart costs time to get back up to speed"
+    },
+    {
+      "line": 32,
+      "kicker": "Planning practice",
+      "headline": "The meeting that exists because ninety orders are late",
+      "kpis": [
+        {
+          "value": 90,
+          "label": "late orders",
+          "accent": true
+        }
+      ]
+    },
+    {
+      "line": 33,
+      "kicker": "For planners",
+      "headline": "Count the hidden work in a normal week",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Hidden work to count",
+          "items": [
+            {
+              "label": "Status calls",
+              "say": "Status calls"
+            },
+            {
+              "label": "Expedite requests",
+              "say": "expedite requests"
+            },
+            {
+              "label": "Replans",
+              "say": "replans"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 34,
+      "keep": true,
+      "kicker": "The paradox",
+      "headline": "Busy and slow at the same time"
+    },
+    {
+      "line": 35,
+      "kicker": "Big idea 4",
+      "headline": "The efficiency matrix",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Four states",
+          "items": [
+            {
+              "label": "Wasteland",
+              "detail": "Low on both",
+              "say": "wasteland"
+            },
+            {
+              "label": "Efficient islands",
+              "detail": "Busy units, queues between",
+              "say": "efficient islands"
+            },
+            {
+              "label": "Efficient ocean",
+              "detail": "Work moves, spare capacity",
+              "say": "efficient ocean"
+            },
+            {
+              "label": "Perfect state",
+              "detail": "High on both, out of reach",
+              "say": "perfect state"
+            }
+          ]
+        }
+      },
+      "source": "This Is Lean (2012)"
+    },
+    {
+      "line": 38,
+      "keep": true,
+      "kicker": "Perfect state",
+      "headline": "A direction, not a destination",
+      "sub": "Variation keeps it out of practical reach"
+    },
+    {
+      "line": 39,
+      "kicker": "Their definition",
+      "headline": "Lean is an operations strategy: flow first"
+    },
+    {
+      "line": 40,
+      "kicker": "Toyota",
+      "headline": "Scarcity pushed Toyota toward flow",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Toyota's two pillars",
+          "items": [
+            {
+              "label": "Just in time",
+              "say": "just in time"
+            },
+            {
+              "label": "Jidoka",
+              "detail": "Stop and fix problems at once",
+              "say": "jidoka"
+            }
+          ]
+        }
+      },
+      "source": "This Is Lean, chapter 5"
+    },
+    {
+      "line": 41,
+      "kicker": "The word lean",
+      "headline": "Coined by John Krafcik in 1988",
+      "sub": "Made famous by The Machine That Changed the World, 1990",
+      "source": "Lean Blog"
+    },
+    {
+      "line": 42,
+      "kicker": "For planners",
+      "headline": "Pick a direction on the grid before a method"
+    },
+    {
+      "line": 43,
+      "kicker": "Why now",
+      "headline": "Dashboards show utilisation, not waiting"
+    },
+    {
+      "line": 45,
+      "kicker": "For planners",
+      "headline": "Planning parameters set the trade-off",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Settings that trade utilisation for flow",
+          "items": [
+            {
+              "label": "Batch sizes",
+              "say": "Batch sizes"
+            },
+            {
+              "label": "Lot sizing rules",
+              "say": "lot sizing rules"
+            },
+            {
+              "label": "Frozen horizons",
+              "say": "frozen horizons"
+            },
+            {
+              "label": "Planning buckets",
+              "say": "planning buckets"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 46,
+      "kicker": "Network design",
+      "headline": "Consolidation raises utilisation, and queues"
+    },
+    {
+      "line": 47,
+      "kicker": "What holds",
+      "headline": "Queueing theory backs the core ideas"
+    },
+    {
+      "line": 48,
+      "kicker": "Weak spots",
+      "headline": "Repetitive, and light for experienced practitioners",
+      "source": "Goodreads reviews"
+    },
+    {
+      "line": 49,
+      "kicker": "What's missing",
+      "headline": "Little on networks, supplier lead times and inventory"
+    },
+    {
+      "line": 50,
+      "kicker": "A caution",
+      "headline": "Use the matrix to start a discussion, not to grade"
+    },
+    {
+      "line": 51,
+      "kicker": "Who should read it",
+      "headline": "Planners, S&OP leads, anyone handed a lean programme",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Reading order",
+          "items": [
+            {
+              "label": "Two efficiencies",
+              "detail": "Read closely",
+              "say": "two kinds of efficiency"
+            },
+            {
+              "label": "Three laws",
+              "detail": "Read closely",
+              "say": "three laws"
+            },
+            {
+              "label": "The paradox",
+              "detail": "Read closely",
+              "say": "the paradox"
+            },
+            {
+              "label": "Toyota and definitions",
+              "detail": "Read faster",
+              "say": "Toyota's history"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 55,
+      "kicker": "Which edition",
+      "headline": "English paperback from Rheologica",
+      "kpis": [
+        {
+          "value": 170,
+          "prefix": "about ",
+          "label": "pages"
+        }
+      ]
+    },
+    {
+      "line": 56,
+      "kicker": "Free to watch",
+      "headline": "Niklas Modig's TEDx talk, The Efficiency Paradox"
+    },
+    {
+      "line": 57,
+      "kicker": "Also on the shelf",
+      "headline": "Three books to read next",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Also on the shelf",
+          "items": [
+            {
+              "label": "The Machine That Changed the World",
+              "detail": "Womack, Jones and Roos, 1990",
+              "say": "The Machine That Changed the World"
+            },
+            {
+              "label": "Competing Against Time",
+              "detail": "Stalk and Hout, 1990",
+              "say": "Competing Against Time"
+            },
+            {
+              "label": "Factory Physics for Managers",
+              "detail": "Pound, Bell and Spearman, 2014",
+              "say": "Factory Physics for Managers"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 58,
+      "keep": true,
+      "kicker": "The Machine That Changed the World",
+      "headline": "Five years of MIT research made lean famous"
+    },
+    {
+      "line": 59,
+      "keep": true,
+      "kicker": "Competing Against Time",
+      "headline": "Speed as an advantage, next to cost and quality"
+    },
+    {
+      "line": 60,
+      "keep": true,
+      "kicker": "Factory Physics for Managers",
+      "headline": "The science of queues, capacity and variation"
+    },
+    {
+      "line": 61,
+      "kicker": "Next Saturday",
+      "headline": "The Travels of a T-Shirt in the Global Economy",
+      "sub": "By Pietra Rivoli"
+    }
+  ],
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Book of the week",
+        "title": "Same tests: six weeks or two hours",
+        "detail": "This Is Lean, by Niklas Modig and Pär Åhlström"
+      }
+    },
+    {
+      "line": 0,
+      "at": "six weeks",
+      "template": "stat",
+      "props": {
+        "kicker": "Usual route",
+        "value": 42,
+        "suffix": " days",
+        "label": "to a diagnosis"
+      }
+    },
+    {
+      "line": 0,
+      "at": "two hours",
+      "template": "stat",
+      "props": {
+        "kicker": "One-stop clinic",
+        "value": 2,
+        "suffix": " hours",
+        "label": "to a diagnosis"
+      }
+    },
+    {
+      "line": 1,
+      "template": "headline",
+      "props": {
+        "kicker": "This Is Lean",
+        "title": "Two kinds of efficiency",
+        "detail": "Niklas Modig and Pär Åhlström, 2012"
+      }
+    },
+    {
+      "line": 1,
+      "at": "Most firms measure",
+      "template": "list",
+      "props": {
+        "title": "Efficiency",
+        "items": [
+          "How busy people are",
+          "How long work waits"
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "template": "takeaway",
+      "props": {
+        "kicker": "Variation",
+        "text": "Near full load, queues grow fast"
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "The efficiency paradox",
+        "title": "Long waits create extra work",
+        "detail": "Busy organisations get slower"
+      }
+    },
+    {
+      "line": 3,
+      "at": "status calls",
+      "template": "list",
+      "props": {
+        "title": "Hidden work",
+        "items": [
+          "Status calls",
+          "Expedites",
+          "Replans"
+        ]
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "Who should read it",
+        "text": "Supply planners, S&OP leads, anyone handed a lean programme"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "A book every Saturday",
+        "detail": "Apple Podcasts and Spotify"
+      }
+    }
+  ]
+}
