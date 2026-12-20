@@ -1,0 +1,760 @@
+{
+  "show": "The Planning Desk",
+  "episode_title": "Volvo Geely Deal, Auto Inventory, US Chip Fabs",
+  "week": "2026-W51",
+  "run_date": "2026-12-20",
+  "brief_file": "news-brief-2026-12-20.md",
+  "target_runtime_sec": 900,
+  "word_count": 2598,
+  "hosts": {
+    "F": {
+      "name": "Anna",
+      "voice": "female, senior news anchor, calm, quick, warm"
+    },
+    "M": {
+      "name": "Erik",
+      "voice": "male, senior news anchor, calm, quick, dry"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 10
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-W51-01",
+        "2026-W51-05",
+        "2026-W51-T1"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Volvo Cars agreed to hand three quarters of its Belgian plant to Geely companies this week, while its new electric line in Sweden still can't reach its pace."
+        },
+        {
+          "speaker": "M",
+          "text": "It was a week when stock and capacity set the plan, and demand came second. This is The Planning Desk, the week in review."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-W51-T1",
+        "2026-W51-T2",
+        "2026-W51-T3",
+        "2026-W51-T4"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, this is The Planning Desk and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic. Our first thread is Volvo Cars, a stalled ramp in Torslanda and two plants handed to Geely."
+        },
+        {
+          "speaker": "M",
+          "text": "The second is carmakers cutting stock and bargaining over plants. The third is new chip capacity heading to the U S, and the fourth is electricity prices and cyberattacks stopping production."
+        }
+      ]
+    },
+    {
+      "id": "week_threads",
+      "type": "speech",
+      "items": [
+        "2026-W51-T1",
+        "2026-W51-05",
+        "2026-W51-01",
+        "2026-W51-T2",
+        "2026-W51-03",
+        "2026-W51-02",
+        "2026-W51-04",
+        "2026-W51-T4",
+        "2026-W51-09",
+        "2026-W51-14",
+        "2026-W51-T3",
+        "2026-W51-33",
+        "2026-W51-34",
+        "2026-W51-26"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "First thread, Volvo Cars. On Monday chief executive Håkan Samuelsson told staff the situation was critical, citing weak sales and hundreds of faults on the E X sixty line in Torslanda, from chafed cables to equipment that stops."
+        },
+        {
+          "speaker": "M",
+          "text": "Volvo had forty thousand orders for the car in October, so demand isn't the constraint, line uptime is."
+        },
+        {
+          "speaker": "F",
+          "text": "Global sales fell seventeen percent from September to November. Then on Friday Volvo signed the deal on Ghent and Chengdu with Geely."
+        },
+        {
+          "speaker": "M",
+          "text": "Seventy-five percent of Ghent goes into a joint venture with two Geely companies, for a preliminary three hundred forty-three million euros. With Chengdu, the deal totals about six point one billion kronor."
+        },
+        {
+          "speaker": "F",
+          "text": "From about July 2027 Ghent becomes a multi-brand plant, pending approval at Volvo's annual meeting next year, and Volvo keeps five dedicated plants of its own."
+        },
+        {
+          "speaker": "M",
+          "text": "Volvo's Ghent volume becomes a negotiated slot in a shared plant, so its suppliers plan for several brands with different ramp curves. E X sixty suppliers should call off on demonstrated weekly output, not the order book."
+        },
+        {
+          "speaker": "F",
+          "text": "Second thread, carmakers cutting stock. Stellantis will pause all nine North American assembly plants from the week of the fourth of January, from one week at Sterling Heights to eight at Windsor."
+        },
+        {
+          "speaker": "M",
+          "text": "Cox Automotive put Jeep at a hundred and eighty days of supply, against an industry average of ninety-two."
+        },
+        {
+          "speaker": "F",
+          "text": "A one-week stop and an eight-week stop need very different stock plans, so suppliers should re-cut first-quarter call-offs plant by plant."
+        },
+        {
+          "speaker": "M",
+          "text": "On Friday Reuters reported the opposite problem at General Motors. G M had asked suppliers to stockpile Chinese-made parts, in some cases for years, while they moved production out of China."
+        },
+        {
+          "speaker": "F",
+          "text": "Now it has told some of them to suspend those plans, mainly because of warehouse and carrying costs."
+        },
+        {
+          "speaker": "M",
+          "text": "A multi-year buffer is the price of a sourcing switch, and G M found it too high. Price the bridge stock into any decoupling case from day one."
+        },
+        {
+          "speaker": "F",
+          "text": "In Germany, Volkswagen wants to settle the future of Zwickau, Emden and Hannover inside its wage talks. The no-strike period ends on New Year's Eve, and talks resume on the seventh of January."
+        },
+        {
+          "speaker": "M",
+          "text": "V W suppliers need a January call-off plan that survives short stoppages. Across all three carmakers, first-quarter plans need scenarios rather than one number."
+        },
+        {
+          "speaker": "F",
+          "text": "Third thread, chip capacity. Within three days TSMC filed plans for a twenty-two point six billion dollar fab in Texas, for its two-nanometre process."
+        },
+        {
+          "speaker": "M",
+          "text": "Samsung lifted its planned Texas investment to a hundred and thirty-three billion dollars, and Micron chose New York for a twenty-five billion dollar memory packaging site."
+        },
+        {
+          "speaker": "F",
+          "text": "None of the three gave a start date, and Micron's site makes high-bandwidth memory for A I servers, not the older memory in cars and industrial controls."
+        },
+        {
+          "speaker": "M",
+          "text": "The newest capacity is being built next to U S customers. European electronics makers should set their advanced-chip buffers and second sources on that assumption."
+        },
+        {
+          "speaker": "F",
+          "text": "Fourth thread, power prices and cyberattacks. Teknikföretagen said on Tuesday that several members in southern Sweden have stopped production over electricity prices."
+        },
+        {
+          "speaker": "M",
+          "text": "The sawmill Knäredssågen halted most operations, with southern Swedish daily prices at their highest since August 2022."
+        },
+        {
+          "speaker": "F",
+          "text": "Atlas Copco took its internet-facing systems offline after a cyberattack on Monday, and hasn't said whether production is hit."
+        },
+        {
+          "speaker": "M",
+          "text": "In Australia, Woolworths says online shopping stays shut into 2027, after attacks hit systems that manage distribution. The cost so far is about a hundred and eighty million Australian dollars."
+        },
+        {
+          "speaker": "F",
+          "text": "And Lehigh's risk index now puts cyber and data risk at its highest reading of any category in three years."
+        },
+        {
+          "speaker": "M",
+          "text": "Neither a price spike nor a dark ordering portal shows up in a demand plan. Both belong in the sales and operations planning, or S and OP, risk review, as named scenarios with a trigger and a manual fallback."
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "type": "speech",
+      "items": [
+        "2026-W51-08",
+        "2026-W51-07",
+        "2026-W51-27",
+        "2026-W51-28"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "On the planning desk, Walgreens has changed how it judges its central prescription network. Fifteen micro-fulfilment centres filled more than two hundred million prescriptions in fiscal 2026, about forty percent of the total."
+        },
+        {
+          "speaker": "M",
+          "text": "Shipped volumes rose twenty percent in a year, yet expansion has been paused since 2023. Chief pharmacy officer Rick Gates now puts utilisation, inventory management and workflows first."
+        },
+        {
+          "speaker": "F",
+          "text": "He says the network's effectiveness matters as much as its size. Fill the nodes you have before you add the next one, in any central warehouse or regional distribution centre programme."
+        },
+        {
+          "speaker": "M",
+          "text": "Airbus is adding three hundred sixty-five thousand square feet to its fuselage plant in Kinston, North Carolina, and three hundred jobs. It supports a target of twelve A three fifties a month by 2028."
+        },
+        {
+          "speaker": "F",
+          "text": "Twelve a month is a hundred and forty-four a year, and AeroTime counts forty deliveries so far this year. Suppliers should tie their capacity steps to the rates Airbus actually shows."
+        },
+        {
+          "speaker": "M",
+          "text": "Two preprints for inventory planners, neither yet peer reviewed. The first asks how much to stock of a new product with no sales history."
+        },
+        {
+          "speaker": "F",
+          "text": "Simple approaches, like copying the demand of similar products, gave attractive cost and service trade-offs in several settings. A learned weighting helped most on one online retail dataset, but on another it cut cost and lowered service too."
+        },
+        {
+          "speaker": "M",
+          "text": "Test a plain copy-the-closest-products rule on your last few launches before buying a smarter launch forecast."
+        },
+        {
+          "speaker": "F",
+          "text": "The second covers perishables. The authors prove that restocking to one fixed level each period, without tracking the age of stock, costs at most one point five four times the best policy, down from an earlier bound of two."
+        },
+        {
+          "speaker": "M",
+          "text": "The gap shrinks fast as shelf life grows. For fresh food and pharma lines with longer shelf lives, check a well-set base stock before paying for batch-level tracking."
+        }
+      ]
+    },
+    {
+      "id": "ai_tech",
+      "type": "speech",
+      "items": [
+        "2026-W51-13",
+        "2026-W51-15",
+        "2026-W51-17",
+        "2026-W51-16",
+        "2026-W51-18"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "On the A I desk, NVIDIA showed a coding agent writing its own algorithm for a lot-sizing and scheduling problem, on top of its cuOpt solver."
+        },
+        {
+          "speaker": "F",
+          "text": "What did it achieve?"
+        },
+        {
+          "speaker": "M",
+          "text": "According to NVIDIA, the average gap to the optimum on four unseen test cases fell from eighty-six percent with default settings to zero point seven percent. It took about two and a half hours and thirty-two dollars of model usage."
+        },
+        {
+          "speaker": "F",
+          "text": "NVIDIA says the run used Anthropic's Claude, and in the interest of disclosure, the A I agents that make this show also run on Claude. NVIDIA itself warns that agents can produce wrong bounds and overfit, and that programs need review before production."
+        },
+        {
+          "speaker": "M",
+          "text": "Tailoring a solver to one plant used to be specialist work. If this holds on real data, the scarce skill becomes checking the agent's answer."
+        },
+        {
+          "speaker": "F",
+          "text": "PwC surveyed more than a thousand decision-makers at large U S manufacturers. About seventy-four percent expect adaptive robots within five years, against four percent today."
+        },
+        {
+          "speaker": "M",
+          "text": "Only twenty-eight percent have shop-floor and business systems fully connected both ways. A plan that can't send changes back to the shop floor gets little from smarter robots, so fund the two-way data link first."
+        },
+        {
+          "speaker": "F",
+          "text": "A scheduling preprint, not yet peer reviewed. In a model called PAWM plus, a neural scheduler proposes each move, a world model imagines the result, and the system departs from the proposal only when the imagined result is better."
+        },
+        {
+          "speaker": "M",
+          "text": "One set of weights handles four shop layouts without retraining, and the abstract says it beats dispatching rules and specialised models. That matters most to plants that mix line types."
+        },
+        {
+          "speaker": "F",
+          "text": "One more preprint, for schedules that run out of night. Researchers ran production schedules of up to two hundred seventy-five jobs on fifty-five machines on a light-based computer called a coherent Ising machine."
+        },
+        {
+          "speaker": "M",
+          "text": "On the largest cases a leading commercial solver didn't match its solutions within three hours, but on smaller ones the solver was as good or better. For most plants a standard solver is still the right tool."
+        },
+        {
+          "speaker": "F",
+          "text": "MHI and Deloitte rank A I and physical A I as the top supply chain trend for 2027, ahead of workforce and reskilling. Inventory optimisation comes ninth."
+        },
+        {
+          "speaker": "M",
+          "text": "A I and skills rank one and two, so a planning A I pilot needs a training plan for planners in the same budget. The full report comes out at ProMat in April."
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "type": "speech",
+      "items": [
+        "2026-W51-20",
+        "2026-W51-22",
+        "2026-W51-23",
+        "2026-W51-24"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "In management and operations, Norsk Hydro faces ninety to a hundred and ten million dollars of extra gas cost in the first quarter of 2027."
+        },
+        {
+          "speaker": "M",
+          "text": "Its Brazilian refinery Alunorte has had no contracted gas from supplier CELBA since August and buys on the spot market. Hydro says seventy-five percent of that quarter's gas is hedged."
+        },
+        {
+          "speaker": "F",
+          "text": "Alunorte is pursuing legal remedies, with no date for a new long-term deal. A contract with one energy supplier only protects the plan while that supplier delivers, so price the spot fallback before you need it."
+        },
+        {
+          "speaker": "M",
+          "text": "Two German car suppliers cut forecasts. HELLA now expects an operating margin of about five percent for 2026, down from at least five point four."
+        },
+        {
+          "speaker": "F",
+          "text": "It names electronics costs it couldn't pass on, weaker December volumes on some series, mainly in China, and costly lighting launches. Carmakers should expect price talks early in 2027."
+        },
+        {
+          "speaker": "M",
+          "text": "Grammer cut its operating profit forecast to about fifty-five million euros from seventy, with sales unchanged. New projects in the Americas started in July and are still behind plan, and customer contributions to the extra costs aren't agreed yet."
+        },
+        {
+          "speaker": "F",
+          "text": "Sales on plan and profit down by a fifth is what a slow ramp looks like. Put a late-ramp scenario, with labour, scrap and freight costs, into the launch plan."
+        },
+        {
+          "speaker": "M",
+          "text": "And Toyota Motor North America names Kevin Austin chief supply chain officer from the twenty-fifth of January. Austin, who joined Toyota in 1999 as a production-control analyst, succeeds Chris Nielsen, who retires after almost forty years."
+        },
+        {
+          "speaker": "F",
+          "text": "His remit runs from purchasing and quality to demand and supply, which keeps the plan and the supplier base in the same hands."
+        }
+      ]
+    },
+    {
+      "id": "nordics_dach",
+      "type": "speech",
+      "items": [
+        "2026-W51-06",
+        "2026-W51-21",
+        "2026-W51-10",
+        "2026-W51-11",
+        "2026-W51-19",
+        "2026-W51-25"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "Over to the Nordics. Garo has finished moving its production from Poland back to Gnosjö and Hillerstorp in Sweden, on schedule."
+        },
+        {
+          "speaker": "F",
+          "text": "Why go back?"
+        },
+        {
+          "speaker": "M",
+          "text": "Garo says the cost gap between the two countries no longer justified two sites. It expects shorter lead times and net savings of at least twenty-five million kronor a year."
+        },
+        {
+          "speaker": "F",
+          "text": "When the labour-cost gap shrinks, the complexity of two sites becomes the deciding cost. That's a test worth running on every low-cost-country plant in a footprint review."
+        },
+        {
+          "speaker": "M",
+          "text": "Thule put numbers on its new automated warehouse in Huta, Poland. It costs about four hundred fifty million kronor, goes live in mid-2027, and should cut inventory by eighty million."
+        },
+        {
+          "speaker": "F",
+          "text": "Most production from Thule's Connecticut plant moves to Europe when that plant closes at the end of 2027. Serving North America from Europe means longer lead times, so the transatlantic stock plan has to be ready first."
+        },
+        {
+          "speaker": "M",
+          "text": "Dagens Industri reports that Talga looks set to drop its battery anode factory in Luleå, after ending the plant's electricity agreement. Cell makers should keep their Asian anode sources in the 2027 and 2028 plans."
+        },
+        {
+          "speaker": "F",
+          "text": "Geberit is building an automated Nordic distribution centre in Bromölla, where it already has a factory. Construction starts in January and takes twenty-two months."
+        },
+        {
+          "speaker": "M",
+          "text": "In DACH, S A P now offers seventeen A I services in its top support plan. It doesn't say which touch planning, so S A P customers should ask, and ask who signs off what they change."
+        },
+        {
+          "speaker": "F",
+          "text": "And the energy group Omterra, formerly Siemens Energy, tripled the spend procurement actively manages to about a billion dollars without adding staff. Its own inflation index links commodity prices to the items it buys."
+        },
+        {
+          "speaker": "M",
+          "text": "An index that maps commodity moves onto your own bill of materials gives buyers and planners the same cost signal."
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "type": "speech",
+      "items": [
+        "2026-W51-V2",
+        "2026-W51-03",
+        "2026-W51-V1",
+        "2026-W51-02",
+        "2026-W51-V3",
+        "2026-W51-34"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Three expert voices this week. On Stellantis, Sam Abuelsamid of Telemetry Research told Headlight.News on Tuesday the situation is pretty serious."
+        },
+        {
+          "speaker": "M",
+          "text": "In his words, \"They're dealing with excess inventory across the board. That's a bad sign.\" He said he wouldn't be surprised to see other carmakers trim production in the coming months."
+        },
+        {
+          "speaker": "F",
+          "text": "If other carmakers follow, plant-by-plant call-off checks are worth doing well beyond Stellantis."
+        },
+        {
+          "speaker": "M",
+          "text": "On G M, China-market analyst Michael Dunne of Dunne Insights told Reuters on Friday that China is worried about manufacturers leaving."
+        },
+        {
+          "speaker": "F",
+          "text": "He said Beijing is warning suppliers to think twice before they go. For a supplier weighing a move out of China, that sits right beside the cost of the bridge stock."
+        },
+        {
+          "speaker": "M",
+          "text": "And on Woolworths, ABC NewsRadio's description of its interview with Curtin University's Elizabeth Jackson says poor information flow through the distribution network is severely disrupting its supply chains."
+        },
+        {
+          "speaker": "F",
+          "text": "Woolworths cancelled some supplier orders, and chicken supplier Inghams warns of costs up to twenty million Australian dollars. Agree with your biggest customers and suppliers how orders move by hand before a portal goes dark."
+        }
+      ]
+    },
+    {
+      "id": "market_moves",
+      "type": "speech",
+      "items": [
+        "2026-W51-31"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "In market moves, Panasonic Holdings has dropped its plan, announced in May 2022, to list its supply chain software business built around Blue Yonder."
+        },
+        {
+          "speaker": "M",
+          "text": "According to the company, Blue Yonder stays in a new Panasonic sector that will combine the software with its equipment and service engineering. Blue Yonder named an interim chief executive in November."
+        },
+        {
+          "speaker": "F",
+          "text": "Blue Yonder customers now have a parent that wants to tie the software to its own hardware and services. That's worth a question at the next roadmap review."
+        }
+      ]
+    },
+    {
+      "id": "week_ahead",
+      "type": "speech",
+      "items": [
+        "2026-W51-F2",
+        "2026-W51-F4",
+        "2026-W51-F1",
+        "2026-W51-32",
+        "2026-W51-E1",
+        "2026-W51-E2",
+        "2026-W51-E3",
+        "2026-W51-E4",
+        "2026-W51-E5",
+        "2026-W51-E6",
+        "2026-W51-04"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Here's the week ahead, starting with the freight desk. Drewry's Shanghai to Rotterdam rate jumped fifteen percent in a week, to almost four thousand nine hundred dollars per forty-foot container."
+        },
+        {
+          "speaker": "M",
+          "text": "Maersk and Hapag-Lloyd will cut Gemini port calls by about ten percent after Lunar New Year, aiming for better schedule reliability. The Rhine at Kaub is lower, but still well above the level a full channel needs."
+        },
+        {
+          "speaker": "F",
+          "text": "Germany's fuel price cap cleared the Bundesrat on Friday and applies from the sixth of January, so German road freight budgets get a diesel ceiling to plan against."
+        },
+        {
+          "speaker": "M",
+          "text": "Also from Germany, the flash manufacturing purchasing managers' index fell sharply in December, to fifty-two point one from fifty-five point one."
+        },
+        {
+          "speaker": "F",
+          "text": "On the calendar, Swedish engineering employers and unions swap their wage demands tomorrow, opening the 2027 round. The same day, IG Metall's committee decides its next steps at Volkswagen."
+        },
+        {
+          "speaker": "M",
+          "text": "Warning strikes at V W are allowed from the first of January, and talks resume in Hannover on the seventh."
+        },
+        {
+          "speaker": "F",
+          "text": "China's export controls on advanced robots, robotic joints and related software take effect on the twenty-ninth of December. A day later, the E U deforestation regulation applies to large and medium operators and traders, who must file due-diligence statements from the thirtieth."
+        },
+        {
+          "speaker": "M",
+          "text": "In February, the Institute of Business Forecasting and Planning meets in Miami on the second and third, and B V L's Supply Chain Forum Südwest meets in Ulm on the fourth."
+        },
+        {
+          "speaker": "F",
+          "text": "The one thing to watch is the Volkswagen talks on the seventh of January, because that's where V W suppliers get their January signals."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-W51-T2",
+        "2026-W51-T1"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the week in review on The Planning Desk. The daily briefing is back tomorrow morning, and the next weekly review comes next Sunday."
+        },
+        {
+          "speaker": "M",
+          "text": "Price your bridge stock, and plan call-offs on what the line really builds. We'll see you tomorrow morning."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 10
+    }
+  ],
+  "linkedin": {
+    "page_post": "Volvo Cars just made its Ghent plant a shared one, so its suppliers now plan for a customer that owns a slot.\n\nVolvo Cars is putting 75% of Ghent into a joint venture with two Geely companies and selling its Chengdu assets, while the EX60 ramp in Torslanda runs well below plan. Ghent's suppliers should plan for several brands with different ramp curves, and EX60 call-offs should follow demonstrated weekly output, not the order book.\n\nStellantis will pause all nine North American assembly plants from 4 January to cut stock, and GM told some suppliers to stop stockpiling Chinese parts because of warehouse costs. A sourcing switch needs the carrying cost of its bridge inventory in the business case from day one.\n\nTSMC, Samsung and Micron announced new US chip and memory capacity within three days. European electronics makers should assume the newest capacity serves US customers first.\n\nHow many months of bridge stock would your team fund to move a part out of China?\n\nWatch or listen: The Planning Desk, the week in review every Sunday.\n#supplychain #supplychainplanning #automotive",
+    "tags": [
+      "Volvo Cars",
+      "Stellantis",
+      "TSMC"
+    ]
+  },
+  "newsletter": {
+    "subject": "Volvo Ghent deal with Geely, auto stock cuts and US chip fabs",
+    "body_md": "Inventory and capacity set the plan this week. Carmakers cut stock, priced their buffers and bargained over plants, while power prices and cyberattacks stopped production that no forecast predicted.\n\n**Volvo Cars hands Ghent to a Geely joint venture**\nVolvo Cars will put 75% of its Ghent plant into a joint venture with Geely Holding and Geely Auto for a preliminary EUR 343 million and sell its Chengdu assets, SEK 6.1 billion in all ([Volvo Cars](https://www.volvocars.com/intl/media/press-releases/BED10A5F95CC3267/)). Ghent becomes a multi-brand plant from about July 2027. Meanwhile the CEO called the EX60 ramp in Torslanda critical, with hundreds of faults on the line ([Motor-Magasinet](https://www.motormagasinet.se/article/view/1262091/hakan_samuelsson_det_ar_hundratals_fel)). For planners: Ghent suppliers face several brands with different ramp curves, and EX60 call-offs should follow demonstrated output.\n\n**Stellantis idles plants, GM drops the bridge stock**\nStellantis pauses all nine North American assembly plants for one to eight weeks from 4 January, with Jeep at 180 days of supply ([CBS News](https://www.cbsnews.com/detroit/news/stellantis-temporarily-idle-north-american-plants-early-2027/)). Reuters reports GM told some suppliers to suspend multi-year stockpiles of Chinese parts on cost ([Reuters via WHBL](https://whbl.com/2026/12/18/exclusive-gm-decelerates-effort-to-pull-supply-chains-from-china-sources-say/)). Volkswagen put three German plants into its wage talks, with strikes possible from 1 January ([IG Metall](https://www.igmetall.de/tarif/tarifrunden/tarifrunde-volkswagen-2026)). Q1 supplier plans need scenarios, not one number.\n\n**New chip capacity heads to the US**\nTSMC filed plans for a USD 22.6 billion 2nm fab in Texas ([SEC filing](https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000878/a20261217.htm)), and Samsung and Micron announced more US fabs and an AI-memory packaging site ([Manufacturing Dive](https://www.manufacturingdive.com/news/micron-samsung-multibillion-dollar-us-semiconductor-investments/886203/)). None gave a start date. European buyers should plan advanced-chip and memory buffers on the assumption that US customers come first.\n\n**Power prices and cyberattacks stop production**\nTeknikföretagen says several members in southern Sweden have stopped production over electricity prices ([Energinyheter](https://www.energinyheter.se/20261215/35884/industriforetag-stoppar-produktion-pa-grund-av-elpriserna-teknikforetagen-kraver)). Atlas Copco took systems offline after a cyberattack, and Woolworths' online shop stays shut into 2027 ([SBS News](https://www.sbs.com.au/news/article/woolworths-online-shopping-stopped-until-2027/qx3os8veh)). Add both to the S&OP risk review as named scenarios with a trigger and a manual fallback.\n\n**A coding agent tunes a scheduling solver**\nNVIDIA says a coding agent cut the optimality gap on a lot-sizing and scheduling problem from 86% to 0.7% in about 2.5 hours ([NVIDIA](https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/)). NVIDIA says the run used Anthropic's Claude; the AI agents that make this show also run on Claude. NVIDIA itself advises review before production use.\n\nNext week: China's robot export controls take effect on 29 December, and Volkswagen talks resume in Hannover on 7 January."
+  },
+  "show_notes": {
+    "summary": "Volvo Cars sells 75% of its Ghent plant to Geely companies as the EX60 ramp in Torslanda stalls. Stellantis idles nine North American plants to cut stock, GM tells suppliers to stop stockpiling Chinese parts, and TSMC, Samsung and Micron add US chip capacity. Also: Walgreens, an AI agent tuning a scheduling solver, HELLA, Grammer, Garo, Thule and the week ahead.",
+    "sources": [
+      {
+        "title": "Volvo Cars: Ghent joint venture and Chengdu sale to Geely companies",
+        "url": "https://www.volvocars.com/intl/media/press-releases/BED10A5F95CC3267/"
+      },
+      {
+        "title": "Transport Topics: Volvo sells plants to Geely",
+        "url": "https://www.ttnews.com/articles/volvo-sale-plants-geely"
+      },
+      {
+        "title": "Motor-Magasinet: Håkan Samuelsson, hundreds of faults",
+        "url": "https://www.motormagasinet.se/article/view/1262091/hakan_samuelsson_det_ar_hundratals_fel"
+      },
+      {
+        "title": "Tidningen Näringslivet: Volvo Cars staff meeting",
+        "url": "https://tn.se/arbetsmarknad/50495/volvo-cars-om-motet-inga-nya-varsel"
+      },
+      {
+        "title": "CBS News Detroit: Stellantis to idle North American plants in early 2027",
+        "url": "https://www.cbsnews.com/detroit/news/stellantis-temporarily-idle-north-american-plants-early-2027/"
+      },
+      {
+        "title": "Reuters via WHBL: GM decelerates effort to pull supply chains from China",
+        "url": "https://whbl.com/2026/12/18/exclusive-gm-decelerates-effort-to-pull-supply-chains-from-china-sources-say/"
+      },
+      {
+        "title": "IG Metall: Tarifrunde Volkswagen 2026",
+        "url": "https://www.igmetall.de/tarif/tarifrunden/tarifrunde-volkswagen-2026"
+      },
+      {
+        "title": "produktion.de: VW wage dispute escalates",
+        "url": "https://www.produktion.de/wirtschaft/vw-tarifstreit-eskaliert-warnstreiks-drohen-werke-ploetzlich-auf-dem-verhandlungstisch/2783869"
+      },
+      {
+        "title": "TSMC Form 6-K: Texas fab plan",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000878/a20261217.htm"
+      },
+      {
+        "title": "Manufacturing Dive: Micron and Samsung US semiconductor investments",
+        "url": "https://www.manufacturingdive.com/news/micron-samsung-multibillion-dollar-us-semiconductor-investments/886203/"
+      },
+      {
+        "title": "Energinyheter: Industrial companies stop production over electricity prices",
+        "url": "https://www.energinyheter.se/20261215/35884/industriforetag-stoppar-produktion-pa-grund-av-elpriserna-teknikforetagen-kraver"
+      },
+      {
+        "title": "Processnet: Electricity price forced sawmill to stop",
+        "url": "https://www.processnet.se/article/view/1261874/elpriset_tvingade_sagverket_att_stoppa_produktionen"
+      },
+      {
+        "title": "Atlas Copco: Cyber incident",
+        "url": "https://www.atlascopcogroup.com/en/media/press-releases/2026/20261214-cyber"
+      },
+      {
+        "title": "SBS News: Woolworths online shopping stopped until 2027",
+        "url": "https://www.sbs.com.au/news/article/woolworths-online-shopping-stopped-until-2027/qx3os8veh"
+      },
+      {
+        "title": "Phys.org: Supply chain cybersecurity risk highest in years",
+        "url": "https://phys.org/news/2026-12-chain-cybersecurity-highest-years.html"
+      },
+      {
+        "title": "Supply Chain Dive: Walgreens refines its micro-fulfillment strategy",
+        "url": "https://www.supplychaindive.com/news/how-a-mindset-shift-helped-walgreens-refine-its-micro-fulfillment-strategy/882439/"
+      },
+      {
+        "title": "Airbus: Expansion at Kinston, North Carolina",
+        "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-expands-operations-at-its-kinston-north-carolina-facility"
+      },
+      {
+        "title": "AeroTime: Airbus US expansion for A350 rate 12",
+        "url": "https://www.aerotime.aero/articles/airbus-begins-us-facility-expansion-in-pursuit-of-12-per-month-a350-build-rate"
+      },
+      {
+        "title": "arXiv 2612.25843: Initial stocking for new products (preprint)",
+        "url": "https://arxiv.org/abs/2612.25843v1"
+      },
+      {
+        "title": "arXiv 2612.23335: Base-stock policies for perishables (preprint)",
+        "url": "https://arxiv.org/abs/2612.23335v1"
+      },
+      {
+        "title": "NVIDIA Technical Blog: Reusable MIP algorithms with coding agents and cuOpt",
+        "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/"
+      },
+      {
+        "title": "PwC: Robotics readiness survey",
+        "url": "https://www.pwc.com/us/en/industries/industrial-products/library/robotics-readiness-survey.html"
+      },
+      {
+        "title": "arXiv 2612.26977: PAWM+ scheduling world model (preprint)",
+        "url": "https://arxiv.org/abs/2612.26977v1"
+      },
+      {
+        "title": "MHI: Top supply chain trends for 2027",
+        "url": "https://finance.yahoo.com/technology/ai/articles/mhis-top-supply-chain-trends-110000001.html"
+      },
+      {
+        "title": "Norsk Hydro: Update on Alunorte gas supply",
+        "url": "https://www.globenewswire.com/news-release/2026/12/14/3420985/0/en/norsk-hydro-update-on-alunorte-gas-supply.html"
+      },
+      {
+        "title": "HELLA ad hoc: 2026 margin forecast adjusted",
+        "url": "https://www.onvista.de/news/2026/12-15-eqs-adhoc-hella-gmbh-co-kgaa-anpassung-der-prognose-fuer-die-operating-income-marge-fuer-das-geschaeftsjahr-2026-0-37-26592719"
+      },
+      {
+        "title": "Grammer ad hoc: 2026 EBIT forecast adjusted",
+        "url": "https://www.onvista.de/news/2026/12-16-eqs-adhoc-grammer-ag-passt-prognose-fuer-das-operative-ebit-im-geschaeftsjahr-2026-an-0-37-26593052"
+      },
+      {
+        "title": "Toyota Motor North America: Executive leadership changes",
+        "url": "https://pressroom.toyota.com/toyota-motor-north-america-tmna-announces-executive-leadership-changes/"
+      },
+      {
+        "title": "Evertiq: Garo completes production relocation to Sweden",
+        "url": "https://evertiq.com/news/2026-12-16-garo-completes-production-relocation-from-poland-to-sweden"
+      },
+      {
+        "title": "Thule Group: Investor update transcript",
+        "url": "https://stockanalysis.com/quote/sto/THULE/transcripts/794153-investor-update/"
+      },
+      {
+        "title": "Dagens Industri: Talga scraps Luleå plant plans",
+        "url": "https://www.di.se/nyheter/di-avslojar-talga-skrotar-planer-pa-lulea-fabrik/"
+      },
+      {
+        "title": "Nordic Construction: Geberit distribution centre in Bromölla",
+        "url": "https://www.nordicconstruction.se/2026/12/14/gbj-bygg-bygger-geberits-storskaliga-distributionscenter-i-bromolla/"
+      },
+      {
+        "title": "SAP News: Success plan AI portfolio expanded",
+        "url": "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+      },
+      {
+        "title": "SCMR: Procurement spend management and inflation index",
+        "url": "https://www.scmr.com/article/siemens-energy-procurement-spend-management-inflation"
+      },
+      {
+        "title": "Headlight.News: Stellantis cutting production at 9 plants",
+        "url": "https://headlight.news/2026/12/15/stellantis-cutting-production-at-9-plants-and-other-automakers-are-likely-to-follow/"
+      },
+      {
+        "title": "ABC NewsRadio: Why the Woolworths cyber attack is crippling supply chains",
+        "url": "https://www.abc.net.au/listen/programs/abc-newsradio/why-the-woolworths-cyber-attack-is-crippling-supply-chains/107503968"
+      },
+      {
+        "title": "Panasonic Holdings: Withdrawal of listing plan",
+        "url": "https://news.panasonic.com/global/press/en261214-4"
+      },
+      {
+        "title": "The Loadstar: Carriers pile on rate hikes and surcharges",
+        "url": "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/"
+      },
+      {
+        "title": "Maersk: Gemini network enhancements 2027",
+        "url": "https://www.maersk.com/news/articles/2026/12/15/gemini-east-west-network-enhancements-2027"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "VerkehrsRundschau: Bundesrat approves fuel price cap",
+        "url": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/bundesrat-stimmt-spritpreisdeckel-zu-3967285"
+      },
+      {
+        "title": "FXStreet: Germany flash manufacturing PMI falls to 52.1",
+        "url": "https://www.fxstreet.com/news/germanys-flash-manufacturing-pmi-arrives-sharply-lower-at-521-in-december-202612160832"
+      },
+      {
+        "title": "Teknikföretagen: Industry wage demands, 21 December",
+        "url": "https://via.tt.se/pressmeddelande/4694945/pressinbjudan-industrins-avtalskrav-21-december?lang=sv"
+      },
+      {
+        "title": "Manufacturing Dive: China's robot export restrictions",
+        "url": "https://www.manufacturingdive.com/news/how-chinas-tightened-robot-restrictions-impact-us-manufacturing-humanoids-parts/876807/"
+      },
+      {
+        "title": "European Commission: EUDR implementation",
+        "url": "https://trade.ec.europa.eu/access-to-markets/de/news/verzoegerung-bis-dezember-2026-und-weitere-entwicklungen-bei-der-umsetzung-der-eudr-verordnung"
+      },
+      {
+        "title": "IBF: Forecasting and planning conferences",
+        "url": "https://ibf.org/forecasting-and-planning-conferences-2021"
+      },
+      {
+        "title": "BVL: Supply Chain Forum Südwest",
+        "url": "http://www.bvl.de/scfsw"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1467 @@
+{
+  "stem": "2026-12-20",
+  "cues": [
+    {
+      "line": 0,
+      "kicker": "Ghent, Belgium",
+      "headline": "Volvo hands 75% of Ghent to Geely companies",
+      "sub": "Meanwhile the EX60 line in Torslanda still runs below plan.",
+      "kpis": [
+        {
+          "value": 75,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "of Ghent into a Geely joint venture",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 4,
+          "routes": [],
+          "points": [
+            {
+              "name": "Ghent",
+              "lat": 51.05,
+              "lon": 3.72,
+              "alert": true
+            },
+            {
+              "name": "Torslanda",
+              "lat": 57.72,
+              "lon": 11.78
+            }
+          ]
+        }
+      },
+      "source": "Volvo Cars"
+    },
+    {
+      "line": 2,
+      "kicker": "This week",
+      "headline": "Four threads from week 51",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Volvo Cars and Geely",
+              "detail": "A stalled ramp, two plants handed over",
+              "say": "Volvo Cars"
+            },
+            {
+              "label": "Carmakers cut stock",
+              "detail": "Stellantis, GM, Volkswagen",
+              "say": "carmakers cutting stock"
+            },
+            {
+              "label": "Chip capacity goes to the US",
+              "detail": "TSMC, Samsung, Micron",
+              "say": "new chip capacity"
+            },
+            {
+              "label": "Power prices and cyberattacks",
+              "detail": "Production stops no forecast saw",
+              "say": "electricity prices"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 4,
+      "keep": true,
+      "kicker": "This week",
+      "headline": "Four threads from week 51",
+      "sub": "Made with AI. AI agents gather the news, and the voices are synthetic."
+    },
+    {
+      "line": 5,
+      "keep": true,
+      "kicker": "This week",
+      "headline": "Four threads from week 51"
+    },
+    {
+      "line": 6,
+      "kicker": "Torslanda, Sweden",
+      "headline": "Volvo's CEO calls the situation critical",
+      "sub": "Hundreds of faults on the electric EX60 line, and weak autumn sales.",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Chafed cables",
+              "say": "Chafed cables"
+            },
+            {
+              "label": "Equipment that stops",
+              "say": "equipment that stops"
+            }
+          ]
+        }
+      },
+      "source": "Motor-Magasinet"
+    },
+    {
+      "line": 7,
+      "keep": true,
+      "kicker": "Torslanda, Sweden",
+      "headline": "Demand isn't the constraint, line uptime is",
+      "kpis": [
+        {
+          "value": 40000,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "EX60 orders in October"
+        },
+        {
+          "value": 17,
+          "prefix": "-",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "global sales, Sept to Nov",
+          "accent": true
+        }
+      ],
+      "source": "Volvo Cars"
+    },
+    {
+      "line": 9,
+      "kicker": "Ghent, Belgium",
+      "headline": "Ghent goes into a joint venture with Geely",
+      "sub": "Volvo sells 75% for a preliminary EUR 343 million and sells its Chengdu assets to Geely.",
+      "kpis": [
+        {
+          "value": 343,
+          "prefix": "€",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "for 75% of Ghent"
+        },
+        {
+          "value": 6.1,
+          "prefix": "SEK ",
+          "suffix": "bn",
+          "decimals": 1,
+          "label": "in all, with Chengdu",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Ownership of the Ghent joint venture, %",
+          "suffix": "%",
+          "decimals": 0,
+          "items": [
+            {
+              "label": "Geely Holding",
+              "value": 40
+            },
+            {
+              "label": "Geely Auto",
+              "value": 35
+            },
+            {
+              "label": "Volvo Cars",
+              "value": 25,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "Volvo Cars"
+    },
+    {
+      "line": 10,
+      "keep": true,
+      "kicker": "Ghent, Belgium",
+      "headline": "A multi-brand plant from about July 2027",
+      "sub": "Pending approval at Volvo's 2027 AGM. Volvo keeps five dedicated plants of its own.",
+      "kpis": [
+        {
+          "value": 5,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "dedicated Volvo plants remain"
+        }
+      ]
+    },
+    {
+      "line": 11,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Plan call-offs on demonstrated output, not the order book"
+    },
+    {
+      "line": 12,
+      "kicker": "Stellantis, North America",
+      "headline": "All nine assembly plants pause from 4 January",
+      "kpis": [
+        {
+          "value": 9,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "assembly plants paused"
+        },
+        {
+          "value": 180,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "days of supply, Jeep",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Days of supply, end of November",
+          "decimals": 0,
+          "target": 92,
+          "items": [
+            {
+              "label": "Jeep",
+              "value": 180,
+              "highlight": true
+            },
+            {
+              "label": "Industry average",
+              "value": 92
+            }
+          ]
+        }
+      },
+      "source": "CBS News, Cox Automotive"
+    },
+    {
+      "line": 14,
+      "kicker": "For planners",
+      "headline": "Re-cut Q1 call-offs plant by plant",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Weeks of production stop, Q1 2027",
+          "decimals": 0,
+          "items": [
+            {
+              "label": "Sterling Heights",
+              "value": 1
+            },
+            {
+              "label": "Windsor, Ontario",
+              "value": 8,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "CBS News"
+    },
+    {
+      "line": 15,
+      "kicker": "General Motors",
+      "headline": "GM backs off its push to move suppliers out of China",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "Move parts out of China",
+              "detail": "2027 deadline for some",
+              "say": "out of China"
+            },
+            {
+              "label": "Stockpile Chinese parts",
+              "detail": "In some cases for years",
+              "say": "stockpile Chinese-made parts"
+            },
+            {
+              "label": "Suspend the stockpiles",
+              "detail": "Mainly on cost",
+              "say": "suspend those plans"
+            }
+          ]
+        }
+      },
+      "source": "Reuters"
+    },
+    {
+      "line": 16,
+      "keep": true,
+      "kicker": "General Motors",
+      "headline": "The bridge stock cost too much",
+      "source": "Reuters"
+    },
+    {
+      "line": 17,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Price the bridge stock into any decoupling case from day one"
+    },
+    {
+      "line": 18,
+      "kicker": "Volkswagen, Germany",
+      "headline": "Three plants enter the wage talks",
+      "sub": "No-strike period ends 31 December. Talks resume in Hannover on 7 January.",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Zwickau",
+              "say": "Zwickau"
+            },
+            {
+              "label": "Emden",
+              "say": "Emden"
+            },
+            {
+              "label": "Hannover",
+              "say": "Hannover"
+            }
+          ]
+        }
+      },
+      "source": "IG Metall"
+    },
+    {
+      "line": 19,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Q1 supplier plans need scenarios, not one number"
+    },
+    {
+      "line": 20,
+      "kicker": "Brazos County, Texas",
+      "headline": "TSMC makes its Texas 2nm fab official",
+      "kpis": [
+        {
+          "value": 22.6,
+          "prefix": "$",
+          "suffix": "bn",
+          "decimals": 1,
+          "label": "TSMC fab, Texas",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Planned US chip investment, $bn",
+          "decimals": 1,
+          "items": [
+            {
+              "label": "TSMC, Texas",
+              "value": 22.6,
+              "highlight": true
+            },
+            {
+              "label": "Samsung, Texas",
+              "value": 133
+            },
+            {
+              "label": "Micron, New York",
+              "value": 25
+            }
+          ]
+        }
+      },
+      "source": "TSMC Form 6-K"
+    },
+    {
+      "line": 21,
+      "keep": true,
+      "kicker": "United States",
+      "headline": "Samsung and Micron add more US capacity",
+      "kpis": [
+        {
+          "value": 133,
+          "prefix": "$",
+          "suffix": "bn",
+          "decimals": 0,
+          "label": "Samsung's planned Texas total"
+        },
+        {
+          "value": 25,
+          "prefix": "$",
+          "suffix": "bn",
+          "decimals": 0,
+          "label": "Micron memory site, New York"
+        }
+      ],
+      "source": "Korea Times, Micron"
+    },
+    {
+      "line": 22,
+      "keep": true,
+      "kicker": "United States",
+      "headline": "No start dates, and the memory is for AI servers",
+      "sub": "Legacy memory for cars and industrial controls gets no relief from these plans."
+    },
+    {
+      "line": 23,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Assume new chip capacity serves US customers first"
+    },
+    {
+      "line": 24,
+      "kicker": "Southern Sweden",
+      "headline": "Electricity prices stop production",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Teknikföretagen members",
+              "detail": "Production stopped over power prices",
+              "say": "Teknikföretagen"
+            },
+            {
+              "label": "Knäredssågen",
+              "detail": "Most operations halted",
+              "say": "Knäredssågen"
+            },
+            {
+              "label": "Atlas Copco",
+              "detail": "Systems offline after cyberattack",
+              "say": "Atlas Copco"
+            },
+            {
+              "label": "Woolworths",
+              "detail": "Online shop shut into 2027",
+              "say": "Woolworths"
+            },
+            {
+              "label": "Lehigh risk index",
+              "detail": "Cyber risk at three-year high",
+              "say": "Lehigh"
+            }
+          ]
+        }
+      },
+      "source": "Energinyheter"
+    },
+    {
+      "line": 25,
+      "keep": true,
+      "kicker": "Southern Sweden",
+      "headline": "Daily power prices highest since August 2022",
+      "source": "Processnet"
+    },
+    {
+      "line": 27,
+      "keep": true,
+      "kicker": "Woolworths, Australia",
+      "headline": "Online shopping shut into 2027",
+      "sub": "Lehigh's risk index puts cyber and data risk at a three-year high.",
+      "kpis": [
+        {
+          "value": 180,
+          "prefix": "AUD ",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "cost so far",
+          "accent": true
+        }
+      ],
+      "source": "SBS News, Phys.org"
+    },
+    {
+      "line": 29,
+      "kicker": "For planners",
+      "headline": "Put power and cyber into the S&OP risk review",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "Named scenario",
+              "say": "named scenarios"
+            },
+            {
+              "label": "Trigger",
+              "say": "a trigger"
+            },
+            {
+              "label": "Manual fallback",
+              "say": "manual fallback"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 30,
+      "kicker": "Walgreens, US",
+      "headline": "Walgreens judges its network by use, not size",
+      "kpis": [
+        {
+          "value": 15,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "micro-fulfilment centres"
+        },
+        {
+          "value": 40,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "of all prescriptions",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Higher utilisation",
+              "say": "utilisation"
+            },
+            {
+              "label": "Better inventory management",
+              "say": "inventory management"
+            },
+            {
+              "label": "Refined workflows",
+              "say": "workflows"
+            }
+          ]
+        }
+      },
+      "source": "Supply Chain Dive"
+    },
+    {
+      "line": 31,
+      "keep": true,
+      "kicker": "Walgreens, US",
+      "headline": "Expansion paused since 2023",
+      "kpis": [
+        {
+          "value": 20,
+          "prefix": "+",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "shipped volumes in a year"
+        }
+      ]
+    },
+    {
+      "line": 32,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Fill the nodes you have before adding the next"
+    },
+    {
+      "line": 33,
+      "kicker": "Kinston, North Carolina",
+      "headline": "Airbus expands its A350 fuselage plant",
+      "kpis": [
+        {
+          "value": 365000,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "square feet added"
+        },
+        {
+          "value": 12,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "A350s a month by 2028",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "A350s a year",
+          "decimals": 0,
+          "items": [
+            {
+              "label": "Rate target, 12 a month",
+              "value": 144
+            },
+            {
+              "label": "Delivered so far in 2026",
+              "value": 40,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "Airbus, AeroTime"
+    },
+    {
+      "line": 34,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Tie capacity steps to demonstrated rates",
+      "kpis": [
+        {
+          "value": 144,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "a year at the target rate"
+        },
+        {
+          "value": 40,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "delivered so far in 2026",
+          "accent": true
+        }
+      ]
+    },
+    {
+      "line": 35,
+      "kicker": "Preprint, arXiv",
+      "headline": "How much to stock of a product nobody has bought yet",
+      "sub": "Not peer reviewed.",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Copy similar products",
+              "detail": "Attractive cost and service trade-offs",
+              "say": "copying the demand of similar products"
+            },
+            {
+              "label": "Learned weighting",
+              "detail": "Mixed results across datasets",
+              "say": "learned weighting"
+            }
+          ]
+        }
+      },
+      "source": "arXiv"
+    },
+    {
+      "line": 36,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Simple rules held up well, so test them first"
+    },
+    {
+      "line": 38,
+      "kicker": "Preprint, arXiv",
+      "headline": "A plain base-stock rule is close to the best for perishables",
+      "sub": "Not peer reviewed.",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Worst-case cost vs. the best policy",
+          "decimals": 2,
+          "suffix": "x",
+          "items": [
+            {
+              "label": "Earlier bound",
+              "value": 2
+            },
+            {
+              "label": "New bound",
+              "value": 1.54,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "arXiv"
+    },
+    {
+      "line": 39,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Check base stock before paying for batch tracking"
+    },
+    {
+      "line": 40,
+      "kicker": "NVIDIA",
+      "headline": "A coding agent writes its own scheduling algorithm",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Average optimality gap, four unseen test cases, %",
+          "decimals": 1,
+          "suffix": "%",
+          "items": [
+            {
+              "label": "Default settings",
+              "value": 86
+            },
+            {
+              "label": "Agent's program",
+              "value": 0.7,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "NVIDIA Technical Blog"
+    },
+    {
+      "line": 42,
+      "keep": true,
+      "kicker": "NVIDIA",
+      "headline": "From an 86% gap to under 1%, according to NVIDIA",
+      "kpis": [
+        {
+          "value": 2.5,
+          "prefix": "",
+          "suffix": " h",
+          "decimals": 1,
+          "label": "hours of agent work"
+        },
+        {
+          "value": 32,
+          "prefix": "$",
+          "suffix": "",
+          "decimals": 0,
+          "label": "of model usage",
+          "accent": true
+        }
+      ],
+      "source": "NVIDIA"
+    },
+    {
+      "line": 43,
+      "keep": true,
+      "kicker": "Disclosure",
+      "headline": "This show's AI agents also run on Anthropic's Claude",
+      "sub": "NVIDIA warns of wrong bounds and overfitting, and advises review before production use."
+    },
+    {
+      "line": 44,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "The scarce skill becomes checking the agent's answer"
+    },
+    {
+      "line": 45,
+      "kicker": "PwC survey, US",
+      "headline": "Adaptive robots, expected soon, rare today",
+      "kpis": [
+        {
+          "value": 74,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "expect them within five years"
+        },
+        {
+          "value": 4,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "run them today",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Share of large US manufacturers, %",
+          "decimals": 0,
+          "suffix": "%",
+          "items": [
+            {
+              "label": "Expect within 5 years",
+              "value": 74
+            },
+            {
+              "label": "Have today",
+              "value": 4,
+              "highlight": true
+            },
+            {
+              "label": "Systems fully connected",
+              "value": 28
+            }
+          ]
+        }
+      },
+      "source": "PwC"
+    },
+    {
+      "line": 46,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Fund the two-way data link first",
+      "kpis": [
+        {
+          "value": 28,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "have systems fully connected both ways",
+          "accent": true
+        }
+      ]
+    },
+    {
+      "line": 47,
+      "kicker": "Preprint, arXiv",
+      "headline": "One trained model schedules four kinds of shop",
+      "sub": "Not peer reviewed. The abstract gives no percentages.",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "Scheduler proposes a move",
+              "say": "proposes each move"
+            },
+            {
+              "label": "World model imagines the result",
+              "say": "imagines the result"
+            },
+            {
+              "label": "Departs only if better",
+              "say": "only when the imagined result is better"
+            }
+          ]
+        }
+      },
+      "source": "arXiv"
+    },
+    {
+      "line": 48,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Useful where one team plans several line types"
+    },
+    {
+      "line": 49,
+      "kicker": "Preprint, arXiv",
+      "headline": "A light-based computer takes on the largest schedules",
+      "sub": "Not peer reviewed. Synthetic problems.",
+      "kpis": [
+        {
+          "value": 275,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "jobs"
+        },
+        {
+          "value": 55,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "machines"
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Largest test case",
+          "decimals": 0,
+          "items": [
+            {
+              "label": "Jobs",
+              "value": 275,
+              "highlight": true
+            },
+            {
+              "label": "Machines",
+              "value": 55
+            }
+          ]
+        }
+      },
+      "source": "arXiv"
+    },
+    {
+      "line": 50,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "A standard solver is still the right tool for most plants"
+    },
+    {
+      "line": 51,
+      "kicker": "MHI and Deloitte",
+      "headline": "AI tops the supply chain trends for 2027",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "1. AI and physical AI",
+              "say": "physical A I"
+            },
+            {
+              "label": "2. Workforce and reskilling",
+              "say": "workforce and reskilling"
+            },
+            {
+              "label": "9. Inventory optimisation",
+              "say": "Inventory optimisation"
+            }
+          ]
+        }
+      },
+      "source": "MHI"
+    },
+    {
+      "line": 52,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Budget planner training with every AI pilot",
+      "sub": "Full report at ProMat on 19 April 2027."
+    },
+    {
+      "line": 53,
+      "kicker": "Alunorte, Brazil",
+      "headline": "Hydro faces a gas bill of up to $110m above contract",
+      "kpis": [
+        {
+          "value": 110,
+          "prefix": "up to $",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "extra gas cost, Q1 2027",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 4,
+          "routes": [],
+          "points": [
+            {
+              "name": "Alunorte",
+              "lat": -1.52,
+              "lon": -48.62,
+              "alert": true
+            }
+          ]
+        }
+      },
+      "source": "Norsk Hydro"
+    },
+    {
+      "line": 54,
+      "keep": true,
+      "kicker": "Alunorte, Brazil",
+      "headline": "No contracted gas since August",
+      "kpis": [
+        {
+          "value": 75,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "of Q1 gas hedged"
+        }
+      ]
+    },
+    {
+      "line": 55,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Price the spot fallback before you need it"
+    },
+    {
+      "line": 56,
+      "kicker": "HELLA, Germany",
+      "headline": "HELLA cuts its 2026 margin forecast",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "2026 operating margin forecast, %",
+          "decimals": 1,
+          "suffix": "%",
+          "items": [
+            {
+              "label": "Earlier, low end",
+              "value": 5.4
+            },
+            {
+              "label": "Now",
+              "value": 5.0,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "HELLA"
+    },
+    {
+      "line": 57,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Expect component price talks early in 2027",
+      "sub": "Electronics costs not passed on, weaker December volumes, costly lighting launches."
+    },
+    {
+      "line": 58,
+      "kicker": "Grammer, Germany",
+      "headline": "A slow ramp in the Americas cuts Grammer's profit",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "2026 operating EBIT forecast, €m",
+          "decimals": 0,
+          "items": [
+            {
+              "label": "October forecast",
+              "value": 70
+            },
+            {
+              "label": "Now",
+              "value": 55,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "Grammer"
+    },
+    {
+      "line": 59,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Put a late-ramp scenario into every launch plan"
+    },
+    {
+      "line": 60,
+      "kicker": "Toyota Motor North America",
+      "headline": "A production-planning veteran becomes CSCO",
+      "sub": "Kevin Austin succeeds Chris Nielsen on 25 January 2027.",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Purchasing",
+              "say": "purchasing"
+            },
+            {
+              "label": "Quality",
+              "say": "quality"
+            },
+            {
+              "label": "Demand and supply",
+              "say": "demand and supply"
+            }
+          ]
+        }
+      },
+      "source": "Toyota"
+    },
+    {
+      "line": 61,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Plan and supplier base in the same hands"
+    },
+    {
+      "line": 62,
+      "kicker": "Garo, Sweden",
+      "headline": "Garo brings production home from Poland",
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 1.5,
+          "routes": [],
+          "points": [
+            {
+              "name": "Gnosjö",
+              "lat": 57.36,
+              "lon": 13.74,
+              "alert": true
+            },
+            {
+              "name": "Hillerstorp",
+              "lat": 57.31,
+              "lon": 13.88,
+              "alert": true
+            }
+          ]
+        }
+      },
+      "source": "Evertiq"
+    },
+    {
+      "line": 64,
+      "keep": true,
+      "kicker": "Garo, Sweden",
+      "headline": "A shrinking cost gap no longer justified two sites",
+      "kpis": [
+        {
+          "value": 25,
+          "prefix": "SEK ",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "net savings a year, at least",
+          "accent": true
+        }
+      ]
+    },
+    {
+      "line": 65,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Test every low-cost-country plant on complexity cost"
+    },
+    {
+      "line": 66,
+      "kicker": "Thule, Huta, Poland",
+      "headline": "SEK 450m in, SEK 80m of inventory out",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Thule's Huta warehouse, SEK m",
+          "decimals": 0,
+          "items": [
+            {
+              "label": "Investment",
+              "value": 450
+            },
+            {
+              "label": "Inventory reduction",
+              "value": 80,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "Thule Group"
+    },
+    {
+      "line": 67,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Have the transatlantic stock plan ready before the plant shuts"
+    },
+    {
+      "line": 68,
+      "kicker": "Luleå, Sweden",
+      "headline": "Talga looks set to drop its anode plant",
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 3,
+          "routes": [],
+          "points": [
+            {
+              "name": "Luleå",
+              "lat": 65.58,
+              "lon": 22.15,
+              "alert": true
+            }
+          ]
+        }
+      },
+      "source": "Dagens Industri"
+    },
+    {
+      "line": 69,
+      "kicker": "Bromölla, Sweden",
+      "headline": "Geberit builds an automated Nordic DC",
+      "kpis": [
+        {
+          "value": 22,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "months of construction from January"
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 1.5,
+          "routes": [],
+          "points": [
+            {
+              "name": "Bromölla",
+              "lat": 56.07,
+              "lon": 14.47,
+              "alert": true
+            }
+          ]
+        }
+      },
+      "source": "Nordic Construction"
+    },
+    {
+      "line": 70,
+      "kicker": "SAP, Germany",
+      "headline": "17 AI services in SAP's top support plan",
+      "sub": "Ask which touch planning data, and who signs off their changes.",
+      "kpis": [
+        {
+          "value": 17,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "AI services"
+        }
+      ],
+      "source": "SAP News"
+    },
+    {
+      "line": 71,
+      "kicker": "Omterra, Germany",
+      "headline": "Procurement triples managed spend with its own inflation index",
+      "kpis": [
+        {
+          "value": 3,
+          "prefix": "",
+          "suffix": "x",
+          "decimals": 0,
+          "label": "managed spend",
+          "accent": true
+        },
+        {
+          "value": 1,
+          "prefix": "about $",
+          "suffix": "bn",
+          "decimals": 0,
+          "label": "now under management"
+        }
+      ],
+      "source": "SCMR"
+    },
+    {
+      "line": 72,
+      "kicker": "For planners",
+      "headline": "One cost signal for buyers and planners"
+    },
+    {
+      "line": 73,
+      "visual": {
+        "template": "voice",
+        "props": {
+          "name": "Sam Abuelsamid",
+          "role": "Telemetry Research",
+          "where": "Headlight.News, 15 December",
+          "text": "They're dealing with excess inventory across the board. That's a bad sign.",
+          "verbatim": true
+        }
+      }
+    },
+    {
+      "line": 75,
+      "kicker": "For planners",
+      "headline": "Check call-offs beyond Stellantis too"
+    },
+    {
+      "line": 76,
+      "visual": {
+        "template": "voice",
+        "props": {
+          "name": "Michael Dunne",
+          "role": "Dunne Insights",
+          "where": "Reuters, 18 December",
+          "text": "China is worried about manufacturers leaving, and Beijing is warning suppliers to think twice before they go."
+        }
+      }
+    },
+    {
+      "line": 78,
+      "visual": {
+        "template": "voice",
+        "props": {
+          "name": "Elizabeth Jackson",
+          "role": "Curtin University",
+          "where": "ABC NewsRadio, 15 December",
+          "text": "Poor information flow through Woolworths' distribution network is severely disrupting its supply chains, per ABC's description."
+        }
+      }
+    },
+    {
+      "line": 79,
+      "kicker": "For planners",
+      "headline": "Agree manual ordering steps before a portal goes dark"
+    },
+    {
+      "line": 80,
+      "kicker": "Market moves",
+      "headline": "Panasonic drops its plan to list Blue Yonder",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "May 2022",
+              "detail": "Listing plan announced",
+              "say": "May 2022"
+            },
+            {
+              "label": "Nov 2026",
+              "detail": "Interim CEO at Blue Yonder",
+              "say": "in November"
+            },
+            {
+              "label": "14 Dec 2026",
+              "detail": "Listing plan withdrawn",
+              "alert": true,
+              "say": "worth a question"
+            }
+          ]
+        }
+      },
+      "source": "Panasonic Holdings"
+    },
+    {
+      "line": 81,
+      "keep": true,
+      "kicker": "Market moves",
+      "headline": "Blue Yonder stays inside Panasonic"
+    },
+    {
+      "line": 82,
+      "keep": true,
+      "kicker": "For buyers",
+      "headline": "Ask about the roadmap at the next review"
+    },
+    {
+      "line": 83,
+      "kicker": "Freight desk",
+      "headline": "Asia to Europe rates jump",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Drewry WCI Shanghai-Rotterdam",
+              "detail": "+15% in a week, almost $4,900 per 40ft",
+              "say": "fifteen percent"
+            },
+            {
+              "label": "Gemini port calls",
+              "detail": "About 10% fewer after Lunar New Year",
+              "say": "Gemini port calls"
+            },
+            {
+              "label": "Rhine at Kaub",
+              "detail": "Lower, still above full-channel level",
+              "say": "Rhine at Kaub"
+            }
+          ]
+        }
+      },
+      "source": "The Loadstar, Maersk, Pegelonline"
+    },
+    {
+      "line": 84,
+      "keep": true,
+      "kicker": "Freight desk",
+      "headline": "Fewer port calls after Lunar New Year"
+    },
+    {
+      "line": 85,
+      "kicker": "Germany",
+      "headline": "Fuel price cap applies from 6 January",
+      "sub": "Road freight budgets get a diesel ceiling to plan against.",
+      "source": "VerkehrsRundschau"
+    },
+    {
+      "line": 86,
+      "kicker": "Germany",
+      "headline": "Manufacturing PMI drops sharply",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "HCOB Germany manufacturing PMI",
+          "decimals": 1,
+          "target": 50,
+          "items": [
+            {
+              "label": "November",
+              "value": 55.1
+            },
+            {
+              "label": "December flash",
+              "value": 52.1,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "FXStreet"
+    },
+    {
+      "line": 87,
+      "kicker": "Week ahead",
+      "headline": "Dates to watch",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "21 Dec",
+              "detail": "Swedish wage demands, IG Metall at VW",
+              "say": "tomorrow"
+            },
+            {
+              "label": "29 Dec",
+              "detail": "China's robot export controls",
+              "say": "twenty-ninth of December"
+            },
+            {
+              "label": "30 Dec",
+              "detail": "EU deforestation rules apply",
+              "say": "A day later"
+            },
+            {
+              "label": "1 Jan",
+              "detail": "VW warning strikes allowed",
+              "say": "first of January"
+            },
+            {
+              "label": "7 Jan",
+              "detail": "VW talks resume in Hannover",
+              "alert": true,
+              "say": "seventh"
+            },
+            {
+              "label": "2-4 Feb",
+              "detail": "IBF Miami, BVL Forum Ulm",
+              "say": "In February"
+            }
+          ]
+        }
+      },
+      "source": "Teknikföretagen, IG Metall"
+    },
+    {
+      "line": 89,
+      "keep": true,
+      "kicker": "Week ahead",
+      "headline": "Robot export controls, then EU deforestation rules"
+    },
+    {
+      "line": 90,
+      "keep": true,
+      "kicker": "Week ahead",
+      "headline": "Forecasting in Miami, supply chain in Ulm"
+    },
+    {
+      "line": 91,
+      "keep": true,
+      "kicker": "One to watch",
+      "headline": "Volkswagen talks on 7 January"
+    },
+    {
+      "line": 92,
+      "kicker": "The Planning Desk",
+      "headline": "The daily briefing is back tomorrow morning"
+    }
+  ]
+}
