@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-20T08:43:12.410996+00:00",
+ "fetched_at": "2026-12-20T10:27:42.768616+00:00",
  "window_days": 8,
- "sources_ok": 66,
+ "sources_ok": 71,
  "sources_total": 75,
  "sources": [
   {
@@ -125,20 +125,22 @@
   },
   {
    "source": "produktion.de",
-   "url": "https://www.produktion.de/rss",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://www.produktion.de/rss: HTTPError: 404 Client Error: Not Found for url: https://www.produktion.de/rss; https://www.produktion.de/: HTTPError: 403 Client Error: Forbidden for url: https://www.produktion.de/",
+   "url": "https://www.produktion.de/",
+   "ok": true,
+   "method": "page links (articles opened for dates)",
+   "items": 9,
+   "error": null,
+   "raw_items": 31,
    "lane": "planning"
   },
   {
    "source": "Ny Teknik",
-   "url": "https://www.nyteknik.se/rss",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://www.nyteknik.se/rss: HTTPError: 403 Client Error: Forbidden for url: https://www.nyteknik.se/rss; https://www.nyteknik.se/: HTTPError: 403 Client Error: Forbidden for url: https://www.nyteknik.se/",
+   "url": "https://www.nyteknik.se/",
+   "ok": true,
+   "method": "page links (articles opened for dates)",
+   "items": 1,
+   "error": null,
+   "raw_items": 40,
    "lane": "planning"
   },
   {
@@ -214,19 +216,21 @@
   {
    "source": "TechXplore (business)",
    "url": "https://techxplore.com/rss-feed/business-tech-news/",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://techxplore.com/rss-feed/business-tech-news/: SSLError: HTTPSConnectionPool(host='techxplore.com', port=443): Max retries exceeded with url: /rss-feed/business-tech-news/ (Caused by SSLError(SS",
+   "ok": true,
+   "method": "feed https://techxplore.com/rss-feed/business-tech-news/",
+   "items": 1,
+   "error": null,
+   "raw_items": 7,
    "lane": "management"
   },
   {
    "source": "TechXplore (all)",
    "url": "https://techxplore.com/rss-feed/",
-   "ok": false,
-   "method": null,
+   "ok": true,
+   "method": "feed https://techxplore.com/rss-feed/",
    "items": 0,
-   "error": "https://techxplore.com/rss-feed/: SSLError: HTTPSConnectionPool(host='techxplore.com', port=443): Max retries exceeded with url: /rss-feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTI",
+   "error": "no matching posts in the window (normal for this source)",
+   "raw_items": 30,
    "lane": "management"
   },
   {
@@ -242,10 +246,11 @@
   {
    "source": "idw-online (DACH research)",
    "url": "https://idw-online.de/de/pressreleasesrss",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP",
+   "ok": true,
+   "method": "feed https://idw-online.de/de/pressreleasesrss",
+   "items": 7,
+   "error": null,
+   "raw_items": 415,
    "lane": "management"
   },
   {
@@ -295,7 +300,7 @@
    "method": "feed https://industriemagazin.at/rss.xml",
    "items": 4,
    "error": null,
-   "raw_items": 17,
+   "raw_items": 16,
    "lane": "management"
   },
   {
@@ -664,7 +669,7 @@
    "ok": false,
    "method": null,
    "items": 0,
-   "error": "https://splash247.com/rss: HTTPError; https://splash247.com/: no feed and no article links",
+   "error": "https://splash247.com/: no feed and no article links",
    "lane": "freight"
   },
   {
@@ -732,7 +737,7 @@
    "ok": false,
    "method": null,
    "items": 0,
-   "error": "https://www.mtlogistikk.no/: HTTPError: 403 Client Error: Forbidden for url: https://www.mtlogistikk.no/",
+   "error": "https://www.mtlogistikk.no/: no feed and no article links",
    "lane": "freight"
   },
   {

@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-20 08:43 UTC
-66 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2026-12-20 10:27 UTC
+71 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 132, freight 32, management 13, companies 15
+Items per lane: planning 142, freight 32, management 21, companies 15
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -248,16 +248,24 @@ Items per lane: planning 132, freight 32, management 13, companies 15
   Die dritte Ausgabe der BVL Supply Chain CX als Leitevent für Logistik und Supply Chain-Management im Estrel Berlin ist erfolgreich gelaufen. Rund 1.800 Teilnehmende erlebten an zwei Veranstaltungstagen über 160 Speaker und eine ausgebuchte Expo-Area mit rund 130 Ausstellern und Partnern. Netzwerkmöglichkeiten, viele Mitmachaktionen und Karaoke rundeten das Angebot ab. Das traditionelle Highlight…
 
 ## produktion.de
-(failed: https://www.produktion.de/rss: HTTPError: 404 Client Error: Not Found for url: https://www.produktion.de/rss; https://www.produktion.de/: HTTPError: 403 Client Error: Forbidden for url: https://www.produktion.de/)
+- no date | Konjunkturausblick für den Standort Deutschland Deutsche Wirtschaft 2027: Zwischen 1,0 Prozent Wachstum, Reformstau und KI-Chance Nach dem überraschenden Plus von 2026 steht die deutsche Wirtschaft 2027 vor der Bewährungsprobe: 1,0 Prozent Wachstum treffen auf 3,3 Prozent Inflation, Reformstau und… | https://www.produktion.de/wirtschaft/deutsche-wirtschaft-2027-zwischen-10-prozent-wachstum-reformstau-und-ki-chance/2783850 [planning terms]
+- no date | Beschaffung & Rüstungsindustrie 155-mm-Artilleriemunition: Bundeswehr ruft bei Rheinmetall für über eine Milliarde Euro ab – und welche Systeme profitieren Die Bundeswehr ruft bei Rheinmetall 155-mm-Artilleriemunition für über eine Milliarde Euro bis Ende 2029 ab – doch wie greifen… | https://www.produktion.de/ruestung-aerospace/155-mm-artilleriemunition-bundeswehr-ruft-bei-rheinmetall-fuer-ueber-eine-milliarde-euro-ab-und-welche-systeme-profitieren/2785330 [planning terms]
+- no date | Beschaffung & Harmonisierung | Lufttransportfähigkeit der Bundeswehr Sechs Bombardier Global 8000 für die Flugbereitschaft: Wie LHT die Flotte harmonisiert Die Bundeswehr harmonisiert ihre Global-Flotte: Lufthansa Technik beschafft und modifiziert sechs Bombardier Global 8000 ab 2028. Doch was… | https://www.produktion.de/ruestung-aerospace/sechs-bombardier-global-8000-fuer-die-flugbereitschaft-wie-lht-die-flotte-harmonisiert/2785228 [planning terms]
+- no date | Gussteile für den Maschinen- und Anlagenbau Gussteile: Warum die Versorgung schwieriger wird Gussteile für Pumpen und Motoren sind oft auf einen Einsatz zugeschnitten. Bei Lieferausfällen kann Ersatz eine Neukonstruktion erfordern. Das Nortorfer Gusswerk setzt auf flexible Serienfertigung und… | https://www.produktion.de/technik/gussteile-warum-die-versorgung-schwieriger-wird/2785463
+- no date | Autonome Montageversorgung Trolley Move automatisiert die Montageversorgung Neura Mobile Robots hat die Serienfertigung des Trolley Move gestartet. Der autonome Transportroboter übernimmt die Montageversorgung mit Bodenrollern. Er navigiert per digitaler Hallenkarte und trägt bis zu 260 Kilogramm.… | https://www.produktion.de/technik/trolley-move-automatisiert-die-montageversorgung/2782829
+- no date | Sponsored Betriebsmittelbau Reinraum-Lösungen und Intralogistik für die Pharmaindustrie Verbinden Sie mit den modularen Betriebsmitteln von item eine flexible Gestaltung mit der Erfüllung hoher Branchenstandards. item Redaktion 8. Dezember 2026 | https://www.produktion.de/technik/reinraum-loesungen-und-intralogistik-fuer-die-pharmaindustrie/2780368
+- no date | Rüstungsindustrie baut Fertigungskapazitäten aus Munitionshersteller in Deutschland: Wer produziert – und welche Risiken bleiben Milliardenaufträge treiben den Ausbau der deutschen Munitionsproduktion voran. Doch wer fertigt hierzulande – und was braucht der Hochlauf? Stefan Weinzierl 18. Dezember… | https://www.produktion.de/ruestung-aerospace/munitionshersteller-in-deutschland-wer-produziert-und-welche-risiken-bleiben/2785369
+- no date | Podcast Industry Insights mit Sparetech Ersatzteilmanagement: Wie KI Lagerbestände reduzieren kann Wie lassen sich Ersatzteilbestände reduzieren? Sparetech-Mitgründer Lukas Biedermann spricht im Podcast Industry Inisghts über KI, Kosten und Ersatzteillager. Anja Ringel 18. November 2026 | https://www.produktion.de/mediathek/ersatzteilmanagement-wie-ki-lagerbestaende-reduzieren-kann/2769671
+- no date | Industry Insights: Podcast mit DMG Mori DMG Mori: Irene Bader über die Zukunft der Industrie Deutschland bleibt für DMG Mori ein wichtiger Produktions- und Entwicklungsstandort. Im Podcast Industry Insights spricht Vorständin Dr. Irene Bader unter anderem über Wettbewerbsfähigkeit, Automatisierung… | https://www.produktion.de/mediathek/dmg-mori-irene-bader-ueber-die-zukunft-der-industrie/2752180
 
 ## Ny Teknik
-(failed: https://www.nyteknik.se/rss: HTTPError: 403 Client Error: Forbidden for url: https://www.nyteknik.se/rss; https://www.nyteknik.se/: HTTPError: 403 Client Error: Forbidden for url: https://www.nyteknik.se/)
+- no date | Krisdrabbade Volvo Cars säljer fabriker för sex miljarder | https://www.nyteknik.se/fordon/krisdrabbade-volvo-cars-saeljer-fabriker-foer-sex-miljarder/4524113 [planning terms]
 
 ## Dagens Industri
-- 2026-12-20 08:20 | Trots elprischock – få satsningar på vindkraft | https://www.di.se/nyheter/trots-elprischock-fa-satsningar-pa-vindkraft/
+- 2026-12-20 10:17 | Medieuppgifter: Ryssland bakom explosion i Serbien | https://www.di.se/nyheter/medieuppgifter-ryssland-bakom-explosion-i-serbien/
+  Den ryska underrättelsetjänsten GRU misstänks ha legat bakom explosionerna på en sprängämnesfabrik i Serbien den 12 december. Det uppger den amerikanska tidningen The New York Times som hänvisar till källor inom bland annat amerikansk underrättelsetjänst. Ryssland slår bort anklagelserna och ser dem som ”russofobi”.
+- 2026-12-20 09:15 | Trots elprischock – få satsningar på vindkraft | https://www.di.se/nyheter/trots-elprischock-fa-satsningar-pa-vindkraft/
   Höga elpriser gör satsningar på ny kraftproduktion mer lönsamma. Men investeringarna i mer kraft från sol, vind och energilagring står och stampar, visar branschsiffror. ”Det är inte så att enskilda pristoppar räcker för att komma till investeringsbeslut”, säger Anton Johansson, analysansvarig på branschorganisationen Green Power Sweden.
-- 2026-12-19 20:33 | Medieuppgifter: Ryssland bakom explosion i Serbien | https://www.di.se/nyheter/medieuppgifter-ryssland-bakom-explosion-i-serbien/
-  Den ryska underrättelsetjänsten GRU misstänks ha legat bakom explosionerna på en sprängämnesfabrik i Serbien den 12 december. Det uppger den amerikanska tidningen The New York Times som hänvisar till källor inom bland annat amerikansk underrättelsetjänst. Minst 16 personer dödades i explosionen enligt serbiska myndigheter.
 
 ## MIT Sloan Management Review
 (nothing in the window)
@@ -320,17 +328,31 @@ Items per lane: planning 132, freight 32, management 13, companies 15
 # Management, operations research and planning research sources
 
 ## TechXplore (business)
-(failed: https://techxplore.com/rss-feed/business-tech-news/: SSLError: HTTPSConnectionPool(host='techxplore.com', port=443): Max retries exceeded with url: /rss-feed/business-tech-news/ (Caused by SSLError(SS)
+- 2026-12-16 09:40 | Australia's Christmas harvest in chaos after supermarket cyberattack | https://techxplore.com/news/2026-12-australia-christmas-harvest-chaos-supermarket.html
+  Cherries, mangoes and strawberries normally destined for Australian Christmas tables were left unpicked or piling up in warehouses on Wednesday as the impact of a cyberattack on the nation's biggest supermarket cascaded down to farmers.
 
 ## TechXplore (all)
-(failed: https://techxplore.com/rss-feed/: SSLError: HTTPSConnectionPool(host='techxplore.com', port=443): Max retries exceeded with url: /rss-feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTI)
+(nothing in the window)
 
 ## Phys.org (economics and business)
 - 2026-12-17 21:40 | Supply chain cybersecurity and data risk at highest level in last three years | https://phys.org/news/2026-12-chain-cybersecurity-highest-years.html
   The results of the Lehigh Business Supply Chain Risk Management Index for the first quarter of 2027 show cybersecurity and data risk reaching the highest reading of any supply chain risk category in the past three years.
 
 ## idw-online (DACH research)
-(failed: https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP)
+- 2026-12-16 09:25 | Kühne Logistics University startet 2027 zwei neue Master für nachhaltige Transformation und globale Lieferketten | http://idw-online.de/de/news882849 [planning terms]
+  Die Kühne Logistics University (KLU) erweitert ihr Master-Programm um zwei Angebote, die auf zentrale Herausforderungen von Wirtschaft und Gesellschaft antworten: Im Master of Science in „Sustainable Change & Digital Transformation“ lernen Studierende nachhaltige Transformation, digitale Technologien und Unternehmensstrategie miteinander zu verbinden. Der neue Tricontinental Track des Master of…
+- 2026-12-16 09:24 | Kühne Logistics University Launches Two New Master’s Programs in 2027 | http://idw-online.de/de/news882848
+  Kühne Logistics University (KLU) is expanding its portfolio of master’s programs and is addressing key challenges facing business and society. The Master of Science in “Sustainable Change & Digital Transformation” teaches students how to combine sustainable transformation, digital technologies, and business strategy. The new Tricontinental Track of the Master of Science in “Global Logistics &…
+- 2026-12-16 09:12 | Hochschule Osnabrück forscht zu nachhaltiger Zukunft von Binnenhäfen | http://idw-online.de/de/news882846
+  Interreg-Projekt „SCOBE“ entwickelt Lösungen für Kreislaufwirtschaft in der Logistik – Rund 20 Partner*innen aus Deutschland und den Niederlanden beteiligt
+- 2026-12-16 07:21 | Wasserstoffwirtschaft - Wie klare Prioritäten und verlässliche Finanzierung den Ausbau voranbringen können | http://idw-online.de/de/news882824
+  Der Aufbau einer klimafreundlichen Wasserstoffwirtschaft in Deutschland bleibt bisher hinter den Erwartungen zurück. Hohe Kosten, unsichere Investitionsbedingungen und der hohe Abstimmungsbedarf entlang der Wertschöpfungskette bremsen die Entwicklung. Eine neue Analyse von Fraunhofer IEG im Rahmen des Kopernikus-Projekts Ariadne zieht Bilanz und zeigt, wie klare Prioritäten und eine langfristig…
+- 2026-12-15 14:17 | Industry and research join forces on the mission to build a fusion power plant | http://idw-online.de/de/news882804
+  Germany has established three development hubs for fusion research: VEGA, STRIDE and MAT-TRIx. At the Fraunhofer Fusion Industry Day 2.0 on October 15 and 16, the hubs presented their plans to bring industry and research to-gether in innovation ecosystems centered on open-access infrastructure and to accelerate the development of industrial supply chains. The sold-out event in Aachen highlighted…
+- 2026-12-15 14:11 | Industrie und Forschung bündeln Kräfte für die »Mission Fusionskraftwerk« | http://idw-online.de/de/news882800
+  Die Fusionsforschung in Deutschland erhält mit VEGA, STRIDE und MAT-TRIx drei Entwicklungs-Hubs. Auf dem Fraunhofer-Industrietag Fusion 2.0 stellten sie am 15./16. Oktober ihre Pläne vor: Akteure aus Industrie und Forschung sollen rund um Open-Access-Infrastrukturen Innovationsökosysteme bilden und gemeinsam den zügigen Aufbau industrieller Lieferketten vorantreiben. Der komplett ausgebuchte…
+- 2026-12-14 08:07 | Nachhaltiger Fisch zum Fest: Neue „Guter-Fisch-Liste“ hilft bei der richtigen Wahl | http://idw-online.de/de/news882644
+  14. Dezember 2026/Kiel. Wer zu Weihnachten nachhaltig Fisch essen möchte, hat immer weniger Auswahl: Die aktualisierte Guter-Fisch-Liste enthält nur noch elf empfehlenswerte und zwei bedingt empfehlenswerte Fische und Meeresfrüchte. Seelachs aus der Barentssee und Ketalachs mussten wegen rückläufiger Bestände gestrichen werden. Die Liste geben das GEOMAR Helmholtz-Zentrum für Ozeanforschung…
 
 ## KLU newsroom
 - 2026-12-14 10:00 | KLU Secures EQUIS Accreditation Just Two Years After AACSB | https://www.klu.org/article/klu-secures-equis-accreditation-just-two-years-after-aacsb
@@ -521,7 +543,7 @@ Items per lane: planning 132, freight 32, management 13, companies 15
   One stolen fill can now run hundreds of dollars, Relay Payments COO Emily Neuman said, which is pushing fleets toward ELD-linked fuel controls aimed at theft from inside. The post Insider fuel theft costs rise for fleets amid record diesel prices, Relay Payments says appeared first on FreightWaves .
 
 ## Splash247
-(failed: https://splash247.com/rss: HTTPError; https://splash247.com/: no feed and no article links)
+(failed: https://splash247.com/: no feed and no article links)
 
 ## DC Velocity
 - 2026-12-14 15:04 | Inventory tops supply chain concerns in 2026 earnings calls | https://www.dcvelocity.com/logistics/inventory/inventory-tops-supply-chain-concerns-in-2026-earnings-calls [planning terms]
@@ -579,12 +601,12 @@ Items per lane: planning 132, freight 32, management 13, companies 15
 (failed: https://dagenslogistik.se/nyheter/: no feed and no article links)
 
 ## MT Logistikk
-(failed: https://www.mtlogistikk.no/: HTTPError: 403 Client Error: Forbidden for url: https://www.mtlogistikk.no/)
+(failed: https://www.mtlogistikk.no/: no feed and no article links)
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 440.0 cm, measured 2026-12-20T09:30:00+01:00
-- KAUB (Rhine km 546.23): 158.0 cm, measured 2026-12-20T09:30:00+01:00
-- KÖLN (Rhine km 688.0): 252.0 cm, measured 2026-12-20T09:30:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 359.0 cm, measured 2026-12-20T09:30:00+01:00
-- EMMERICH (Rhine km 851.9): 207.0 cm, measured 2026-12-20T09:30:00+01:00
+- MAXAU (Rhine km 362.327): 444.0 cm, measured 2026-12-20T11:15:00+01:00
+- KAUB (Rhine km 546.23): 160.0 cm, measured 2026-12-20T11:15:00+01:00
+- KÖLN (Rhine km 688.0): 251.0 cm, measured 2026-12-20T11:15:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 357.0 cm, measured 2026-12-20T11:15:00+01:00
+- EMMERICH (Rhine km 851.9): 207.0 cm, measured 2026-12-20T11:15:00+01:00
