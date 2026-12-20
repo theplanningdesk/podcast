@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-19 08:31 UTC
-66 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2026-12-20 04:58 UTC
+67 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 135, freight 32, management 16, companies 15
+Items per lane: planning 132, freight 32, management 13, companies 15
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -70,10 +70,6 @@ Items per lane: planning 135, freight 32, management 16, companies 15
   Rosemary Coates examines how evolving U.S. export controls on advanced AI chips are expanding trade compliance responsibilities and forcing supply chain professionals to look beyond their immediate customers.
 - 2026-12-14 15:13 | First Shift: Red Sea threats and tighter capacity test 2027 plans | https://www.scmr.com/article/first-shift-red-sea-threats-and-tighter-capacity-test-2027-plans
   A threat to Jeddah port leads a briefing on the UP–NS merger review, warehouse capacity, logistics cybersecurity, cross-border trade, parcel pricing, inventory buffers and chip contracts.
-- 2026-12-11 15:37 | Six contract terms to negotiate before the next chip allocation | https://www.scmr.com/article/industrial-automation-contracts-chip-shortage
-  As semiconductor supply lead times grow longer, there are six contract terms that can help manufacturers protect capital projects when chip suppliers ration supply.
-- 2026-12-11 14:46 | First Shift: Trade relief meets new cyber and logistics pressure | https://www.scmr.com/article/first-shift-trade-relief-meets-new-cyber-and-logistics-pressure
-  A planned U.S.–China trade-truce extension leads a briefing on broker liability, postal cybersecurity, container demand, and procurement contracts.
 
 ## Supply Chain Dive
 - 2026-12-18 16:35 | Mary Kay taps R&D vet to serve as chief supply chain officer | https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/ [planning terms]
@@ -98,6 +94,8 @@ Items per lane: planning 135, freight 32, management 16, companies 15
   The carrier is looking to scale its trailer loading and unloading systems after the holiday shipping rush, an executive told Supply Chain Dive.
 
 ## SDCExec
+- 2026-12-19 17:30 | How Contingent Labor is Reshaping Warehouse Economics | https://www.sdcexec.com/professional-development/retention/article/22979180/aarete-contingent-labor-reshapes-warehouse-economics
+  As autonomous technology rapidly advances, organizations should be reshaping labor rather than replacing it.
 - 2026-12-18 17:30 | From PDF to Production: Modernizing Shop Floor Instructions | https://www.sdcexec.com/software-technology/emerging-technologies/article/22976100/canvas-envision-supply-risk-in-work-instructions-close-the-gap
   The work instruction is the one link in that chain that still depends on someone finding time to rewrite it by hand, which makes...
 - 2026-12-17 17:30 | Making Supplier Diversification Work at the Receiving Dock | https://www.sdcexec.com/transportation/3pl-4pl/article/22976070/prep-partners-group-supplier-diversification-strategy-for-warehouse-operations
@@ -114,8 +112,6 @@ Items per lane: planning 135, freight 32, management 16, companies 15
   Entry-level jobs have traditionally given employees the operational experience they need to take on greater responsibility later...
 - 2026-12-12 17:30 | From Blind Spots to Full Visibility: Supply Chain Threat Detection Strategy | https://www.sdcexec.com/safety-security/risk-compliance/article/22979128/paessler-gmbh-early-threat-detection-for-supply-chain-networks
   Lean teams will never fix everything, so the goal is to see the full picture and act on what matters most. Fighting threat quantity...
-- 2026-12-11 17:30 | Balancing Net-Zero Goals and Grid Capacity: A Roadmap for Terminal Energy Diversification | https://www.sdcexec.com/sustainability/fuel-efficiency/article/22974017/propane-education-research-council-perc-balancing-netzero-goals-and-grid-capacity-a-roadmap-for-terminal-energy-diversification
-  As port authorities rapidly expand their terminal tractor and forklift fleets to meet this demand, they are encountering a critical...
 
 ## Manufacturing Dive
 - 2026-12-16 17:00 | Hyundai WIA, CarbonSix team to develop physical AI in factories | https://www.manufacturingdive.com/news/hyundai-wia-carbonsix-deploy-physical-ai-factories-south-korea-auto-parts/886029/ [planning terms]
@@ -149,6 +145,10 @@ Items per lane: planning 135, freight 32, management 16, companies 15
   A seven-stage framework for measuring qualified production capacity and the reality of American reshoring. The post From Announced Investment to Operational Capacity: Measuring the Reality of American Reshoring appeared first on Logistics Viewpoints .
 - 2026-12-16 14:45 | The Real Economics of Agentic AI: Introducing the Cost per Verified Operational Resolution | https://logisticsviewpoints.com/2026/12/16/the-real-economics-of-agentic-ai-introducing-the-cost-per-verified-operational-resolution/ [planning terms]
   The financial case for autonomous supply chains depends on verified outcomes, escalation economics and the portability of enterprise intelligence – not the price of a token. By Jim Frazer | Vice President, Supply Chain Services | ARC Advisory Group A supply chain executive evaluating two artificial intelligence platforms may discover that the system with the […] The post The Real Economics of…
+- 2026-12-19 18:00 | Why Supply Chain AI Pilots Struggle to Become Production Systems | https://logisticsviewpoints.com/2026/12/19/why-supply-chain-ai-pilots-struggle-to-become-production-systems/
+  A successful AI demonstration proves a technical possibility. Production requires an operating model, reliable data, measurable economics and a funded service lifecycle. The post Why Supply Chain AI Pilots Struggle to Become Production Systems appeared first on Logistics Viewpoints .
+- 2026-12-19 13:00 | Stop Trying to Win the Negotiation. Start Changing the Game. | https://logisticsviewpoints.com/2026/12/19/game-theory-supply-chain-competitive-advantage/
+  How game theory helps supply chain leaders build lasting advantage through strategic alternatives, evidence, cooperation, and institutional intelligence. The post Stop Trying to Win the Negotiation. Start Changing the Game. appeared first on Logistics Viewpoints .
 - 2026-12-18 18:00 | What Four Days in Orlando Can Teach You That Four Months of AI Research Cannot | https://logisticsviewpoints.com/2026/12/18/what-four-days-in-orlando-can-teach-you-that-four-months-of-ai-research-cannot/
   As industrial intelligence becomes more accessible, firsthand implementation experience represents an increasingly valuable source of investment insight. The post What Four Days in Orlando Can Teach You That Four Months of AI Research Cannot appeared first on Logistics Viewpoints .
 - 2026-12-18 13:00 | America Has Licensed a New Nuclear Fuel Plant. Now Comes the Hard Part. | https://logisticsviewpoints.com/2026/12/18/nuclear-fuel-supply-chain-beyond-the-license/
@@ -159,10 +159,6 @@ Items per lane: planning 135, freight 32, management 16, companies 15
   The loading dock is where warehouse throughput, carrier productivity and shipment reliability intersect. Its improvement requires more than another piece of automation equipment. The post The Loading Dock Is an Unfinished Frontier of the Modern Warehouse appeared first on Logistics Viewpoints .
 - 2026-12-16 18:00 | The Supply Chain Talent Paradox: Why Companies Can’t Find Workers and Workers Can’t Find Jobs | https://logisticsviewpoints.com/2026/12/16/the-supply-chain-talent-paradox-why-companies-cant-find-workers-and-workers-cant-find-jobs/
   Supply chain talent shortages are not always a shortage of people. They are often a failure to translate operational needs into trainable, attainable roles. The post The Supply Chain Talent Paradox: Why Companies Can’t Find Workers and Workers Can’t Find Jobs appeared first on Logistics Viewpoints .
-- 2026-12-16 13:00 | Beyond the First Sale: Who Governs the Downstream Supply Chain? | https://logisticsviewpoints.com/2026/12/16/beyond-the-first-sale-who-governs-the-downstream-supply-chain/
-  Why product traceability must extend beyond the immediate customer, and how commercial governance can be embedded in distribution networks. The post Beyond the First Sale: Who Governs the Downstream Supply Chain? appeared first on Logistics Viewpoints .
-- 2026-12-15 19:21 | The Warehouse Automation Reality Check: Why Technology Alone Doesn’t Deliver Performance | https://logisticsviewpoints.com/2026/12/15/the-warehouse-automation-reality-check-why-technology-alone-doesnt-deliver-performance/
-  Warehouse automation is advancing at an extraordinary pace. Autonomous mobile robots, automated storage and retrieval systems, intelligent conveyors, and AI-driven orchestration platforms promise higher throughput, lower labor costs, and improved operational efficiency. Yet, having worked across logistics and manufacturing environments at DHL Supply Chain, Nestlé, and Abbott, I have learned that…
 
 ## SCM.dk
 - 2026-12-17 08:14 | Dokumenterede resultater og nye muligheder med AI i lagerstyringen | https://www.scm.dk/dokumenterede-resultater-og-nye-muligheder-med-ai-i-lagerstyringen [planning terms]
@@ -252,13 +248,14 @@ Items per lane: planning 135, freight 32, management 16, companies 15
   Die dritte Ausgabe der BVL Supply Chain CX als Leitevent für Logistik und Supply Chain-Management im Estrel Berlin ist erfolgreich gelaufen. Rund 1.800 Teilnehmende erlebten an zwei Veranstaltungstagen über 160 Speaker und eine ausgebuchte Expo-Area mit rund 130 Ausstellern und Partnern. Netzwerkmöglichkeiten, viele Mitmachaktionen und Karaoke rundeten das Angebot ab. Das traditionelle Highlight…
 
 ## produktion.de
-(failed: https://www.produktion.de/rss: no feed and no article links; https://www.produktion.de/: no feed and no article links)
+(failed: https://www.produktion.de/rss: HTTPError: 404 Client Error: Not Found for url: https://www.produktion.de/rss; https://www.produktion.de/feed/: HTTPError; https://www.produktion.de/rss: HTTPError; https://www.produktion.de/: no feed and no article links)
 
 ## Ny Teknik
-(failed: https://www.nyteknik.se/rss: no feed and no article links; https://www.nyteknik.se/: no feed and no article links)
+- no date | Krisdrabbade Volvo Cars säljer fabriker för sex miljarder | https://www.nyteknik.se/fordon/krisdrabbade-volvo-cars-saeljer-fabriker-foer-sex-miljarder/4524113 [planning terms]
 
 ## Dagens Industri
-(nothing in the window)
+- 2026-12-19 20:33 | Medieuppgifter: Ryssland bakom explosion i Serbien | https://www.di.se/nyheter/medieuppgifter-ryssland-bakom-explosion-i-serbien/
+  Den ryska underrättelsetjänsten GRU misstänks ha legat bakom explosionerna på en sprängämnesfabrik i Serbien den 12 december. Det uppger den amerikanska tidningen The New York Times som hänvisar till källor inom bland annat amerikansk underrättelsetjänst. Minst 16 personer dödades i explosionen enligt serbiska myndigheter.
 
 ## MIT Sloan Management Review
 (nothing in the window)
@@ -286,8 +283,6 @@ Items per lane: planning 135, freight 32, management 16, companies 15
   For robot swarms to operate over extended time periods, they need to coordinate when and how to replenish their energy. To address this challenge, we present an analytical model of a cooperative energy-replenishment strategy in which some robots perform tasks while others periodically provide energy. Given the mission parameters, the model optimally synchronizes the robots' cycles with respect to both throughput and energy efficiency of the swarm, which is challenging due to cyclic dependencies. The model is validated through simulation, benchmarked against two numerical optimizers, and used to compare the cooperative strategy to an individual one that lets all robots work and replenish their own energy. Finally, we analyze the impact of different energy storage technologies on the swarm's performance.
 - 2026-12-12 19:02 | Delay-Aware Credit Assignment for Policy Gradient Methods in Inventory Control | https://arxiv.org/abs/2612.20187v1 [planning terms]
   Replenishment lead times are a defining characteristic of inventory systems and a fundamental obstacle to learning-based control. The temporal separation between ordering decisions and their consequences makes it difficult to identify the extent to which past orders are responsible for observed outcomes. Standard model-free reinforcement learning algorithms rely on temporal proximity to propagate reward signals, a heuristic that often leads to an undifferentiated attribution of causal relations in delayed environments. For single-item, periodic-review lost-sales systems with deterministic lead times, we propose BEPG($λ$), a family of policy gradient estimators that instead reads the credit structure off the inventory balance equations. The construction modifies only the return and therefore applies to any score function method. Under an exact critic, the estimators are unbiased, their variance reduction over Monte Carlo grows with the lead time, and the parameter $λ$ requires no tuning. In simulations across lead times, demand distributions, and cost ratios, BEPG(0) with a state-dependent baseline outperforms REINFORCE with the analogous baseline on every instance, needs 2.83 times fewer interactions to reach the same cost, and reduces the gradient variance by more than three orders of magnitude at long lead times. It matches generalized advantage estimation with its best constant trace, without a trace parameter to tune.
-- 2026-12-11 21:54 | Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal | https://arxiv.org/abs/2612.19432v1 [planning terms]
-  Corruption in public procurement is mostly detected ex-post after a contract has been awarded. Yet the manipulation often takes place earlier, when eligibility requirements are tailored to the bribing firm. This may lead to single bidding, a widely used red flag for corruption risk. We test whether such manipulation can be detected ex-ante before firms apply. We use data on 4,718 Estonian open procurement procedures and combine structured metadata with textual data specifying the eligibility requirements. We encode the requirement texts with Qwen3-Embedding-8B, a state-of-the-art multilingual embedding model, and assess structured, text-only and combined feature sets across five classifiers, trained on earlier years and evaluated on later ones (2020-2022). We find that text embeddings increase the ROC-AUC significantly by up to 0.25 when comparing tenders in the same sector, where structured data alone cannot discriminate. This demonstrates that tender documents contain early-warning signals that can help prioritize monitoring and audits.
 - 2026-12-17 07:48 | Transport-Aware Digital-Model based Distributed Control Approach for Job Shops with Autonomous Vehicles | https://arxiv.org/abs/2612.28116v1
   In flexible manufacturing systems served by mobile vehicles, transport delays and congestion affect production scheduling. This paper extends the digital-model-driven Distributed Control Approach (DCA) for multi-job-shop scheduling to include autonomous vehicles transportation, whose collision-free paths are planned by an anytime multi-agent path finding algorithm, i.e. Anytime-Optimal Continuous-time Conflict-Based Search (AOC-CBS). The extended DCA-TA approach optimizes operations assignment based on machine load, as well as availability and location of vehicles for the transport. In simulation on two instances, DCA-TA reduces the makespan of DCA up to 11% when the fleet is the bottleneck, while deciding in about 0.1s per batch.
 
@@ -302,8 +297,6 @@ Items per lane: planning 135, freight 32, management 16, companies 15
   In May of this year, Amazon made an announcement that generated a lot of buzz in the supply chain and logistics industry. The company launched Amazon Supply Chain Services (ASCS), opening up its portfolio of freight, distribution, fulfillment, and parcel shipping capabilities to businesses of all types and sizes. Among the customers highlighted in the ... Read more The post Amazon Supply Chain…
 - 2026-12-14 11:00 | [Video] Amazon Supply Chain Services: A Startup Decades in the Making | https://talkinglogistics.com/2026/12/14/video-amazon-supply-chain-services-a-startup-decades-in-the-making/
   In this episode of Talking Logistics, Adrian Gonzalez speaks with Peter Larsen, Vice President of Amazon Supply Chain Services, about Amazon’s expansion into the broader third-party logistics market. They discuss Amazon’s competitive advantages, its technology and AI capabilities, where it still has work to do, and how it is addressing customer concerns about data privacy, ... Read more The post…
-- 2026-12-11 11:35 | Above the Fold: Supply Chain Logistics News (December 11, 2026) | https://talkinglogistics.com/2026/12/11/above-the-fold-supply-chain-logistics-news-december-11-2026/
-  I have a terrible case of writer’s block this morning. A writer’s block this morning is a terrible case. I have a block this morning of terrible writers. Terrible morning, a case of writer’s block I have. — Moving on, here is the supply chain and logistics news that caught my attention this week. Amazon: ... Read more The post Above the Fold: Supply Chain Logistics News (December 11, 2026)…
 
 ## Supply Chain Shaman
 (nothing in the window)
@@ -321,8 +314,6 @@ Items per lane: planning 135, freight 32, management 16, companies 15
   The move enables new growth opportunities and provides the ship builder with stronger capabilities to develop its business.
 - 2026-12-14 11:15 | CEEC Moves to SAP Cloud ERP and Becomes Brazil’s First SAP GROW Fast Customer | https://news.sap.com/2026/12/ceec-moves-to-sap-cloud-erp-sap-grow-fast/
   CEEC joined forces with SAP AppHaus Network partner Exed Consulting for the project.
-- 2026-12-11 11:15 | SAP CX Wins TrustRadius Buyer’s Choice 2027: Unveiling the SAP Autonomous Enterprise | https://news.sap.com/2026/12/sap-cx-wins-trustradius-buyers-choice-2027-unveiling-the-sap-autonomous-enterprise/
-  The award is earned through authentic, verified customer feedback.
 
 # Management, operations research and planning research sources
 
@@ -333,8 +324,6 @@ Items per lane: planning 135, freight 32, management 16, companies 15
 (failed: https://techxplore.com/rss-feed/: SSLError: HTTPSConnectionPool(host='techxplore.com', port=443): Max retries exceeded with url: /rss-feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTI)
 
 ## Phys.org (economics and business)
-- 2026-12-14 18:20 | Forecasting markets? Study cautions against letting AI outsmart itself | https://phys.org/news/2026-12-cautions-ai-outsmart.html [planning terms]
-  A simple AI model outperformed complex black-box machine learning in forecasting stock market movement over half a century, Bayes Business School academics have revealed.
 - 2026-12-17 21:40 | Supply chain cybersecurity and data risk at highest level in last three years | https://phys.org/news/2026-12-chain-cybersecurity-highest-years.html
   The results of the Lehigh Business Supply Chain Risk Management Index for the first quarter of 2027 show cybersecurity and data risk reaching the highest reading of any supply chain risk category in the past three years.
 
@@ -346,8 +335,6 @@ Items per lane: planning 135, freight 32, management 16, companies 15
   The international management university earns its second major international accreditation, recognizing its strategic focus, global outlook and strong industry ties. Kühne Logistics University (KLU) has reached another major milestone: the international management university has been awarded EQUIS accreditation on its first attempt. This achievement places KLU among a select group of internationally recognized business schools and management universities. Awarded by EFMD Global, EQUIS is one…
 - 2026-12-13 13:15 | From Classroom to Business: KLU Students Complete Capstone Project with CONDOR Sky | https://www.klu.org/article/from-classroom-to-business-klu-students-complete-capstone-project-with-condor-sky
   Thirty master’s students, three months, and real business challenges: A Capstone Project at Kühne Logistics University (KLU), initiated by KLU SPARK in collaboration with CONDOR Sky, has come to a close. The project highlights how close collaboration between academia and industry can create value… Under the guidance of Prof. Dr. Björn Michaelis , Associate Professor of Management Practice at KLU, 30 master’s students worked in five teams on two strategic challenges presented by CONDOR Sky ,…
-- 2026-12-11 10:51 | Kühne Logistics University Launches Two New Master’s Programs in 2027 | https://www.klu.org/article/kuehne-logistics-university-launches-two-new-masters-programs-in-2027
-  Kühne Logistics University (KLU) is expanding its portfolio of master’s programs and is addressing key challenges facing business and society. The Master of Science in “Sustainable Change & Digital Transformation” teaches students how to combine sustainable transformation, digital technologies,… “Organizations face the challenge of becoming more sustainable and more digital at the same time. Demand is growing for professionals who can help drive this twin transformation. This is exactly where…
 
 ## The Conversation (business)
 (nothing in the window)
@@ -367,8 +354,6 @@ Items per lane: planning 135, freight 32, management 16, companies 15
   Stellantis will Anfang 2027 die Produktion an neun nordamerikanischen Standorten vorübergehend aussetzen. Die Fahrzeugbestände sind zu hoch, der Absatz schwächelt. Ausgerechnet jener Markt, auf dem der Autobauer seine milliardenschwere Wachstumsstrategie aufbaut, bereitet ihm nun Schwierigkeiten.
 - 2026-12-15 08:56 | Humanoide Roboter: Warum sie 2027 noch nicht das Lager erobern | https://industriemagazin.at/logistik/humanoide-roboter-logistik-marktreife-studien/
   Erste Logistiker testen humanoide Roboter bereits bei der Kommissionierung und Palettierung. Gleichzeitig erwarten Robotikhersteller, dass spezialisierte Systeme vorerst wirtschaftlich überlegen bleiben. Was aktuelle Pilotprojekte, Branchenprognosen und wissenschaftliche Studien über die tatsächliche Marktreife verraten.
-- 2026-12-11 10:30 | Österreichische Post: Was hinter der 100-Millionen-Übernahme steckt | https://industriemagazin.at/logistik/oesterreichische-post-was-hinter-der-100-millionen-uebernahme-steckt/
-  Die Österreichische Post will 90 Prozent des Berliner Logistik-Tech-Unternehmens Seven Senders übernehmen. Gemeinsam mit euShipments.com und der FHB Group entsteht damit ein europäisches E-Commerce-Netzwerk mit rund 300 Millionen Euro Jahresumsatz.
 
 ## Placera (Swedish business news)
 - 2026-12-18 11:46 | Volvo Cars säljer fabriksinnehav till Geely för drygt 6 miljarder | https://www.placera.se/nyheter/volvo-cars-saljer-fabriksinnehav-till-geely-for-drygt-6-miljarder-2026-12-18 [planning terms]
@@ -522,16 +507,16 @@ Items per lane: planning 135, freight 32, management 16, companies 15
 ## FreightWaves
 - 2026-12-16 21:57 | Why Daily Weather Forecasts Are Failing Truckers | https://www.freightwaves.com/news/why-daily-weather-forecasts-are-failing-truckers [planning terms]
   Standard weather forecasts fail logistics operations because average conditions do not reflect route-level risk. WeatherOptics Co-Founder Jared Goldberg breaks down how route-specific data and AI-driven forecasting prevent costly delays and protect carrier margins. Show: FW Today WeatherOptics has released a Model Context Protocol (MCP) that connects its proprietary weather impact intelligence…
+- 2026-12-20 01:30 | Why truckload capacity didn’t recover in 2026 | https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026
+  Carrier capacity does not appear to have recovered this past year despite increasing rates. The post Why truckload capacity didn’t recover in 2026 appeared first on FreightWaves .
+- 2026-12-19 18:33 | EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers? | https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers
+  When the Environmental Protection Agency finalized its EPA ’27 rule on Friday, the number the administration wanted in every headline was a dollar figure, roughly $18 billion in savings for the trucking industry and as much as $6,000 shaved off the price of a new truck, but the figure that actually decides whether a small […] The post EPA ’27 Promises Truckers Billions In Savings, But Does The…
 - 2026-12-18 23:41 | Changes in EPA ‘27 going through with earlier proposals | https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals
   The final rule on the regulation of nitrogen oxide (NoX) emissions known as EPA ’27 has adopted all the proposed major changes first rolled out in the summer. The amendments to the rule that targets NoX emissions in diesel engines starting with model year 2027–hence, the EPA ’27 name–had several key shifts when introduced earlier […] The post Changes in EPA ‘27 going through with earlier…
 - 2026-12-18 22:38 | Startup pitches trailer ad revenue to carriers squeezed by higher prices | https://www.freightwaves.com/news/big-rig-partners-trailer-advertising-carriers
   Facing years of higher costs, a Chattanooga startup wants advertisers to put money back in carriers’ pockets by renting the back doors of their trailers. The post Startup pitches trailer ad revenue to carriers squeezed by higher prices appeared first on FreightWaves .
 - 2026-12-18 20:52 | Insider fuel theft costs rise for fleets amid record diesel prices, Relay Payments says | https://www.freightwaves.com/news/relay-payments-pulse-insider-fuel-theft
   One stolen fill can now run hundreds of dollars, Relay Payments COO Emily Neuman said, which is pushing fleets toward ELD-linked fuel controls aimed at theft from inside. The post Insider fuel theft costs rise for fleets amid record diesel prices, Relay Payments says appeared first on FreightWaves .
-- 2026-12-18 18:58 | C.H. Robinson request for new trial in Texas nuclear verdict rejected | https://www.freightwaves.com/news/c-h-robinson-request-for-new-trial-in-texas-nuclear-verdict-rejected
-  The Texas county judge who affirmed the more than $600 million nuclear verdict from July that mostly hit C.H. Robinson has rejected the 3PL giant’s request for a new trial and for the judgment to be modified. In decisions handed down in the past week in the County Court of Dallas County, Judge Dianne Jones […] The post C.H. Robinson request for new trial in Texas nuclear verdict rejected…
-- 2026-12-18 18:46 | Moody’s lifts PS Logistics outlook to positive on flatbed rate strength | https://www.freightwaves.com/news/moodys-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strength
-  Moody’s has upgraded its outlook for flatbed carrier PS Logistics to positive, supported by favorable pricing dynamics and a modest pickup in demand. The post Moody’s lifts PS Logistics outlook to positive on flatbed rate strength appeared first on FreightWaves .
 
 ## Splash247
 (failed: https://splash247.com/rss: HTTPError; https://splash247.com/: no feed and no article links)
@@ -596,8 +581,8 @@ Items per lane: planning 135, freight 32, management 16, companies 15
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 440.0 cm, measured 2026-12-19T09:30:00+01:00
-- KAUB (Rhine km 546.23): 169.0 cm, measured 2026-12-19T09:30:00+01:00
-- KÖLN (Rhine km 688.0): 265.0 cm, measured 2026-12-19T09:30:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 375.0 cm, measured 2026-12-19T09:30:00+01:00
-- EMMERICH (Rhine km 851.9): 221.0 cm, measured 2026-12-19T09:30:00+01:00
+- MAXAU (Rhine km 362.327): 432.0 cm, measured 2026-12-20T05:45:00+01:00
+- KAUB (Rhine km 546.23): 160.0 cm, measured 2026-12-20T05:45:00+01:00
+- KÖLN (Rhine km 688.0): 253.0 cm, measured 2026-12-20T05:45:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 360.0 cm, measured 2026-12-20T05:45:00+01:00
+- EMMERICH (Rhine km 851.9): 210.0 cm, measured 2026-12-20T05:45:00+01:00
