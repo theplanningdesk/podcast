@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-20T04:58:47.378588+00:00",
+ "fetched_at": "2026-12-20T08:43:12.410996+00:00",
  "window_days": 8,
- "sources_ok": 67,
+ "sources_ok": 66,
  "sources_total": 75,
  "items": [
   {
@@ -736,6 +736,16 @@
   },
   {
    "source": "SCM.dk",
+   "title": "Julemanden har det nemt. I gennemsnit",
+   "link": "https://www.scm.dk/julemanden-har-det-nemt-i-gennemsnit",
+   "published": "2026-12-20T06:45:00+00:00",
+   "summary": "Fjerde og sidste låge i vores adventskalender ”Jul i produktionen”.",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": false
+  },
+  {
+   "source": "SCM.dk",
    "title": "Føtex og Uber Eats tester levering fra københavnske butikker",
    "link": "https://www.scm.dk/fotex-og-uber-eats-tester-levering-fra-kobenhavnske-butikker",
    "published": "2026-12-18T11:00:00+00:00",
@@ -890,16 +900,6 @@
    "link": "https://www.scm.dk/rasmus-dansede-om-juletraeet-hos-avk-danmark",
    "published": "2026-12-15T08:00:00+00:00",
    "summary": "Innovation Day hos AVK Danmark.",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": false
-  },
-  {
-   "source": "SCM.dk",
-   "title": "Mecalux åbner center for AI og lagersoftware i Spanien",
-   "link": "https://www.scm.dk/mecalux-abner-center-for-ai-og-lagersoftware-i-spanien",
-   "published": "2026-12-15T07:00:00+00:00",
-   "summary": "På det nye teknologicenter i Gijón vil Mecalux teste lagersoftware i simulerede miljøer og udvikle AI-agenter, der skal hjælpe lagerchefer med at analysere driftsdata.",
    "via": "feed",
    "lane": "planning",
    "planning_terms": false
@@ -1085,14 +1085,14 @@
    "planning_terms": false
   },
   {
-   "source": "Ny Teknik",
-   "title": "Krisdrabbade Volvo Cars säljer fabriker för sex miljarder",
-   "link": "https://www.nyteknik.se/fordon/krisdrabbade-volvo-cars-saeljer-fabriker-foer-sex-miljarder/4524113",
-   "published": null,
-   "summary": "",
-   "via": "page links, article read",
+   "source": "Dagens Industri",
+   "title": "Trots elprischock – få satsningar på vindkraft",
+   "link": "https://www.di.se/nyheter/trots-elprischock-fa-satsningar-pa-vindkraft/",
+   "published": "2026-12-20T08:20:21+00:00",
+   "summary": "Höga elpriser gör satsningar på ny kraftproduktion mer lönsamma. Men investeringarna i mer kraft från sol, vind och energilagring står och stampar, visar branschsiffror. ”Det är inte så att enskilda pristoppar räcker för att komma till investeringsbeslut”, säger Anton Johansson, analysansvarig på branschorganisationen Green Power Sweden.",
+   "via": "feed",
    "lane": "planning",
-   "planning_terms": true
+   "planning_terms": false
   },
   {
    "source": "Dagens Industri",
@@ -1946,41 +1946,41 @@
   {
    "gauge": "MAXAU",
    "km": 362.327,
-   "level_cm": 432.0,
+   "level_cm": 440.0,
    "trend": null,
-   "measured_at": "2026-12-20T05:45:00+01:00",
+   "measured_at": "2026-12-20T09:30:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "KAUB",
    "km": 546.23,
-   "level_cm": 160.0,
+   "level_cm": 158.0,
    "trend": null,
-   "measured_at": "2026-12-20T05:45:00+01:00",
+   "measured_at": "2026-12-20T09:30:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "KÖLN",
    "km": 688.0,
-   "level_cm": 253.0,
+   "level_cm": 252.0,
    "trend": null,
-   "measured_at": "2026-12-20T05:45:00+01:00",
+   "measured_at": "2026-12-20T09:30:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "DUISBURG-RUHRORT",
    "km": 780.8,
-   "level_cm": 360.0,
+   "level_cm": 359.0,
    "trend": null,
-   "measured_at": "2026-12-20T05:45:00+01:00",
+   "measured_at": "2026-12-20T09:30:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "EMMERICH",
    "km": 851.9,
-   "level_cm": 210.0,
+   "level_cm": 207.0,
    "trend": null,
-   "measured_at": "2026-12-20T05:45:00+01:00",
+   "measured_at": "2026-12-20T09:30:00+01:00",
    "unit": "cm"
   }
  ]

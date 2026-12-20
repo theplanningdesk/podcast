@@ -1,5 +1,5 @@
-# Source digest, fetched 2026-12-20 04:58 UTC
-67 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2026-12-20 08:43 UTC
+66 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
 Items per lane: planning 132, freight 32, management 13, companies 15
 
@@ -167,6 +167,8 @@ Items per lane: planning 132, freight 32, management 13, companies 15
   83 procent prioriterer bæredygtighed højt, og 59 procent melder om stigende engagement på trods af stor politisk modstand. Det er konklusionen på MIT’s store årlige undersøgelse af ESG i supply chain. En anden undersøgelse konkluderer, at der er en tendens til, at ’handle mere og tale mindre’.
 - 2026-12-16 08:00 | Peak Technologies og Lyngsoe går sammen om at skabe realtidsoverblik i komplekse forsyningskæder | https://www.scm.dk/peak-technologies-europe-og-lyngsoe-gar-sammen-om-at-skabe-realtidsoverblik-i-komplekse-forsyningskaeder [planning terms]
   Samarbejdet kombinerer Peak Technologies’ ekspertise inden for hardware, integration og nøglefærdige projekter med Lyngsoe LIVE og Lyngsoes driftstjenester. Det hjælper kunderne med at omsætte data indsamlet i realtid til bedre overblik og styring af driften
+- 2026-12-20 06:45 | Julemanden har det nemt. I gennemsnit | https://www.scm.dk/julemanden-har-det-nemt-i-gennemsnit
+  Fjerde og sidste låge i vores adventskalender ”Jul i produktionen”.
 - 2026-12-18 11:00 | Føtex og Uber Eats tester levering fra københavnske butikker | https://www.scm.dk/fotex-og-uber-eats-tester-levering-fra-kobenhavnske-butikker
   Salling Group vil bruge føtex City-butikker som udgangspunkt for levering af dagligvarer via Uber Eats. Planen er at have fem butikker med i København midt i december.
 - 2026-12-18 07:00 | ABAX og Sensize vil spore transportemballage i retursystemer | https://www.scm.dk/abax-og-sensize-vil-spore-transportemballage-i-retursystemer
@@ -199,8 +201,6 @@ Items per lane: planning 132, freight 32, management 13, companies 15
   De fleste virksomheder stiller det samme spørgsmål, når de begynder at overveje et nyt ERP system.
 - 2026-12-15 08:00 | Rasmus dansede om juletræet hos AVK Danmark | https://www.scm.dk/rasmus-dansede-om-juletraeet-hos-avk-danmark
   Innovation Day hos AVK Danmark.
-- 2026-12-15 07:00 | Mecalux åbner center for AI og lagersoftware i Spanien | https://www.scm.dk/mecalux-abner-center-for-ai-og-lagersoftware-i-spanien
-  På det nye teknologicenter i Gijón vil Mecalux teste lagersoftware i simulerede miljøer og udvikle AI-agenter, der skal hjælpe lagerchefer med at analysere driftsdata.
 
 ## SC Effect
 - no date | Körber Acquires the Global Solutions Business from Infios | https://sceffect.se/en/korber-koper-verksamheten-global-solutions-av-infios/
@@ -248,12 +248,14 @@ Items per lane: planning 132, freight 32, management 13, companies 15
   Die dritte Ausgabe der BVL Supply Chain CX als Leitevent für Logistik und Supply Chain-Management im Estrel Berlin ist erfolgreich gelaufen. Rund 1.800 Teilnehmende erlebten an zwei Veranstaltungstagen über 160 Speaker und eine ausgebuchte Expo-Area mit rund 130 Ausstellern und Partnern. Netzwerkmöglichkeiten, viele Mitmachaktionen und Karaoke rundeten das Angebot ab. Das traditionelle Highlight…
 
 ## produktion.de
-(failed: https://www.produktion.de/rss: HTTPError: 404 Client Error: Not Found for url: https://www.produktion.de/rss; https://www.produktion.de/feed/: HTTPError; https://www.produktion.de/rss: HTTPError; https://www.produktion.de/: no feed and no article links)
+(failed: https://www.produktion.de/rss: HTTPError: 404 Client Error: Not Found for url: https://www.produktion.de/rss; https://www.produktion.de/: HTTPError: 403 Client Error: Forbidden for url: https://www.produktion.de/)
 
 ## Ny Teknik
-- no date | Krisdrabbade Volvo Cars säljer fabriker för sex miljarder | https://www.nyteknik.se/fordon/krisdrabbade-volvo-cars-saeljer-fabriker-foer-sex-miljarder/4524113 [planning terms]
+(failed: https://www.nyteknik.se/rss: HTTPError: 403 Client Error: Forbidden for url: https://www.nyteknik.se/rss; https://www.nyteknik.se/: HTTPError: 403 Client Error: Forbidden for url: https://www.nyteknik.se/)
 
 ## Dagens Industri
+- 2026-12-20 08:20 | Trots elprischock – få satsningar på vindkraft | https://www.di.se/nyheter/trots-elprischock-fa-satsningar-pa-vindkraft/
+  Höga elpriser gör satsningar på ny kraftproduktion mer lönsamma. Men investeringarna i mer kraft från sol, vind och energilagring står och stampar, visar branschsiffror. ”Det är inte så att enskilda pristoppar räcker för att komma till investeringsbeslut”, säger Anton Johansson, analysansvarig på branschorganisationen Green Power Sweden.
 - 2026-12-19 20:33 | Medieuppgifter: Ryssland bakom explosion i Serbien | https://www.di.se/nyheter/medieuppgifter-ryssland-bakom-explosion-i-serbien/
   Den ryska underrättelsetjänsten GRU misstänks ha legat bakom explosionerna på en sprängämnesfabrik i Serbien den 12 december. Det uppger den amerikanska tidningen The New York Times som hänvisar till källor inom bland annat amerikansk underrättelsetjänst. Minst 16 personer dödades i explosionen enligt serbiska myndigheter.
 
@@ -577,12 +579,12 @@ Items per lane: planning 132, freight 32, management 13, companies 15
 (failed: https://dagenslogistik.se/nyheter/: no feed and no article links)
 
 ## MT Logistikk
-(failed: https://www.mtlogistikk.no/: no feed and no article links)
+(failed: https://www.mtlogistikk.no/: HTTPError: 403 Client Error: Forbidden for url: https://www.mtlogistikk.no/)
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 432.0 cm, measured 2026-12-20T05:45:00+01:00
-- KAUB (Rhine km 546.23): 160.0 cm, measured 2026-12-20T05:45:00+01:00
-- KÖLN (Rhine km 688.0): 253.0 cm, measured 2026-12-20T05:45:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 360.0 cm, measured 2026-12-20T05:45:00+01:00
-- EMMERICH (Rhine km 851.9): 210.0 cm, measured 2026-12-20T05:45:00+01:00
+- MAXAU (Rhine km 362.327): 440.0 cm, measured 2026-12-20T09:30:00+01:00
+- KAUB (Rhine km 546.23): 158.0 cm, measured 2026-12-20T09:30:00+01:00
+- KÖLN (Rhine km 688.0): 252.0 cm, measured 2026-12-20T09:30:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 359.0 cm, measured 2026-12-20T09:30:00+01:00
+- EMMERICH (Rhine km 851.9): 207.0 cm, measured 2026-12-20T09:30:00+01:00
