@@ -1,136 +1,11 @@
 {
- "generated": "2026-12-13",
- "since": "2026-09-29",
+ "generated": "2026-12-20",
+ "since": "2026-10-06",
  "lanes": {
-  "Journals": 272,
+  "Journals": 260,
   "arXiv": 400
  },
  "papers": [
-  {
-   "openalex": "W7221014894",
-   "doi": "https://doi.org/10.1080/00207543.2026.2741380",
-   "title": "Plug and schedule: scalable and modular architecture for integrated and dynamic scheduling based on graph neural networks and reinforcement learning",
-   "date": "2026-10-08",
-   "type": "article",
-   "venue": "International Journal of Production Research",
-   "publisher": "Taylor & Francis",
-   "authors": [
-    "Yannik Hermann",
-    "Vincent Schröttle",
-    "Benedikt Kaupp",
-    "Martin Benfer",
-    "Gisela Lanza"
-   ],
-   "institutions": [
-    "Karlsruhe Institute of Technology"
-   ],
-   "countries": [
-    "DE"
-   ],
-   "licence": "cc-by",
-   "landing": "https://doi.org/10.1080/00207543.2026.2741380",
-   "pdfs": [
-    "https://publikationen.bibliothek.kit.edu/1000198085/193291522"
-   ],
-   "cited_by": 0,
-   "language": "en",
-   "abstract": "Manufacturing companies increasingly require scheduling approaches that integrate practical constraints such as workforce availability, maintenance, setup dependencies, energy objectives, and uncertainty, yet existing research offers limited support for transferring them into heterogeneous industrial data landscapes. This paper proposes a scalable and modular architecture for integrated and dynamic scheduling that combines an Asset Administration Shell-based middleware for standardised data integration, a heterogeneous graph representation of scheduling instances, a graph neural network-based State Modeler, and a Proximal Policy Optimisation-based RL-Scheduler coupled with event-based simulation. The architecture is validated on the production system of a German machinery manufacturer with 59 manufacturing resources and 39 employees and on public benchmark instances. On the industrial instances, the learned policy reduces the makespan against the mean of seven dispatching baselines by 2.93% to 6.76% across six evaluation cells covering small-part, large-part, and combined production under deterministic and stochastic machine failures, with statistical significance in every scenario. The energy-aware configuration preserves this makespan performance while significantly reducing the relative energy cost in most scenarios. The findings indicate that the proposed architecture provides a practically transferable pathway for configurable RL-based scheduling in heterogeneous production environments.",
-   "lanes": [
-    "Production planning and scheduling",
-    "AI in planning"
-   ],
-   "score": 9.5,
-   "why": [
-    "Nordic/DACH authors (DE)",
-    "established journal",
-    "practice signals: german, industrial, manufacturer",
-    "reports a quantified result"
-   ],
-   "text_file": "papers/W7221014894.txt"
-  },
-  {
-   "openalex": "W7220372069",
-   "doi": "https://doi.org/10.1080/00207543.2026.2741382",
-   "title": "Balancing and scheduling of transfer lines for cycle time and peak power minimisation: a learning-enhanced multi-objective variable neighbourhood search",
-   "date": "2026-10-05",
-   "type": "article",
-   "venue": "International Journal of Production Research",
-   "publisher": "Taylor & Francis",
-   "authors": [
-    "Pedram Beldar",
-    "Ehsan Mahmoodi",
-    "Mostafa Kermani",
-    "Gary Linnéusson",
-    "Olga Battaïa"
-   ],
-   "institutions": [
-    "University of Skövde",
-    "Kedge Business School"
-   ],
-   "countries": [
-    "FR",
-    "SE"
-   ],
-   "licence": "cc-by",
-   "landing": "https://doi.org/10.1080/00207543.2026.2741382",
-   "pdfs": [
-    "https://www.tandfonline.com/doi/pdf/10.1080/00207543.2026.2741382?needAccess=true"
-   ],
-   "cited_by": 0,
-   "language": "en",
-   "abstract": "As global electricity demand surges due to industrial electrification and digitalisation, peak power (PP) management has emerged as a critical challenge in energy-intensive manufacturing, affecting operational costs and grid capacity. PP is defined as the maximum instantaneous total power demand across all workstations during the production cycle, and its minimisation is essential for reducing demand charges and avoiding grid overloads. This study introduces the balancing and scheduling of machining transfer lines as a bi-objective optimisation problem that simultaneously minimises cycle time (CT) and PP under precedence, inclusion/exclusion, and technological compatibility constraints. A multi-objective constraint programming (CP) model is formulated and solved via a bidirectional ε-constraint method, generating high-quality Pareto sets for small-scale instances. To overcome the computational intractability of CP for medium- and large-scale problems, a multi-objective variable neighbourhood search (MOVNS) enhanced with deep reinforcement learning (NN_MOVNS) is proposed, in which a Deep Q-Network adaptively guides neighbourhood operator selection throughout the search. Computational experiments on 55 benchmark instances demonstrate that NN_MOVNS consistently outperforms competing algorithms across all problem scales, with improvements becoming increasingly pronounced on larger instances, as confirmed by statistical significance tests. Peak shaving experiments confirm PP reductions ranging from 33% to 73% with modest CT increases averaging 5.7%. An industrial-scale test instance of a 148-task automotive cylinder head production line achieves an 11.8% CT reduction and a 63.1% PP reduction, lowering the peak-to-average power ratio from 2.35 to 1.49.",
-   "lanes": [
-    "Production planning and scheduling",
-    "AI in planning"
-   ],
-   "score": 8.2,
-   "why": [
-    "Nordic/DACH authors (SE)",
-    "established journal",
-    "practice signals: industrial",
-    "reports a quantified result"
-   ],
-   "text_file": "papers/W7220372069.txt"
-  },
-  {
-   "openalex": "W7216198559",
-   "doi": "https://doi.org/10.1080/00207543.2026.2738915",
-   "title": "Mitigating supply chain transparency barriers with blockchain: a dynamic capabilities perspective",
-   "date": "2026-10-02",
-   "type": "article",
-   "venue": "International Journal of Production Research",
-   "publisher": "Taylor & Francis",
-   "authors": [
-    "Eric Ragan",
-    "Mohammad H. Eslami"
-   ],
-   "institutions": [
-    "University of Gothenburg",
-    "University of Manitoba"
-   ],
-   "countries": [
-    "CA",
-    "SE"
-   ],
-   "licence": "cc-by",
-   "landing": "https://doi.org/10.1080/00207543.2026.2738915",
-   "pdfs": [
-    "https://www.tandfonline.com/doi/pdf/10.1080/00207543.2026.2738915?needAccess=true"
-   ],
-   "cited_by": 0,
-   "language": "en",
-   "abstract": "The complexity and risk uncertainty stemming from supply disruptions underscore the need for enhanced transparency in supply chain management. Although blockchain technologies offer promising solutions through secure, immutable ledgers, adoption rates remain low, and extant research focuses primarily on theoretical frameworks lacking empirical substantiation. Addressing this gap, the present study reconceptualises transparency barriers as capability frictions, systematic impediments that prevent firms from effectively deploying sensing, seizing, and transformation capabilities. Through an in-depth case study of a Swedish OEM and its suppliers, four transparency barriers are identified: information inaccuracy, risks of information sharing, lack of communication protocols, and future communications compatibility. Analysis demonstrates how these barriers create capability frictions by weakening sensing through information asymmetry, constraining seizing through limited collaboration, and restricting transformation through weak data governance. The findings reveal how blockchain's distinctive properties, immutability, transparency, and decentralised consensus, systematically reduce these frictions, enabling firms to transition from weakened to enhanced dynamic capabilities. Five propositions are developed theorising the mechanisms through which blockchain serves as a digital enabler for capability transformation, contributing to dynamic capabilities theory and supply chain management practice.",
-   "lanes": [
-    "Resilience and risk"
-   ],
-   "score": 8.0,
-   "why": [
-    "Nordic/DACH authors (SE)",
-    "established journal",
-    "practice signals: case study, empirical, swedish"
-   ],
-   "text_file": "papers/W7216198559.txt"
-  },
   {
    "openalex": "W7242075954",
    "doi": "https://doi.org/10.1016/j.ejor.2026.11.033",
@@ -237,14 +112,14 @@
     "https://link.springer.com/content/pdf/10.1007/s10696-026-09694-1.pdf",
     "https://opus4.kobv.de/opus4-hwr/files/4705/Ivanov_FlexServManufJ_2026.pdf"
    ],
-   "cited_by": 0,
+   "cited_by": 1,
    "language": "en",
    "abstract": "The use of AI in supply chain resilience (SCR) is a topic of growing importance. The first literature reviews in this area, published in 2022–2023, mostly focused on revealing general positive relationships between AI and SCR. While these relationships were empirically confirmed, there was little analysis at a more granular level, differentiating specific AI types and SCR decisions. Rapid developments in AI facilitated a new body of research in this area in 2024–2026. We survey how AI can enhance SCR, taking a structured approach and considering specific AI methods, SCR decisions, and management objectives. We contribute to the literature by developing new taxonomies and granular categorizations, bridging AI methods with SCR objectives and capabilities. In particular, our analysis shows a dominant role of learning- and agent-based modeling in enhancing SCR through AI capabilities such as prediction, learning, and reasoning. Planning, forecasting, control, and performance analysis are the main management objectives of using AI for SCR. Over time, we observe a transition from learning-based predictions toward adaptation, visibility, and reasoning, using generative and agentic AI, as well as digital twins. Finally, we delineate several research gaps. Monitoring, coordination, and decision-making automation are becoming increasingly important in practice but remain underrepresented in the research landscape. Moreover, the potential of agentic AI, generative AI, and digital twins for synchronization and creativity has not been explored yet in detail.",
    "lanes": [
     "Forecasting",
     "Resilience and risk"
    ],
-   "score": 7.2,
+   "score": 7.3,
    "why": [
     "Nordic/DACH authors (DE)",
     "established journal",
@@ -293,54 +168,12 @@
    "text_file": "papers/W7222029693.txt"
   },
   {
-   "openalex": "W7221808067",
-   "doi": "https://doi.org/10.1016/j.ijforecast.2026.09.009",
-   "title": "Long-lead forecasting of El Niño–Southern Oscillation using score-driven models with many predictors",
-   "date": "2026-10-01",
-   "type": "article",
-   "venue": "International Journal of Forecasting",
-   "publisher": "Elsevier BV",
-   "authors": [
-    "Janneke van Brummelen",
-    "Sebastian Jensen",
-    "Siem Jan Koopman",
-    "Desislava Petrova"
-   ],
-   "institutions": [
-    "Vrije Universiteit Amsterdam",
-    "Aarhus University",
-    "Barcelona Institute for Global Health"
-   ],
-   "countries": [
-    "DK",
-    "ES",
-    "NL"
-   ],
-   "licence": "cc-by",
-   "landing": "https://doi.org/10.1016/j.ijforecast.2026.09.009",
-   "pdfs": [
-    "https://www.sciencedirect.com/science/article/pii/S0169207026001019/pdf"
-   ],
-   "cited_by": 0,
-   "language": "en",
-   "abstract": "We consider long-lead forecasting of the El Niño–Southern Oscillation (ENSO) climate phenomenon. This is widely seen as a challenging task from a methodological perspective. At the same time, ENSO events are of substantial societal importance. We adopt a class of score-driven models to capture the key dynamic features of the Niño 3.4 index and include a large set of previously designed predictors. We provide details of our forecasting methodology and assess the forecast accuracy for a range of different model specifications and estimation strategies. We conclude that a model with a good description of the dynamic features in the data is also able to provide accurate forecasts for almost all lead times, up to 18 months ahead. The large set of predictors is shown to support the provision of accurate long-range forecasts for specific lead times.",
-   "lanes": [
-    "Forecasting"
-   ],
-   "score": 6.0,
-   "why": [
-    "Nordic/DACH authors (DK)",
-    "established journal"
-   ],
-   "text_file": "papers/W7221808067.txt"
-  },
-  {
    "openalex": "W7234821628",
    "doi": "https://doi.org/10.1016/j.tre.2026.105379",
    "title": "Optimizing interdependent fourth-party logistics services in carbon-constrained global supply chains: Coordinating strategic decisions and green logistics",
    "date": "2026-11-17",
    "type": "article",
-   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "venue": "Transportation Research Part E: Logistics and Transportation Review",
    "publisher": "Elsevier BV",
    "authors": [
     "Yifan Xin",
@@ -383,7 +216,7 @@
    "title": "Optimizing freight rail electrification: A framework for charge station selection and battery charge/swap scheduling",
    "date": "2026-10-24",
    "type": "article",
-   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "venue": "Transportation Research Part E: Logistics and Transportation Review",
    "publisher": "Elsevier BV",
    "authors": [
     "Jia Long Guo",
@@ -496,46 +329,41 @@
    "text_file": ""
   },
   {
-   "openalex": "W7220409911",
-   "doi": "https://doi.org/10.1080/01605682.2026.2740710",
-   "title": "Supply chain risk identification using AI-powered topic modelling: implications for demand forecasting in oil and gas companies",
-   "date": "2026-10-05",
+   "openalex": "W7252751363",
+   "doi": "https://doi.org/10.1016/j.sca.2026.100257",
+   "title": "A Bibliometric Analytics Framework for Mapping Artificial Intelligence Research in Circular Supply Chains and Sustainable Development",
+   "date": "2026-12-01",
    "type": "article",
-   "venue": "Journal of the Operational Research Society",
-   "publisher": "Taylor & Francis",
+   "venue": "Supply Chain Analytics",
+   "publisher": "Elsevier BV",
    "authors": [
-    "Arda Gezdur",
-    "Jyotirmoyee Bhattacharjya",
-    "Anastasios Panagiotelis",
-    "Hriddhi Doley"
+    "Emran Mohammadi",
+    "AmirMohammad Larni-Fooeik",
+    "Esmaeil Taheripour"
    ],
    "institutions": [
-    "The University of Sydney",
-    "Monash University"
+    "Iran University of Science and Technology"
    ],
    "countries": [
-    "AU"
+    "IR"
    ],
    "licence": "cc-by-nc-nd",
-   "landing": "https://doi.org/10.1080/01605682.2026.2740710",
+   "landing": "https://doi.org/10.1016/j.sca.2026.100257",
    "pdfs": [
-    "https://www.tandfonline.com/doi/pdf/10.1080/01605682.2026.2740710?needAccess=true"
+    "https://www.sciencedirect.com/science/article/pii/S294986352600066X/pdf"
    ],
-   "cited_by": 1,
+   "cited_by": 0,
    "language": "en",
-   "abstract": "The oil and gas industry is highly exposed to political, economic, and supply–demand disruptions, making early risk identification critical for supply chain performance. This study applies AI-enabled topic modelling to extract risk indicators from large unstructured datasets and integrates them into gasoline demand forecasting models, showing how qualitative risk signals can improve uncertainty management in supply chains. Building on these insights, the paper proposes a generalisable three-stage methodological framework that formalises the pipeline from automated text-based risk identification through forecast validation to short-term operational adjustment. In this context, short-term operational adjustments include tactical changes to procurement, inventory levels, production scheduling, logistics routeing, and short-term hedging decisions made in response to risk-aware demand and volatility forecasts. The framework’s principal methodological contribution lies in operationalising AI-enabled text analytics within real-world supply chain planning processes through a formally specified decision-flow model. Results from the empirical validation on a 15-year gasoline demand dataset show that incorporating text-derived risk indicators, selected via rigorous feature selection, improves both point-forecast accuracy and density-forecast calibration relative to naive and seasonal baselines, offering transferable guidance for policymakers and industry stakeholders seeking to strengthen energy system resilience.",
+   "abstract": "The convergence of Artificial Intelligence (AI), Circular Economy (CE), and the UN Sustainable Development Goals (SDGs) represents a critical structural frontier for sustainable industrial systems. However, despite the exponential growth of literature, the intellectual architecture of this multidisciplinary nexus lacks systematic consolidation. This study addresses this void by executing a dual-stage bibliometric mapping of 1,095 peer-reviewed publications indexed in the Web of Science during the period from 2015 to 16 May 2026. Results indicate a marked increase in scholarly output over time, with performance analysis identifying India as the leading nation in both publication volume and citation impact, Sustainability as the most productive journal, and A. Kumar as the most prolific author. Beyond these descriptive metrics, this research employs advanced science mapping to delineate the field’s evolutionary trajectories and thematic clusters. Findings reveal a dominant alignment with SDG 12 (Responsible Consumption and Production), followed by SDGs 9 and 11, across seven core thematic areas, including predictive reverse logistics and AI-enabled industrial symbiosis. Crucially, the study highlights an emerging shift in the literature from descriptive digitalization toward connective intelligence, wherein AI is increasingly framed as a core computational enabler for integrated, SDG-aligned circular ecosystems. By synthesizing these fragmented research fronts, this paper provides a structured thematic framework to guide future empirical inquiry and policy discussions in AI-driven circularity.",
    "lanes": [
-    "Forecasting",
-    "Inventory",
-    "Production planning and scheduling",
-    "Resilience and risk"
+    "AI in planning"
    ],
    "score": 5.0,
    "why": [
     "established journal",
-    "practice signals: empirical, real-world"
+    "practice signals: empirical, field, industrial"
    ],
-   "text_file": "papers/W7220409911.txt"
+   "text_file": "papers/W7252751363.txt"
   },
   {
    "openalex": "W7250412098",
@@ -558,7 +386,7 @@
     "DK",
     "SI"
    ],
-   "licence": "other-oa",
+   "licence": "",
    "landing": "https://arxiv.org/abs/2612.16700",
    "pdfs": [
     "https://arxiv.org/pdf/2612.16700"
@@ -619,7 +447,7 @@
     "established journal",
     "practice signals: industrial, practitioner"
    ],
-   "text_file": ""
+   "text_file": "papers/W7250006504.txt"
   },
   {
    "openalex": "W7130682280",
@@ -704,7 +532,7 @@
     "practice signals: case study",
     "reports a quantified result"
    ],
-   "text_file": ""
+   "text_file": "papers/W7225386966.txt"
   },
   {
    "openalex": "W7223012601",
@@ -712,7 +540,7 @@
    "title": "An energy-efficient coordinated procurement, production, and batch delivery scheduling system for sustainable operations with Net-Zero emissions",
    "date": "2026-10-20",
    "type": "article",
-   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "venue": "Transportation Research Part E: Logistics and Transportation Review",
    "publisher": "Elsevier BV",
    "authors": [
     "Sayem Ahmed",
@@ -749,7 +577,7 @@
     "practice signals: manufacturer",
     "reports a quantified result"
    ],
-   "text_file": ""
+   "text_file": "papers/W7223012601.txt"
   },
   {
    "openalex": "W7221604450",
@@ -788,21 +616,21 @@
     "practice signals: industrial",
     "reports a quantified result"
    ],
-   "text_file": ""
+   "text_file": "papers/W7221604450.txt"
   },
   {
-   "openalex": "W7220403394",
-   "doi": "https://doi.org/10.1080/00207543.2026.2739601",
-   "title": "A credibility-governed information layer for multi-vendor sourcing under information asymmetry",
-   "date": "2026-10-05",
+   "openalex": "W7252565370",
+   "doi": "https://doi.org/10.1080/00207543.2026.2776447",
+   "title": "Timing misalignment in dynamic supply chain bargaining under bilateral evolving private information",
+   "date": "2026-12-15",
    "type": "article",
    "venue": "International Journal of Production Research",
    "publisher": "Taylor & Francis",
    "authors": [
-    "Emma Salatiello",
     "Francesca Papa",
-    "Silvestro Vespoli",
-    "Andrea Grassi"
+    "Emma Salatiello",
+    "Andrea Grassi",
+    "Guido Guizzi"
    ],
    "institutions": [
     "University of Naples Federico II"
@@ -811,21 +639,57 @@
     "IT"
    ],
    "licence": "cc-by",
-   "landing": "https://doi.org/10.1080/00207543.2026.2739601",
+   "landing": "https://doi.org/10.1080/00207543.2026.2776447",
    "pdfs": [
-    "https://www.tandfonline.com/doi/pdf/10.1080/00207543.2026.2739601?needAccess=true"
+    "https://www.tandfonline.com/doi/pdf/10.1080/00207543.2026.2776447?needAccess=true"
    ],
    "cited_by": 0,
    "language": "en",
-   "abstract": "A system-level planner in multi-vendor sourcing must jointly determine demand allocation and replenishment lot sizes from cost reports that may be noisy, biased, or persistently distorted, making report quality an operational planning input. This paper develops a credibility-governed information layer between report submission and the planning decision. Decoupled two-dimensional Kalman filters estimate latent cost parameters and reporting biases; standardised one-step-ahead innovations generate reliability measures that accumulate into persistent credibility; and credibility regulates both the observation noise on incoming reports and the fusion that supplies one planning signal per actor. A pre-specified simulation campaign compares it with complete-information, raw-report, exponential-smoothing, and state-space benchmarks. Under systematic distortion the layer recovers 81.7%–82.2% of the raw-report cost gap in the two scenarios satisfying the pre-specified materiality rule and 74.8%–84.2% across all four, with all eight planned contrasts surviving Holm correction. Under clean but noisy reporting the one-sided upper bound on the cost excess over complete information is 0.050%, below the pre-specified non-inferiority margin of 0.1%. Operating downstream of contracting, the layer designs no transfers: incentive compatibility and truthful reporting in equilibrium belong to the instruments it sits behind, and the contribution here is operational and architectural. Charging platform and verification costs to it in full leaves a mean net advantage of 0.690 cost units per period on the 20-replication reference base, positive in 65% of replications. A stress test in which distortion responds to the credibility state locates the outer edge of the operating envelope, where the ordering against the state-space benchmark reverses: the layer belongs where distortion is material, verification frequent and precise, and audit capacity indexed to the reporting channels.",
+   "abstract": "Asymmetric information in decentralised supply chains can distort not only whether firms coordinate, but also when execution occurs. This issue is especially relevant in time-sensitive supply environments, where local operating conditions evolve while parties are still negotiating. This work develops a dynamic bargaining model in which a manufacturer and a retailer negotiate the current execution of a replenishment order under alternating offers, each privately observing a payoff-relevant operating state that follows an independent binary Markov process. The model combines two distinct sources of belief dynamics: public bargaining outcomes generate Bayesian updating about the current state, whereas continued disagreement exposes that information to state turnover and reduces the relevance of past bargaining history. Decentralised performance is evaluated relative to a centralised full-information benchmark that identifies dynamically efficient execution timing. The analysis shows that the main inefficiency is not necessarily no-trade or excess bargaining delay: decentralised bargaining induces execution earlier than the benchmark, thereby sacrificing the option value of waiting for more favourable future conditions. This timing distortion becomes more pronounced when downstream urgency is more persistent and when upstream high-cost conditions are more prevalent. The results highlight dynamic execution timing misalignment as a central coordination problem under bilateral evolving private information.",
    "lanes": [
-    "Inventory",
-    "Production planning and scheduling"
+    "Inventory"
    ],
-   "score": 4.5,
+   "score": 4.4,
    "why": [
     "established journal",
-    "reports a quantified result"
+    "practice signals: manufacturer, retailer"
+   ],
+   "text_file": ""
+  },
+  {
+   "openalex": "W7172279070",
+   "doi": "https://doi.org/10.1016/j.cie.2026.112601",
+   "title": "AI investment and green R&D under retailer behavioral preferences: profitability in manufacturing digital ecosystems",
+   "date": "2026-12-01",
+   "type": "article",
+   "venue": "Computers & Industrial Engineering",
+   "publisher": "Elsevier BV",
+   "authors": [
+    "Fangcao Ding",
+    "Weida Lu",
+    "Huajun Tang"
+   ],
+   "institutions": [
+    "Macau University of Science and Technology"
+   ],
+   "countries": [
+    "MO"
+   ],
+   "licence": "cc-by",
+   "landing": "https://doi.org/10.1016/j.cie.2026.112601",
+   "pdfs": [
+    "https://doi.org/10.2139/ssrn.7228524"
+   ],
+   "cited_by": 0,
+   "language": "en",
+   "abstract": "The joint investment of artificial intelligence and green R&D provides manufacturers with opportunities to enhance their profits, but the benefits depend on consumer demand and the behavioral preferences of retail partners. This paper studies manufacturers’ pricing and innovation decisions in a dual-channel supply chain under retailers’ fairness concerns and risk aversion. With the enhancement of consumer valuation of AI, manufacturers’ profits increase while more AI and green investments are supported, and demand in both channels expands. This reveals the demand-side connection between digital and green innovations. The retailer’s fairness concern reduces manufacturers’ profits and weakens the additional benefits generated by higher consumer valuation of AI. This suggests that profit-distribution preferences affect innovation benefits. The retailer’s risk aversion can increase the manufacturer’s expected profits through retail pricing and upstream adjustments, but the fairness concern weakens this gain. These benefits do not necessarily extend to retailers: when margin compression dominates, higher offline expected demand can coincide with lower expected profits, and the retailer’s utility also reflects profit risks and the manufacturer’s profit reference. This paper clarifies how downstream behavior affects the profitability of joint digital and green innovation and explains why enterprises need to simultaneously evaluate their own benefits and the results of their partners when planning product and channel terms.",
+   "lanes": [
+    "AI in planning"
+   ],
+   "score": 4.4,
+   "why": [
+    "established journal",
+    "practice signals: manufacturer, retailer"
    ],
    "text_file": ""
   },
@@ -958,7 +822,7 @@
    "title": "Toward systemic predictive analytics in container shipping supply chains: A review and research agenda",
    "date": "2026-12-07",
    "type": "article",
-   "venue": "Transportation Research Part E Logistics and Transportation Review",
+   "venue": "Transportation Research Part E: Logistics and Transportation Review",
    "publisher": "Elsevier BV",
    "authors": [
     "Nader Alshammari",
@@ -1023,6 +887,127 @@
    "why": [
     "established journal",
     "practice signals: implementation"
+   ],
+   "text_file": ""
+  },
+  {
+   "openalex": "W7237122767",
+   "doi": "https://doi.org/10.1177/10591478261511731",
+   "title": "Estimating censored demand in family planning supply chains: Forecast accuracy, inventory implications, and public health outcomes",
+   "date": "2026-11-20",
+   "type": "article",
+   "venue": "Production and Operations Management",
+   "publisher": "SAGE Publishing",
+   "authors": [
+    "Harsha Chamara Hewage",
+    "Bahman Rostami-Tabar",
+    "Aris Syntetos",
+    "Federico Liberatore",
+    "G. Milano"
+   ],
+   "institutions": [
+    "Cardiff University",
+    "United States Agency for International Development"
+   ],
+   "countries": [
+    "GB",
+    "US"
+   ],
+   "licence": "cc-by",
+   "landing": "https://doi.org/10.1177/10591478261511731",
+   "pdfs": [
+    "https://orca.cardiff.ac.uk/id/eprint/190917/1/POM_Main-Paper-and-E-companion.pdf"
+   ],
+   "cited_by": 0,
+   "language": "en",
+   "abstract": "Lost sales due to stockouts and service interruptions create a major challenge for demand forecasting in family planning supply chains. When demand is censored, forecasts become biased, reinforcing cycles of understocking and unmet need. Existing models often ignore this distortion or treat all censoring mechanisms uniformly, limiting their decision relevance in operational settings. We propose the truncated conformal Kalman filter (TCKF), a novel forecasting framework that integrates a Tobit Kalman filter with conformal prediction. Unlike existing approaches, TCKF explicitly distinguishes between partial censoring (stockouts) and full censoring (interruptions or no-stock-received periods), enabling context-sensitive state updates. It also adapts to prolonged uncertainty through dynamic process-noise inflation and generates distribution-free prediction intervals, avoiding restrictive assumptions about error distributions. We evaluate performance using both synthetic and real-world data from the family planning program in Côte d’Ivoire, and we assess the impact on public health outcomes. Across both settings, TCKF consistently outperforms benchmark methods in forecast accuracy, considering both point and probabilistic forecasts, as well as in downstream inventory performance. Moreover, our results show how improvements in forecast accuracy can translate into better product availability and enhanced public health outcomes. This work bridges a critical gap between forecasting and inventory control and offers a scalable solution for supply chains facing censored demand.",
+   "lanes": [
+    "Forecasting",
+    "Inventory"
+   ],
+   "score": 4.2,
+   "why": [
+    "established journal",
+    "practice signals: real-world"
+   ],
+   "text_file": ""
+  },
+  {
+   "openalex": "W7235845239",
+   "doi": "https://doi.org/10.1016/j.cie.2026.112520",
+   "title": "Graph-based attack-path identification for smart and resilient additive manufacturing supply chains",
+   "date": "2026-11-18",
+   "type": "article",
+   "venue": "Computers & Industrial Engineering",
+   "publisher": "Elsevier BV",
+   "authors": [
+    "Mahender Kumar",
+    "Gregory Epiphaniou",
+    "Carsten R. Maple"
+   ],
+   "institutions": [
+    "University of Warwick"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "licence": "cc-by",
+   "landing": "https://doi.org/10.1016/j.cie.2026.112520",
+   "pdfs": [
+    "https://www.sciencedirect.com/science/article/pii/S0360835226007217/pdf"
+   ],
+   "cited_by": 0,
+   "language": "en",
+   "abstract": "Additive manufacturing (AM) supply chains are increasingly cyber–physical, data-driven, and interconnected. While this integration enables smart and sustainable operations, it also enlarges the attack surface: subtle compromises to CAD files, firmware, build parameters, or cloud workflows can cascade into quality losses, scrap, unplanned downtime, and supplier disruption that traditional point monitoring struggles to anticipate. We present metA4API , a decision-support framework that leverages meta-path and meta-graph analysis over a Threat Intelligence Knowledge Graph (TIKG) to model, detect, and prioritise multi-stage cyber attack routes across AM supply chains. Heterogeneous entities (e.g., threat actors, vulnerabilities, files, devices, platforms, and attack methods) are unified in an industrial knowledge graph; a novel Meta-Graph instance-based Threat Similarity (MeGiTS) measure captures higher-order dependencies and feeds a MeGiTS-weighted graph convolutional network (GCN) to learn risk patterns that are both accurate and explainable. Outputs are ranked using eigenvector centrality to focus analysts on high-impact attack paths and associated Indicators of Compromise (IOCs), supporting actionable decisions such as inspection gating, maintenance scheduling, supplier quarantine, and production rescheduling. Evaluation on the curated AM-focused CTI corpus indicates that metA4API improves Macro-F1 and Micro-F1 over the selected CTI extraction and graph-learning baselines under the reported evaluation setting, while providing interpretable graph-based evidence for analyst validation. By connecting cyber detections to operational decision points, the framework offers a decision-support basis for identifying cyber–physical attack paths that may contribute to disruption, scrap, rework, and recovery delays when not mitigated.",
+   "lanes": [
+    "Production planning and scheduling",
+    "Resilience and risk"
+   ],
+   "score": 4.2,
+   "why": [
+    "established journal",
+    "practice signals: industrial"
+   ],
+   "text_file": ""
+  },
+  {
+   "openalex": "W7221123100",
+   "doi": "https://doi.org/10.1080/00207543.2026.2738920",
+   "title": "Two-stage robust bilevel optimisation model for facility location considering post-disruption demand fulfilment",
+   "date": "2026-10-09",
+   "type": "article",
+   "venue": "International Journal of Production Research",
+   "publisher": "Taylor & Francis",
+   "authors": [
+    "胡海涛",
+    "Jing Li",
+    "Jiafu Tang",
+    "Bo Zeng"
+   ],
+   "institutions": [
+    "Dongbei University of Finance and Economics",
+    "University of Pittsburgh"
+   ],
+   "countries": [
+    "CN",
+    "US"
+   ],
+   "licence": "cc-by",
+   "landing": "http://arxiv.org/abs/2603.21225",
+   "pdfs": [
+    "https://arxiv.org/pdf/2603.21225"
+   ],
+   "cited_by": 0,
+   "language": "en",
+   "abstract": "The bilevel facility location problem is a core optimisation problem in hierarchical industrial systems. A typical example is a supply chain system in which an upper-level supplier constructs critical facilities to improve cost efficiency, while lower-level operators independently make service and allocation decisions to reduce unmet demand. Facility disruption risk, although often low in probability, can have a severe impact on the service capability. Traditional two-stage robust facility location models usually adopt a single-decision-maker perspective and may overlook the distinct operational objectives of lower-level decision makers. Therefore, this paper proposes a novel two-stage robust bilevel facility location model that captures strategic facility deployment before disruptions and operational demand fulfilment after disruptions occur, while accounting for the follower’s service-oriented response. Several structural properties are derived to clarify the relationship between the proposed model and the classical two-stage robust facility location model, and we develop an enhanced column-and-constraint generation algorithm for robust bilevel optimisation with decision-dependent uncertainty. Numerical results show that the proposed model usually achieves better post-disruption demand fulfilment, higher average supply capacity utilisation, and lower unit service cost. These findings demonstrate that explicitly modelling the hierarchical leader–follower structure can improve service efficiency for resilient supply network design.",
+   "lanes": [
+    "Network design",
+    "Resilience and risk"
+   ],
+   "score": 4.2,
+   "why": [
+    "established journal",
+    "practice signals: industrial"
    ],
    "text_file": ""
   }

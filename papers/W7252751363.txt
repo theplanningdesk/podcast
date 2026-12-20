@@ -1,0 +1,2433 @@
+TITLE: A Bibliometric Analytics Framework for Mapping Artificial Intelligence Research in Circular Supply Chains and Sustainable Development
+AUTHORS: Emran Mohammadi, AmirMohammad Larni-Fooeik, Esmaeil Taheripour
+VENUE: Supply Chain Analytics (2026-12-01)
+DOI: https://doi.org/10.1016/j.sca.2026.100257
+LICENCE: cc-by-nc-nd
+LINK: https://doi.org/10.1016/j.sca.2026.100257
+
+Journal Pre-proof
+A Bibliometric Analytics Framework for Mapping
+Artificial Intelligence Research in Circular Supply
+Chains and Sustainable Development
+Emran Mohammadi, AmirMohammad Larni-
+Fooeik, Esmaeil Taheripour
+PII: S2949-8635(26)00066-X
+DOI: https://doi.org/10.1016/j.sca.2026.100257
+Reference: SCA100257
+To appear in: Supply Chain Analytics
+Received date: 11 June 2026
+Revised date: 23 November 2026
+Accepted date: 13 December 2026
+Please cite this article as: Emran Mohammadi, AmirMohammad Larni-Fooeik
+and Esmaeil Taheripour, A Bibliometric Analytics Framework for Mapping
+Artificial Intelligence Research in Circular Supply Chains and Sustainable
+Development, Supply Chain Analytics, (2026)
+doi:https://doi.org/10.1016/j.sca.2026.100257
+This is a PDF of an article that has undergone enhancements after acceptance,
+such as the addition of a cover page and metadata, and formatting for readability.
+This version will undergo additional copyediting, typesetting and review before it
+is published in its final form. As such, this version is no longer the Accepted
+Manuscript, but it is not yet the definitive Version of Record; we are providing
+this early version to give early visibility of the article. Please note that Elsevier’s
+sharing policy for the Published Journal Article applies to this version, see:
+https://www.elsevier.com/about/policies-and-standards/sharing#4-published-
+journal-article. Please also note that, during the production process, errors may be
+discovered which could affect the content, and all legal disclaimers that apply to
+the journal pertain.
+
+A Bibliometric Analytics Framework for Mapping Artificial Intelligence 
+Research in Circular Supply Chains and Sustainable Development 
+ 
+1. Corresponding Author: Emran Mohammadi 
+Iran University of Science and Technology 
+Corresponding Author E-Mail: e_mohammadi@iust.ac.ir 
+ 
+ 2. AmirMohammad Larni-Fooeik 
+Iran University of Science and Technology 
+ammohlafo@gmail.com 
+3. Esmaeil Taheripour 
+Iran University of Science and Technology 
+e_taheripour@ind.iust.ac.ir 
+ 
+ 
+ 
+ 
+Abstract 
+The convergence of Artificial Intelligence (AI), Circular Economy (CE), and the UN Sustainable Development 
+Goals (SDGs) represents a critical structural frontier for sustainable industrial systems. However, despite the 
+exponential growth of literature, the intellectual architecture of this multidisciplinary nexus lacks systematic 
+consolidation. This study addresses this void by executing a dual-stage bibliometric mapping of 1,095 peer-
+reviewed publications indexed in the Web of Science during the period from 2015 to 16 May 2026. Results 
+indicate a marked increase in scholarly output over time, with performance analysis identifying India as the 
+leading nation in both publication volume and citation impact, Sustainability as the most productive journal, 
+and A. Kumar as the most prolific author. Beyond these descriptive metrics, this research employs advanced 
+science mapping to delineate the field’s evolutionary trajectories and thematic clusters. Findings reveal a 
+dominant alignment with SDG 12 (Responsible Consumption and Production), followed by SDGs 9 and 11, 
+across seven core thematic areas, including predictive reverse logistics and AI-enabled industrial symbiosis. 
+Crucially, the study highlights an emerging shift in the literature from descriptive digitalization toward 
+connective intelligence, wherein AI is increasingly framed as a core computational enabler for integrated, 
+SDG-aligned circular ecosystems. By synthesizing these fragmented research fronts, this paper provides a 
+Journal Pre-proof
+2 
+ 
+structured thematic framework to guide future empirical inquiry and policy discussions in AI-driven 
+circularity. 
+Keywords: Artificial Intelligence; Circular Supply Chains; Sustainable Development Goals; Bibliometric 
+Analysis; Data Analytics; Science Mapping 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1.Introduction 
+The contemporary global economic infrastructure is navigating a critical structural transition, fundamentally 
+driven by the urgent imperative to mitigate environmental degradation, resource depletion, and the escalating 
+impacts of anthropogenic climate change [1], [2], [3]. The ratification of the United Nations Sustainable 
+Development Goals (UN-SDGs) established a comprehensive, globally recognized framework for achieving 
+economic, environmental, and social sustainability by 2030. Realizing these ambitious targets specifically 
+SDG 12 (Responsible Consumption and Production), SDG 9 (Industry, Innovation, and Infrastructure), and 
+SDG 11 (sustainable cities and communities) necessitates a systemic structural shift away from traditional, 
+linear "take-make-dispose" economic models. In response, the Circular Economy (CE) has emerged as a 
+dominant macroscopic paradigm [4], [5], [6]. The circular framework prioritizes closed-loop systems, rigorous 
+resource efficiency, product life extension, and the absolute decoupling of economic development from virgin 
+resource extraction and environmental degradation. By fundamentally redesigning production and 
+consumption systems, the CE offers a viable macroeconomic pathway to operationalize the UN-SDGs [7], [8]. 
+Within this macroeconomic transition, supply chain management functions as the primary operational 
+mechanism for embedding CE principles at the industrial level. Traditional supply chain architectures, 
+historically optimized for linear material flows and single-use lifecycles, are inherently incompatible with 
+Journal Pre-proof
+3 
+ 
+planetary boundaries. Consequently, the transition toward circular supply chains requires complex 
+coordination and architectural reconfiguration across multiple domains, including reverse logistics, 
+remanufacturing networks, recycling operations, and industrial symbiosis [9], [10], [11]. A fully integrated 
+closed-loop supply chain enables industrial networks to recover end-of-life materials, minimize systemic 
+carbon footprints, and optimize multi-tier resource recovery. Notably, the strategic management of these 
+circular supply networks directly catalyzes the broader UN-SDGs agenda, transforming theoretical 
+sustainability targets into measurable, auditable industrial practices [12], [13]. 
+However, the operational execution of circular supply chains introduces unprecedented informational 
+complexity. Managing extended product lifecycles, volatile return flows in reverse logistics, and multi-tier 
+material provenance is inherently data-intensive. Artificial Intelligence (AI) [14], [15], [16] and big data 
+analytics are emerging as an important computational infrastructure required to navigate this complexity, 
+driving the evolution of highly agile, data-driven supply chains. AI-enabled supply chain analytics provide the 
+algorithmic capability necessary to execute systemic circular strategies that exceed the cognitive limits of 
+traditional management paradigms [17], [18], [19]. By leveraging advanced machine learning algorithms and 
+deep learning architectures, organizations can achieve real-time supply network visibility, execute predictive 
+maintenance to extend machinery lifecycles, and implement dynamic routing for optimized reverse logistics. 
+Furthermore, data-driven approaches facilitate advanced product traceability and closed-loop optimization, 
+effectively bridging the critical operational gap between daily supply chain execution, overarching CE 
+frameworks, and quantifiable UN-SDGs metrics. 
+Importantly, although CE and the UN-SDGs are closely connected within sustainability discourse, they should 
+not be treated as interchangeable frameworks [20]. CE is primarily an economic and operational paradigm 
+concerned with closing material and energy loops through strategies such as reuse, repair, remanufacturing, 
+recycling, and resource efficiency, thereby decoupling value creation from virgin resource extraction and 
+environmental degradation. By contrast, the UN-SDGs constitute a broader global agenda that integrates 
+environmental, social, and institutional priorities across 17 goals [21]. In this sense, CE contributes most 
+directly to selected goals, especially SDG 12 (Responsible Consumption and Production), and more indirectly 
+to SDG 9 (Industry, Innovation and Infrastructure) and SDG 11 (sustainable cities and communities), rather 
+than addressing the full SDG agenda [22]. Clarifying this distinction is essential for accurately framing the 
+present study and for avoiding conceptual overlap between circularity as a production-oriented paradigm and 
+sustainability as a multidimensional development agenda. 
+As the intersection of AI, data-driven supply chains, the CE, and the UN-SDGs matures, it is attracting 
+substantial empirical and theoretical attention from sustainability scientists, data engineers, and operations 
+management scholars. Stakeholders are increasingly investigating algorithmic technologies to ensure 
+regulatory compliance and advance sustainable development. Nevertheless, despite the rapid and exponential 
+proliferation of literature at this critical multidisciplinary nexus, the overarching intellectual structure of the 
+field remains significantly fragmented. The current corpus of knowledge lacks a systematic, macroscopic 
+Journal Pre-proof
+4 
+ 
+overview capable of delineating exactly how data-driven methodologies successfully operationalize circularity 
+and align with precise UN-SDGs outcomes. A distinct literature gap persists regarding the holistic structural 
+mapping of this domain. Specifically, the conceptual links connecting AI applications directly to waste 
+reduction, resource efficiency, and climate action require rigorous academic systematization. It remains 
+currently unresolved which specific thematic clusters dominate the scholarly discourse, how distinct research 
+fronts are structurally evolving, and where critical conceptual voids continue to hinder theoretical 
+advancement. Resolving these epistemological gaps is paramount for establishing a unified theoretical 
+framework capable of guiding future empirical investigations. 
+While prior bibliometric reviews have provided preliminary assessments of sustainable supply chains, a 
+significant knowledge gap persists regarding the systematic structural mapping of the AI-CE-SDGs nexus. 
+Unlike the 46 identified bibliometric reviews, which often focus on isolated or broader supply chain 
+sustainability themes, this study provides a more specialized and methodologically granular examination. Its 
+unique contribution lies in three critical dimensions: first, it operationalizes an integrated ‘connective 
+intelligence’ framework by specifically targeting the intersection of AI applications, circularity mechanisms, 
+and SDG-aligned industrial practices; second, it employs a dual-stage science mapping methodology 
+combining rigorous performance analysis with sophisticated bibliographic coupling and co-citation network 
+visualization to isolate the core intellectual structure of the field; and third, it offers the most contemporary 
+temporal scope (2015– 16 May 2026), capturing the rapid acceleration of AI-driven circular research. By 
+delineating these specific frontiers, this study advances the academic discourse beyond descriptive trends, 
+establishing a comprehensive roadmap for future research at this multidisciplinary intersection. 
+To explicitly establish our study's unique positioning against the 46 prior bibliometric reviews identified in the 
+literature, it is imperative to move beyond mere incremental gains in temporal extension or corpus scale. While 
+previous reviews broadly touch upon sustainability or digital supply chains, they predominantly operate at a 
+high-level aggregation, conflating general information technologies with advanced artificial intelligence, or 
+treating sustainability as a monolithic construct rather than unbundling specific UN-SDG targets and circular 
+mechanisms. In contrast, the theoretical and analytical novelty of this work lies in its multi-dimensional 
+synthesis: by constructing a rigorous tripartite architecture bridging granular AI methodologies, circular supply 
+chain operations, and SDG mandates, this study uncovers hidden intellectual turning points, evolutionary 
+trajectories, and micro-cluster interactions that remain unexplored in extant literature, thereby offering 
+actionable structural roadmaps rather than descriptive frequency counts. 
+To systematically address these identified gaps, this paper conducts a comprehensive bibliometric mapping to 
+uncover the structural foundations, thematic evolution, and future trajectories of AI's role in aligning data-
+driven supply chains with the CE and the UN-SDGs. Through the rigorous application of science mapping and 
+performance analysis methodologies, this study visualizes the complex conceptual architecture of the existing 
+literature. By exploring historical trends, co-citation networks, and topical relationships, this research clarifies 
+Journal Pre-proof
+5 
+ 
+the evolutionary pathways of this specific domain. To achieve these proposed objectives, the current study 
+systematically investigates the following research questions (RQs): 
+• RQ1: How have the temporal growth patterns, scientific impact, and geographic and institutional 
+structures of research at the intersection of AI, circular supply chains, and the UN-SDGs evolved over 
+time? 
+• RQ2: What is the core intellectual structure of this field, and which foundational publications and 
+knowledge clusters are identified through co-citation networks and network centrality metrics? 
+• RQ3: What are the dominant research fronts, keyword co-occurrence patterns, and prospective 
+thematic trajectories currently shaping this multidisciplinary domain? 
+To resolve these research questions and realize the stated theoretical objectives, we executed a rigorous 
+bibliometric workflow utilizing robust metadata extracted exclusively from the WoS Core Collection, strictly 
+bounding the time span from 2015 to 16 May 2026. Advanced science mapping techniques, specifically 
+encompassing co-citation analysis, bibliographic coupling, and co-word analysis, were sequentially deployed. 
+Utilizing specialized bibliometric software, this methodology effectively categorizes the complex research 
+landscape, isolates thematic evolution, and highlights strategic pathways for subsequent academic inquiry. 
+The remainder of this academic paper is logically organized as follows: Section 2 outlines the comprehensive 
+theoretical background, critically comparing this specific study with existing systematic literature reviews to 
+definitively clarify the isolated gaps in the current academic discourse. Section 3 details the Materials and 
+Methods, comprehensively documenting the exact search query design, inclusion and exclusion criteria, data 
+normalization procedures, and analytical software parameters utilized for the bibliometric procedure. Section 
+4 presents the Results, encompassing detailed performance analysis and complex science mapping 
+visualizations. Section 5 provides the Discussion, deeply interpreting the identified thematic clusters, 
+articulating their direct mechanistic implications for SDG alignment, and synthesizing the theoretical 
+contributions. Finally, Section 6 concludes the study by summarizing the core findings, critically addressing 
+methodological limitations, and formally proposing actionable future research directions. 
+2. Theoretical Foundations and Comparative Literature Syntheses 
+To establish a comprehensive understanding of the intellectual structure governing this multidisciplinary 
+domain, a multi-tiered systematic evaluation of prior literature is imperative. This section provides a robust 
+conceptual foundation by bifurcating the existing academic corpus into two distinct, highly integrated 
+analytical dimensions. This section executes a rigorous methodological auditing of all previous bibliometric 
+reviews, conducting a comparative performance synthesis of their empirical boundaries, data-clearing 
+strategies, and thematic limits. This dual-track literature evaluation is designed to explicitly contextualize the 
+unique empirical contributions, superior data homogeneity, and expanded analytical scope of the present study. 
+Journal Pre-proof
+6 
+ 
+2.1. Systematic Auditing and Methodological Mapping of Extant Bibliometric Reviews 
+AI, characterized by its comprehensive capacity for advanced data processing and predictive analytics, 
+occupies a pivotal position in the technological evolution of data-driven supply networks. As global 
+imperatives for sustainability accelerate, this multidisciplinary domain experiences a profound surge in 
+scholarly attention, resulting in an exponentially expanding volume of literature. In response to this 
+proliferation, bibliometric reviews have emerged as a mathematically rigorous methodological tool capable of 
+systematically synthesizing insights from complex macro-corpora. This structured, data-driven approach 
+offers superior reproducibility and objectivity compared to traditional narrative configurations. Consequently, 
+a systematic auditing of existing literature is vital to contextualize current research trajectories and delineate 
+the distinct boundaries of contemporary scholarly efforts. This section provides a critical evaluation of prior 
+bibliometric studies mapping AI applications within sustainable and circular supply chains, thereby isolating 
+persistent knowledge voids and establishing the explicit empirical contributions of the present work. The 
+structural, methodological, and thematic features of these foundational reviews are compiled and contrasted 
+with the current study in Table 1. 
+To establish a robust comparative baseline, an exhaustive identification protocol was executed to capture 
+existing bibliometric literature at this technological-sustainability nexus, yielding a total of 46 specialized 
+bibliometric papers. Macro-level chronological analysis of these retrieved reviews indicates a highly 
+accelerated evolutionary trajectory. Specifically, 4 papers were published in 2019, 4 in 2020, 5 in 2021, 7 in 
+2022, 11 in 2023, 7 in 2024, 6 in 2025, and 2 in the first half of 2026. This rapid proliferation of bibliometric 
+frameworks underscores an intensifying academic consensus surrounding algorithmic intervention as a prime 
+driver of supply chain sustainability. Moreover, while numerous extant reviews have broadly addressed the 
+wider domains of green logistics, decarbonized operations, and generalized technology adoption, this paper 
+explicitly differentiates its scope. It achieves this by concentrating precisely on the strategic intersection of AI, 
+data-driven supply analytics, CE, and granular alignment with the UN-SDGs. 
+A critical appraisal of these 46 bibliometric papers reveals that the current corpus remains primarily restricted 
+to isolated geographic regions, specific industrial sectors such as heavy manufacturing or electronics, or 
+fragmented concepts including general green supply chain management, single-tier reverse logistics, or macro-
+level technology adoption. Remarkably, only four of these studies focused explicitly on the convergence of AI 
+and CE paradigms within supply networks, and even these attempts exhibited significant boundary limitations. 
+For instance, early reviews predominantly restricted their analytical focus to machine learning deployment 
+within closed-loop supply configurations, or evaluated big data analytics without establishing direct, 
+quantifiable linkages to specific Sustainable Development Goals. In contrast, the present study transcends 
+these conceptual limitations by evaluating the holistic, multi-tier impact of AI on aligning data-driven supply 
+networks with both structural circularity principles and the overarching macro-framework of the UN-SDGs. 
+Furthermore, this study maintains a comprehensive methodological boundary regarding the evaluated time 
+span (2015 to 16 May 2026), strict data homogeneity via exclusive reliance on the WoS Core Collection, a 
+Journal Pre-proof
+7 
+ 
+larger optimized sample size (1,095 publications), and advanced dual science mapping techniques executed 
+via the R-based Bibliometrix engine. 
+It is equally important to highlight those prior bibliometric inquiries in this domain frequently aggregated 
+metadata from heterogeneous, non-indexed databases, which inherently introduces noise and undermines data 
+normalization. Consequently, multiple existing studies display limited performance analysis metrics and lack 
+necessary analytical depth within their science mapping evaluations, often overlooking critical co-citation and 
+thematic evolution dynamics. Additionally, a prevalent limitation in existing literature is a narrow technical 
+focus, wherein studies investigate either an isolated algorithmic architecture or a generalized facet of 
+sustainability without mapping the rigorous operational metrics of the CE [23], [24], [25]. Conversely, this 
+paper distinguishes itself not only through its unique thematic synthesis of the AI-enabled CE paradigm and 
+its corresponding UN-SDGs targets, but also through its comprehensive, highly reproducible methodological 
+design. Therefore, this study provides a robust academic justification for conducting an in-depth bibliometric 
+investigation, ultimately mapping the domain's intellectual structure to guide future empirical research and 
+advanced industrial operations [26], [27]. 
+Table. 1. A comparative analysis of previous bibliometric reviews versus the current study on AI, CE, and SDG alignment 
+in data-driven supply chains. 
+Reference / 
+Study 
+Research Focus / 
+Core Concept 
+Analysis 
+Timeframe 
+/ Survey 
+Period 
+Indexing 
+Database(s) 
+Search 
+Fields 
+Dataset 
+Size 
+Document 
+Type / 
+Literature 
+Type 
+Mapping & 
+Analysis 
+Bibliometrics 
+Techniques 
+Analytical 
+Software / 
+Tools Used 
+Moshin et 
+al. [9] 
+Historical evolution 
+and paradigm shift 
+in sustainable supply 
+chain management 
+(SSCM) 
+2000- 
+December 
+2023 
+WoS and 
+Scopus 
+Topic 
+(Title, 
+Abstract, 
+and 
+Keywords) 
+356 Articles 
+and Review 
+Papers 
+Performance 
+Analysis and 
+Scientific 
+Mapping 
+python 
+Yuniarti et 
+al. [28] 
+Strategic network 
+design for dual-
+purpose (sustainable 
+and resilient) supply 
+chains 
+2015-2025 WoS and 
+Scopus 
+Topic 
+(Title, 
+Abstract, 
+and 
+Keywords) 
+528 Articles 
+and Review 
+Papers 
+Scientific 
+Mapping 
+Bib Excel, 
+Gephi, and 
+VOSViewer 
+Hiatt et al. 
+[29] 
+Applications of 
+digitalization in 
+healthcare and 
+medical supply 
+chain optimization. 
+2001-2022 Scopus Not 
+Mentioned 
+212 Articles, 
+Conference 
+Papers, 
+Review 
+Papers, and 
+Book 
+Chapters 
+Scientific 
+Mapping 
+BibExcel, 
+and 
+VOSViewer 
+Zhou et al. 
+[30] 
+impact of carbon tax 
+policies on green 
+supply chain 
+management and 
+operations. 
+2010-2019 WoS Topic 
+(Title, 
+Abstract, 
+and 
+Keywords 
+273 Articles Scientific 
+Mapping 
+CiteSpace 
+and Histcite 
+Ghanbari 
+et al. [31] 
+Leveraging digital 
+technologies for risk 
+mitigation and 
+supply chain 
+vulnerability 
+management. 
+2000-2024 WoS and 
+Scopus 
+All Fields 1001 Articles 
+and Review 
+Papers 
+Performance 
+Analysis and 
+Scientific 
+Mapping 
+RStudio 
+(Biblioshiny) 
+and 
+VOSViewer 
+Wang et al. 
+[32] 
+Mechanisms of 
+collaborative and 
+data-driven decision-
+making in multi-tier 
+supply chains. 
+2012-2021 WoS Abstract 187 Review 
+Papers 
+Performance 
+Analysis 
+VOSViewer 
+Zaman et 
+al. [33] 
+Integration of AI and 
+IoT for driving 
+digital 
+2011-2024 Scopus Topic 
+(Title, 
+Abstract, 
+810 Articles 
+and Review 
+Papers 
+Scientific 
+Mapping 
+VOSViewer 
+and 
+CiteSpace 
+Journal Pre-proof
+8 
+ 
+transformation in 
+modern supply 
+chains. 
+and 
+Keywords 
+Challouf et 
+al. [34] 
+Role of Industry 4.0 
+enablers in fostering 
+environmental and 
+green supply chain 
+management. 
+2000-2024 Scopus Not 
+Mentioned 
+49 Review 
+Papers 
+Performance 
+Analysis and 
+Scientific 
+Mapping 
+RStudio 
+(Biblioshiny) 
+and 
+VOSViewer 
+Zrelli & 
+Rejeb [35] 
+Operational 
+applications of 
+Internet of Things 
+(IoT) in smart 
+logistics and 
+tracking. 
+2000-2023 Scopus Abstract 2680 Articles 
+and Review 
+Papers 
+Performance 
+Analysis and 
+Scientific 
+Mapping 
+BibExcel, 
+and 
+VOSViewer 
+Fang et al 
+[36] 
+Foundations, core 
+dimensions, and 
+global trends in 
+general supply chain 
+management. 
+2010-2020 WoS and 
+Scopus 
+All Fields 3071 Articles Scientific 
+Mapping 
+VOSViewer 
+Sahoo et 
+al. [37] 
+Blockchain 
+technology for 
+transparency and 
+traceability in 
+sustainable supply 
+chains. 
+2000-
+November 
+2021 
+Scopus Topic 
+(Title, 
+Abstract, 
+and 
+Keywords) 
+146 Articles Performance 
+Analysis 
+RStudio 
+(Biblioshiny) 
+and 
+VOSViewer 
+Jahin et al 
+[38] 
+Deployment of AI 
+algorithms for 
+proactive risk 
+assessment and 
+predictive analytics 
+in supply chains. 
+2015-2025 WoS and 
+Google 
+Scholar 
+All Fields 1915 Articles, 
+Conference 
+Papers, and 
+Early 
+Accesses 
+Performance 
+Analysis 
+VOSViewer 
+Fahimnia 
+et al. [39] 
+Implementation 
+strategies and 
+environmental 
+impacts of green 
+supply chain 
+management. 
+2000-2014 Scopus Not 
+Mentioned 
+1516 Review 
+Papers 
+Performance 
+Analysis 
+BibExcel 
+Mishra et 
+al. [40] 
+Drivers and barriers 
+of blockchain 
+adoption in complex 
+automotive supply 
+chains. 
+Not 
+Mentioned 
+Scopus Topic 
+(Title, 
+Abstract, 
+and 
+Keywords 
+106 Articles 
+and Review 
+Papers 
+Scientific 
+Mapping 
+VOSViewer 
+Imamoglu 
+et al. [41] 
+Taxonomic analysis 
+and operational 
+challenges of 
+perishable blood 
+supply chains. 
+1985-2022 Scopus Topic 
+(Title, 
+Abstract, 
+and 
+Keywords 
+265 Articles Scientific 
+Mapping 
+BibExcel, 
+Gephi, and 
+VOSViewer 
+Feng et al. 
+[42] 
+Integrating 
+Corporate Social 
+Responsibility 
+(CSR) into supply 
+chain governance 
+and ethics. 
+2000-2015 WoS and 
+Scopus 
+All Fields 628 Articles Performance 
+Analysis and 
+Scientific 
+Mapping 
+Bibexcel, 
+Gephi, and 
+VOSviewer 
+Abyaneh 
+et al. [43] 
+Applications of AI 
+models in achieving 
+triple-bottom-line 
+sustainability in 
+supply chains. 
+1997-2024 WoS and 
+Scopus 
+Topic 
+(Title, 
+Abstract, 
+and 
+Keywords 
+1070 Articles 
+and Review 
+Papers 
+Performance 
+Analysis and 
+Scientific 
+Mapping 
+RStudio 
+(Biblioshiny) 
+and 
+VOSViewer 
+Riahi et al. 
+[44] 
+Functional 
+classification and 
+operational use cases 
+of AI in supply chain 
+systems. 
+1996-2020 WoS and 
+Scopus 
+All Fields 136 Articles Scientific 
+Mapping 
+RStudio 
+(Biblioshiny) 
+and 
+VOSViewer 
+Rana & 
+Daultani 
+[15] 
+Impact of AI and 
+Machine Learning 
+on accelerating 
+supply chain digital 
+transformation. 
+2002- 
+August 
+2022 
+WoS and 
+Scopus 
+Topic 
+(Title, 
+Abstract, 
+and 
+Keywords 
+338 Articles 
+and Review 
+Papers 
+Performance 
+Analysis and 
+Scientific 
+Mapping 
+VOSViewer 
+Lam et al. 
+[45] 
+Core concepts and 
+applications of 
+Digital Twins for 
+real-time supply 
+chain monitoring. 
+2014- May 
+2023 
+WoS Abstract 2063 Articles Performance 
+Analysis 
+BibExcel & 
+VOSViewer 
+Kurian et 
+al. [46] 
+Advanced Deep 
+Learning 
+architectures for 
+demand forecasting 
+2007-2022 Scopus Topic 
+(Title, 
+Abstract, 
+and 
+Keywords) 
+440 Articles 
+and Review 
+Papers 
+Performance 
+Analysis and 
+Scientific 
+Mapping 
+RStudio 
+(Biblioshiny) 
+Journal Pre-proof
+9 
+ 
+and optimization in 
+supply chains. 
+Wube & 
+Atwal [47] 
+Constraints and 
+logistical strategies 
+of MSMEs in 
+developing African 
+supply chains. 
+2004-2024 WoS and 
+Scopus 
+All Fields 338 Articles Performance 
+Analysis and 
+Scientific 
+Mapping 
+VOSViewer 
+Li et al. 
+[48] 
+Enhancing 
+manufacturing 
+supply chain 
+resilience during 
+global value chain 
+disruptions. 
+2002-2024 Scopus All Fields 120 Articles Performance 
+Analysis and 
+Scientific 
+Mapping 
+VOSViewer 
+Amofa et 
+al. [49] 
+Conceptual trends 
+and emerging 
+sustainability 
+dimensions in 
+supply chain 
+literature. 
+2013- 2023 WoS and 
+Scopus 
+Topic 
+(Title, 
+Abstract, 
+and 
+Keywords 
+3085 Articles 
+and Review 
+Papers 
+Performance 
+Analysis 
+VOSViewer 
+Iftikhar et 
+al. [50] 
+Interplay of digital 
+innovation and data 
+analytics in building 
+supply chain 
+resilience. 
+2008-2021 Scopus All Fields 262 Articles Scientific 
+Mapping 
+Bibexcel, 
+Gephi, and 
+VOSviewer 
+Solari et 
+al. [51] 
+Long-term patterns, 
+mitigation strategies, 
+and evolution of 
+supply chain 
+disruptions. 
+2004-2023 WoS and 
+Scopus 
+Topic 
+(Title, 
+Abstract, 
+and 
+Keywords 
+4555 Review 
+Papers 
+Performance 
+Analysis and 
+Scientific 
+Mapping 
+RStudio 
+(Biblioshiny) 
+and 
+VOSViewer 
+Erboz et 
+al. [52] 
+Crisis management 
+and supply chain 
+adaptation strategies 
+during global 
+pandemics (COVID-
+19). 
+2019-2021 WoS and 
+Scopus 
+All Fields 191 Articles 
+and Review 
+Papers 
+Performance 
+Analysis and 
+Scientific 
+Mapping 
+VOSViewer 
+Zhang et 
+al. [53] 
+Frameworks and 
+strategic roadmaps 
+for supply chain 
+digital 
+transformation. 
+2002-2023 WoS, 
+PubMed and 
+Scopus 
+Topic 
+(Title, 
+Abstract, 
+and 
+Keywords 
+693 Review 
+Papers 
+Performance 
+Analysis 
+CiteSpace 
+Deste et al. 
+[54] 
+Global research 
+streams and 
+intellectual 
+structures of green 
+supply chain 
+management. 
+2010-2022 Scopus All Fields 1544 Review 
+Papers 
+Performance 
+Analysis 
+VOSViewer 
+Karimi et 
+al. [55] 
+Optimization models 
+for cold-chain and 
+sustainable agri-food 
+supply networks. 
+2000-2024 WoS and 
+Scopus 
+All Fields 131 Articles 
+and Review 
+Papers 
+Performance 
+Analysis and 
+Scientific 
+Mapping 
+RStudio 
+(Biblioshiny) 
+and 
+VOSViewer 
+Rhmori et 
+al. [56] 
+Core attributes, 
+capabilities, and 
+definitions of supply 
+chain resilience. 
+2004-2022 Scopus All Fields 1508 Articles Scientific 
+Mapping 
+VOSViewer 
+Malacina 
+& Teplov. 
+[57] 
+Structural 
+innovations and 
+business model 
+transformations in 
+supply chain 
+systems. 
+1997-2021 WoS and 
+Scopus 
+All Fields 230 Review 
+Papers 
+Scientific 
+Mapping 
+RStudio 
+(Biblioshiny) 
+and 
+VOSViewer 
+Tramarico 
+[58] 
+Multi-criteria 
+decision-making 
+using AHP in 
+supplier selection 
+and logistics. 
+1990-2014 Scopus Topic 
+(Title, 
+Abstract, 
+and 
+Keywords 
+55 Articles Performance 
+Analysis and 
+Scientific 
+Mapping 
+VOSViewer 
+Zejjari 
+and 
+Benhayoun
+. [59] 
+AI applications in 
+optimizing 
+circularity and 
+resource efficiency 
+in sustainable supply 
+chains. 
+2013-2024 WoS All Fields 583 Review 
+Papers 
+Scientific 
+Mapping 
+RStudio 
+(Biblioshiny) 
+Anurag & 
+Johnpaul. 
+[60] 
+TBL sustainability 
+(economic, 
+environmental, 
+social) in supply 
+chains under 
+Industry 4.0. 
+2015-2025 Scopus Topic 
+(Title, 
+Abstract, 
+and 
+Keywords 
+52 Review 
+Papers 
+Scientific 
+Mapping 
+RStudio 
+(Biblioshiny) 
+and 
+VOSViewer 
+Journal Pre-proof
+10 
+ 
+Yavaprabh
+as et al. 
+[61] 
+Trust mechanisms 
+and decentralized 
+security in 
+blockchain-enabled 
+supply chains. 
+2018-2022 Scopus Topic 
+(Title, 
+Abstract, 
+and 
+Keywords 
+1175 Articles 
+and Review 
+Papers 
+Scientific 
+Mapping 
+VOSViewer 
+Oh et al. 
+[62] 
+Infrastructure 
+requirements and 
+technological 
+architecture for 
+digital supply 
+chains. 
+2001-2023 Scopus Not 
+Mentioned 
+182 Articles, 
+Conference 
+Papers, 
+Review 
+Papers, 
+Conference 
+Articles 
+Performance 
+Analysis and 
+Scientific 
+Mapping 
+VOSViewer 
+Tubis et al. 
+[63] 
+Digital-age 
+paradigms, 
+infrastructure 
+requirements, and 
+strategic adaptations 
+in modern supply 
+chains. 
+2018-2022 WoS and 
+Scopus 
+Topic 
+(Title, 
+Abstract, 
+and 
+142 Articles Performance 
+Analysis 
+VOSViewer 
+Siswanto 
+et al. [64] 
+Strategic 
+diagramming and 
+policy-making for 
+critical healthcare 
+blood networks. 
+2014-2025 Wos and 
+Scopus 
+All Fields 196 Review 
+Papers 
+Performance 
+Analysis 
+VOSViewer 
+Khalili & 
+Nasr. [65] 
+Socio-political 
+dynamics and 
+stakeholder 
+influences on 
+sustainable supply 
+chain financing. 
+2010-2025 Scopus Topic 
+(Title, 
+Abstract, 
+and 
+Keywords 
+148 Articles 
+and Review 
+Papers 
+Scientific 
+Mapping 
+RStudio 
+(Biblioshiny) 
+and 
+VOSViewer 
+Kashyap et 
+al. [66] 
+AI-driven smart 
+agriculture and 
+agricultural supply 
+chain automation. 
+2000-2021 Scopus All Fields 187 Review 
+Papers 
+Scientific 
+Mapping 
+RStudio 
+(Biblioshiny) 
+and 
+VOSViewer 
+Okimi [67] uman-centric Digital 
+Twins for 
+sustainability in civil 
+engineering and 
+construction supply 
+chains. 
+2010-2024 Scopus Topic 
+(Title, 
+Abstract, 
+and 
+Keywords 
+570 Articles 
+and Review 
+Papers 
+Performance 
+Analysis and 
+Scientific 
+Mapping 
+VOSViewer 
+Peprah et 
+al. [17] 
+Dual-integration of 
+AI and 3D printing 
+for developing 
+localized resilient 
+supply chains in 
+Africa. 
+2013-2023 Wos and 
+Scopus 
+Topic 
+(Title, 
+Abstract, 
+and 
+Keywords 
+809 Articles 
+and Review 
+Papers 
+Performance 
+Analysis and 
+Scientific 
+Mapping 
+VOSViewer 
+Shoalb et 
+al. [68] 
+Methodological 
+frameworks and 
+thematic clusters in 
+blockchain-based 
+supply chains. 
+2017- April 
+2022 
+Wos All Fields 431 Articles 
+and Review 
+Papers 
+Scientific 
+Mapping 
+RStudio 
+(Biblioshiny) 
+and 
+VOSViewer 
+Han & 
+Fang et al. 
+[69] 
+Strategic pathways 
+and industry 
+adoption trends of 
+blockchain in 
+logistics. 
+2017- 
+March 
+2023 
+Scopus Topic 
+(Title, 
+Abstract, 
+and 
+Keywords 
+191 Review 
+Papers 
+Performance 
+Analysis 
+VOSViewer 
+Rejeb et al. 
+[70] 
+Disturbance 
+management and 
+food security actions 
+in post-pandemic 
+agri-food supply 
+chains. 
+2018-2022 Scopus All Fields 287 Articles Scientific 
+Mapping 
+RStudio 
+(Biblioshiny) 
+and 
+VOSViewer 
+ 
+Taken together, Table 1 is designed not merely as a descriptive inventory of prior bibliometric reviews, but as 
+a chronological comparative synthesis that maps the intellectual evolution of the field, the diversity of 
+analytical scopes, and the methodological heterogeneity of earlier studies. By arranging the literature in 
+temporal order and comparing research focus, dataset characteristics, analytical techniques, and software tools, 
+the table highlights how the literature has progressed from broader supply chain and sustainability themes 
+toward increasingly specialized streams such as digitalization, AI, blockchain, resilience, and circularity. This 
+Journal Pre-proof
+11 
+ 
+organization also makes it possible to identify where prior reviews converge, where they diverge, and where 
+conceptual and thematic gaps remain particularly in relation to the explicit alignment between Circular 
+Economy and SDG-oriented supply chain research. In this way, the table supports the theoretical positioning 
+of the present study by demonstrating that, although earlier reviews have advanced the field methodologically 
+and topically, none has yet provided an integrated bibliometric synthesis of AI-enabled circular supply chains 
+with a clear CE-SDGs conceptual boundary. Accordingly, Table 1 substantiates the originality and necessity 
+of the current review and clarifies its contribution relative to the existing literature. 
+3. Materials and Methods 
+The section delineates the methodological protocol executed to systematically map the scholarly discourse 
+concerning the catalytic role of AI in orchestrating data-driven supply chains to achieve CE objectives and 
+UN-SDGs. The framework is developed into three pivotal components. Subsection 3.1 details the database 
+selection and extraction parameters utilized to compile the foundational literature. Subsequently, Subsection 
+3.2 articulates the search string formulation and the systematic screening protocol designed to capture relevant 
+intellectual contributions. Finally, Subsection 3.3 explicates the analytical architecture and the specific 
+software operationalized for performance evaluation and science mapping. 
+3.1. Database Selection and Initial Retrieval Parameters 
+Scientometric evaluation constitutes a rigorous quantitative paradigm for assessing structural knowledge 
+developments and research trajectories within a highly specialized academic domain. Bibliometric analysis 
+provides a reproducible mechanism to quantify scholarly impact and trace thematic evolution over time, 
+establishing objective baselines for evaluating technological interventions in sustainability science. The WoS 
+collection was utilized as the sole data repository for this investigation. This database is widely recognized 
+within the academic community for its rigorous indexing criteria, extensive multidisciplinary scope, and high-
+quality metadata export functionalities. Consequently, these institutional attributes render the platform 
+uniquely suited for executing precision-driven science mapping and bibliometric analysis. Restricting data 
+acquisition to the WoS Core Collection guarantees the inclusion of high-impact, peer-reviewed literature. 
+Consequently, this methodological choice reinforces the validity of subsequent thematic interpretations 
+regarding AI-enabled resource efficiency, predictive reverse logistics, and the sustainable orchestration of 
+closed-loop supply chains. the decision to focus exclusively on the Web of Science (WoS) Core Collection 
+was primarily driven by its rigorous indexing standards, which prioritize high-quality, peer-reviewed journals. 
+While databases such as Scopus offer wider coverage, the WoS Core Collection is widely regarded as the 
+widely used for bibliometric research because of its structure, cleaner citation metadata, and stringent selection 
+process. By utilizing this curated dataset, we ensured high reliability and precision in citation analysis, 
+minimizing the potential noise and methodological heterogeneity that can arise from integrating multiple, less-
+standardized databases. This approach allows for a more robust and replicable analysis of the intellectual 
+structure and evolutionary trends within the defined research domain. 
+Journal Pre-proof
+12 
+ 
+3.2. Formulation of Search Architecture and Data Purification 
+A comprehensive research syntax was constructed to capture the intricate conceptual nexus bridging 
+algorithmic data analytics, supply chain operations, and global sustainability mandates. The primary query 
+was executed as follows: ((“artificial intelligence” OR “machine learning” OR “deep learning”) AND (“supply 
+chain*” OR “logistic*” OR “supply network*”) AND (“data-driven” OR “data driven” OR “big data” OR 
+“analytic*”) AND (“circular economy” OR “circularity” OR “sustainable development goal*” OR “SDG*” 
+OR “sustainab*”)). Specifically, terms such as circular economy and circularity were selected based on core 
+circular operations literature to encompass both systemic economic frameworks and operational resource-
+looping strategies, while wildcard variants like sustainab* and SDG* were incorporated to broadly capture all 
+morphological forms of UN-aligned sustainability metrics without introducing query bias. Furthermore, 
+computational terms including big data and big data analytic* were explicitly included alongside broader AI 
+keywords to account for the specialized analytical and data-driven infrastructure required to process complex, 
+multi-tier supply chain data. Furthermore, the search parameters encompassed all available fields for a 
+temporal span ranging from January 2015 to 16 May 2026. The execution of this comprehensive search 
+architecture yielded an initial corpus of 1097 preliminary records encompassing full articles, reviews, 
+conference proceedings, and books. To clarify the screening and eligibility workflow governing this dataset 
+construction, it is important to distinguish between manual screening pipelines typical of traditional systematic 
+reviews and the architectural precision required for large-scale bibliometric mapping. While manual title and 
+abstract screening are important for narrow, qualitative reviews, they introduce subjective selection bias and 
+replication hurdles in broad bibliometric analyses. To focus retrieval on the intended research domain, four 
+groups of search terms were combined using the Boolean AND operator. Terms related to AI, supply chains, 
+and data analytics were required to be matched alongside at least one term related to circularity, the SDGs, or 
+sustainability. This combination was intended to limit the retrieval of off-topic records. No manual title or 
+abstract screening was performed, and the thematic precision of the retrieved set was therefore not 
+independently verified. To ensure linguistic consistency and analytical feasibility, a strict inclusion criterion 
+isolated English-language publications; consequently, two non-English documents were excluded, yielding a 
+finalized, standardized dataset of 1095 valid records. The refined corpus subsequently underwent 
+comprehensive bibliometric analysis, including keyword co-occurrence clustering and semantic network 
+mapping, to explore its thematic relationships, conceptual structure, and interconnected research areas within 
+the AI–circular supply chain–SDG nexus. These analytical procedures provided insights into the thematic 
+coherence and conceptual organization of the retrieved literature. However, they were not intended to assess 
+or verify the eligibility of individual publications. Rather, the composition of the final corpus was determined 
+by the predefined search strategy and database filtering procedures. Fig. 1 illustrates the schematic workflow 
+of the bibliometric mapping and systematic analytical procedures adopted in this study. 
+To address potential concerns regarding the breadth introduced by the wildcard sustainab*, it is crucial to 
+emphasize that our search architecture relies on a strict multi-pillar Boolean intersection (AND). Rather than 
+operating as an independent catch-all, sustainab* and SDG* are strictly bound to artificial intelligence 
+Journal Pre-proof
+13 
+ 
+paradigms and supply chain operations. In bibliometric retrieval for emerging interdisciplinary fields, relying 
+solely on explicit 'circular economy' keywords risks severe omission bias (false negatives), as numerous 
+foundational closed-loop and resource-recovery studies utilize broader sustainability terminology. 
+ 
+Fig. 1. Schematic workflow of the bibliometric mapping and systematic analytical procedures adopted in this study 
+The distribution of publications across WoS Core Collection sub-indexes was evaluated to establish the 
+academic rigor, indexing quality, and structural maturity of the underlying literature. It should be clarified that 
+individual bibliographic records in WoS can be assigned to multiple sub-indexes simultaneously. Hence, these 
+index categories are non-mutually exclusive, and reported percentages reflect the proportion of the total 
+analytical corpus (N = 1095) indexed within each respective database. The dataset demonstrates a primary 
+grounding in peer-reviewed, high-impact scientific literature, led by the Science Citation Index Expanded 
+(SCI-EXPANDED) with 729 publications (66.58%), followed by the Social Sciences Citation Index (SSCI) 
+with 140 documents (12.79%). Conference-derived literature is represented by the Conference Proceedings 
+Citation Index–Science (CPCI-S) with 123 records (11.23%) and the Conference Proceedings Citation Index–
+Social Science & Humanities (CPCI-SSH) with 26 entries (2.37%). Additionally, the Emerging Sources 
+Citation Index (ESCI) encompasses 61 items (5.57%), while book chapters are captured via the Book Citation 
+Index–Social Sciences & Humanities (BKCI-SSH) with 9 records (0.82%) and the Book Citation Index–
+Science (BKCI-S) with 7 records (0.64%). Rather than relying on broad database indexing boundaries to claim 
+interdisciplinary convergence, the cross-disciplinary architecture of this domain is directly substantiated by 
+the WoS Subject Categories. The corpus spans diverse, interconnected domains, primarily led by 
+Environmental Sciences, Operations Research & Management Science, Engineering Environmental, Green & 
+Sustainable Science & Technology, and Computer Science Artificial Intelligence, confirming that AI-enabled 
+circular supply chain research operates as a genuinely integrated, multi-disciplinary domain 
+3.3. Analytical Framework and Bibliometric Tools 
+Journal Pre-proof
+14 
+ 
+To systematically analyze the retrieved bibliographic corpus, this study employed bibliometric performance 
+analysis and science-mapping techniques using R version 4.6.0 within RStudio IDE version 2026.04.0, 
+Biblioshiny through the bibliometrix package version 5.4.0, and VOSviewer version 1.6.20. Biblioshiny 
+provides an integrated analytical environment for processing and examining bibliographic data, generating 
+descriptive statistics, evaluating publication and citation performance, and identifying research productivity 
+patterns. Its analytical capabilities include annual scientific production, source and author productivity, citation 
+analysis, institutional and country contributions, collaboration networks, thematic mapping, and thematic 
+evolution. Accordingly, Biblioshiny was primarily used for performance analysis, examining indicators such 
+as publication output, total citations, average citation frequencies, and the contributions of authors, journals, 
+institutions, and countries. The units of analysis varied according to the corresponding performance indicator 
+and included publications, sources, authors, affiliations, and countries. VOSviewer was additionally employed 
+to construct and visualize bibliometric networks and investigate the intellectual and conceptual structures of 
+the research field. 
+For the SDG analysis, publications were classified using the WoS mapping functionality, which associates 
+research records with one or more of the 17 United Nations Sustainable Development Goals. Accordingly, a 
+single publication could be assigned to multiple SDGs; therefore, the percentages reported for each SDG in 
+Fig. 7 are calculated relative to the entire dataset (N = 1,095) and represent non-exclusive classifications rather 
+than mutually exclusive shares of the research corpus. 
+Three principal science-mapping techniques were employed using VOSviewer: bibliographic coupling, co-
+citation analysis, and keyword co-occurrence analysis. Bibliographic coupling was conducted at the document 
+level, with individual publications serving as the unit of analysis. Full counting was applied to calculate the 
+strength of connections based on shared references, with a minimum citation threshold of 30 citations applied 
+to the documents included in the network, consistent with the filtering criterion reported in Fig. 30. Co-citation 
+analysis was performed at the cited-reference level, using individual cited references as the unit of analysis. 
+Full counting was employed to identify references jointly cited in the retrieved publications, without imposing 
+a minimum citation threshold. Keyword co-occurrence analysis was conducted using Author Keywords as the 
+unit of analysis, with full counting applied to calculate keyword frequencies and co-occurrence relationships. 
+The minimum occurrence threshold was set at 10, allowing keywords appearing at least ten times in the corpus 
+to be included in the network visualization. For all three network analyses, association-strength normalization 
+was applied to standardize link strengths and account for differences in the frequency of network items. 
+Network clustering was performed using the VOS clustering technique implemented in VOSviewer, with the 
+resolution parameter set at 1.00 for all three analyses. These settings facilitated the identification and 
+visualization of interconnected documents, cited references, and thematic groups within the research domain. 
+Country collaboration analysis was conducted separately to examine international co-authorship relationships 
+and the geographical structure of scientific collaboration. A minimum collaboration threshold of five co-
+authored publications was applied to identify qualifying international collaborative relationships. Accordingly, 
+Journal Pre-proof
+15 
+ 
+the resulting network focused on countries meeting the specified collaboration criterion, with the links 
+representing co-authorship relationships and their thickness reflecting the intensity of collaboration. This 
+procedure enabled the identification of the principal international research partnerships within the analyzed 
+domain. 
+A trend-topic analysis was conducted in Biblioshiny, the web interface for the bibliometrix R package (version 
+5.4.0). Author keywords were extracted from the WoS Author Keywords field (DE) for records published from 
+January 2015 through 16 May 2026. For this analysis, selected abbreviations and singular and plural forms 
+were standardized using a custom thesaurus, and generic terms were excluded. A minimum frequency of five 
+occurrences across the corpus was required for inclusion. In the resulting plot, a maximum of three keywords 
+was displayed for any given median publication year. For each displayed keyword, the distribution of 
+publication years was summarized by the first quartile, median, and third quartile (Fig. 25). 
+To investigate the conceptual structure of the research field, Multiple Correspondence Analysis (MCA) was 
+conducted using author-keyword data. The analysis was applied to the keyword co-occurrence structure to 
+project the high-dimensional conceptual space into a two-dimensional factorial representation. The resulting 
+coordinates, Dim 1 and Dim 2, were used to examine the relative conceptual associations among the analyzed 
+keywords. The MCA-based conceptual maps are presented in Figs. 27 and 29. Subsequently, hierarchical 
+agglomerative clustering using Ward's method was applied directly to the factorial coordinates obtained from 
+MCA to identify related conceptual groups. The resulting hierarchical structure is presented in Fig. 28. This 
+two-stage procedure distinguishes dimensionality reduction through MCA from the subsequent classification 
+of conceptual themes through hierarchical clustering. 
+Before conducting the analyses, the bibliographic records retrieved from the WoS Core Collection were 
+checked for consistency, and duplicate records were removed. Keyword preprocessing was performed 
+separately according to the requirements of each analytical procedure. For the keyword co-occurrence analysis, 
+we used the Author Keywords exactly as exported from the WoS Core Collection, without merging synonyms, 
+consolidating abbreviations, or replacing terms. In contrast, the trend-topic analysis employed a custom 
+thesaurus to standardize terminology and consolidate selected keyword variants. The overall analytical 
+workflow comprised bibliographic data retrieval, data preparation, performance analysis, network 
+construction, and thematic interpretation, as illustrated in Fig. 1. By specifying the software environments, 
+analytical units, counting methods, normalization procedures, analysis-specific inclusion thresholds, keyword 
+preprocessing approaches, and clustering configurations, this study provides a transparent methodological 
+framework for examining the intellectual and conceptual development of research on artificial intelligence, 
+resource efficiency, and sustainable supply chain management. 
+4. Results 
+Section 4 presents a comprehensive bibliometric analysis of the literature concerning the integration of AI 
+within data-driven supply chains to advance CE paradigms and UN-SDGs. The analytical framework is 
+Journal Pre-proof
+16 
+ 
+explained into six distinct subsections. Subsection 4.1 delineates the general information characteristics, 
+providing a foundational overview of the extracted metadata and longitudinal publication trajectories. 
+Subsection 4.2 examines the structural performance of publication sources, evaluating discipline-specific 
+trends, identifying core journals, tracking source dynamics over time, and highlighting prominent academic 
+publishers operating within this interdisciplinary domain. Subsection 4.3 assesses author-level metrics by 
+investigating scientific productivity, longitudinal output patterns, scholarly influence, and the architecture of 
+co-authorship networks. Subsection 4.4 maps the geographic and institutional distribution of the knowledge 
+base, isolating leading countries and academic affiliations while evaluating the scope of global collaborative 
+networks. To examine the conceptual structure of the domain, Subsection 4.5 utilizes advanced keyword 
+analytics to isolate high-frequency terminology and nascent research fronts. This analytical segment deploys 
+thematic mapping, thematic evolution trajectories, and keyword co-occurrence architectures to delineate the 
+intellectual boundaries of intelligent, sustainable logistics. In Section 4.6, relationships among author 
+keywords were examined using multiple correspondence analysis (MCA), and hierarchical clustering was 
+applied to the resulting coordinates using Ward’s method. Relationships among documents were examined 
+separately through bibliographic coupling. Methodologically, these distinct dimensions function 
+synergistically to provide a comprehensive, multi-perspective overview of the contemporary research 
+paradigm and its evolving thematic trajectories. 
+To ensure methodological rigor, transparency, and operational clarity, this study adopts a quantitative 
+bibliometric workflow protocol specifically structured for science-mapping designs rather than traditional 
+clinical or qualitative systematic review protocols (PRISMA). Unlike systematic literature reviews that rely 
+on multi-tier manual full-text screening and subjective qualitative exclusions, computational bibliometrics 
+requires an exhaustive, reproducible extraction of bibliographic metadata directly governed by precise search 
+query architectures. As illustrated in Figure 1, the overall research framework progresses sequentially through 
+four core phases: (1) topic scoping and database selection via the WoS; (2) query string formulation combining 
+key terms across AI, circular economy, and SDG domains for the 2015–16 May 2026 timespan; (3) objective 
+inclusion/exclusion filtering where an initial yield of N = 1097 records was refined to a final analytical corpus 
+of N = 1095 documents following the exclusion of non-English publications (n = 2); and (4) multi-dimensional 
+bibliometric synthesis encompassing performance analysis, thematic evolution, and structural clustering. Each 
+operational step within this analytical pipeline is explicitly mapped to its corresponding manuscript section in 
+Fig 2 to provide a transparent architectural roadmap of the study. 
+ 
+Journal Pre-proof
+17 
+ 
+ 
+Fig. 2. Systematic analytical framework and operational research steps 
+ 
+4.1. Dataset Characterization and Longitudinal Publication Trajectory 
+4.1.1. Fundamental Bibliographic Metadata 
+During the initial stage of the bibliometric workflow, the retrieval process within the WoS Core Collection 
+produced a foundational dataset comprising 1097 publications. Fig. 3 illustrates the structural integrity of the 
+compiled metadata across diverse bibliometric parameters, detailing standardized abbreviations for each 
+dimension, such as AU for Author, DT for Document Type, and SO for Publication Source. For each discrete 
+metadata attribute, the frequency of omitted values alongside their relative percentage is quantified, 
+culminating in a qualitative status assessment. This diagnostic summary serves as a rigorous mechanism for 
+data quality assurance preceding the implementation of final screening protocols. 
+Journal Pre-proof
+18 
+ 
+The empirical assessment verifies a high level of metadata completeness; critical fields, including Author 
+(AU), Document Type (DT), Publication Source (SO), and Language (LA), demonstrate an absolute absence 
+of missing values, thereby earning an "Excellent" quality rating. Moreover, indicators such as WoS Categories 
+(WC), Author Affiliations (C1), and Cited References (CR) exhibit marginal data omissions and are 
+consequently categorized as "Good." The sole dimension reflecting a moderate incidence of missing data is 
+Keywords Plus (ID), wherein 207 entries (equivalent to 18.87%) lack associated information. Notably, this 
+rate of omission falls safely within the "Acceptable" operational threshold. Crucially, no metadata field is 
+classified as "Unacceptable," establishing a reliable and empirically sound foundation for subsequent 
+analytical operations. This initial validation of dataset integrity reinforces the utility of the repository for 
+mapping the convergence of AI, data-driven supply networks, CE paradigms, and the UN-SDGs. 
+ 
+Journal Pre-proof
+19 
+ 
+ 
+Fig. 3. Metadata completeness and data integrity assessment for the initial bibliometric dataset (N=1097) 
+Journal Pre-proof
+20 
+ 
+The refined dataset comprises 1,095 documents spanning the period from 2015 to 16 May 2026. Within this 
+timeframe, the identified literature has accumulated an aggregate of 77,852 global citations, which translates 
+to an average annual citation rate of 27.13 per publication. When within-corpus citations (totaling 14,233 
+citations) are systematically omitted from the corpus, the remaining volume of cumulative external citations 
+stands at 63,619. These quantitative citation dynamics emphasize the notable academic footprint and the 
+profound conceptual influence exerted by this evolving research trajectory within the scientific community. 
+Furthermore, the extracted knowledge base exhibits an h-index of 47, indicating a high level of citation depth 
+and consistency across the literature. This metric further validates the scholarly robustness of the field 
+concerning the integration of AI within data-driven supply chains for CE objectives. 
+Fig. 4 presents the annual publication output and the number of citations received in each calendar year by the 
+documents included in the dataset, based on bibliographic and citation records retrieved through 16 May 2026. 
+As depicted, both annual publication output and annual citations received by the documents in the corpus 
+generally increased over the observation period, with a pronounced acceleration beginning around 2024 and 
+the highest observed values in 2025. The lower values recorded for 2026 reflect the partial-year coverage of 
+the dataset, as the bibliographic and citation records were available only through 16 May 2026. Therefore, the 
+2026 figures should not be directly compared with those of complete calendar years or interpreted as evidence 
+of a decline in publication activity or citation attention. Overall, the observed annual patterns indicate growing 
+scholarly activity and citation attention toward AI-enabled, sustainable supply chain research. 
+ 
+ 
+Fig. 4. Annual publication output and annual citations received by the documents in the dataset (data retrieved through 16 May 2026). 
+ 
+As delineated in the methodological framework, the systematic exclusion of non-English records, which 
+comprised one document in Spanish and one in Italian, yielded a final analytical corpus of 1,095 documents. 
+Journal Pre-proof
+21 
+ 
+A comprehensive synthesis of the descriptive bibliographic properties for this dataset is presented in Table 2. 
+Within this selected cohort, a total of 3,860 distinct authors were identified. the publication volume exhibits a 
+robust annual growth rate of 21.45%, quantitatively affirming the escalating scholarly momentum and 
+expanding research frontiers in this domain. 
+The predominant document typology consists of original research articles (n = 671), which underscores the 
+empirical foundation of the contemporary knowledge base. Additionally, the algorithmic extraction identified 
+1,563 Keywords Plus and 3,257 author-assigned keywords, metrics that are highly indicative of substantial 
+thematic diversity and conceptual breadth across the literature. Additional structural findings derived from this 
+dataset are enumerated in Table 2, providing further analytical insights into the prevailing trajectories and focal 
+constructs within the research intersecting AI, data-driven supply chain architectures, and the CE. 
+Table. 2. Consolidated overview of the dataset's descriptive and structural metadata 
+Investigation Horizon 2015:2026 
+Dataset Temporal Profile Scholarly Synergy & Networks 
+Analytical metrics Results Analytical metrics Results 
+Total Compiled 
+Records 
+1095 
+Cross-National 
+Collaboration Ratio 
+(%) 
+41.84 
+Annual Compounded 
+Expansion Rate (%) 
+21.45 Taxonomy of Document Modalities 
+Mean Chronological 
+Age of Documents 
+1.98 
+Standard Research 
+Articles 
+671 
+Mean Citations 
+Velocity per year 
+27.13 
+Research Articles 
+(Book Chapters) 
+5 
+Aggregate Global 
+Citations 
+77852 
+Early Access 
+Research Articles 
+65 
+DOCUMENT CONTENTS 
+Peer-Reviewed 
+Proceedings Papers 
+2 
+Extracted Keywords 
+Plus (ID) 
+ 1563 
+Editorial 
+Correspondence 
+7 
+Author-Designated 
+Keywords (DE) 
+ 3257 
+Standard Conference 
+Proceedings 
+91 
+Demographics of Authorship 
+Comprehensive 
+Literature Reviews 
+240 
+Journal Pre-proof
+22 
+ 
+Aggregate 
+Contributing Scholars 
+ 3860 
+Early Access 
+Literature Reviews 
+8 
+Conference-Based Literature Reviews 6 
+ 
+Fig. 5 delineates the longitudinal trajectories of publication output, subdivided into two distinct analytical 
+viewpoints: (a) annual scientific productivity and (b) the mean annual citation velocity. Consistent with the 
+dataset parameters established in Section 3, the longitudinal evolution of the literature can be segmented into 
+two distinct temporal phases. The initial phase, extending up to 2019, exhibits constrained publication 
+volumes, reflecting the nascent stage of academic inquiry into this interdisciplinary domain. Conversely, the 
+subsequent phase, spanning from 2020 to 16 May 2026, is characterized by a rapid acceleration in research 
+production. This exponential growth is attributable to advanced algorithmic capabilities and methodological 
+frameworks that have facilitated profound investigations into AI applications within circular supply chain 
+architectures and their alignment with UN-SDGs. 
+ 
+Fig. 5. Chronological tracking of research output: (a) annual volume of scientific productivity, and (b) mean citation impact per year 
+ 
+4.1.2. Publication categorization 
+The publications comprising this study are classified according to WoS thematic categories, as illustrated in 
+Fig. 6, which presents the top 18 disciplines. This categorization underscores the multidisciplinary foundation 
+contributing to research concerning the role of AI in aligning data-driven supply chains with the CE and the 
+UN-SDGs. The dominant category, Environmental Sciences, encompasses 201 publications, emphasizing the 
+ecological dimensions of implementing AI within supply chain operations. Additional prominent categories 
+include Green Sustainable Science and Technology (192 publications), Management (154 publications), and 
+Environmental Studies (147 publications), further demonstrating the interdisciplinary nature of this domain. 
+Concurrently, the prominence of scholarly fields such as Environmental Sciences and Ecology underscores a 
+concentrated focus on sustainability. This thematic concentration directly addresses global imperatives aimed 
+Journal Pre-proof
+23 
+ 
+at advancing closed-loop architectures and maximizing resource efficiency within contemporary supply chain 
+management frameworks. 
+ 
+Fig. 6. Categorical distribution of retrieved literature across WoS subject areas 
+Fig. 7 further categorizes the academic corpus based on its alignment with the UN-SDGs, utilizing specialized 
+WoS mapping criteria. This figure presents the distribution of the retrieved publications across the SDGs, 
+based on the classifications assigned through the WoS mapping functionality. The predominant alignment is 
+with SDG 12 (Responsible Consumption and Production), encompassing 355 publications (32.42%). This 
+concentration highlights a primary academic focus on resource efficiency, waste reduction, and the 
+establishment of closed-loop architectures. SDG 9 (Industry, Innovation, and Infrastructure) follows with 292 
+publications (26.67%), underscoring the critical role of algorithmic innovation and machine learning in 
+optimizing industrial infrastructure. Furthermore, SDG 11 (Sustainable Cities and Communities) is represented 
+by 153 publications (13.97%), reflecting the integration of intelligent logistics and CE principles within urban 
+environments. The distribution of publications across the remaining SDGs is also shown in Fig. 7. Notably, 
+205 records (18.72%) lack metadata in the specific classification field for sustainable development goals. As 
+individual publications may be associated with multiple SDGs, the percentages reported for different goals are 
+non-exclusive and should not be interpreted as mutually exclusive portions of the total dataset. Each percentage 
+represents the proportion of the entire corpus (N = 1,095) associated with the respective SDG. Furthermore, 
+the SDG classifications presented in Fig 7 are derived from the WoS mapping functionality. These 
+classifications reflect bibliometric associations between the retrieved publications and SDG-related 
+terminology and concepts. Importantly, such associations should not be interpreted as direct evidence that the 
+Journal Pre-proof
+24 
+ 
+identified studies have contributed to, achieved, or measurably advanced the corresponding SDGs. Rather, Fig 
+7 provides an overview of the extent to which the analyzed research literature is bibliometrically associated 
+with different sustainability goals, highlighting the thematic orientation of the research field toward 
+sustainability-related issues. 
+ 
+Fig 7. Categorical mapping of SDG dimensions within WoS literature streams 
+Within the WoS classification, the largest share of publications was associated with SDG 12, followed by 
+SDGs 9 and 11. The prominence of SDG 12 can be interpreted in light of the attention given in this literature 
+to resource efficiency, operational transparency, and waste reduction. Inventory management, predictive 
+maintenance, and demand forecasting are discussed as potential applications of AI in these areas. 
+ 
+The part of publications associated with SDG 9 (Industry, Innovation, and Infrastructure) reflects the attention 
+given to technological innovation and industrial infrastructure in the analyzed literature. Furthermore, the 
+emergent focus on SDG 3 (Good Health and Well-being) alongside SDG 11 (Sustainable Cities and 
+Communities) can be contextualized within the systemic disruptions caused by the COVID-19 pandemic. 
+Global supply chain vulnerabilities highlighted the critical necessity of AI-enabled architectures in maintaining 
+the continuous distribution of essential medical resources (SDG 3), while simultaneously demonstrating the 
+requirement for intelligent, data-driven logistics to sustain urban environments and ensure city-level resilience 
+during global crises (SDG 11). 
+Rounding out the top five, the alignment with SDG 13 (Climate Action) and SDG 7 (Affordable and Clean 
+Energy) further substantiates the environmental imperatives driving this academic domain. The integration of 
+Journal Pre-proof
+25 
+ 
+SDG 13 illustrates how artificial intelligence acts as a pivotal catalyst in decarbonizing supply chain networks, 
+utilizing predictive analytics to calculate, monitor, and continuously minimize Scope 3 carbon footprints across 
+complex logistics tiers. Simultaneously, the focus on SDG 7 highlights the necessity of intelligent algorithms 
+in orchestrating energy-efficient manufacturing processes and optimizing renewable energy consumption 
+within circular production cycles, effectively coupling computational advancements with profound climate 
+mitigation strategies. 
+4.2. Analysis of sources 
+Evaluating publishing venues is critical to identifying the primary channels of knowledge dissemination and 
+assessing the interdisciplinary dispersion of the macro-corpus. The literature under synthesis exhibits high 
+thematic concentration, drawing from leading journals at the intersection of operational research, computer 
+science, and sustainability engineering. This distribution indicates that algorithmic interventions are 
+increasingly examined within applied operational frameworks addressing industrial circularity, resource 
+efficiency, and sustainability-related objectives, including the SDGs. By evaluating source performance 
+through publication volume, total citations, and localized H-index thresholds, this section identifies the 
+prominent intellectual and publication outlets within the analyzed corpus. Consequently, examining these 
+leading venues provides insights into the relationship between data-driven analytics and eco-efficiency metrics 
+and helps identify influential publication platforms for future research. 
+4.2.1. Disciplinary landscape and source dynamics 
+Fig. 8 details the top ten primary publication venues specializing in the intersection of AI-enabled, data-driven 
+supply configurations, CE models, and sustainable development, organized by aggregate publication volume. 
+Dominating this distribution is the journal Sustainability (classified as Q1 via the SCImago Journal and 
+Country Rank database), which accounts for 105 publications a metric that underscores its influential position 
+in disseminating research on sustainable, closed-loop industrial architectures. Following this, the Annals of 
+Operations Research (Q1, SCImago) occupies the second position with 24 documents, while IEEE Access 
+(Q1, SCImago) ranks third with 23 publications. Collectively, these prominent periodicals serve as vital 
+academic conduits for research evaluating how AI can be integrated within data-driven supply networks to 
+advance circularity paradigms and fulfill the UN-SDGs. Journal Pre-proof
+26 
+ 
+ 
+Fig 8. Top-performing journals ranked by cumulative publication volume 
+Additionally, Fig. 9 tracks the chronological growth and cumulative publication trajectories across the top five 
+most prolific journals, providing a clear window into how these core outlets have historically disseminated 
+research. This temporal trend analysis underscores the intensifying academic interest in embedding AI into 
+data-driven circular supply networks. The rapid expansion of this literature base in recent years reveals a 
+strong, concentrated shift among leading journals toward publishing studies dedicated to environmental 
+sustainability and resource optimization. 
+Journal Pre-proof
+27 
+ 
+ 
+Fig 9. Annual growth trajectories and publication momentum of leading journals 
+4.2.2. Core sources 
+Bradford’s Law [71] serves as a fundamental bibliometric method to identify core journals within a specific 
+discipline by categorizing sources based on their publication frequency. Consequently, this analytical approach 
+enables researchers to recognize highly influential outlets within a vast body of literature, rendering it an 
+effective mechanism for elucidating the most impactful journals concerning the integration of AI within data-
+driven supply chains for the CE and UN-SDGs. As illustrated in Fig. 10, the application of Bradford’s Law 
+segregates the sources into 3 distinct zones, wherein each zone represents a different echelon of publication 
+concentration. Notably, out of the 514 total sources, merely 21 are situated in Zone 1, designated as the core 
+zone, which encompasses the most highly cited and influential journals in this domain. Furthermore, Zone 2 
+comprises sources ranked from 22to 154, whereas Zone 3 includes sources ranked from 155 to 514, thereby 
+indicating a broader albeit significantly less concentrated set of publications. 
+As shown in Fig. 10, applying this model divides the total collection of publishing outlets into distinct zones, 
+with each layer representing a different level of publication concentration. Out of the 514 total sources, a 
+selective group of just 21 journals populates Zone 1; this nucleus represents the primary core containing the 
+most prolific and authoritative channels in this domain. In contrast, Zone 2 encompasses the intermediate tier 
+of journals ranked from 22 to 154, while Zone 3 absorbs the remaining venues ranked from 155 to 514, 
+illustrating a widely dispersed and significantly less concentrated long-tail distribution of academic papers. 
+ 
+Journal Pre-proof
+28 
+ 
+ 
+Fig 10. Bradford’s Law trends (core source) 
+Table S1 provides a comprehensive structural mapping of Zone 1, identifying the nucleus of core journals that 
+critically shape the intellectual boundaries of this domain. Based on the operationalization of Bradford’s Law 
+of scattering, a total of 21 highly specialized sources have published a minimum of two articles each, 
+cumulatively accounting for 361 core publications within this primary zone. This high-density core zone 
+represents the principal vehicular channels driving contemporary scientific discourse on the deployment of AI 
+and predictive data analytics to align SC configurations with circularity metrics and UN-SDGs. Consequently, 
+these leading outlets serve as the primary institutional drivers of knowledge dissemination, establishing the 
+benchmark methodologies and operational frameworks within the global academic community. 
+4.2.3. Sources impact 
+Table 3 and Table S2 delineates the scholarly impact of various publication outlets and prominent researcher 
+within the impact of AI in data-driven supply chains and their alignment with the CE and UN-SDGs. Notably, 
+this table presents pivotal citation metrics, including the H-index, G-index, and M-index. The H-index 
+quantifies both the publication productivity and the subsequent citation impact of a specific source. For 
+instance, an H-index of 30 signifies that a journal has published 30 documents that have each accumulated a 
+minimum of 30 citations. Moreover, the journal Sustainability demonstrates the highest H-index of 30, thereby 
+reflecting its substantial influence within this conceptual intersection since its initial relevant publication in 
+2018. Furthermore, the G-index serves as a mathematical augmentation of the H-index by allocating greater 
+weight to highly cited articles. Specifically, a source achieves a G-index of g if its top g articles have 
+collectively garnered at least g² citations. Consequently, Sensors and the International Journal of Production 
+Economics both exhibit a G-index of 10, which indicates robust citation performance concerning their most 
+impactful contributions to algorithmic supply chain architectures and closed-loop ecosystems. Additionally, 
+the M-index normalizes the H-index against the chronological duration since the source’s first publication in 
+Journal Pre-proof
+29 
+ 
+the dataset, thereby yielding a measure of productivity relative to active years. The M-index for Sustainability 
+is calculated at 3.333, suggesting a consistently high output of influential research over a relatively concise 
+timeframe. Notably, Table 3 exclusively features sources possessing an H-index ≥ 5, thereby isolating the most 
+authoritative journals. Ultimately, the synthesized metrics illustrate the critical role these publications play in 
+advancing the academic discourse on AI, resource efficiency, and SDG integration within modern supply chain 
+networks. 
+Table. 3. Citation performance indicators of prominent journals based on an H-index ≥ 5 
+Source H index G index m_index TC NP PY_start 
+Sustainability (MDPI) 30 46 3.333 2343 105 2018 
+International journal of production research (Taylor 
+and Francis) 
+16 19 2.285 1317 19 2020 
+Annals of operations research (Springer) 14 24 2.8 1233 24 2022 
+Journal of cleaner production (Elsevier) 13 19 1.444 811 19 2018 
+Technological forecasting and social change (Elsevier) 12 17 2 1969 17 2021 
+IEEE access (IEEE) 10 15 1.428 250 23 2020 
+Sensors (MDPI) 10 10 1.666 606 10 2021 
+International journal of production economics 
+(Elsevier) 
+9 10 1.125 620 10 2019 
+Business strategy and the environment (Wiley) 8 15 1.6 616 15 2022 
+Computers & industrial engineering (Elsevier) 8 13 0.727 368 13 2016 
+Logistics-basel (MDPI) 8 15 1.333 449 15 2021 
+IEEE transactions on engineering management 7 13 2.333 181 14 2024 
+Energies (MDPI) 6 6 1.5 109 6 2023 
+Environment development and sustainability (Springer) 6 10 1.5 118 11 2023 
+Scientific reports (Springer) 6 12 0.666 275 12 2018 
+Applied sciences-basel (MDPI) 5 11 0.833 359 11 2021 
+Foods (MDPI) 5 5 0.833 264 5 2021 
+Heliyon (Elsevier) 5 6 1.25 107 6 2023 
+Supply chain analytics (Elsevier) 5 6 2.5 43 10 2025 
+ 
+4.2.4. Most important publishers 
+According to analysis of individual source impact, the distribution of scholarly output across major academic 
+publishers is evaluated. Fig. 11 delineates the volume of articles published concerning the integration of AI 
+into data-driven supply chains, CE frameworks, and SDG alignment across various publishing houses. The 
+bibliometric data identifies Elsevier as the preeminent publisher within this domain, accounting for 269 
+documents, which constitutes 24.57% of the finalized 1095-record corpus. Mdpi follows as the second most 
+prolific publisher, contributing 228 articles (20.82%). Additional substantial output originates from Springer 
+Nature (165 articles, 15.07%), IEEE (74 articles, 6.76%), and Emerald Group Publishing (72 articles, 6.58%). 
+Collectively, these publishers represent the core infrastructural platforms disseminating empirical and 
+theoretical research on AI-enabled sustainable logistics and closed-loop ecosystems. 
+Journal Pre-proof
+30 
+ 
+ 
+Fig. 11. Leading publishing houses ranked by document frequency 
+4.3. Analysis of authors 
+Evaluating contributing scholars is essential to unearthing the intellectual architecture driving this research 
+front and mapping the social structure of the scientific community. By assessing individual performance 
+analytics specifically tracking publication frequency, total citations, and localized H-index thresholds. this 
+section distinguishes between highly prolific pioneers and emerging scholarly nodes. Furthermore, analyzing 
+co-authorship dynamics exposes how collaborative networks accelerate the integration of AI models with CE 
+metrics. Ultimately, decoding this investigator profile clarifies the human capital driving algorithmic supply 
+chain innovations and illuminates the primary intellectual authorities shaping contemporary discourse on 
+global sustainability targets. 
+ 
+4.3.1. The lifecycle of research area 
+ 
+Understanding the developmental lifecycle of a scientific domain provides critical insights into its current 
+vitality, maturity level, and future trajectory. To further contextualize this evolutionary trend, Fig. 12 illustrates 
+the cumulative growth curve of literature situated at the intersection of AI, data-driven supply chains, and the 
+CE. By applying a logistic growth model to the corpus, the visualization maps the empirical publication volume 
+against a predictive S-curve. The empirical data points reveal a phase of exponential acceleration beginning 
+around 2020, reflecting the rapid integration of advanced algorithmic architectures into sustainable logistics 
+and UN-SDGs alignment efforts. The fitted curve projects the lifecycle maturation of this domain, indicating 
+that the literature is currently traversing its steepest expansion phase and rapidly crossing the 50% threshold 
+of its modeled carrying capacity. This quantitative projection suggests a sustained trajectory of high academic 
+Journal Pre-proof
+31 
+ 
+output in the near term, ultimately leading toward a theoretical stabilization phase as research on AI-enabled 
+closed-loop ecosystems consolidates into an established academic discipline. 
+ 
+(a) 
+ 
+(b) 
+Journal Pre-proof
+32 
+ 
+ 
+ 
+Fig. 12. The evolutionary trajectory and maturity phases of the research domain. Annual publication (a) and cumulative 
+growth curve (b) 
+4.3.2. Leading Authors: Cumulative Productivity and Local Citation Impact 
+This subsection evaluates the performance of core contributors based on their cumulative publication volume 
+and local scientific impact. This static evaluation complements the subsequent longitudinal analysis by 
+establishing the overall citation prominence and research output of leading scholars within the dataset and 
+evaluates the most prominent authors contributing to the scholarly discourse on AI within data-driven supply 
+chains and CE frameworks. Fig. 13 delineates the top ten authors based on aggregate publication volume, 
+whereas Fig. 14 highlights the leading scholars ranked by local citation frequency. Within this context, citation 
+metrics function as a quantitative proxy for assessing the academic impact and intellectual influence of these 
+foundational contributions across the research domain. 
+ 
+ 
+Fig. 13. Hierarchy of the most prolific authors according to manuscript counts 
+Among the most prominent scholars is Kumar A., who has authored 19 significant publications within 
+this domain (Fig. 13) and accrued the highest number of local citations, totaling 118 (Fig. 14). This 
+corpus of work is distinguished not only by its publication volume but also by its substantial influence 
+on the integration of AI into circular supply chain frameworks and sustainable development initiatives. 
+Furthermore, Fatorachian A. emerges as another highly productive contributor with 10 publications 
+(Fig. 13); however, this author does not rank among the top ten scholars for local citations (Fig. 14). 
+While this research significantly advances the theoretical understanding of AI applications and 
+Journal Pre-proof
+33 
+ 
+systemic challenges within data-driven, circular supply networks, these contributions currently 
+demonstrate a lower localized citation impact relative to other foundational researchers in the field. 
+ 
+Fig. 14. High-impact scholars ranked by internal citation frequency 
+Relying solely on raw publication counts often fails to provide a precise metric of an author’s 
+significantly contribution to a research domain. This limitation is pronounced in highly collaborative 
+disciplines where multiple researchers frequently co-author single manuscripts. Consequently, 
+unadjusted document totals risk overestimating or underestimating individual scholarly influence by 
+neglecting the distributed nature of collaborative research efforts. To mitigate this methodological 
+constraint, fractionalized article counting offers a superior framework for delineating an author’s 
+relative input per publication. By allocating proportional credit rather than attributing the entirety of a 
+manuscript to every co-author, this approach mathematically adjusts for shared authorship. Ultimately, 
+the fractionalized methodology facilitates a highly nuanced and rigorous evaluation of individual 
+scholarly contributions, a necessity for accurately mapping fields characterized by extensive academic 
+collaboration. 
+4.3.3. Key authors and intellectual impact 
+Figure 15 delineates the temporal publication trajectories of prominent authors within the domain of 
+AI-enabled circular supply chains and Sustainable Development Goal (SDG) alignment. Within this 
+visualization, color intensity denotes total annual citations, whereas node size corresponds to the 
+annual publication volume for each respective researcher. Notably, A. Kumar initiated research 
+activity within this specific intersection in 2020, eventually contributing nineteen articles that 
+accumulated a total of 77 citations during the observed timeframe. The scholarly impact of this 
+researcher became distinctly pronounced by 2022. Maintaining a consistent trajectory of academic 
+output, A. Kumar published three additional articles in 2024, yielding 25 recent citations. These 
+Journal Pre-proof
+34 
+ 
+fluctuations in both publication frequency and citation metrics underscore the dynamic evolution of 
+scholarly influence within this specialized literature. Analogous trajectory data for other highly 
+productive researchers is concurrently mapped within Figure 15, providing a comprehensive 
+longitudinal view of author prominence and thematic engagement. 
+ 
+ 
+Fig. 15. Longitudinal publication trajectories and scientific output of leading authors 
+Fig. 16 illustrates the social network structure of the domain through a co-authorship visualization of the 
+leading investigators with VOSViewer. Within this topological map, individual authors are denoted as nodes, 
+where the volumetric scale of each node corresponds directly to the cumulative citation impact achieved by 
+the researcher within the evaluated corpus. Consequently, an expanded node size reflects a superior citation 
+footprint. The links intersecting these nodes delineate explicit collaborative publishing partnerships, with 
+increased line density and thickness signifying a higher frequency of co-authored manuscripts. For instance, 
+the prominent scholar Kumar exhibits robust collaborative ties with both Mangla and Choi, a structural 
+dynamic explicitly manifested by the high-density linkages interconnecting their respective nodes. 
+Journal Pre-proof
+35 
+ 
+ 
+Fig. 16. Top-ranked scholars based on cumulative internal citation counts 
+Fig. 17 provides a longitudinal extension of this social network architecture with VOSViewer, offering a 
+dynamic visualization of how collaborative publishing partnerships have evolved chronologically. The color 
+gradient within the network layout corresponds explicitly to the temporal dimension of these joint efforts, 
+wherein lighter shades delineate contemporary co-authorship configurations. This chronological mapping 
+enhances the this point that how collaborative trends have shifted within the field, shifting away from generic 
+operational monitoring toward the algorithmic integration of AI within circular supply networks and UN-SDG 
+frameworks. Through this temporal analysis, it is possible to trace the trajectory of the most influential research 
+clusters, illustrating how their collective empirical outputs have structurally driven the conceptual maturity of 
+this sustainability-oriented research front. 
+Journal Pre-proof
+36 
+ 
+ 
+Fig. 17. Chronological dynamics of collaborative networks in proposed area 
+4.4. Prominent nations and contributing institutions 
+An evaluation of geographic and institutional distribution is critical to identifying the primary global hubs of 
+scientific production and mapping the international knowledge-transfer network. The macro-corpus exhibits a 
+highly concentrated geographical profile, with leading economies and research-intensive universities driving 
+the integration of algorithmic intelligence into circular industrial networks. By parsing total publication 
+volumes, localized citation impacts, and cross-border co-authorship frequencies, this analysis distinguishes 
+between established Western research clusters and rapidly expanding Asian knowledge centers. Furthermore, 
+tracking institutional affiliations uncovers the structural links between corporate-academic partnerships and 
+government-funded sustainability initiatives. Ultimately, mapping these leading countries and institutions 
+reveals the global macroeconomic forces driving supply chain digital transformation and highlights the 
+geopolitical centers shaping future CE policies and UN-SDGs frameworks. 
+4.4.1. Geographic Distribution and Scientific Production by Country 
+To evaluate the spatial structure of the field, geographic dynamics were examined through two distinct yet 
+complementary dimensions: (i) overall national publication volume and country collaboration networks, and 
+(ii) corresponding-author country affiliations categorized by Single Country Publications (SCP) and Multiple 
+Country Publications (MCP). This sub section evaluates the geographic distribution of research contributions 
+within the domain of AI-enabled data-driven supply chains and their integration with CE principles and 
+Sustainable Development Goals. Figure 18 illustrates the leading countries based on overall publication 
+volume, identifying the primary national contributors driving this academic discourse. Furthermore, Table 4. 
+Journal Pre-proof
+37 
+ 
+details the citation metrics associated with these nations, offering a quantitative assessment of their global 
+academic influence and scholarly impact within the field and Table S3 also explained Top 20 leading countries 
+of publication based on the corresponding authors with details. 
+ 
+ 
+Table 4. Publication frequencies of the leading countries in the dataset 
+ 
+country Frequency Country Frequency 
+INDIA 528 IRAN 98 
+CHINA 485 SAUDI ARABIA 91 
+USA 260 TURKEY 90 
+UK 204 ITALY 87 
+FRANCE 103 SPAIN 86 
+ 
+ 
+An analysis of scientific production by country reveals that India leads the domain with a cumulative total of 
+528 publications, demonstrating a significant institutional presence and a rapidly growing influence within the 
+global academic discourse. China follows closely in the second position, accounting for 485 publications. 
+These outcomes reveal a highly polarized geographical landscape, wherein literature addressing AI-driven 
+circular supply configurations and UN-SDGs frameworks remains heavily anchored within a small cluster of 
+nations a structural reality that highlights deep-seated systemic variations in research infrastructure, 
+computational expertise, and institutional capital. As illustrated in Fig. 18, India and China function as the 
+premier intellectual epicenters and primary engines of empirical literature within this specialized domain. This 
+concentrated spatial distribution is fueled not merely by the sheer magnitude and maturity of their respective 
+industrial ecosystems, but also by aggressive, state-led policy directives aimed at fast-tracking digital 
+infrastructure development and CE mandates across modern manufacturing networks. 
+ 
+Journal Pre-proof
+38 
+ 
+ 
+ 
+Fig. 18. Geographical distribution of research productivity and document throughput 
+4.4.2. Most relevant affiliations 
+Following the geographical analysis, attention is directed toward the most prolific institutional affiliations 
+contributing to the domain of AI-enabled, data-driven supply chains and their integration with the CE. Indian 
+institute of technology system in India occupies the leading position among the top ten institutions, having 
+published 40 articles specifically addressing this intersection of technology and sustainability. Egyptian 
+knowledge bank in Egypt follows closely, having produced 26 publications in this field. These organizations 
+have demonstrably advanced the academic literature surrounding AI applications for sustainable frameworks. 
+Table 5 details the remaining prominent institutions that have substantially shaped the current discourse, 
+reflecting a concentrated global effort to investigate the operational impacts of AI on achieving UN-SDGs. 
+ 
+Table. 5. Top-producing institutions ranked by cumulative publication volume 
+Affiliation Articles 
+Indian institute of technology system (iit system) 40 
+Egyptian knowledge bank (ekb) 26 
+Indian institute of management (iim system) 26 
+National institute of technology (nit system) 20 
+O.p. jindal global university 19 
+Hong kong polytechnic university 18 
+Universidade de aveiro 18 
+Ministry of education and science of ukraine 16 
+Islamic azad university 15 
+University of tehran 15 
+ 
+In addition to the data presented in Table 5, Figure 19 illustrates the longitudinal productivity of 
+research affiliations investigating the intersection of AI, data-driven SC, and the CE. This visualization 
+Journal Pre-proof
+39 
+ 
+tracks the scholarly output of the six most prolific institutions, defined as those contributing fifteen or 
+more publications to the corpus. These entities comprise universities and specialized research institutes 
+that have actively advanced the academic discourse on AI-enabled supply chain frameworks and their 
+alignment with the UN-SDGs. Figure 19 delineates the historical trends in institutional productivity, 
+supplying a dynamic perspective on how the scholarly contributions of these leading organizations 
+have evolved and expanded over time. 
+ 
+Fig. 19. Longitudinal growth trajectories and research output of leading institutions 
+4.4.3. Countries collaborations 
+This section examines the structure and intensity of international research collaboration among countries 
+contributing to the literature on the role of AI in aligning data-driven SC with the CE and the UN-SDGs. 
+Investigating cross-national collaboration patterns is essential for understanding the global diffusion of 
+knowledge, identifying influential research partnerships, and assessing the extent to which scholarly efforts 
+are coordinated across geographic regions. Such perspectives afford a more profound understanding of how 
+cross-disciplinary and international alliances foster the progression of sustainable, technology-driven supply 
+network research. 
+Figure 20 illustrates the global collaboration network among countries. To enhance the interpretability of the 
+network and focus on meaningful partnerships, a minimum collaboration threshold of five co-authored 
+publications was applied. Accordingly, only collaborative relationships exceeding this threshold are displayed 
+in the visualization. The links connecting countries represent co-authorship ties, while the thickness of each 
+link reflects the intensity of the collaborative relationship. Consequently, thicker connections indicate stronger 
+and more frequent research interactions between participating countries. 
+Journal Pre-proof
+40 
+ 
+The spatial mapping depicted in Figure 20 provides an extensive overview of how collaborative research 
+initiatives are distributed across the global landscape. By mapping international partnerships across regions, 
+the figure facilitates the identification of countries that play central roles in global knowledge exchange and 
+highlights areas where research cooperation is particularly concentrated. Furthermore, the visualization 
+provides valuable insights into the spatial dynamics of scientific collaboration, enabling the recognition of 
+emerging regions and potential opportunities for expanding international research networks in the domains of 
+AI, circular supply chains, and sustainability-oriented supply chain analytics. In addition, Figure 20 presents 
+the collaboration structure through a network-based representation that provides a more granular perspective 
+on inter-country relationships. In this visualization, each country is depicted as a node whose relative size 
+reflects its contribution to the overall collaboration network. The connecting links illustrate collaborative ties 
+among countries, thereby revealing the configuration and strength of international partnerships. Notably, this 
+representation facilitates the identification of highly interconnected countries, prominent collaboration 
+clusters, and knowledge-sharing pathways that shape the intellectual development of research at the 
+intersection of AI, data-driven supply chains, CE strategies, and SDG-oriented sustainability initiatives. 
+ 
+Fig. 20. Spatial mapping of international research networks and cross-border collaborations 
+ 
+4.4.4. Corresponding authors’ countries and collaboration patterns 
+The analysis of corresponding authors’ countries provides additional insights into the geographic distribution 
+of scholarly leadership and the nature of research collaboration within the field of AI-enabled data-driven 
+supply chains, CE, and SDG-oriented sustainability research. In bibliometric studies, collaboration patterns 
+are commonly categorized into Single Country Publications (SCP) and Multiple Country Publications (MCP). 
+SCP represents publications authored exclusively by researchers affiliated with institutions within the same 
+country, reflecting domestic research collaboration. In contrast, MCP refers to publications produced through 
+Journal Pre-proof
+41 
+ 
+collaboration among researchers from different countries, thereby indicating the extent of international 
+scientific cooperation. 
+Figure 21 presents the leading corresponding authors’ countries and distinguishes between SCP and MCP 
+contributions. This visualization facilitates a comprehensive assessment of both national research capacity and 
+international engagement by illustrating the balance between domestic and cross-border collaborations. 
+Consequently, the figure provides valuable evidence regarding the degree to which countries contribute to 
+global knowledge production and participate in international research networks. 
+As illustrated in Figure 21, India and China emerge as the most prominent corresponding authors countries 
+within the analyzed literature. These countries record the highest volume of publications under both SCP and 
+MCP categories, demonstrating a strong capacity for domestic research production alongside extensive 
+participation in international collaborative initiatives. This dual strength highlights the central role of both 
+India and China’s in advancing research on the integration of AI, data-driven SC, CE practices, and sustainable 
+development objectives. 
+Furthermore, the United States and the United Kingdom occupy the third and fourth positions, respectively, in 
+terms of corresponding author contributions. Both countries exhibit substantial levels of domestic and 
+international collaboration, reflecting their influential positions within the global research ecosystem. Notably, 
+the strong presence of these countries in MCP activities underscores their importance as key actors in 
+facilitating cross-national knowledge exchange and fostering interdisciplinary research partnerships. 
+Collectively, these findings suggest that a limited number of scientifically productive nations play a pivotal 
+role in shaping the intellectual landscape of research focused on leveraging AI to enhance supply chain 
+circularity and support the achievement of the UN-SDGs. 
+ 
+Journal Pre-proof
+42 
+ 
+ 
+Fig. 21. Regional representation and density mapping of leading corresponding scholars 
+Co-word analysis conceptually framed as keyword co-occurrence modeling functions as a mathematically 
+rigorous approach deployed to chart the intellectual landscape of a scientific domain by identifying pairs of 
+terms that systematically appear together within bibliographic records. This methodology facilitates the 
+demarcation of core conceptual domains and boundaries defining a particular field of inquiry. By auditing the 
+topological configurations and proximity patterns among co-occurring descriptors, investigators can isolate 
+dense semantic networks that represent primary research trajectories, thereby capturing critical shifts in both 
+established paradigms and nascent frontiers. Within this network topology, the geometric scale of each node 
+is directly proportional to its absolute occurrence frequency; a larger volume denotes a higher density of the 
+term within the dataset. This framework is highly effective because it filters out marginal vocabulary to capture 
+the dominant semantic pillars anchoring the current literature. To optimize information density and 
+systematically eliminate peripheral noise, a strict inclusion criterion requiring a minimum frequency of ten 
+occurrences was established, dictating that only keywords appearing ten times or more were integrated into 
+the science mapping sequence. The resulting network architectures and structural dimensions are detailed in 
+Fig. 22 (a) and Fig. 22 (b). 
+In Fig. 22 (a), multiple distinct keyword aggregations manifest, with each network division delineating a 
+primary research front within the data-driven supply chain ecosystem. One particularly prominent thematic 
+cluster concentrates heavily on the integration of machine intelligence, sustainability paradigms, and big data 
+architectures within predictive supply chain analytics. This pattern indicates that decentralized ledger 
+architectures are recognized as core mechanisms for enhancing transactional transparency, traceability, and 
+asset verification within modern supply networks. The tight structural connection between cybersecurity and 
+Journal Pre-proof
+43 
+ 
+blockchain underscores the critical necessity of securing decentralized data exchanges against systemic 
+vulnerabilities. Concurrently, other dominant clusters within the network reflect early, foundational phases of 
+supply network digitalization, where the size of the nodes signifies their high occurrence rates and historical 
+centrality in establishing the baseline literature. 
+Fig. 22 (b) illustrates a longitudinal extension of this co-word analysis, capturing the dynamic evolutionary 
+trajectory and chronological migration of the field toward innovative sustainability paradigms. The temporal 
+gradient applied to the network utilizes lighter shades to represent contemporary terms that have recently 
+entered the scholarly discourse. This visualization captures a profound conceptual shift, wherein the most 
+recent literature is dominated by the convergence of CE principles, digital twins, and advanced AI models. 
+The prominent emergence of the industry 4.0 paradigm signifies an accelerating academic focus on utilizing 
+digital infrastructures to optimize resource loops, facilitate closed-loop recycling, and meet UN-SDGs. Within 
+this framework, the digital twin concept is gaining substantial traction, acting as a real-time virtual simulation 
+of physical supply network processes to enhance visibility, waste minimization, and material tracking. 
+Similarly, the term AI occupies a central position in the recent research front, signaling an intensifying 
+commitment to deploying deep learning and machine learning algorithms for predictive maintenance, lifecycle 
+extensions, and intelligent reverse logistics. This evolution represents a clear transition away from generalized 
+digital adoption toward an automated, highly integrated, and data-driven CE ecosystem. Collectively, these 
+dual network maps provide a overview of the structural foundations and future-oriented trajectories defining 
+this multidisciplinary field. 
+Journal Pre-proof
+44 
+ 
+ 
+Fig. 22. Mapping keyword co-appearances satisfying a 10-count minimum threshold: (a) Core conceptual frameworks, (b) 
+Nascent and high-potential research tracks 
+4.5. Dynamic topical trends and keyword analysis 
+The analysis of dynamic topical trends and keyword co-occurrence shows that the field has evolved from broad 
+discussions of sustainability and supply chain management toward more specialized and application-oriented 
+Journal Pre-proof
+45 
+ 
+themes such as AI, machine learning, predictive analytics, traceability, and closed-loop optimization. This shift 
+indicates that AI is increasingly functioning as an enabling mechanism for improving operational visibility, 
+resource efficiency, waste reduction, and decision-making in circular supply chains. At the same time, the 
+keyword structure reinforces the need to distinguish clearly between Circular Economy (CE) and the 
+Sustainable Development Goals (SDGs): CE is an operational and economic model focused on resource 
+circularity and regenerative flows, whereas the SDGs represent a broader sustainability agenda. Accordingly, 
+the observed overlap should be interpreted as strategic alignment rather than conceptual equivalence, with the 
+strongest contribution of this research relating to SDG 12 and more indirectly to SDGs 9 and 11. 
+4.5.1. Lexical density and prominent keywords 
+Keyword analysis constitutes a fundamental component of bibliometric investigations because it enables the 
+identification of dominant research themes, emerging topics, and evolving intellectual directions within a 
+scientific domain. In the present study, the analysis focuses on keywords associated with publications 
+published between 2015 and 2026, with the objective of uncovering the principal research fronts at the 
+intersection of AI, data-driven supply chains, CE practices, and UN-SDGs. By examining keyword patterns, 
+it becomes possible to gain a deeper understanding of the conceptual structure and thematic development of 
+this rapidly expanding field. 
+Lexical evaluation stands as a cornerstone of bibliometric inquiries, facilitating the detection of dominant 
+thematic pillars, nascent research fronts, and shifting intellectual trajectories within a scientific discipline. In 
+this study, the empirical scope isolates descriptors embedded within literature spanning from 2015 to 16 may 
+2026, aiming to unveil the primary conceptual intersections joining AI, data-driven logistical configurations, 
+CE, and SDGs. Auditing these core keyword architectures provides a granular understanding of both the 
+structural topology and the evolutionary dynamics characterizing this rapidly expanding domain. 
+Figure 23 illustrates the highest-frequency lexical descriptors identified within the compiled dataset. To ensure 
+a comprehensive evaluation, the analytical framework integrates two complementary terminological 
+taxonomies: author-selected keywords and Keywords Plus. The former are designated directly by the 
+investigators, thereby serving as an unmediated reflection of the core theoretical paradigms, technological 
+instruments, and thematic priorities deemed most central to their empirical inquiries. As a result, the 
+examination of author keywords provides valuable insights into prevailing scholarly interests and emerging 
+thematic orientations from the perspective of the research community itself. 
+In contrast, Keywords Plus are developed algorithmically based on the titles of references cited within the 
+analyzed publications. Consequently, they offer a broader and more objective representation of the knowledge 
+domain by capturing conceptual relationships that may not be explicitly stated in article titles or author-
+supplied keywords. This complementary perspective facilitates the identification of underlying research 
+connections and contributes to a more comprehensive understanding of the intellectual foundations of the field. 
+Journal Pre-proof
+46 
+ 
+ 
+Fig. 23. The most textually dominant keywords 
+The author keyword analysis presented in Figure 21 offers valuable insights into the thematic priorities and 
+intellectual orientation of research concerning the role of AI in aligning data-driven SC with the CE and the 
+UN-SDGs. Since author keywords are selected directly by researchers, they provide a reliable representation 
+of the concepts and topics that have attracted the greatest scholarly attention within the field. 
+As shown in Figure 21, “artificial intelligence” and “sustainability” emerge as the most frequently occurring 
+author keywords, with 275 and 234 occurrences, respectively. The prominence of these terms reflects the 
+growing recognition of AI as a strategic enabler of sustainable supply chain transformation. Moreover, the 
+strong representation of sustainability-related concepts highlights the increasing emphasis on leveraging 
+intelligent technologies to support CE implementation, enhance environmental performance, and facilitate 
+progress toward SDG-related objectives. 
+Another highly recurring keyword is “machine learning,” which appears 233 times across the analyzed 
+publications. The substantial presence of this term underscores the expanding role of advanced analytical 
+techniques in enabling data-driven decision-making throughout supply chain networks. Machine learning 
+applications are increasingly associated with demand forecasting, resource optimization, predictive 
+maintenance, inventory management, waste reduction, and process automation, all of which contribute to 
+greater operational efficiency and sustainability performance. 
+Journal Pre-proof
+47 
+ 
+Furthermore, the frequent occurrence of keywords such as “circular economy,” “data-driven supply chains,” 
+“digital transformation,” and “supply chain analytics” indicates the emergence of a research stream centered 
+on the integration of intelligent technologies with circular business models. These themes collectively suggest 
+that scholars are increasingly investigating how AI can facilitate closed-loop supply chain operations, improve 
+material traceability, optimize reverse logistics processes, support remanufacturing and recycling activities, 
+and enhance resource utilization efficiency. Consequently, the literature demonstrates a growing convergence 
+between digital innovation and circularity-oriented supply chain strategies. 
+Overall, the keyword landscape reveals a strong research emphasis on employing AI and advanced analytics 
+to promote sustainable and circular supply chain ecosystems. This thematic evolution reflects the broader 
+transition from conventional efficiency-oriented supply chain management toward intelligent, data-driven 
+systems capable of simultaneously generating economic value, environmental benefits, and societal 
+contributions aligned with UN-SDGs. 
+Having delineated the dominant research themes via lexical analysis, a subsequent evaluation was initiated to 
+scrutinize the systemic interdependencies and structural configurations connecting the primary bibliometric 
+dimensions of the corpus. Figures 24 present the results of the Three-Field Plot analysis, a science-mapping 
+technique that facilitates the examination of connections among influential authors, thematic domains, and 
+countries of affiliation. The Three-Field Plot provides a comprehensive perspective on how scholarly 
+contributions are distributed across geographic regions and research themes. By simultaneously linking 
+authors, research topics, and countries, the analysis reveals the intellectual and geographic configuration of the 
+field and highlights the mechanisms through which knowledge is generated and disseminated. Furthermore, 
+this visualization enables the identification of leading contributors, dominant thematic clusters, and countries 
+that play a central role in advancing research on AI-enabled data-driven supply chains, CE implementation, 
+and SDG-oriented sustainability. 
+Consequently, the Three-Field Plot analysis to a understanding of the field’s intellectual structure and 
+evolutionary trajectory by uncovering the interactions between scholarly expertise, thematic specialization, 
+and international research participation. These insights are particularly valuable for identifying emerging 
+knowledge hubs, strengthening global research collaboration, and guiding future investigations at the 
+intersection of AI, circular supply chains, and sustainable development. 
+Journal Pre-proof
+48 
+ 
+ 
+Fig. 24. Three-field plot linking cited references, authors, and merged keywords 
+4.5.2. Trend topics timespan 
+The temporal distribution of selected author keywords was examined using the Trend Topics function in 
+bibliometrix (Fig. 25). For each keyword, the interval between the first and third quartiles of the publication 
+years is represented by a horizontal line. The median publication year is indicated by the position of the bubble, 
+and the total frequency of the keyword across the corpus is represented by its size. An earlier median 
+publication year was observed for “big data” than for either “artificial intelligence” or “machine learning.” 
+Overlap was also observed among the interquartile ranges of these terms. Thus, although later median years 
+were recorded for “artificial intelligence” and “machine learning,” all three terms were represented in the 
+literature during overlapping periods. 
+ 
+ 
+ Journal Pre-proof
+49 
+ 
+ 
+Fig. 25. Distribution of publication years for selected author keywords. The interquartile range is shown by each horizontal line, the 
+median publication year is indicated by bubble position, and total keyword frequency across the corpus is represented by bubble size. 
+4.5.3. Thematic map 
+Thematic mapping is recognized as a fundamental science-mapping technique by which the conceptual 
+structure of a research domain can be identified and the relative maturity and influence of its constituent sub-
+themes may be evaluated. In bibliometric analyses, research themes are formed through clusters of 
+semantically related keywords, each of which is considered to represent a distinct knowledge domain. The 
+positioning of these themes is determined by two primary dimensions: centrality, defined as the degree to 
+which a given theme interacts with the broader research field, and density, understood as the internal coherence 
+and developmental stage of a thematic cluster. When these two dimensions are examined simultaneously, a 
+comprehensive representation of the intellectual organization and temporal evolution of research is provided. 
+Through this approach, the ways in which knowledge pertaining to AI, data-driven supply chains, CE 
+strategies, and the SDGs has been structured and developed over time can be effectively mapped. 
+In Figure 26, the thematic map derived from the analyzed dataset is presented. Within a two-dimensional 
+framework, the thematic clusters are positioned, thereby allowing research themes to be identified based on 
+their relative importance and developmental stage. Through this visualization, a deeper comprehension of the 
+knowledge structure underlying the research field is facilitated, and the thematic areas that have influenced the 
+field's evolution over time are effectively highlighted. 
+The Motor Themes, which are situated within the upper-right quadrant, are recognized as highly developed 
+and strategically significant research domains, characterized simultaneously by elevated levels of both 
+centrality and density. These themes are regarded as the intellectual drivers of the field, and it is typically 
+Journal Pre-proof
+50 
+ 
+through them that the most influential and actively investigated topics are encompassed. Within the framework 
+of the present study, themes associated with AI, ML, sustainability, CE, supply chain analytics, and data-driven 
+decision-making are anticipated to occupy this quadrant, owing to their strong integration into the existing 
+literature and their critical function in advancing sustainable supply chain transformation. 
+The Basic Themes, located in the lower-right quadrant, are identified as foundational topics that maintain 
+robust connections with the broader research domain while exhibiting comparatively lower levels of internal 
+development. Through these themes, the conceptual basis upon which more specialized investigations are 
+constructed is provided. In the current research field, concepts including supply chain management, sustainable 
+development, digital transformation, logistics systems, and the implementation of the SDGs may be considered 
+to function as core building blocks through which the development of more advanced research streams is 
+supported. 
+The Emerging or Declining Themes, which are positioned within the lower-left quadrant, are characterized by 
+simultaneously low levels of both centrality and density. These themes may represent newly developing 
+research directions that have not yet achieved substantial integration within the field, or alternatively, topics 
+whose scholarly relevance has gradually diminished over time. In the context of AI-enabled circular supply 
+chains, themes associated with novel analytical techniques, emerging sustainability metrics, or innovative 
+circular business models may initially appear within this quadrant before gaining broader recognition and 
+scholarly attention. 
+Finally, the Niche Themes, situated in the upper-left quadrant, represent highly specialized and internally 
+developed research areas that remain relatively disconnected from the mainstream literature. Although these 
+themes possess strong internal coherence, their influence on the broader research landscape is comparatively 
+limited. Examples may include highly focused studies on specific AI applications for remanufacturing systems, 
+advanced traceability technologies, industrial symbiosis networks, or sector-specific circular supply chain 
+implementations. Despite their narrower scope, such themes often contribute important methodological and 
+theoretical advancements that may later influence the evolution of mainstream research. 
+The positioning of foundational concepts such as ‘sustainability’ and ‘circular economy’ within the emerging 
+quadrant initially appears counterintuitive; however, a critical temporal interpretation reveals this as a marker 
+of highly nascent, rather than obsolete, integration. Because the bibliometric dataset encompasses a full decade 
+of research, the aggregate metrics of density are inherently influenced by the early years of this timeframe, 
+during which the specific intersection of AI with circular principles was remarkably sparse. Consequently, the 
+recent, explosive surge in applying AI algorithms to circularity has not yet accumulated the historical 
+longitudinal weight required to propel these nodes into the ‘motor themes’ quadrant. Rather than indicating a 
+decline, this mathematical placement signifies a burgeoning, highly dynamic frontier. As researchers 
+increasingly operationalize AI to solve complex sustainability challenges, the internal cohesion and external 
+ties of these concepts are rapidly crystallizing. It is highly anticipated that in subsequent mapping studies over 
+Journal Pre-proof
+51 
+ 
+the next few years, this accelerating trend will transition these nodes decisively into driving or motor themes 
+and establishing them because of their prominence in the analyzed supply chain analytics literature. 
+Overall, the thematic map explained a comprehensive reflection of the conceptual architecture of the field and 
+reveals how research on AI, data-driven supply chains, CE practices, and SDG-oriented sustainability is 
+structured across different levels of maturity and influence. Consequently, this analysis facilitates the 
+identification of established knowledge domains, emerging research frontiers, and specialized areas that 
+collectively shape the future trajectory of the field. 
+ 
+fig. 26. Strategic diagram: Categorization of research domains mapped by density and centrality 
+ 
+4.5.4. Thematic evolution and development of research themes 
+The quantitative information used to construct the thematic map, including the centrality and density values of 
+the identified keyword clusters, is presented in Table 6. These indicators play a critical role in evaluating the 
+relative importance, maturity, and connectivity of research themes within the literature. By employing Callon’s 
+Journal Pre-proof
+52 
+ 
+centrality and density measures, the analysis provides a systematic assessment of the conceptual structure of 
+the field and enables the identification of themes that have emerged, expanded, consolidated, or declined over 
+time. 
+The application of these metrics offers valuable insights into the thematic evolution of research concerning AI, 
+data-driven supply chains, CE implementation, and UN-SDGs. Specifically, centrality reflects the extent to 
+which a thematic cluster is connected to other themes within the knowledge network, whereas density captures 
+the degree of internal cohesion and developmental maturity of the cluster. Together, these measures facilitate 
+a comprehensive understanding of the intellectual dynamics shaping the field. The evolutionary pathways 
+illustrated in Figure 28 reveal the progression of key research themes across different periods. The analysis 
+indicates that topics related to AI, ML, supply chain analytics, CE, sustainability, and data-driven decision-
+making have experienced substantial growth and have progressively moved toward more central positions 
+within the research landscape. Their increasing prominence reflects the growing recognition of intelligent 
+technologies as critical enablers of circular and sustainable supply chain systems. 
+Furthermore, themes associated with resource efficiency, traceability, reverse logistics, closed-loop supply 
+chains, predictive analytics, and digital transformation have evolved from relatively specialized topics into 
+influential areas of investigation. The expansion of these themes demonstrates the increasing scholarly interest 
+in understanding how advanced analytical capabilities can support waste reduction, optimize material flows, 
+improve product lifecycle management, and facilitate the transition toward circular business models. 
+Consequently, these themes have become important components of the contemporary research agenda and 
+contribute significantly to the integration of AI with sustainability-oriented SC practices. 
+In contrast, more traditional themes, including supply chain management, logistics management, and 
+sustainability assessment, continue to occupy a foundational position within the literature. Although these 
+topics may exhibit slower rates of thematic expansion compared with emerging technology-oriented themes, 
+they remain highly relevant due to their role in providing the theoretical and operational framework upon 
+which newer research streams are developed. Rather than declining in importance, these foundational themes 
+have evolved by incorporating AI, big data analytics, and CE principles into established SCM paradigms. 
+Overall, the thematic evolution analysis highlights a clear transformation in the intellectual focus of the field. 
+Research has progressively shifted from conventional supply chain optimization toward the development of 
+intelligent, data-driven, and circular supply chain ecosystems capable of generating environmental, economic, 
+and social value simultaneously. The increasing centrality of themes related to AI and circularity suggests that 
+future research will continue to explore innovative mechanisms through which advanced technologies can 
+accelerate sustainable development, enhance resource efficiency, strengthen circular supply chain capabilities, 
+and contribute to the achievement of the UN-SDGs 
+Table. 6. Structural connectedness and internal maturity of conceptual clusters within the domain. 
+Cluster Callon Centrality Callon Density Rank Centrality Rank Density Cluster Frequency 
+artificial intelligence 5.620 16.108 4 4 2059 
+sustainability 3.931 13.853 2 1 1324 
+Journal Pre-proof
+53 
+ 
+machine learning 3.770 15.264 1 3 1351 
+big data 4.917 14.713 3 2 1590 
+ 
+4.6. Clustering and documents analysis 
+To uncover the underlying intellectual architecture and thematic organization of the research landscape, this 
+section integrates conceptual structure mapping and document clustering. Rather than relying on simple 
+descriptive frequency counts, a multivariate approach is adopted to visualize the spatial and hierarchical 
+relationships among key concepts. Specifically, the analysis is executed in two complementary stages: first, 
+Multiple Correspondence Analysis (MCA) is applied as a dimensionality-reduction technique to project the 
+high-dimensional keyword space into a two-dimensional conceptual map (as shown in Fig. 27 and Fig. 29), 
+revealing the spatial proximity and relative associations between terms. Second, hierarchical cluster analysis 
+using Ward’s agglomerative method is applied directly to the factorial coordinates of Dim 1 and Dim 2 derived 
+from the MCA as a separate classification procedure to partition these mapped terms into distinct thematic 
+clusters (visualized via the dendrogram in Figure 28). By distinguishing the dimensionality-reduction phase 
+(MCA) from the subsequent classification phase (hierarchical clustering), this structural analysis provides a 
+rigorous, bipartite framework for interpreting how dominant paradigms and emerging trends are configured 
+within the literature. 
+4.6.1. Conceptual Structure Analysis via Multiple Correspondence Analysis (MCA) 
+ Multiple Correspondence Analysis (MCA) was executed to reduce the dimensionality of the bivariate 
+keyword co-occurrence matrix and uncover the intellectual topology of the field. By projecting high 
+dimensional bibliometric data into a lower-dimensional Euclidean space, MCA enables the visualization of 
+conceptual proximities among research topics, where shorter distances between nodes indicate stronger 
+semantic associations. 
+Fig. 27. presented the MCA-based conceptual structure of the literature on the role of AI in aligning data-
+driven supply chains with the CE and the UN-SDGs. The dendrogram illustrates the hierarchical relationships 
+among keywords and reveals how different research concepts are organized into broader thematic groupings. 
+By clustering related terms according to their similarity patterns, the analysis provides a deeper understanding 
+of the intellectual architecture of the field. 
+Journal Pre-proof
+54 
+ 
+ 
+Fig. 27. Conceptual structure map of Author Keywords derived via MCA. 
+The hierarchical structure shown in Fig. 28. indicates the existence of several interconnected thematic domains 
+that collectively shape the research landscape. At lower linkage distances, keywords form tightly connected 
+groups representing highly specialized research areas. As the hierarchical branches merge at higher levels, 
+these specialized themes converge into broader conceptual domains that define the overall direction of the 
+field. This pattern reflects the multidisciplinary nature of research integrating AI, data-driven supply chains, 
+CE principles, and sustainability objectives. 
+The clustering structure suggests a strong conceptual linkage between themes associated with AI, ML, big data 
+analytics, and digital transformation, which together constitute the technological foundation of the field. These 
+themes are closely connected because they collectively enable intelligent decision-making, predictive 
+capabilities, process automation, and enhanced supply chain visibility. Their proximity within the hierarchical 
+structure indicates that scholars frequently investigate these concepts as complementary components of digital 
+and data-driven supply chain ecosystems. Another prominent thematic grouping is centered on CE, 
+sustainability, resource efficiency, reverse logistics, recycling, remanufacturing, and closed-loop supply 
+chains. The formation of this cluster highlights the growing emphasis on environmental sustainability and 
+circularity-oriented strategies within contemporary supply chain research. The close association among these 
+concepts demonstrates that researchers increasingly examine CE implementation through integrated 
+approaches that combine operational efficiency, resource optimization, and sustainable value creation. 
+Furthermore, the dendrogram reveals significant linkages between technological and sustainability-oriented 
+Journal Pre-proof
+55 
+ 
+themes. The convergence of branches associated with AI and CE concepts suggests that these domains are no 
+longer evolving independently. Instead, the literature increasingly views AI as a critical enabler of circular 
+supply chain transformation through mechanisms such as real-time monitoring, predictive analytics, intelligent 
+resource allocation, waste reduction, and traceability enhancement. This convergence reflects the emergence 
+of a unified research agenda focused on leveraging advanced technologies to support sustainable development 
+outcomes. Notably, the hierarchical relationships also indicate the presence of several specialized subthemes 
+that contribute to the diversification of the field. These may include topics related to supply chain analytics, 
+sustainable logistics, UN-SDGs implementation, industrial symbiosis, digital platforms, and lifecycle 
+management. Although these themes occupy more focused positions within the conceptual structure, they 
+remain connected to the broader knowledge network and contribute to the continuous expansion of the field. 
+Collectively, through the results obtained from the Multiple Correspondence Analysis, it is demonstrated that 
+research pertaining to AI-enabled, data-driven supply chains has evolved into a highly interconnected and 
+multidisciplinary domain. The conceptual structure of this field is increasingly characterized by the integration 
+of technological innovation, CE strategies, and sustainability objectives. Through this intellectual 
+convergence, the importance AI as a strategic mechanism is underscored specifically, for the enhancement of 
+supply chain circularity, the improvement of resource efficiency, and the acceleration of progress toward the 
+achievement of the UN-SDGs 
+ 
+Fig. 28. Hierarchical clustering dendrogram of research themes derived from MCA factorial coordinates. 
+4.6.2. Factorial Map and Relational Configuration 
+To unveil the conceptual configurations and latent relational structures within the evaluated research domain, 
+a MCA was executed. Figure 29 illustrates the resulting two-dimensional conceptual structure map, which 
+projects high-frequency keywords into a geometric space based on their statistical co-occurrence proximities. 
+In Fig. 29, author keywords are represented by their coordinates on the first two MCA dimensions, with 
+Journal Pre-proof
+56 
+ 
+proximity indicating similarity in their patterns of occurrence across publications. The spatial topology is 
+dominated by a major thematic factor cluster, enclosed within the shaded geometric area, which captures the 
+core operational and technical pathways linking modern computational intelligence with industrial supply 
+networks. 
+The distribution of semantic nodes within Figure 29 highlights a clear hierarchical transition from basic data-
+capture infrastructure to advanced, predictive decision-making frameworks. Along the vertical axis, localized 
+clusters containing IoT (Internet of Things), digital transformation, design, and analytics form the operational 
+baseline of the network. This layout indicates that digital architectures and interconnected sensor ecosystems 
+serve as the fundamental data-gathering layer within supply chains. Moving toward the upper apex of the 
+geometric field, the conceptual focus shifts heavily toward high-level algorithmic implementations, explicitly 
+marked by the close grouping of machine learning, deep learning, classification, and prediction. This structure 
+demonstrates that contemporary scholarship is highly focused on feeding real-time operational data into 
+advanced neural networks to manage systemic complexities. 
+Furthermore, specialized algorithmic variants, such as random forest, occupy peripheral coordinates along the 
+horizontal dimension, indicating targeted, highly specific empirical applications within the literature such as 
+material tracking, reverse logistics forecasting, or lifecycle assessment. Ultimately, the multiple 
+correspondence analysis in Figure 29 mapping underscores that achieving the CE paradigms and UN-SDGs 
+envisioned in this field relies on shifting away from descriptive digital adoption toward predictive, 
+autonomous, and machine learning-driven supply network optimization. 
+Journal Pre-proof
+57 
+ 
+ 
+Fig. 29. Spatial relational configuration of intellectual domains derived via Multiple Correspondence Analysis (MCA). 
+To uncover the foundational knowledge structures of the compiled research front, a document citation network 
+analysis was performed using VOSviewer, as illustrated in Fig. 30 (a). In this visualization, each node 
+represents a key publication with a scale directly proportional to its total citation count, while the 
+interconnecting links represent citation relationships where denser configurations highlight critical intellectual 
+clusters. 
+As visualized in Fig. 30 (a), the intellectual landscape is organized into distinct, color-coded research streams. 
+The red cluster (upper right) is dominated by highly cited works such as Klerkx (2019) and Sharma (2020), 
+which establish the baseline theoretical frameworks for digital ecosystems and structural readiness. This 
+connects directly to the blue and green clusters (center), featuring key nodes like Rajput (2019), Wong (2020), 
+Jamwal (2021), and Kamble (2022), which drive the empirical discourse on utilizing digital architectures for 
+CE tracking and closed-loop material flows. Further expanding this technical integration, the olive-yellow 
+cluster (lower left), centered around Bag (2021), Rahman (2023), and Akhtar (2024), links AI capabilities with 
+supply chain resilience and UN-SDGs. Finally, the purple linear trajectory extending toward Chapi (2017) 
+illustrates the chronological development and ongoing expansion of algorithmic models applied to supply 
+chain optimization over time. Ultimately, the comprehensive citation network in Fig. 30 demonstrates a 
+structurally mature domain, wherein technical data-driven capabilities are synthesized to address complex CE 
+paradigms and global sustainability mandates. 
+Journal Pre-proof
+58 
+ 
+To trace the chronological migration and dynamic evolutionary path of the literature, an overlay visualization 
+was map-constructed via VOSviewer, as depicted in Fig. 30 (b). In this network topology, the node and link 
+distributions mirror the core structural coordinates of the citation map, but the color spectrum maps a temporal 
+gradient ranging from dark blue (earlier research nodes around 2020) to bright yellow (contemporary 
+contributions up to 2024 and beyond). 
+The temporal spectrum in Fig. 30 (b) uncovers a distinct conceptual shift over time. Earlier foundational 
+publications, such as Chapi (2017), Klerkx (2019), Rajput (2019), and Sharma (2020), are rendered in deep 
+blue and teal shades, indicating their role in establishing the initial theoretical baseline for supply chain 
+digitalization and operational architecture. Moving into the intermediate green bands (2021–2022), the 
+network transitions heavily toward dense empirical execution, characterized by works like Bag (2021), Jamwal 
+(2021), and Kamble (2022), which operationalize digital tracking technologies within complex logistics 
+networks. 
+Crucially, the outermost frontier of the network is dominated by a vibrant yellow hue, highlighting the most 
+recent scholarly nodes such as Rahman (2023), Akhtar (2024), Jin (2024), and Dhal (2025). This late-stage 
+cluster illustrates that contemporary research has rapidly transitioned away from basic digital adoption toward 
+advanced, data-driven frameworks specifically engineered for circular supply loops and sustainable, intelligent 
+alignment with UN SDG frameworks. 
+Journal Pre-proof
+59 
+ 
+ 
+Fig. 30. Scientific mapping via bibliographic coupling filtered by a 30-citation minimum threshold: (a) Thematic groupings and 
+interconnectivity, (b) Temporal dynamics of the published dataset 
+Beyond performance indicators and publication productivity, a deeper structural interpretation of these 
+bibliometric clusters reveals profound implications for supply chain analytics. Specifically, the convergence 
+of AI and circular supply chains underscores a transition toward advanced analytical capabilities and cognitive 
+decision support systems. Rather than operating as isolated descriptive tools, contemporary research indicates 
+that AI models are increasingly leveraged to optimize closed-loop network design and streamline complex 
+reverse logistics workflows. By embedding ML and data-driven algorithms into supply chain architecture, 
+organizations can dynamically handle uncertainties in product returns, remanufacturing schedules, and 
+material recovery. Consequently, the mapped intellectual core demonstrates that data-driven circular 
+Journal Pre-proof

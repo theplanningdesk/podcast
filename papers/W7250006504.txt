@@ -1,0 +1,2031 @@
+TITLE: Scheduling in front-end semiconductor manufacturing systems: A machine-learning aided systematic literature review
+AUTHORS: Roberto Rosario Corsini, António Costa, Leonardo Longo, Daniele Pagano, Andréa Matta, Sergio Fichera
+VENUE: Computers & Industrial Engineering (2026-12-09)
+DOI: https://doi.org/10.1016/j.cie.2026.112571
+LICENCE: cc-by
+LINK: https://doi.org/10.1016/j.cie.2026.112571
+
+Journal Pre-proof
+Scheduling in front-end semiconductor manufacturing systems: A
+machine-learning aided systematic literature review
+Roberto Rosario Corsini, Antonio Costa, Leonardo Longo,
+Daniele Pagano, Andrea Matta, Sergio Fichera
+PII: S0360-8352(26)00772-2
+DOI: https://doi.org/10.1016/j.cie.2026.112571
+Reference: CAIE 112571
+To appear in: Computers & Industrial Engineering
+Received date : 27 March 2026
+Revised date : 24 November 2026
+Accepted date : 1 December 2026
+Please cite this article as: R.R. Corsini, A. Costa, L. Longo et al., Scheduling in front-end
+semiconductor manufacturing systems: A machine-learning aided systematic literature review.
+Computers & Industrial Engineering (2026), doi: https://doi.org/10.1016/j.cie.2026.112571.
+This is a PDF of an article that has undergone enhancements after acceptance, such as the addition
+of a cover page and metadata, and formatting for readability. This version will undergo additional
+copyediting, typesetting and review before it is published in its final form. As such, this version is
+no longer the Accepted Manuscript, but it is not yet the definitive Version of Record; we are providing
+this early version to give early visibility of the article. Please note that Elsevier’s sharing policy for
+the Published Journal Article applies to this version, see: https://www.elsevier.com/about/policies-
+and-standards/sharing#4-published-journal-article. Please also note that, during the production pro-
+cess, errors may be discovered which could affect the content, and all legal disclaimers that apply to
+the journal pertain.
+© 2026 Published by Elsevier Ltd.
+Journal Pre-proof
+Journal Pre-proof
+Scheduling in front-end semiconductor manufacturing systems: a
+machine-learning aided systematic literature review
+Roberto Rosario Corsinia, Antonio Costaa, Leonardo Longob, Daniele Paganoc, Andrea Mattad, Sergio Ficheraa
+aDICAR Department, University of Catania, Catania, Italy,
+bDFA Department, University of Catania, Catania, Italy,
+cSTMicroelectronics, Catania, Italy,
+dDepartment of Mechanical Engineering, Politecnico di Milano, Milano, Italy,
+Abstract
+Semiconductor manufacturing is one of the fastest-growing industrial sectors, with front-end manufacturing plants
+processing thousands of wafers through hundreds of complex operations across different machines. Scheduling in
+such environment constitutes one of the most challenging optimization problems in industrial operations research due
+to intricate production constraints, re-entrant flows, and highly heterogeneous product mixes. This paper presents a
+systematic literature review on front-end semiconductor manufacturing scheduling problems. The paper selection pro-
+cess is supported by a novel machine learning-based screening procedure. 236 high-quality studies are gathered into
+a Semiconductor Scheduling Research Database (SSRD), selected from an initial record of 15,164 articles. Schedul-
+ing methods covered by the SSRD are examined from a twofold perspective: (i) fab-wide and (ii) work area levels.
+A critical synthesis of two decades of methodological evolution is provided, from traditional solution techniques to
+AI-driven scheduling approaches, highlighting key research gaps across both levels. Furthermore, a specific analy-
+sis, validated through direct interaction with semiconductor practitioners, explicitly highlights real industrial needs
+unaddressed by the literature so far, and outlines future research directions.
+Keywords: Semiconductor manufacturing systems, Scheduling, Dispatching, Machine learning, Metaheuristics
+Preprint submitted to Computers & Industrial Engineering October 15, 2026
+Title page with author details
+Journal Pre-proof
+Journal Pre-proof
+Scheduling in front-end semiconductor manufacturing systems: a
+machine-learning aided systematic literature review
+Abstract
+Semiconductor manufacturing is one of the fastest-growing industrial sectors, with front-end manufacturing plants
+processing thousands of wafers through hundreds of complex operations across different machines. Scheduling in
+such environment constitutes one of the most challenging optimization problems in industrial operations research due
+to intricate production constraints, re-entrant flows, and highly heterogeneous product mixes. This paper presents a
+systematic literature review on front-end semiconductor manufacturing scheduling problems. The paper selection pro-
+cess is supported by a novel machine learning-based screening procedure. 236 high-quality studies are gathered into
+a Semiconductor Scheduling Research Database (SSRD), selected from an initial record of 15,164 articles. Schedul-
+ing methods covered by the SSRD are examined from a twofold perspective: (i) fab-wide and (ii) work area levels.
+A critical synthesis of two decades of methodological evolution is provided, from traditional solution techniques to
+AI-driven scheduling approaches, highlighting key research gaps across both levels. Furthermore, a specific analy-
+sis, validated through direct interaction with semiconductor practitioners, explicitly highlights real industrial needs
+unaddressed by the literature so far, and outlines future research directions.
+Keywords: Semiconductor manufacturing systems, Scheduling, Dispatching, Machine learning, Metaheuristics
+1. Introduction
+1.1. Motivation of the paper
+Semiconductor Integrated Circuits (ICs), commonly known as chips, are the heart of modern technology, serving
+as essential components in numerous industries. The semiconductor industry produces more than 1,000 billion chips
+annually, supplying markets such as communications, personal computers, industrial, household and automotive ap-
+plications. As the reliance on advanced technologies increases day by day, global semiconductor demand continues to
+grow, also generating considerable profits. Recently, World Semiconductor Trade Statistics (WSTS) (2025) predicts
+an 8.5% market expansion in 2026, with revenue rising from US $700.9 billion to US $760.7 billion.
+On the other hand, semiconductor manufacturing plants, commonly referred to as ’wafer fab’, is extremely cap-
+ital intensive, as any increase of production capacity may require years and billions of dollars (Elaoud et al., 2024).
+In fact, the major wafer fabs all over the world hold hundreds of expensive machines, which execute hundreds of
+processing steps subject to numerous production constraints (Chen et al., 2023a). As the semiconductor industry ex-
+pands rapidly, production scheduling emerges as one of the most critical decision-making tasks, directly impacting fab
+productivity and delivery performance, especially in such high-volume and highly complex environments. Besides,
+deploying effective scheduling tools may represent a competitive leverage for semiconductor companies searching for
+Journal Pre-proof
+Journal Pre-proof
+manufacturing efficiency as well as larger market shares. In the last decades both academics and industrial stakehold-
+ers widely recognized the pivotal role of advanced scheduling methods in improving production performance. This
+paper provides a Systematic Literature Review (SLR) of scientific contributions regarding semiconductor scheduling
+and dispatching, with the aim of identifying research gaps and potential insights that can inspire future investigations
+and developments. For the sake of simplicity, from now on the term scheduling will refer to both scheduling and
+dispatching, even if the term dispatching will be explicitly used when necessary.
+1.2. Overview of front-end semiconductor manufacturing systems
+Semiconductor manufacturing consists of two phases: front-end and back-end. Front-end encompasses wafer
+fabrication, where hundreds of machines execute multiple processing steps to manufacture ICs. After fabrication, the
+semi-finished ICs go to the back-end for wafer probing, dicing (cutting into individual dies), assembly, packaging,
+and final testing (Geng et al., 2009). The present review focuses solely on front-end semiconductor manufacturing
+systems, which is more technologically complex, due to product re-entrant flows and multiple process constraints.
+The front-end is organized into several work areas, each one performing distinct operations. As illustrated in Figure
+1, these work areas can be categorized as follows (Mönch et al., 2012):
+1. Metalization: it consists of deposition processes, such as Physical Vapor Deposition (PVD) and Chemical
+Vapor Deposition (CVD), wherein thin metal films are deposited onto the wafer surface, forming layers essential
+for the functionality of semiconductors.
+2. Diffusion: it encompasses oxidation and diffusion operations in high temperature furnaces. Oxidation creates
+an oxide layer that serves to protect and electrically insulate the wafer surface, preventing contamination and
+ensuring the stability of the electrical properties. Diffusion introduces dopants into the wafers at high tempera-
+tures, which alter their electrical properties. The diffusion work area also includes a set of deposition operations
+requiring furnace equipment.
+3. Photolithography: it produces patterns on the wafer surface using ultraviolet lights. First, wafers are coated by
+a photoresist, i.e., a thin layer of photosensitive material. Then, stepper machines transfer pre-designed patterns
+from a photomask (denoted also as reticle) onto the photosensitive film via light exposure. Subsequently, the
+development process removes the exposed photoresist, revealing the desired pattern on the wafer surface.
+4. Etching: it removes materials from the wafer surface in regions not covered by the photoresist layer. Etching
+can be either wet or dry, depending on whether liquids or gases are used.
+5. Ion implantation: it accelerates and injects dopant ions into the wafer to modify its electrical properties in
+specific regions.
+2
+Journal Pre-proof
+Journal Pre-proof
+6. Planarization: it is also known as Chemical Mechanical Polishing (CMP), where the wafer surface is flattened
+and smoothed to ensure uniformity for subsequent processing steps
+Figure 1: Schematic representation of semiconductor manufacturing systems.
+These operations are repeated in sequence according to a specific recipe to transform raw wafers into fully func-
+tional ICs. The specific process recipe depends on the IC’s design and functionality. The vast diversity of prod-
+uct recipes, combined with hundreds of machines and numerous constraints (e.g., batching, downtime, sequence-
+dependent setups, and waiting-time limits), makes operations management and scheduling tasks in front-end semi-
+conductor manufacturing systems extraordinarily complex.
+1.3. Background, contributions and structure of the paper
+A preliminary analysis of the literature highlights two main research streams. The former, hereinafter denoted
+as ’fab-wide scheduling’, focuses on investigating the semiconductor scheduling problem over the entire production
+system, thus including all production stages. The latter, hereinafter denoted as ’work area scheduling’, focuses on
+one or more critical portions of the manufacturing system, often those classified as bottlenecks. In fact, inefficiencies
+in these stages may significantly impact the overall fab performance, so justifying the tendency to disregard any other
+work area.
+3
+Journal Pre-proof
+Journal Pre-proof
+In this context, cluster tools represent a key class of equipment widely adopted in etching and deposition. However,
+cluster tool scheduling is deliberately excluded from the scope of this review as it can be classified as an intra-tool
+problem. From a front-end system perspective, cluster tools represent a black box. Precisely, the internal cluster
+tool logic is entirely managed by the machine vendors, and neither visibility nor operational control over that logic is
+allowed to final users. Furthermore, the cluster tool scheduling problem is a methodologically mature topic, being the
+recent contributions focused on marginal variants of a problem largely resolved at the hardware level by equipment
+manufacturers. The present review instead addresses the system-level scheduling, where thousands of lots must be
+coordinated and processed across hundreds of machines in multiple work areas.
+The proposed review, which can be denoted as an ML-aided Systematic Literature Review (ML-SLR) on the
+Scheduling problem in Front-end Semiconductor Manufacturing Systems (SFSMS), aims at highlighting a series of
+research gaps and methodological insights capable of inspiring new research challenges. On the one hand, it reviews
+studies on individual work areas, highlighting practical implications and challenges to be faced. On the other hand,
+it deals with a broader discussion on the the fab-wide issue. Notably, we propose a review framework that makes
+full use of a data-driven collection of studies covering two decades of scientific research. To this end, three distinct
+automatic components are deployed, as follows. First, a specific tool developed in Python® language and denoted as
+Data Extraction Procedure (DEX) interacts with three bibliographic databases, namely Scopus®, Web of Science®,
+and IEEE Xplore®, to identify an initial group of studies concerning the topics under investigation. Subsequently, a
+classification algorithm combining Term Frequency-Inverse Document Frequency (TF-IDF) feature extraction with
+a Random Forest (RF) classifier, hereafter denoted as Machine Learning Ranking procedure (MLR), is employed
+to rank the studies identified by DEX. The MLR follows a human-in-the-loop active learning workflow, ensuring a
+more objective paper selection procedure. Finally, another Python® procedure called Hierarchical Filtering Procedure
+(HFP) filters the scientific contributions sorted by the MLR phase. For the sake of transparency and replicability,
+both Python procedures, i.e., DEX and HFP, are reported in Appendix A and Appendix B, respectively. After three-
+steps automatic procedures, a manual refinement of the obtained database, referred to as Manual Screening Procedure
+(MSP), is carried out to guarantee both consistency and validity of the review. These features make such review
+framework both methodologically robust and practically reusable for studies in production scheduling and even for
+other research topics. Notably, the proposed ML-SLR is designed to overcome the main limitations of conventional
+human-curated review processes, ensuring reproducibility, objectivity, and widespread coverage in the paper selection
+phase. Wang et al. (2020) demonstrate that human reviewers achieve an average error rate of 10.76% during abstract
+screening in systematic reviews, highlighting the subjectivity and risk of bias of manual selection processes. Hence,
+one of the main objectives of the proposed framework is to make the paper selection process as objective and accurate
+4
+Journal Pre-proof
+Journal Pre-proof
+as possible through the MLR procedure.
+Over the past two decades, several reviews examined the scheduling issue in semiconductor manufacturing. Gupta
+and Sivakumar (2006) are the first to provide a brief overview of scheduling techniques used in the semiconductor
+industry, while Sarin et al. (2011) review dispatching rules applied in wafer fabrication systems up to 2011. Mönch
+et al. (2011) offer a more comprehensive survey of the scheduling problems and solution techniques in semiconductor
+manufacturing, while Yugma et al. (2015) present a review focused on the integration between scheduling and Ad-
+vanced Process Control (APC) techniques. Recently, Vimala Rani and Mathirajan (2023) review the contributions on
+the deterministic scheduling of semiconductors through diffusion furnaces. Among them, the paper by Mönch et al.
+(2011) appears the most comprehensive review of scheduling challenges across various semiconductor working areas.
+It was published more than 15 years ago and significant developments and innovations have occurred since then, such
+as the advent of Artificial Intelligence (AI) techniques for solving both scheduling and dispatching issues. However,
+all the mentioned reviews look into the semiconductor scheduling problems from either a fab-wide or a single work
+area perspective, thus disregarding to bridge the two perspectives. Table 1 compares the present paper with the most
+relevant reviews on semiconductor manufacturing scheduling by seven dimensions: i) time period covered, ii) number
+of papers analyzed, iii) review scope, iv) treatment of Machine Learning (ML), Reinforcement Learning (RL) and
+AI-based methods, v) use of a systematic review protocol, vi) taxonomy proposed, and vii) industrial gap analysis.
+The comparison highlights several distinctive contributions of the present review paper:
+1. It is the only work to apply a rigorous ML-SLR systematic review protocol, guaranteeing reproducibility and
+minimizing bias in the paper selection process.
+2. It handles scheduling contributions pertaining at both the fab-wide level and individual work areas (namely
+diffusion, photolithography, etching, ion implantation, planarization, and metalization), thus offering a breadth
+of coverage never before achieved in any previous review.
+3. It is the first review in this domain to systematically analyze the adoption of ML, RL, and AI-based methods
+for semiconductor scheduling. This reflects the growing change in solution approaches documented in recent
+literature.
+4. Finally, it includes an explicit industrial gap analysis that maps research findings to open challenges in real
+semiconductor manufacturing environments, providing actionable directions for both academic researchers and
+practitioners.
+The structure of the paper is organized as follows. Section 2 details the review methodology. Section 3 presents
+the statistical analysis of the selected literature. Section 4 examines the work area scheduling approaches. Section
+5 discusses fab-wide scheduling. Section 6 outlines research gaps and future research directions. Section 7 provides
+5
+Journal Pre-proof
+Journal Pre-proof
+Table 1: Comparison of the present paper with previous reviews on semiconductor manufacturing scheduling.
+Reference Time period No. of papers Review ML, RL and Systematic Taxonomy Industrial gap
+covered analyzed scope AI treatment review protocol proposed analysis
+Gupta and Sivakumar (2006) 1975-2004 50 Scheduling techniques in
+semiconductor manufacturing (job
+shop focus)
+- - Sched. techn.
+classification
+-
+Mönch et al. (2011) 1988-2011 120 Scheduling in semiconductor
+manufacturing
+- - Graham notation -
+Sarin et al. (2011) 1967-2008 91 Dispatching rules in semiconductor
+manufacturing
+- - Disp. rules
+classification
+-
+Yugma et al. (2015) 1987-2013 49 Integration of semiconductor
+scheduling and process control
+- - - -
+Vimala Rani and Mathirajan (2023) 1991-2021 72 Scheduling in diffusion furnaces - Structured without protocol - -
+This article 2005-2026 236 Scheduling in front-end
+semiconductor manufacturing
+✓ ML-SLR Work-area and
+fab-wide
+✓
+concluding remarks. Finally, Appendix A and Appendix B hold DEX and HFP python codes, respectively, while
+Appendix C reports the list of acronyms used in the document.
+2. Review methodology
+This section describes the proposed ML-SLR framework to analyze the SFSMS problem. The framework ex-
+plicitly aligns with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines,
+structured into four stages, i.e., Identification, Screening, Eligibility, and Inclusion (Çolak and Keskin, 2026). Each
+stage corresponds to the four methodological steps, i.e., DEX, MLR, HFP, and MSP, as depicted by the PRISMA
+flow chart in Figure 2. To sum up, ML-SLR combines an ML ranking procedure with two complementary Python®
+procedures (DEX and HFP). Particularly, the MLR classification algorithm combines TF-IDF feature extraction with
+a RF classifier, embedded into ASReview, i.e., an open-source software for active-learning-based screening. At the
+end of the four-step procedure, the Semiconductor Scheduling Research Database (SSRD), which contains the most
+relevant contributions on SFSMS, is obtained. The following subsections describe in detail the aforementioned steps.
+2.1. Data Extraction Procedure (DEX)
+DEX is designed ad-hoc to automatically interact with three major bibliographic databases, namely Scopus®,
+Web of Science®, and IEEE Xplore®, through their respective Application-Programming Interfaces (APIs), to extract
+papers’ bibliographic data. For the sake of brevity, Appendix A reports the DEX code only for Scopus®, being similar
+the implementation for Web of Science® and IEEE Xplore®. The search is conducted by using the "title, abstract
+and keywords" field with two keyword groups: Group A - "scheduling", "dispatching" and "sequencing"; Group B -
+"semiconductor" and "wafer". These groups are merged into the following query: (“scheduling” OR “dispatching”
+OR “sequencing”) AND (“semiconductor” OR “wafer”), so that articles containing at least one keyword from Group
+A and one from Group B can be identified. For each contribution, the collected bibliographic metadata includes: i)
+6
+Journal Pre-proof
+Journal Pre-proof
+Figure 2: ML-SLR process represented by the PRISMA flowchart.
+title; ii) abstract; iii) publication year; iv) number of citations; v) language; vi) author names; vii) document type (e.g.,
+article, conference paper, book chapter); viii) journal/conference title; ix) keywords; x) open-access status; xi) author
+7
+Journal Pre-proof
+Journal Pre-proof
+affiliations by country. Journal quartile information was manually added, as it is not available through the APIs. The
+search, executed on June 8, 2026, yielded 15,164 records overall across the three databases (Scopus®: 4,732; Web of
+Science®: 7,413; IEEE Xplore®: 3,019). After removing within-database duplicates (153 records) and cross-database
+duplicates (4,414 records), the initial SSRD reduces to 10,597 articles.
+2.2. ML-Based Ranking Procedure (MLR)
+The large size of the initial SSRD would make any manual screening task excessively time-consuming. To stream-
+line the selection process, a classification algorithm combining TF-IDF feature extraction with an RF classifier, em-
+bedded in ASReview LAB (version 3.0.7), was employed to rank articles based on their titles and abstracts. The RF
+classifier algorithm works through a dataset including papers already labeled as either ’relevant’ or ’not relevant’.
+As for the ’relevant’ papers, both a backward and forward snowballing procedure was applied (Neufeld et al., 2023;
+Wohlin et al., 2022). This process led to the identification of 83 ’relevant’ articles. As for the ’not relevant’ papers, a
+set of 1,486 out-of-scope papers were identified in the SSRD by means of a keyword selection method; briefly, papers
+whose title or abstract contain at least one among the terms ’medical’, ’DNA’, ’tumor’, ’cancer’, ’back end’, ’final
+test’, ’packaging’, ’cluster tool’, or ’burn-in’ were labeled as ’not relevant’. Finally, a random check on these papers
+confirmed that none of them was qualified for being included in the final SSRD, confirming a negligible risk of false
+negatives.
+The trained classifier was used to rank the remaining 10, 597− 83− 1, 486 = 9, 028 unlabeled articles according
+to an iterative human interaction, as follows. At each iteration, the classifier offers an unlabeled article to the human
+reviewer, who labels it as ’relevant’ or ’not relevant’. Then, the classifier is trained again on the updated dataset
+to rank the remaining articles for the next iteration. The screening task stops once a number of articles (212 items
+corresponding to 2% of 10,597 initial records) are consecutively identified as ’not relevant’ by the human reviewer.
+Precisely, the screening was concluded after having reviewed 2,918 articles, 1,344 of which labeled as ’relevant’. As
+a result, the MLR phase yielded 83 + 1, 344 = 1, 427 papers to be used for the subsequent HFP phase.
+The screening burden reduction equal to 68% (i.e., the ratio between the unlabeled articles, i.e., 9,028 - 2,918, over
+the entire set of articles, i.e., 9,028) confirms the efficacy of the proposed MLR procedure. It also reveals an estimated
+time saving for review equal about to 15 working days, according to the ASReview statistics. A set of plots allow
+further infering on the MLR results. Figure 3 reports the number of consecutive ’not relevant’ articles encountered,
+i.e., waves, until the stopping threshold (dashed line) is achieved. It can be noted that the waves grow in amplitude as
+screening advances until the threshold is reached. Figure 4-a shows the recall function, i.e., the cumulative number
+of relevant articles identified against the number of screened records, compared with the recall curve expected under
+a random screening order. The figure shows that the recall curve reaches convergence before the stopping point.
+8
+Journal Pre-proof
+Journal Pre-proof
+Figure 4-b depicts the density function, i.e., the number of relevant articles found within each consecutive block of
+10 screened records. It displays a clear decreasing trend from a density of 7-10 relevant articles in the early screened
+blocks to 0 at the final stage. In conclusion, these plots prove that the MLR screening process reached the convergence
+with a negligible risk of ignoring relevant articles.
+Figure 3: Number of consecutive ’not relevant’ articles encountered during MLR.
+Figure 4: a) Recall function, i.e., the cumulative number of relevant articles identified during MLR (solid line), compared with the expected recall
+under random screening order (yellow diagonal line), b) Density function, i.e., the number of relevant articles identified within each consecutive
+block of 10 screened records.
+To validate the selected MLR configuration, a twofold analysis was carried out. First, a sensitivity check on
+the stopping threshold was performed by setting it to 5%, corresponding to 520 consecutive ’not relevant’ articles
+detected. Despite the greater threshold, the number of relevant articles identified remained unchanged (1,344 vs. 1,344
+articles) but a bigger effort in terms of article evaluations was necessary (3,226 vs 2,918 articles by 2% threshold).
+Notably, even a threshold at 2% makes negligible the risk of missing any relevant contribution. Then, an alternative
+classifier, namely a Support Vector Machine (SVM), was tested under the same conditions (i.e., TF-IDF feature
+extractor and 2% stopping threshold). The SVM algorithm allowed reaching the stopping criterion earlier, precisely
+9
+Journal Pre-proof
+Journal Pre-proof
+after screening 2,222 records, but identified a smaller number of relevant articles (954 vs 1,344 by RF), thus revealing
+both effectiveness and reliability of the chosen RF classification algorithm.
+2.3. Hierarchical Filtering Procedure (HFP) and Manual Screening Procedure (MSP)
+The scope of the HFP procedure is to further screen the updated SSRD by filtering it through the following
+criteria: i) only peer-reviewed journal articles and conference papers; ii) journal articles published in Q1 or Q2
+journals; iii) journal articles published within the last 10 years (from 2015 onward) or older articles (from 2005
+onward) with more than 50 citations; iv) conference papers published within the last 5 years (from 2020 onward)
+or older conference papers (from 2005 onward) with more than 20 citations; v) Gold Open Access journal articles
+published in Q1 journals; vi) only English-language papers included. The filtering criteria adopted in the HFP are
+consistent with those commonly employed in systematic literature reviews (see e.g., Glock and Grosse, 2021; Çolak
+and Keskin, 2026). The Python code of HFP is available in Appendix B. The rationale behind criteria (iii) and (iv)
+falls into the Citation Score (CS) indicator introduced by Glock and Grosse (2021), calculated as follows:
+CS = Citations max{current year− publication year; 1} (1)
+Figure 5: Citation score distribution for (a) conference papers and (b) journal articles. Marker size and color intensity indicate CS magnitude.
+Red-shaded regions refer to papers excluded by HFP on the basis of publication year and citation thresholds.
+Figure 5 shows the distribution of conference papers (Figure 5-a) and journal articles (Figure 5-b) by publication
+year (x-axis) and number of citations (y-logarithmic axis). The CS magnitude for each document is represented by
+both the size and color intensity of the markers: larger and darker circles indicate higher CS values. Each plot is
+divided into six regions by using two vertical reference lines (set at 2005 and 2020 for conference papers, and 2005
+and 2015 for journal articles), and one horizontal reference line (set at 20 citations for conference papers and 50
+10
+Journal Pre-proof
+Journal Pre-proof
+citations for journal articles). Assuming that older low-cited contributions likely had a weaker impact on the field,
+documents whose CS falls within the red-shaded quadrants in Figures 5-a and 5-b are excluded from the SSRD. Such
+a filter allows giving a higher priority to recent publications and even to old papers that have proven to be relevant
+over the time. HFP allowed reducing the SSRD size to 422 articles.
+Finally, one of the co-authors was in charge for a manual quality check (MSP) on the residual SSRD, being a
+second co-author involved only in case of uncertain evaluation. During this stage, n = 186 papers were excluded
+according to the following criteria: (i) papers focusing solely on Automated Material Handling System (AMHS),
+which disregard any wafer lot scheduling issue (n = 5); (ii) back-end manufacturing issues (n = 25); (iii) cluster tool
+scheduling papers (n = 10); (iv) duplicate entries not removed in previous steps (n = 7); (v) metrology-related papers
+(n = 1); (vi) papers for which no PDF could be retrieved (n = 14); (vii) not eligible papers (n = 23), i.e., papers
+not satisfying the HFP eligibility criteria (e.g., Green/Gold Open Access misclassified papers, or papers classified
+as research articles but actually review papers); (viii) out-of-topic papers, i.e., not related for SFSMS (n = 95); (ix)
+production planning and control papers (n = 6). As a result, the final SSRD reduces to 236 items. Figure 6 shows
+the temporal distribution and the CS magnitude of conference papers (Figure 6-a) and journal articles (Figure 6-b)
+selected through MSP. For the sake of reproducibility, the ASReview project file as well as the outputs from the
+different ML-SLR steps are available in Excel® format as supplementary material of this publication.
+Figure 6: Citation score distribution after MSP for (a) conference papers and (b) journal articles. Marker size and color intensity indicate CS
+magnitude.
+3. A quantitative analysis of SSRD
+The final SSRD is analyzed to obtain a quantitative overview of the research activity on the SFSMS topic. Figure
+7 presents the most-cited papers in the SSRD. For each contribution, the number of citations is displayed on the left
+y-axis (bars), while CS (dashed line) is measured on the right y-axis . The study by Waschneck et al. (2018b) exhibits
+11
+Journal Pre-proof
+Journal Pre-proof
+both the highest citation indicator (347 citations) and the highest CS (43.38). Interestingly, this work is among the
+first to successfully apply the Deep Q-Network (DQN) algorithm to the fab-wide dispatching problem. Lu et al.
+(2024) stands out for the second-highest CS value (39), reflecting a remarkable citation grow since its publication in
+2024. The authors propose a Double Deep Q-Network (DDQN) framework to address the dynamic flexible job shop
+scheduling problem, explicitly accounting for the management of urgent jobs.
+Figure 7: Most cited papers based on citation count and citation score.
+Figure 8 identifies the peer-reviewed journals with the highest number of publications in the SSRD. IEEE Trans-
+actions on Semiconductor Manufacturing, International Journal of Production Research, Computers & Industrial
+Engineering, and Computers and Operations Research are the leading journals, with a contribution of 22, 18, 16 and
+14 articles, respectively.
+Figure 9 identifies the most prolific authors in the SSRD. The x-axis lists the authors’ names, while the y-axis
+indicates the total number of publications. The graph distinguishes journal articles (blue bars) from conference pa-
+pers (orange bars). Lars Mönch (FernUniversität in Hagen, Hagen, Germany) and Jie Zhang (Donghua University,
+Shanghai, China) are the most prolific authors, with 21 and 13 publications, respectively. They are widely recognized
+as leading experts in the field, who investigate both fab-wide and individual work area SFSMS problems.
+Figure 10 presents a world map illustrating the geographical distribution of publications based on the authors’ af-
+filiation. United States, China, Taiwan, and Europe emerge as the most prolific countries. As expected, the geographic
+distribution of publications closely mirrors the global concentration of semiconductor manufacturing facilities.
+12
+Journal Pre-proof
+Journal Pre-proof
+Figure 8: Journals with the highest number of publications.
+Figure 9: Authors with the highest number of publications in SFSMS.
+Figure 11 depicts a heat map illustrating the frequency of keywords in the SSRD over time. The analysis reveals a
+significant focus on "Semiconductor manufacturing" and "Scheduling", with an intensified activity from 2021 onward.
+As expected, "Reinforcement learning" and "Deep reinforcement learning" topics gained a higher visibility only in
+recent years, reflecting a growing interest in solving SFSMS problems through advanced AI-driven approaches.
+13
+Journal Pre-proof
+Journal Pre-proof
+Figure 10: Geographical distribution of author affiliations.
+Figure 11: Time distribution of keywords in the SSRD.
+14
+Journal Pre-proof
+Journal Pre-proof
+The following sections illustrate the evolution of research in semiconductor scheduling, from heuristics to AI-
+driven approaches, at both work area (Section 4) and fab-wide (Section 5) levels. Despite the massive literature,
+several methodological and industrial gaps still emerge, which open avenues for future remarks and investigations
+(Section 6).
+4. Work area scheduling
+This section reviews the literature on diffusion, photolithography, and other work areas. The reviewed contribu-
+tions are systematically analyzed according to the following criteria: modeling approaches, performance indicators,
+and solution methodologies. The review is supported by Tables 2, 3, and 4, as well as Figures 13 and 15. For each
+subsection, the tables draw a chronological list of studies contained in the SSRD, which in turns are classified in
+terms of: i)α|β|ϵ notation (Graham et al., 1979); and ii) solution approach (i.e., Mathematical Programming (MP),
+Heuristics (HEUR), Metaheuristics (MHEUR), and ML algorithms). On the other hand, the figures present a set of
+heat maps that aim at further assisting the review process through the same classification criteria. Under the perfor-
+mance indicators perspective, they were grouped into six categories, largely used throughout the remainder of the
+paper: i) due-date or TimeLiness measures (TL); ii) Energy-Aware objectives (EA), which imply energy consumption
+aspects; iii) THroughput-related indicators (TH); iv) TurnAround-related indicators (TA), i.e., time related measures,
+such as total flow time or makespan; v) Machine-Related objectives (MR), e.g., usage and efficiency of the equipment;
+and vi) Production-Loss indicators (PL), which quantify losses due to scraps and reworks.
+4.1. Diffusion work area
+Scheduling problem in diffusion is particularly challenging due to long processing times and numerous production
+constraints. The diffusion work area is typically modeled as a two-stage (s = 1,..., S| S = 2) manufacturing system
+with a cleaning stage (s = 1), in which impurities are removed from the wafer surface by cleaning tools, and a diffusion
+stage (s = 2), where diffusion, oxidation, and a series of deposition operations are performed in high-temperature
+furnaces (see Figure 12). Each stage s consists of Ms unrelated parallel machines (ms = 1,..., Ms), through which
+N wafer lots, also referred to as jobs ( j = 1,..., N), must be processed. In the cleaning and diffusion stages, these
+machines operate as p-batching machines, meaning that each machine can process a batch of jobs simultaneously. As
+a result, all jobs assigned to the same batch share the same starting time, processing time, and completion time. The
+batch starting time is determined by both machine availability and the maximum release time among the jobs in the
+batch. Each lot consists of a set of wafers processed together through the diffusion work area. The number of wafers
+in a lot, defined as the job size js j, may vary depending on production requirements and quality-testing activities.
+15
+Journal Pre-proof
+Journal Pre-proof
+Each job j entails a specific recipe π j indicating the types of operation os to be subjected to, and the corresponding
+processing time pos(π j). Based on the product recipeπ j, some jobs may require only one operation in a single stage or
+consecutive furnace operations at stage s = 2, thereby inducing a re-entrant flow in the diffusion stage. Lots assigned
+to the same batch b (b = 1,..., B) must satisfy compatibility requirements (the so-called incompatibility constraint,
+incomp). Furthermore, each batch is subject to capacity restrictions, usually expressed through a maximum batch size
+Bmax and, in some cases, a minimum batch size Bmin. In addition, each operation can only be executed on a restricted
+subset of eligible machines, Mos ⊆ Ms. Since job availability depends on their completion time in other work areas,
+non-zero release dates (r j > 0) must be considered. Waiting time constraints (also referred to as maximum time lags,
+timelinks, Queue Window, or Q-time constraints) between cleaning and furnace operations (QWCD) and between two
+consecutive furnace operations (QWDD) must be satisfied to meet the required quality standards. If the waiting time
+of a job exceeds QWCD, it must be reworked at the cleaning stage. Conversely, if a job violates QWDD, it must be
+scrapped. In some studies, additional constraints and operational features are taken into account. These include setup
+times (s j), transportation times (t j) (also referred to as minimum time lags) between consecutive operations, batch
+pre-loading (preload) policies in diffusion furnaces, and machine unavailability due to maintenance activities. When
+pre-loading is allowed, a batch can be loaded before the completion of the previous one and processed immediately
+once the furnace becomes available. In this case, pre-loaded batches are exempted from QWCD and QWDD constraints.
+Figure 12: Schematic representation of the diffusion work area.
+16
+Journal Pre-proof
+Journal Pre-proof
+Table 2: Review of works related to the scheduling problem in diffusion work area.
+Methodology
+Authors and Years Problem definition MP HEUR MHEUR ML
+Diffusion work area
+Mönch et al. (2005) Pm | pbatch, incomp, r j | Tw - BATC, DTH GA -
+Perez et al. (2005) 1| pbatch, incomp| Tw DP EDD, ATC, DH - -
+Bixby et al. (2006) FJ| pbatch, incomp, M j, unavail, s j, QW| T H, CT MIP, CP - - -
+Mönch et al. (2006) Pm | pbatch, incomp, r j | Tw - BATC - SL
+Chien and Chen (2007a) FJ| pbatch, incomp, r j, unavail, QW| Cmax MIP - GA -
+Klemmt et al. (2008) Pm | pbatch, incomp, r j, M j, QW, unavail| Cmax, CT MIP - GA -
+Klemmt et al. (2009) Rm | pbatch, incomp, r j, M j | Tw MIP BATC VNS -
+Yurtsever et al. (2009) FJ| pbatch, incomp, QW| Cw MIP H - -
+Chiang et al. (2010) Pm | pbatch, incomp, r j | Tw - - GA -
+Kim et al. (2010) Pm | pbatch, incomp, r j, s j | T - PRA - -
+Yugma et al. (2012) FJ| pbatch, incomp, M j, unavail, s j, QW, t j | NM, X, BC MIP PRIA-PBIA, RIA-PBIA SA -
+Bilyk et al. (2014) Pm | pbatch, incomp, r j, prec| Tw MIP BATC VNS, GRASP -
+Jia et al. (2015) RRm | pbatch, incomp, r j | Tw MIP CH - -
+Ham et al. (2017) Pm | pbatch, incomp, r j, js j | CTw MIP, CP - - -
+Jia et al. (2017) RFF| pbatch, incomp, r j, QW| CT, T H, MU - PBH - -
+Knopp et al. (2017) FJ| pbatch, incomp, r j, M j, s j | Cw - - SA + GRASP -
+Kao et al. (2018) Rm | pbatch, incomp, M j, unavail| NM, EHI MIP - - -
+Mönch and Roob (2018) Pm | pbatch, incomp| Tw - - MH -
+Tan et al. (2018) FF| pbatch, incomp, r j | Tw MIP BATC, BWEDD VNS -
+Cao et al. (2020) Pm | pbatch, incomp, r j | Tw - - SSOS SL + RL
+Rocholl et al. (2020) Pm | pbatch, incomp, r j, js j | ND(Tw, EC) MIP - NSGA-II -
+Vimala Rani and Mathirajan (2020) 1| pbatch, incomp, r j | Tw, OT D, E, Lmax MIP ATC, BATC - -
+Elaoud et al. (2021) FJ| pbatch, incomp, js j, QW, unavail| BC, QTV, CT MIP CH - -
+Rocholl and Mönch (2021b) Pm | pbatch, incomp, r j | ND(Tw, EC) - - NSGA-II -
+Rocholl et al. (2022) 1| pbatch, incomp, r j | E(Tw) - - GA -
+Schorn and Mönch (2022) 1| pbatch, incomp|λ· Tw + (1−λ)· EC - BATC-DTH GP -
+Tamssaouet et al. (2022) FJ| pbatch, incomp, r j, M j, unavail, s j, js j, t j | ND(WFF, WNM, BC, TS I) - - SA + GRASP -
+Zhong et al. (2022) FJ| pbatch, incomp, r j, M j | E(F) - SRWT HS -
+Wu et al. (2022) FJ| pbatch, incomp, r j, M j, unavail, QW, js j | WNM DP - GA -
+Chen et al. (2023a) FJ| pbatch, incomp, r j, M j | CT - - GA -
+Schorn and Mönch (2023) Pm | pbatch, incomp, r j |λ· Tw + (1−λ)· EC - ATC, BATC, BATC-DTH GP -
+Corsini et al. (2024) RFF| pbatch, incomp, r j, M j, QW, preload| Tw - H - -
+Tun and Tee (2024) Pm | pbatch, incomp, QW| QTV, BC H - -
+Elaoud et al. (2024) FJ| pbatch, incomp, unavail, M j, QW| NM, QTV, BC, CT MIP CH - -
+Corsini et al. (2025a) RFF| pbatch, incomp, r j, M j, QW, preload| F - - HS -
+Immordino et al. (2025b) RRm | pbatch, incomp, r j, M j |λ1 · T +λ2 · NM +λ3 · BC +λ4 · FF - - - DRL
+Huertas and Van Hentenryck (2025) Pm | pbatch, incomp, r j, js j | Cmax, CTw CP - - -
+Liu et al. (2025) FF| pbatch, incomp, js j | ND(Cmax, EC) MIP - AMOEA/D RL
+Xiang et al. (2025a) RPm | pbatch, incomp, r j, s j | F - - - DRL + Gen-AI + SL
+Xiang et al. (2025b) RPm | pbatch, incomp, r j, s j | F - - - DRL + Gen-AI + SL
+Zhang et al. (2025c) Pm | pbatch, incomp, r j, s j | ND(T, EC) - - NSGA-II DRL + SL
+Schorn and Mönch (2026) FF| pbatch, incomp, r j, QW|λ· Tw + (1−λ)· EC MIP BATC GP -
+Xiang et al. (2026) RPm | pbatch, r j | F, MU MIP - - DRL + Gen-AI
+Zhong (2026) FJ| pbatch, incomp, r j, M j | E(CT) - LAW-NQ GA -
+Cleaning operations
+Pang et al. (2018) 1| r j, unvail| ND(Tw, C) MIP, DP - SSA -
+Tsai et al. (2020) Rm | unvail| Cmax MIP - PSO -
+Yee et al. (2021) FJ| pbatch, incomp, r j, M j, QW| CT, NM, QTV, MU - H - -
+Han et al. (2024) FJ| pbatch, prec, aux| Cmax - - - SL
+1 = Single Machine, AMOEA/D = Adaptive Knowledge-based Multi-Objective Evolutionary Algorithm, ATC = Apparent Tardiness Cost, BATC = Batch ATC, BATC-
+DTH = BATC-Decision Theory HEUR, BC = Batching Coefficient, BWEDD = Weighted Earliest Due Date with full Batch policy, CH = Constructive Heuristic, Cmax
+= Makespan, CT = Cycle Time, Cw = Weighted Completion time, DH = Decomposition HEUR, DP = Dynamic Programming, DRL = Deep Reinforcement Learning,
+DTH = Decision Theory HEUR E = Expected value, E = Earliness, EC = Energy Consumption, EHI = Equipment Health Indicator, F = Average Flow time, FF =
+Flexible Flow Shop, FJ = Flexible Job Shop, GA = Genetic Algorithm, Gen-AI = Generative AI, GP = Genetic Programming, GRASP = Greedy Randomized Adaptive
+Search Procedure, H = HEUR, HS = Harmony Search, incomp = Incompatible job families, js j = Job size, λ = Weight for bi-criterial function, LAW-NQ = Least
+Average Workload in the Next Queue, Lmax = Maximum Lateness, MIP = Mixed Integer Programming, M j = Machine Eligibility, MH = Matheuristic algorithm, ND =
+Non-Dominated solutions, NM = Number of Moves, NSGA-II = Non-dominated Sorting Genetic Algorithm II-type, OT D = On-Time Delivery, pbatch = p-batching,
+PBH = Pull-Based HEUR, Pm = Identical Parallel Machines, PRA = Priority-Rule based Algorithm, prec = Precedence constraint, preload = Preloading operations,
+PRIA-PBIA = Priority-rule-Based Insertion, PSO = Particle Swarm Optimization, QTV = Q-time Violation, QW = Q-time Window, RIA-PBIA = Random Iterative
+Algorithm by Priority-rule-Based Insertion, RFF = Flexible Flow Shop with Re-entrant flow, r j = non-zero Release times, RL = Reinforcement Learning, RPm =
+Identical Parallel Machines with Re-entrant flow, RRm = Unrelated Parallel Machines with Re-entrant flow, SA = Simulated Annealing, SL = Supervised Learning, s j
+= Setup time, SRWT = Shortest Remaining Waiting Time, SSA = Scatter Simulated Annealing, SSOS = Surrogate-assisted Symbiotic Organisms Search algorithm, T
+= Tardiness, t j = Job Transportation Time, TS I = Target Satisfaction Indicator, Tw = Weighted Tardiness, unavail = Machines’ unavailability periods, VNS = Variable
+Neighborhood Search, WFF = Weighted Flow Factor, WNM = Weighted Number of Moves, X = X-factor indicator.
+Modeling approaches
+This section examines how the diffusion scheduling problem is formulated, as the modeling choices may signif-
+icantly affect both the solution space and the industrial relevance of the solutions obtained. The reviewed studies
+17
+Journal Pre-proof
+Journal Pre-proof
+Figure 13: Heat map analysis for the scheduling problem in the diffusion work area. a) Layout-Constraints; b) Layout-Objective function; c)
+Layout-Methodology; d) Objective function-Methodology. Acronyms are defined in previous sections of the paper, in Table 2 or in Appendix C.
+primarily differ in two apsects: i) production layout and ii) production constraints. Figure 13-a summarizes the fre-
+quency of the different layout-constraint combinations considered in the literature, while Table 2 reports the Graham
+notation for each paper related to the diffusion work area.
+Especially in earlier publications, the literature modeled the diffusion work area as identical (Pm) or unrelated
+(Rm) parallel-machine systems, though such layout structures are not able to faithfully capture the dynamics of this
+complex manufacturing stage. To bridge this gap, flow-shop (FF) and job-shop (FJ) layouts are formulated when the
+cleaning and diffusion stages, or consecutive furnace operations, need to be jointly modeled. These layouts provide
+a faithful representation of the actual production dynamics, though they introduce a higher level of complexity that
+inevitably affects both the computational tractability and the design of the solution methods. FF layout is adopted
+18
+Journal Pre-proof
+Journal Pre-proof
+when all jobs follow the same sequence of stages (see e.g., Tan et al., 2018; Corsini et al., 2024; Schorn and Mönch,
+2026). On the other hand, FJ provides the most realistic representation of the diffusion area, since the route of each
+lot is determined by its recipe (see e.g., Yugma et al., 2012; Knopp et al., 2017; Tamssaouet et al., 2022; Chen et al.,
+2023a; Zhong, 2026). Nevertheless, even in studies adopting an FJ layout, the interaction between cleaning and
+diffusion is often neglected. Only a limited number of contributions jointly model the two stages (Yugma et al., 2012;
+Knopp et al., 2017; Corsini et al., 2025a; Chen et al., 2023a), while most studies focus solely on furnace operations.
+As a result, the impact of cleaning decisions on batch formation and Q-time compliance is rarely investigated.
+The re-entrant nature of the diffusion area is explicitly modeled in several problem formulations. Two different
+types of re-entrant flow can be identified. The first is an inter-area re-entrant flow, where a job returns to the diffusion
+area after being processed in other work areas (see e.g., Zhong et al., 2022; Xiang et al., 2025b; Immordino et al.,
+2025b). This representation is the most consistent with industrial practice, since the route followed by each lot is
+determined by its product recipe and may require multiple rounds of processing at the diffusion area. The second is
+an intra-area re-entrant flow, that is when a job undergoes consecutive furnace operations (see e.g., Jia et al., 2015;
+Chen et al., 2023a; Corsini et al., 2025a). A separate group of four studies focuses purely on the cleaning stage (Pang
+et al., 2018; Tsai et al., 2020; Yee et al., 2021; Han et al., 2024).
+The main production constraints considered in the literature are reported in Table 2. Their formulation and model-
+ing assumptions are discussed in the following lines. The incompatibility constraint is defined according to different
+criteria. Most contributions group jobs by recipe or family and assume recipe-dependent processing times (e.g.,
+Mönch et al., 2005; Tan et al., 2018; Schorn and Mönch, 2023). In some studies, families are explicitly defined as
+sets of jobs sharing the same recipe (see e.g., Chiang et al., 2010; Tamssaouet et al., 2022), while others leave this
+correspondence implicit (see e.g., Schorn and Mönch, 2023; Zhang et al., 2025c). Moreover, Corsini et al. (2025a)
+define compatibility at the operation level, with processing times depending on both operation type and machine,
+while Chen et al. (2023a) relate compatibility to the sequence of operations required within the diffusion area. It is
+worth noting that the same operation may appear in different recipes (Tamssaouet et al., 2022). Therefore, based on
+the machine technology, recipe-based compatibility constraints may restrict the set of feasible batching decisions. At
+the same time, this modeling choice may simplify decisions on downstream operations, since lots sharing the same
+recipe follow the same route through the fab.
+Besides compatibility requirements, batch capacities and machine eligibility constraints are also modeled in dif-
+ferent ways. In most studies, the maximum batch size is machine-dependent (e.g., Yugma et al., 2012; Tamssaouet
+et al., 2022; Corsini et al., 2025a), while other studies assume a common capacity for all machines (e.g., Rocholl et al.,
+2020; Schorn and Mönch, 2023; Xiang et al., 2025b). Other contributions relate the batch size to the recipe (Knopp
+19
+Journal Pre-proof
+Journal Pre-proof
+et al., 2017; Huertas and Van Hentenryck, 2025), the specific stage (Tan et al., 2018; Schorn and Mönch, 2026), or
+specific machine groups (Zhong et al., 2022; Chen et al., 2023a; Zhong, 2026). By contrast, the minimum batch size
+receives considerably less attention and is included in only a few studies (Jia et al., 2015; Kao et al., 2018; Corsini
+et al., 2024, 2025a). Nevertheless, this constraint may be relevant in practice, as it prevents the formation of batches
+with few wafer lots that would reduce furnace utilization.
+The machine eligibility constraint (M j) is considered in only 15 of the 44 reviewed studies (Figure 13-a). Some
+studies define the set of machines available for each job (Klemmt et al., 2009), whereas others associate jobs with
+specific machine groups (Zhong, 2026; Chen et al., 2023a). A third group of contributions links machine eligibility
+to the product recipe (e.g., Yugma et al., 2012; Tamssaouet et al., 2022; Corsini et al., 2025a). Conversely, the rest of
+reviewed contributions (i.e., 29 out of 44) totally disregard any eligibility restriction, thus ignoring the technological
+differences in the furnace capacity, typical of real-world semiconductor fabs.
+Maintenance-related aspects are rarely integrated into the scheduling decision. Chien and Chen (2007a) claim that
+furnaces must periodically undergo maintenance to remove process residues, and Kao et al. (2018) embed an Equip-
+ment Health Indicator (EHI) into the scheduling model as machine degradation may lead to non-conforming wafers.
+Beyond these isolated contributions, most studies simply treat machines as unavailable during fixed maintenance win-
+dows. Hence, integrating equipment condition and product quality related issues with the scheduling decisions still
+remains largely unexplored.
+The Q-time constraint (QW) is one of the most critical restrictions in the diffusion scheduling, since its violation
+may result in rework or scrap, which negatively affects the production yield. Despite its practical importance, only 13
+out of 44 reviewed studies explicitly deal with this constraint. Some of them handle Q-time limits as hard feasibility
+constraints (e.g., Wu et al., 2022), while others make use of penalty terms in the objective function (Schorn and Mönch,
+2026). A few studies explicitly capture the physical consequences of Q-time violations, including the distinction
+between rework and scrap into the performance evaluation (Elaoud et al., 2021, 2024). Such a modeling choice
+provides a more realistic representation, closer to the industrial practice. Reworks and scraps play a key role in terms
+of yield and profit of semiconductor fabs, so they never should be missing in any problem formulation. Certainly, the
+limited attention to Q-time restriction represents one of the main gaps in the diffusion scheduling literature.
+Additional constraints, including sequence-dependent setup times (s j), batch pre-loading (preload), and job trans-
+portation times (t j), received a little attention from scholars. Sequence dependent setup times are often associated with
+a change of recipe/operation (Knopp et al., 2017; Tamssaouet et al., 2022; Zhang et al., 2025c; Xiang et al., 2025b,
+2026), while some studies assume them to be negligible because of eligibility restrictions (e.g., Chen et al., 2023a).
+Only two studies deal with batch pre-loading (preload) (Corsini et al., 2024, 2025a). Figure 13-a reveals as the
+20
+Journal Pre-proof
+Journal Pre-proof
+batch pre-loading constraint has never been formulated under an FJ layout. Likewise, only two contributions handle
+job transportation times (t j), namely Yugma et al. (2012) and Tamssaouet et al. (2022), both of them adopting the
+minimum time lag method.
+Performance indicators
+The objective functions appearing in the diffusion scheduling literature cover all six categories introduced at the
+beginning of this section. Table 2 and Figure 13-b provide an overview of their distribution across different layouts.
+TL are the most frequent objectives, with Total Weighted Tardiness (Tw) and Total Tardiness (T) used in the
+majority of contributions (see e.g., Mönch et al., 2005; Chiang et al., 2010; Bilyk et al., 2014; Tan et al., 2018;
+Cao et al., 2020; Zhang et al., 2025c). Among these, Vimala Rani and Mathirajan (2020) incorporate additional
+TL indicators, including the On-Time Delivery Rate (OT D), the Earliness (E) and the Maximum Lateness (Lmax).
+However, as shown by Figure 13-b, no study based on a FJ layout with industrial instances investigate any TL
+indicator, as estimating any lot relative due date referred to an intermediate manufacturing stage is a tricky task.
+However, Tan et al. (2018) propose a way to compute lot relative due dates for a 2-stage flow shop diffusion scheduling
+problem with theoretical instances.
+TH objectives are also widely diffused in the reviewed literature, and the way they are formulated depends on the
+scheduling problem setting. When the total number of jobs is known in advance, the objective is typically formulated
+as makespan (Cmax) minimization (Chien and Chen, 2007a; Klemmt et al., 2008; Huertas and Van Hentenryck, 2025;
+Liu et al., 2025). On the other hand, when the scheduling horizon is fixed and jobs arrive dynamically, the goal
+is instead to maximize the Number of Moves (NM), or the weighted NM (Yugma et al., 2012; Kao et al., 2018;
+Tamssaouet et al., 2022; Wu et al., 2022; Elaoud et al., 2024). Under an industrial perspective, NM is a particularly
+relevant indicator, as proved by Wu et al. (2022) and Tamssaouet et al. (2022) who coped with an FJ scheduling
+problem with real fab data.
+A considerable number of studies make use of other TA performance measures. Cycle Time (CT) and its variants
+are in Bixby et al. (2006), Klemmt et al. (2008), Chen et al. (2023a), and Zhong (2026). Flow Time and its weighted
+variants appear in Zhong et al. (2022), Corsini et al. (2025a), and in the Deep Reinforcement Learning (DRL) con-
+tributions of Xiang et al. (2025a) and Xiang et al. (2025b). Besides, Yugma et al. (2012) propose the X-factor (X) as
+a measure of job waiting time, and Tamssaouet et al. (2022) introduce its weighted variant, i.e., the Weighted Flow
+Factor (WFF).
+Since 2020, a growing number of contributions incorporate energy-related indicators into the objective function,
+reflecting the growing interest around the sustainable manufacturing topic. The large majority of contributions com-
+bine EA objectives with some other indicator from the TL category (e.g., Rocholl and Mönch, 2021b; Schorn and
+21
+Journal Pre-proof
+Journal Pre-proof
+Mönch, 2023, 2026), the only exception is Liu et al. (2025), who consider the minimization of both Energy Consump-
+tion (EC) and Cmax.
+Interestingly, combinations of indicators different from those mentioned above remain unexplored, and EA objec-
+tives never have been combined into FJ formulations, so far. On the other hand, literature coped with several MR
+indicators. A number of studies aim at optimizing the average number of jobs per batch, even in different ways, such
+as Batching Coefficient (Yugma et al., 2012), Batch Factor (Tun and Tee, 2024), or Batch Efficiency (Immordino et al.,
+2025b). Other contributions focus on maximizing Machine Utilization (MU) (Jia et al., 2017; Xiang et al., 2026), or
+consider equipment quality related indicators such as EHI proposed by Kao et al. (2018). However, no study explic-
+itly contemplates the Overall Equipment Effectiveness (OEE) as a performance measure, despite it is widely used in
+the manufacturing practice.
+Among all categories, PL indicators are rarely explored, being Q-Time Violations (QTV) the only PL measure
+encountered in the reviewed literature (Elaoud et al., 2021, 2024; Tun and Tee, 2024; Yurtsever et al., 2009). No
+contribution explicitly deals with the number of scraps or reworks, or combines PL objectives with other performance
+categories in a structured multi-objective formulation. Nowadays, semiconductor firms are very sensitive to reduce
+reworks and scraps in the diffusion stage due to the serious economic and yield implications deriving from their
+occurrence. In other words, minimizing rework/scrap at diffusion protects both yield (since errors may be irreversible
+and lower usable output) and profit (since sunk costs are high and fixed-cost-heavy fabs need maximum yield to stay
+profitable).
+Solution methods
+Any scheduling problem in the diffusion work area involves three main tasks: batch formation, batch sequenc-
+ing, and batch allocation to available machines. Early studies handle the problem by decomposing it into smaller,
+interrelated subproblems to reduce computational complexity. Among the decomposition strategies proposed in the
+literature, Time Window Decomposition (TWD) is the most widespread. A seminal contribution in this direction
+is proposed by Balasubramanian et al. (2004), who introduce two TWD strategies. In the first strategy, batches are
+formed using the Apparent Tardiness Cost (ATC) rule, assigned to machines through a Genetic Algorithm (GA),
+and sequenced on each machine via the Batch Apparent Tardiness Cost (BATC) rule. In the second, the GA is first
+applied to assign jobs to machines, while ATC and BATC are subsequently employed for batch formation and se-
+quencing, respectively. Multiple studies take on and extend the TWD framework (Mönch et al., 2005, 2006; Perez
+et al., 2005; Klemmt et al., 2009; Bilyk et al., 2014). Later, decomposition-based approaches are further revised
+and improved (Mönch and Roob, 2018; Tan et al., 2018; Vimala Rani and Mathirajan, 2020; Schorn and Mönch,
+2022, 2023; Corsini et al., 2024). Notably, Tan et al. (2018) decompose the scheduling problem into two identical
+22
+Journal Pre-proof
+Journal Pre-proof
+parallel-machine subproblems through an Iterative Decomposition Approach (IDA).
+Beyond the decomposition strategy, the solving algorithm is another classification criterion. As shown by Table
+2 and Figure 13-c, HEUR and MHEUR approaches have been dominating the diffusion scheduling literature. In
+the early period (2005-2017), HEUR methods based on dispatching rules such as ATC and BATC represent the
+primary approach, often combined with a GA for the machine assignment decision. From 2010 to 2025, MHEURs
+emerge as the primary approach, being GA, Variable Neighborhood Search (VNS), and Simulated Annealing (SA)
+the widespread ones. In the last year, ML methods and particularly DRL algorithms have been gained the attention
+of the scientific community focused on diffusion scheduling. MHEURs are primarily used for solving off-line issues,
+while heuristics have progressively given way to DRL methods for solving on-line dispatching problems.
+In the off-line scheduling, decisions on batch formation, machine allocation, and job sequencing are made in
+advance, before production starts, by using data already known. Most of them rely on MHEURs working through
+different encoding schemes, as follows: (1) job-based sequence (Zhong et al., 2022; Chen et al., 2023a; Elaoud et al.,
+2021, 2024; Corsini et al., 2025a), (2) operation-based sequence (Yugma et al., 2012; Knopp et al., 2017; Tamssaouet
+et al., 2022), and (3) batch-based sequence (Chien and Chen, 2007a; Chiang et al., 2010; Jia et al., 2015; Rocholl
+et al., 2020; Rocholl and Mönch, 2021a; Rocholl et al., 2022; Wu et al., 2022; Liu et al., 2025). Among these, batch-
+based encoding is the most widely used, highlighting the central role of batching in the diffusion work area. However,
+such a batch-based representation may be unsuitable in many contexts, e.g., when minimum and maximum batch size
+depend on the specific machine, making it difficult to separate batch formation from machine assignment.
+MHEURs such as GA, SA, and VNS demonstrated their efficacy in solving the diffusion scheduling problem
+(see Figure 13-d). In addition, they have been largely employed by literature to optimize TL objective functions
+in theoretical scheduling instances. However, given that novel algorithms have shown significant results in similar
+scheduling problems, they would deserve to be tested in the diffusion context (see e.g. Li et al., 2026; Üstünsoy et al.,
+2025; Yao et al., 2026). Interestingly, no MHEUR has been tested to minimize any PL indicators, so far.
+Under the on-line dispatching perspective, early contributions rely on heuristic dispatching rules such as ATC,
+BATC, or Shortest Remaining Waiting Time (SRWT) (Perez et al., 2005; Kim et al., 2010; Vimala Rani and Mathi-
+rajan, 2020; Zhong et al., 2022; Corsini et al., 2024), while more recent studies make use of ML algorithms such as
+DRL, which allows selecting a dispatching action whenever a machine becomes available. Immordino et al. (2025b)
+apply Proximal Policy Optimization (PPO) to learn a dispatching policy in which the agent decides for the batch for-
+mation and allocation to the idle machine. Xiang et al. (2025a) and Xiang et al. (2025b) propose a Multi-Agent PPO
+architecture in which two dedicated agents handle batch formation and batch assignment respectively, while Xiang
+et al. (2026) and Zhang et al. (2025c) combine DRL with Generative AI techniques, which makes these approaches
+23
+Journal Pre-proof
+Journal Pre-proof
+particularly innovative in the context of semiconductor manufacturing scheduling. These contributions represent the
+seminal DRL applications to the diffusion scheduling problem, so further research efforts are expected to consolidate
+such a challenging stream. However, it is worth noting that all the DRL studies deal with the furnace scheduling
+problem in isolation, without considering the cleaning stage and its interaction with the diffusion process. Figure 13-d
+shows that DRL has never been applied under an FJ layout.
+Interestingly, a small but growing number of contributions attempt to combine both off-line scheduling and on-line
+dispatching together. Zhong et al. (2022) and Zhong (2026) propose a two-layer scheme in which an MHEUR gener-
+ates a priority vector for jobs in the off-line layer, while a HEUR rule handles the real-time dispatching in the on-line
+layer. Such a two-layer approach emerges as a relevant novelty in the recent literature as it tackles the high variability
+and uncertainty typical of real production environments by updating the solutions of a pre-computed schedule with re-
+active on-line decisions. However, in both cases the on-line layer relies on simple heuristic rules. Given the promising
+results obtained by DRL methods in solving the semiconductor dispatching issue, a valid direction for future research
+would be to replace the heuristic on-line layer with a DRL dispatching agent, thus combining the global optimization
+capability of MHEUR with the reactive decision-making ability of DRL.
+A significant portion of the literature investigates real industrial case studies from semiconductor fabs, reflecting
+the practical relevance of the problem (see e.g., Bixby et al., 2006; Yurtsever et al., 2009; Yugma et al., 2012; Knopp
+et al., 2017; Tamssaouet et al., 2022; Wu et al., 2022; Zhong et al., 2022). Early contributions include Bixby et al.
+(2006), who present a case study based on IBM data. Knopp et al. (2017) provide detailed real production data from
+STMicroelectronics, involving approximately 100 machines and job quantities ranging from 119 to 346, and make
+their dataset publicly available. Other recent studies continue in this fashion, with Elaoud et al. (2021) and Elaoud et al.
+(2024) presenting a Renesas fab case study, and Wu et al. (2022) using GlobalFoundries operational data with 4,000
+to 5,000 daily jobs. A notable direction for future research would be to benchmark the main metaheuristic algorithms
+proposed in the literature on a real-world case study, so as to provide a more comprehensive assessment of their
+relative performance under realistic operating conditions. A similar consideration applies to DRL contributions, where
+validation is typically conducted on a single simulation environment. Developing a shared simulation environment
+that reflects both the scale and the key production constraints of real diffusion areas could represent a valuable step to
+compare different DRL dispatching approaches.
+4.2. Photolithography work area
+Photolithography is the process through which pre-designed patterns are transferred on silicon wafers using Ultra-
+Violet (UV) light to define the layout of ICs. As illustrated in Figure 14 the photolithography work area comprises
+three main stages: i) coating, ii) exposure, iii) development. First, the wafer lot undergoes a coating operation, in
+24
+Journal Pre-proof
+Journal Pre-proof
+which wafers are covered with a photosensitive material known as photoresist. Next, during the exposure stage, the
+photoresist is selectively exposed to light to transfer the two-dimensional circuit pattern from a reticle (also referred to
+as photomask). Finally, in the development stage, the exposed portions of the photoresist are removed, revealing the
+desired circuit pattern. Each of these operations is performed by dedicated equipment: coaters handle both coating
+and development, while steppers (or scanners) execute the exposure process. The literature mainly focused on the
+exposure phase so far, as it represents the most time-critical and resource-constrained operation. Table 3 and Figure
+15 summarize both problem formulations and solution methods adopted in the studies included in the SSRD.
+The problem can be formalized as follows. There are n wafer lots, denoted as jobs ( j = 1,..., N), to be processed
+by a m photolithography stepper (m = 1,..., M). The number of wafers in a lot is defined as job size js j. The steppers
+are unrelated, as the processing times p j,m vary depending on multiple factors such as stepping speed, light intensity,
+and the total number of flashes per wafer. To perform the exposure operation, a reticle r (r = 1,..., R) is needed. The
+set of reticles is usually limited and shared between steppers. Different exposure operations are required multiple
+times. For each exposure, the needed reticle type is indicated by the job’s recipe π j. Any reticle r can be required
+by multiple jobs, but it cannot be used by different machines simultaneously. Let R j be the set of reticles for job j.
+Hence, if jobs i and j both require the same reticle r (r∈ Ri ∩ R j), then these jobs cannot be processed at the same
+time on different machines. Setup times (s j) are needed to replace a reticle with a different one or to load and unload
+jobs in machine m. Only a set of steppers is eligible to process a specific operation with a specific reticle for job
+j, i.e., M j ⊆ M, where M j is the subset of machines eligible for job j. Since jobs arrive from other work areas, a
+non-zero arrival time r j of each job j exists. Finally, machines may be unavailable due to random failures, preventive
+or corrective maintenance operations.
+Modeling approaches
+The reviewed contributions deploy different layout configurations and production constraints to represent the pho-
+tolithography scheduling problem, as summarized in Table 3 and Figure 15-a. The large majority of studies focus
+exclusively on the exposure step, which is the most resource-intensive and constrained phase of the photolithography
+process, while only a few contributions consider the complete photolithography flow, including coating and devel-
+opment operations (Wang et al., 2025c; Ghasemi and Heavey, 2021; Ghaedy-Heidary et al., 2024; Madathil et al.,
+2018).
+Under the layout point of view, the photolithography work area is mainly modeled as a system of parallel machines,
+either identical (Pm) (see e.g. Cakici and Mason, 2007; Zhou et al., 2015; Munoz et al., 2022; Zhang and Chen, 2022;
+Chen et al., 2023b) or unrelated (Rm) (see e.g. Ham et al., 2023; Stöckermann et al., 2023; Chen et al., 2025b,c). A
+smaller group of contributions embeds photolithography within a broader multi-stage model, typically a re-entrant
+25
+Journal Pre-proof
+Journal Pre-proof
+Figure 14: Schematic representation of the photolithography work area.
+flexible flow shop (RFF) in which the lithography area is configured as an unrelated parallel machine system, and the
+remaining work areas are aggregated into a single non-bottleneck manufacturing stage (Kim and Lee, 2016; Lee and
+Lee, 2022; Zhang et al., 2023). Ghasemi and Heavey (2021), Ghaedy-Heidary et al. (2024) and Nejati et al. (2024)
+formulate the problem as a flexible job shop (FJ), explicitly considering the sequence of operations that each job must
+undergo within the work area. Although the FJ formulation captures the multi-operation, recipe-dependent nature of
+photolithography more faithfully than simple parallel machine models, it remains rarely adopted.
+The most distinctive feature of the photolithography work area is the presence of reticles (or photomasks) to be
+shared (Lee et al., 2024). Reticles are considered in 25 studies, but modeled in different ways. In most cases, reticles
+are treated as exclusive resources that must be physically present on the machine before starting the process, and
+whose transfer between machines requires a non-negligible transport time (see e.g., Ham et al., 2020, 2023; Deenen
+et al., 2026). In other studies, the reticle constraint is modeled implicitly through sequence-dependent setup times
+(Ghaedy-Heidary et al., 2024). However, some authors ignore the reticle constraint (see e.g., Kim and Lee, 2016; Lee
+and Lee, 2022), which is a notable simplification given their central role in real photolithography dynamics.
+Literature handles machine eligibility in two ways. On the one hand, each job can be processed on a qualified
+subset of machines (M j ⊆ M) (Deenen et al., 2023, 2026; Chen et al., 2022b; Bitar et al., 2016, 2021; Ham, 2017).
+On the other hand, a machine dedication is provided, i.e., a tighter condition requiring that all critical layers of the
+same wafer must be processed by the same machine (e.g. Wu et al., 2026; Kim et al., 2021; Lee and Lee, 2022;
+Stöckermann et al., 2023). Some contributions combine both constraints (Zhang et al., 2018a,b; Jin and Wu, 2025).
+As reported in Table 3, six papers ignore any realistic condition by modeling photolithography by identical machines
+26
+Journal Pre-proof
+Journal Pre-proof
+Table 3: Review of works related to the scheduling problem in the photolithography work area.
+Methodology
+Authors and Years Problem definition MP HEUR MHEUR ML
+De Díaz et al. (2005) Pm | aux, r j, s j | Tw - H - -
+Cakici and Mason (2007) Pm | aux, r j | Cw MIP CH TS -
+Ham and Cho (2015) Rm | aux, M j, r j, s j | C, Cw, Cmax, RDC MIP H - -
+Zhou et al. (2015) Pm | aux, r j |λ· CT + (1−λ)· T H - - - UL
+Bitar et al. (2016) Rm | aux, M j, s j, tr, js j | NM, Cw - - MA -
+Kim and Lee (2016) RFF| r j, M j, s j | TS I, DS, LT - PBA - -
+Ham (2017) Rm | aux, r j, s j, tr | Cmax CP, MCP VOH - -
+Madathil et al. (2018) RFF| r j | Cmax, Cw, Tw MIP - GA -
+Zhang et al. (2018a) RRm | aux, M j, r j | C - - ICA -
+Zhang et al. (2018b) RRm | aux, M j, r j | C - - ICA UL
+Chung et al. (2019a) Pm | aux| Cmax MIP LPT-based - -
+Zhu and Tianyu (2019) Rm | aux, r j, s j | ND(CTw, EC) MIP - MMAICA -
+Ham et al. (2020) Rm | aux, M j, AMHS, ARHS| Cmax CP - - -
+Bitar et al. (2021) Rm | aux, M j, s j, tr | CTw, NM, NAM IP - - -
+Ghasemi and Heavey (2021) FJ| M j |λ· E(Tw) + (1−λ)· E(E) - - ELBSO -
+Kim et al. (2021) Rm | aux, M j, r j, s j | Tw - - - DRL
+Chen et al. (2022b) Rm | aux, M j, s j, tr | Cw MIP - INMR -
+Deenen et al. (2022) Rm | aux, M j, r j, unavail, s j, js j | T H, L, OEE, RDC - H - -
+Lee and Lee (2022) RFF| M j, r j, s j | TS I, T H, DS, LT - - - DRL
+Munoz et al. (2022) Pm | aux, r j, s j, tr | C IP H, IP-H - -
+Zhang and Chen (2022) Pm | unavail|λ· T + (1−λ)· EHI MIP - VNS -
+Chen et al. (2023b) Pm | unavail| LO(Q, T) - OPA, EDD - RL
+Deenen et al. (2023) Rm | aux, M j, PODr, s j, tr |λ· PE + (1−λ)· T 2 CP - - -
+Ham et al. (2023) Rm | aux, M j, AMHS, ARHS| Cmax CP CH - -
+Stöckermann et al. (2023) Rm | aux, M j, r j | FFa, T - - - DRL
+Zhang et al. (2023) RFF| M j, r j, unavail| CT - - - RL
+Ghaedy-Heidary et al. (2024) FJ| aux, M j, s j | E(Cmax) MIP - GA -
+Nejati et al. (2024) FJ| aux, M j | E(C), E(JR) - - - SL
+Chen et al. (2025b) Rm | aux, M j | Cmax MIP - GA -
+Chen et al. (2025c) Rm | aux, M j, s j | WL MIP - DEDA UL
+Jin and Wu (2025) Rm | aux, M j, r j, s j,|λ· C + (1−λ)· OT D MIP - - DRL
+Wang et al. (2025c) FF| s j | ND(Cmax, EC) - - VNS -
+Deenen et al. (2026) Rm | aux, M j, r j, s j, unavail, POD, tr | E(λ· PE + (1−λ)· T 2) CP - - -
+Wu et al. (2026) Rm | aux, M j, r j, s j,|λ· Cmax + (1−λ)· OT D MIP - - DRL
+AMHS = Automatic Material Handling System, ARHS = Automatic Reticle Handling System, aux = auxiliary resource (reticle), C = Completion time, CH =
+Constructive HEUR, Cmax = Makespan, CP = Constraint Programming, CT = Cycle Time, CTw = Weighted Cycle Time, Cw = Weighted Completion time, DEDA =
+Designed Estimation of Distribution Algorithm, DRL = Deep Reinforcement Learning, DS = Demand Satisfaction, E = Expected value, E = Earliness, EC = Energy
+Consumption, EDD = Earliest Due Date, EHI = Equipment Health Index, ELBSO = Evolutionary Learning Based Simulation Optimization, F = Flow time, FF
+= Flexible Flow shop, FFa = Flow Factor, FJ = Flexible Job Shop, Fw Weighted Flowtime, GA = Genetic Algorithm, H = HEUR, ICA = Imperialist Competitive
+Algorithm, INMR = Improved Naked Mole-Rate algorithm, IP = Integer Programming, IP-H = Hybrid model with H and IP, JR = Job Risk, js j = Job Size, L = Lateness,
+λ = Weight for bi-criterial function, LO = Lexographic Order, LPT-based = LPT based HEURs, LT = Lead Time, MA = Memetic Algorithm, M j = Machine eligibility,
+MCP = Hybrid MIP and CP, MIP = Mixed Integer Programming, MMAICA = Multi-Objective Artificial Immune Clone Algorithm, NAM = Number of Auxiliary
+resource Moves, ND = Non-Dominated solutions, NM = Number of Moves, OEE = Overall Equipment Efficiency, OPA = Optimal Property-based Algorithm, OT D
+= On-Time Delivery, PBA = Plan-Based Adaptive, PE = Performance Efficiency, Pm = Identical Parallel Machines, PODr = Pod dedicated to a specific reticle, Q
+= Quality loss, r j = non-zero Release times, RDC = Reticle Delivery Count, RFF = Re-entrant Flexible Flow shop, RL = Reinforcement Learning, Rm = Unrelated
+Parallel Machines, RPm = Unrelated Parallel Machines with Re-entrant Flow, R j = Limited number of Reticles, s j = Setup time, SL = Supervised Learning, T 2 =
+Squared Tardiness T = Tardiness, T H = Throughput, tr = Reticle Travel time, TS = Tabu Search, Tw = Weighted Tardiness, TS I = Target Satisfaction Indicator, UL
+= Unsupervised Learning, unavail = Machines’ unavailability periods, VNS = Variable Neighborhood Search, VOH = Variable Ordering HEURs, WL = Workload
+balancing.
+with no eligibility restriction (e.g. Zhou et al., 2015; Chung et al., 2019a).
+Setup times are modeled in different ways, as well. The most common formulation associates the setup with the
+reticle change, so that a setup occurs whenever consecutive jobs on the same machine require different reticles (e.g.,
+De Díaz et al., 2005; Kim et al., 2021; Munoz et al., 2022). Other studies deal with sequence-dependent setup times
+but any reticle availability restriction is neglected (e.g., Kim and Lee, 2016; Lee and Lee, 2022). Looking at Table
+27
+Journal Pre-proof
+Journal Pre-proof
+Figure 15: Heat map analysis for the scheduling problem in the photolithography work area. a) Layout-Constraints; b) Layout-Objective function;
+c) Layout-Methodology; d) Objective function-Methodology. Acronyms are defined in previous sections of the paper, in Table 3 or in Appendix C.
+3, fourteen studies do not model setup times at all, though reticle unavailability and recipe changeovers are a major
+source of production loss in real photolithography operations.
+Reticle and job transport times are included in few studies. The most complete formulations model both the
+AMHS for job transportation and the Automated Reticle Handling System (ARHS) for reticle movement (Ham et al.,
+2020, 2023). Other studies model only the reticle transfer time between machines (e.g., Deenen et al., 2023, 2026;
+Bitar et al., 2016), while few studies include transportation times into processing times or setup times (Wang et al.,
+2025c; Chen et al., 2025b,c). The POD, a carrier that holds multiple reticles of the same type, is modeled as an
+additional resource only by Deenen et al. (2023) and Deenen et al. (2026), resulting in a triple-resource-constrained
+formulation (machine, reticle, and pod). The limited attention to transport systems, and in particular to the ARHS,
+28
+Journal Pre-proof
+Journal Pre-proof
+appears a significant gap to be overcome. Since the number of reticles is typically much smaller than the number of
+machines, their transportation times from one machine to another may heavily affect the scheduling decisions.
+Performance indicators
+Literature on photolithography scheduling focus on several types of objective functions, as shown in Table 3 and
+Figure 15-b.
+Most studies takes on TH-related performance indicators, typically expressed as throughput rate (Zhou et al., 2015;
+Deenen et al., 2022; Lee and Lee, 2022) or NM (Bitar et al., 2016). Alternatively, several contributions minimize Cmax
+when the number of jobs to be scheduled is known in advance (Ham and Cho, 2015; Ham, 2017; Madathil et al., 2018;
+Chung et al., 2019a; Ham et al., 2020, 2023; Ghaedy-Heidary et al., 2024). Wu et al. (2026) and Jin and Wu (2025)
+focus on Cmax minimization within a bi-objective DRL framework, while Kim and Lee (2016) and Lee and Lee (2022)
+measure the difference in terms of production quantity between planning and scheduling.
+TA-related indicators are also investigated, namely cycle time CT (Zhou et al., 2015; Zhang et al., 2023), Com-
+pletion time (C) (Ham and Cho, 2015; Zhang et al., 2018a; Munoz et al., 2022), Cw (Ham and Cho, 2015; Cakici and
+Mason, 2007; Bitar et al., 2016; Madathil et al., 2018; Chen et al., 2022b) and Lead Time (LT) (Kim and Lee, 2016;
+Lee and Lee, 2022). In addition, Stöckermann et al. (2023) contemplate the Flow Factor (FFa) indicator, defined as
+the ratio between CT and the overall job processing time.
+TL indicators appear in a consistent number of papers, such as T (Ghasemi and Heavey, 2021; Zhang and Chen,
+2022; Stöckermann et al., 2023), Tw (Madathil et al., 2018; Kim et al., 2021), Earliness (E) (Ghasemi and Heavey,
+2021) and Lateness (L) (Deenen et al., 2022). Notably, Deenen et al. (2023) minimize Squared Tardiness (T 2) to
+penalize extreme delays. Kim and Lee (2016) and Lee and Lee (2022) quantify the difference between the customer
+demand and the produced quantity. Nejati et al. (2024) introduce the Job Risk (JR) indicator, which measures the
+probability a job is completed within the scheduling time horizon.
+As for the MR indicators, Deenen et al. (2022) is the only study to incorporate the OEE as a performance metric,
+whereas Chen et al. (2025b) deal with the Workload (WL) balance optimization among photolithography machines.
+Another indicator, namely the Reticle Delivery Count (RDC), aims at minimizing the number of reticle changeovers
+(Ham and Cho, 2015; Deenen et al., 2022), while Deenen et al. (2023) introduce the Production Efficiency (PE),
+defined as the ratio between the machine up-time and the total scheduling time. Chen et al. (2022b) propose a novel
+performance measure, which measures the Quality loss (Q) due to changes in the machine conditions.
+As for the multi-objective formulations, the majority of contributions combine the different objectives through a
+weighted sum or a simple aggregation scheme (Wu et al., 2026; Jin and Wu, 2025; Ham and Cho, 2015; Madathil
+et al., 2018; Zhou et al., 2015; Deenen et al., 2023). Pareto-based approaches are quite rare in photolithography
+29
+Journal Pre-proof
+Journal Pre-proof
+scheduling (Wang et al., 2025c; Zhu and Tianyu, 2019). Chen et al. (2022b) optimize the same objectives by applying
+a lexicographic approach in which Q serves as the primary objective, and the total Tardiness (T) as the secondary one.
+Zhang and Chen (2022) combines EHI with T in a bi-criteria objective function.
+The heat map analysis in Figure 15-b and Table 3 shows that energy aware objectives have not received the
+attention they deserve in the photolithography scheduling literature. Only Wang et al. (2025c) and Zhu and Tianyu
+(2019) focus on energy-related indicators as photolithography equipment is among the most energy-intensive in the
+fab. Investigating the trade-off between production performance and energy consumption in the photolithography
+context appears an open research direction to be investigated.
+Solution methods
+For the sake of clarity, despite the big difference with MP, Constraint Programming (CP) is classified under the
+MP approaches. Indeed, CP and MP share a similar declarative structure (variables, domains, constraints) though
+they make use of dissimilar solving algorithms. While in the diffusion context MP is typically confined to solve either
+small-scale validation issues or subproblems of a decomposition scheme, CP has demonstrated a relevant performance
+on industrial-scale instances (Ham, 2017; Ham et al., 2020, 2023; Deenen et al., 2023). Several contributions combine
+CP or Mixed Integer Programming (MIP) with constructive heuristics to improve the convergence speed (Ham, 2017;
+Ham et al., 2023; Munoz et al., 2022).
+HEUR and MHEUR approaches are also used. A multitude of dispatching rules have been developed by literature,
+tailored to the specific constraints of the photolithography area, such as reticle availability and machine dedication
+(Ham and Cho, 2015; Kim and Lee, 2016; Chung et al., 2019a; Deenen et al., 2022). On the other hand, new
+metaheuristic algorithms have been tested, such as Imperialist Competitive Algorithm (ICA) (Zhang et al., 2018b),
+Multi-Objective Artificial Immune Clone Algorithm (MMAICA) (Zhu and Tianyu, 2019) or Improved Naked Mole-
+Rate (INMR) algorithm (Chen et al., 2022b).
+Interestingly, photolithography literature offers a greater variety of ML technique applications. Earlier contribu-
+tions rely on simple ML methods, such as neural networks for dynamic rule selection (Zhou et al., 2015) or supervised
+machine learning for job delay prediction (Nejati et al., 2024). RL and DRL approaches have been progressively in-
+troduced for selecting a heuristic rule among a predefined set of alternatives (Zhang et al., 2023; Wu et al., 2026) or the
+lot to be processed (Lee and Lee, 2022; Stöckermann et al., 2023). In light of the recent advances in the photolithog-
+raphy dispatching problem, it would be desirable to work on a systematic comparison involving the different methods
+proposed so far and novel approaches, as well. Moreover, similarly to what mentioned for the diffusion scheduling
+issue, a framework integrating both off-line scheduling and on-line dispatching methods could represent a noteworthy
+direction for future research.
+30
+Journal Pre-proof
+Journal Pre-proof
+One aspect that is lacking in the literature on photolithography lies on the use of small-scale, randomly gen-
+erated experimental datasets, which fail to capture the complexity of real-world photolithography work environ-
+ments. An example of contribution based on industrial data is Zhang et al. (2018a), which test their approach us-
+ing real instances obtained from a semiconductor fab in Shanghai, operating with 48 photolithography machines and
+a monthly volume of approximately 350,000 wafers. Recently, Deenen et al. (2022, 2023) deal with a real-world
+case study at the Nexperia semiconductor company. In particular, Deenen et al. (2023) make the dataset available
+at https://tinyurl.com/LithoInstances to support the research reproducibility and provide a valid benchmark for future
+comparisons. The largest instances used in their experiments involve up to 823 jobs and 13 machines. Recently, Wu
+et al. (2026) and Jin and Wu (2025) validate their DRL approaches on production data from a wafer fabrication facility
+in Shanghai. Finally, Ham et al. (2020) and Ham et al. (2023) use industrial instances that explicitly model AMHS
+and ARHS transport systems.
+4.3. Other work areas
+Unlike diffusion and photolithography, investigations about other work areas (namely etching, ion implantation,
+planarization and metalization) appear relatively limited in the SSRD. Given the complex operational issues typical of
+these processes as well as their impact in the entire production system, a greater research effort in these topics would
+be desirable. Table 4 groups all scheduling studies regarding the work areas except diffusion and photolithography.
+All studies lacking references to a specific work-area are reviewed in a dedicated sub-section named ’unidentified
+work area’.
+Etching work area
+The etching process consists of removing selected regions from the wafer surface that are not covered by the
+photoresist layer. Two primary types of etching processes exist: wet etching and dry etching. In wet etching, wafers
+are immersed in chemical baths (also referred to as tanks), where chemical agents (etchants) react with the wafer
+surface and dissolve the exposed material. Conversely, dry etching is performed in a vacuum chamber, where specific
+gases replace chemical etchants. To the best of our knowledge, Rotondo et al. (2015) and Zhu et al. (2020) are the only
+works studying the scheduling problem in the wet-etching work area. In particular, Rotondo et al. (2015) model the
+problem as follows: FJ| prec, pbatch, unavail, NIS, aux, t j, ZW, QW| Cmax, where NIS (No Intermediate Storage)
+indicates the absence of physical buffers between consecutive tanks. This results in two distinct types of waiting time
+constraints, i.e., ZW (Zero Wait) and QW (Q-time Window). ZW is associated with unsafe tanks, where the aggressive
+chemical environment prevents lots from remaining immersed beyond their nominal processing time. QW, instead,
+is associated with safe tanks that can provide Local Storage (LS ) by temporarily retaining lots within an admissible
+31
+Journal Pre-proof
+Journal Pre-proof
+Table 4: Review of works related to the scheduling problem in other work areas.
+Methodology
+Authors and Years Problem definition MP HEUR MHEUR ML
+Etching work area
+Rotondo et al. (2015) FJ| prec, pbatch, unavail, NIS, aux, t j, ZW, QW| Cmax FE - GA -
+Zhu et al. (2020) FF| prec| Cmax - - - DRL
+Photolithography + Etching
+Kong et al. (2024) FF| pbatch, QW| Cmax MIP TPH GA -
+Zhang et al. (2024) FF| pbatch, QW| LO(Cmax, MU) MIP - PVNS DRL
+Lu et al. (2025) RFF| s j | Cmax MIP - VNS -
+Jiang et al. (2026) FF| pbatch, incomp, M j, r j, s j, QW| ND(Tw, EC) MIP - PSO RL
+Etching + Diffusion
+Klemmt and Mönch (2012) FF| r j, QW| T MIP EDD-based - -
+Arima et al. (2015) FF| pbatch, QW, s j | T H, LT - H - -
+Yu et al. (2017) F2| QW, skip|σwait MIP CH SA -
+Yu and Han (2021) F| ZW, unavail| Lmax, C - OPA - -
+Zhang et al. (2025b) RRm | pbatch, incomp, r j, s j | F MIP - - DRL
+Ion Implantation work area
+Wang et al. (2015) Rm | r j, M j, s j, QW, unavail| LO(NM, Cmax) MIP - TS -
+Chen et al. (2022a) Rm | r j, M j, s j, QW| LO(NM, Cmax) MIP - TS -
+Labera et al. (2024) Rm | r j, M j, s j, unavail| OEE - H - SL
+Norman et al. (2024) Rm | r j, s j, unavail| OT D, Y - - - DRL
+Wang et al. (2025a) Rm | r j, M j, s j, QW|λ1 · MU +λ2 · QTV +λ3 · Cmax - - - RL
+Planarization work area
+Ramakrishnan et al. (2020) Pm | unavail| simult(maint) - H - -
+Metalization work area
+Corsini et al. (2025b) 1| r j, s j, unavail| Tw MIP - SAHS -
+Costa et al. (2025) 1| r j, s j, unavail| T MIP BCH, NCH, MCH - -
+Hsu and Chang (2025) FJ| r j, s j | NM HA - - DRL
+Cheng et al. (2026) 1| pbatch, AE, LE, EC, js j | Cmax - H - -
+Undefined work area
+Qu and Mason (2005) 1| r j, mo j| Cw, Tw - - GA -
+Chien and Chen (2007b) RRm | aux, r j, s j, prec| Cmaxm, Tmax, C - - GA -
+Sobeyko and Mönch (2015) 1| r j, mo j| Tw, Uw MIP - GA -
+Su and Wang (2017) 1| unvail| C MIP H - -
+Rocholl and Mönch (2018) 1| mo j, incomp| E/T MIP H GA -
+Su et al. (2018) Rm | unvail| T ADC MIP H - -
+Chen et al. (2019) 1| unvail| C MIP H - -
+Chung et al. (2019b) 1| unvail| C BIP CH - -
+Kuhnle et al. (2019) Pm| r j, s j, unavail| λ· F + (1−λ)· MU - - - RL
+Nattaf et al. (2019) Pm | M j, s j, QW|λ· C + (1−λ)QTV IP, CP CH SA -
+Chien and Lan (2021) Rm| r j, s j | Cmax - - GA DRL
+Kuhnle et al. (2021) Pm| r j, s j, unavail| F - - - RL
+Pang et al. (2021) Rm| r j, unavail| Cmax MIP - FEBIA -
+Rocholl and Mönch (2021a) Pm | mo j, incomp||L| MIP - BRKGA -
+Boydon et al. (2023) Pm | unavail| Hc - - - DRL
+Han and Lee (2023a) F3| QW, skip| Cmax MIP - GA -
+Han and Lee (2023b) F3| QW, skip| T MIP CH SA -
+Schorn and Monch (2025) F2| r j, QW| Tw - H GP -
+Stöckermann et al. (2026) Rm | pbatch, incomp, M j, unavail, QW| Cmax, T CP - - -
+1 = Single machine, AE = Aging Effect, aux = Auxiliary resource (robot), BCH = Basic Constructive HEUR, BIP = Binary Integer Programming, BRKGA = Biased
+Random-Key Genetic Algorithm, C = Completion time, CH = Constructive Heuristic, Cmax = Makespan, CP = Constraint Programming, Cw = Weighted Completion
+Time, DRL = Deep Reinforcement Learning, E = Earliness, EDD-based = Earliest Due Date-based HEUR rule, F = Flow time, FE = Full Enumeration, FEBIA =
+Feature-Extraction-Based Iterated Algorithm, FF = Flexible Flow shop, FJ = Flexible Job Shop, GA = Genetic Algorithm, GP = Genetic Programming, H = HEUR,
+HA = Hungarian Algorithm, incomp = Incompatible job constraint, IP = Integer Programming, L = Lateness, λ = Weight for bi-criterial function, LE = Learning
+Effect, Lmax = Maximum Lateness, LO = Lexicographic Order, LT = Lead Time, MCH = Multi-start Composite HEUR, M j = Machine eligibility, MIP = Mixed Integer
+Programming, mo j = Multiple Order per Job, MU = Machine Utilization, NCH = Neighborhood Composite HEUR, NIS = No-Intermediate Storage, NM = Number
+of Moves, OEE = Overall Equipment Efficiency, OPA = Optimal Property-based Algorithm, pbatch = p-batching, Pm = Identical Parallel Machines, prec = precedence
+constraint, PSO = Particle Swarm Optimization, PVNS = Population-based Variable Neighborhood Search, QTV = Q-Time Violations, QW = Q-time Window, RFF
+= Flexible Flow Shop with Re-entrant flow, RRm = Unrelated parallel machines with re-entrant flow, r j = non-zero Release times, RL = Reinforcement Learning, Rm
+= Unrelated Parallel Machines, σwait = Waiting time variability, SA = Simulated Annealing, SAHS = Self-Adaptive Harmony Search, s j = Setup times, skip = Job
+Skipping, SL = Supervised Learning, T = Tardiness, T ADC = Absolute deviation of job completion times, Tmax = Maximum Tardiness, T H = Throughput, t j = Job
+transfer time, TPH = Three-Phase HEUR, TS = Tabu Search, Tw = Weighted Tardiness, Uw = Weighted number of tardy jobs, unavail = Machine unavailability period,
+VNS = Variable Neighborhood Search, Y = Yield, ZW = Zero Wait.
+32
+Journal Pre-proof
+Journal Pre-proof
+time window. Jobs sharing the same recipe can be grouped into batches, and their handling is executed by robots
+with limited capacity, thereby introducing an additional resource constraint (aux). The interaction between etching
+and other manufacturing stages is also investigated in the literature, with Q-time windows imposed to prevent resist
+degradation before etching and material oxidation or contamination after etching. Kong et al. (2024), Zhang et al.
+(2024) and Lu et al. (2025) meet the interaction between photolithography and etching, while Klemmt and Mönch
+(2012), Arima et al. (2015), Yu et al. (2017), Yu and Han (2021) and Zhang et al. (2025b) between etching and
+diffusion.
+Cmax is a prime indicator in etching-related studies (Rotondo et al., 2015; Zhu et al., 2020; Kong et al., 2024;
+Zhang et al., 2024; Lu et al., 2025). Recently, Jiang et al. (2026) introduce EC as an objective to be minimized in
+this work area. Yu et al. (2017) aim at minimizing a PL performance indicator, namely the waiting time variability
+(σwait). From a methodological perspective, Rotondo et al. (2015) propose an exact enumerative algorithm for small-
+scale instances and subsequently apply a GA to minimize Cmax for larger problems. Conversely, Klemmt and Mönch
+(2012), Arima et al. (2015), Yu et al. (2017) and Yu and Han (2021) make full use of specific HEURs. Among
+these, Klemmt and Mönch (2012) try to overcome the computational complexity of the etching scheduling problem
+by adopting a decomposition-based solution approach. Zhu et al. (2020), Zhang et al. (2024, 2025a) and Jiang et al.
+(2026) bet on ML algorithms. Notably, Zhang et al. (2024) combine ML and an MHEUR, by integrating the PPO
+algorithm into a Population-based Variable Neighborhood Search (PVNS). In their framework, the DRL agent selects
+the most suitable sequence perturbation method among several shaking and local-search operations. Finally, Zhang
+et al. (2025b) propose a multi-agent DRL algorithm to solve the batching problem in both etching and diffusion
+operations, considering an unrelated parallel machine manufacturing system with re-entrant flows.
+Despite the complexity of the etching work area, few contributions appears in the SSRD. In wet etching, the se-
+quence of tanks visited by each lot is determined by its recipe, resulting in different routing patterns typical of job shop
+scheduling problems. Another aspect that has received limited attention is the integration of maintenance activities
+into scheduling decisions. The chemical concentration in the tanks changes over time as reagents are consumed and
+contaminants accumulate as the lots are processed. Consequently, tank condition must be monitored and chemical re-
+fresh cycles must be scheduled. On the other hand, no contributions are reported in the SSRD about scheduling in dry
+etching work area. Dry etching is performed through etch cluster tools. It is worth pointing out that this review leaves
+out the cluster tool scheduling topic. Anyway, most of the classic cluster tool literature treats a single tool, while real
+fabs run a bay of several etch cluster tools in parallel, so the workstation-level question (which lot goes to which tool,
+in what order, with which recipe) is where much of the practical value lies. Hence, modeling that dependence inside
+a multi-tool scheduling problem is where new contributions can be made
+33
+Journal Pre-proof
+Journal Pre-proof
+Ion implantation work area
+Ion implantation is a process used to modify the electrical properties of wafers by embedding ions into their
+surface. This is achieved by accelerating ions towards the wafer within a high-energy electric field using specialized
+equipment. Implantation tools are highly sensitive to parameter settings, which affect the machine deterioration rate
+as well as the setup times when different ion species must be implanted into two consecutive wafer lots.
+Looking at the SSRD, the ion implantation process is typically modeled as an unrelated parallel machines (Rm)
+scheduling problem, subject to several constraints: i) non-zero job release times (r j), as lots arrive from upstream
+manufacturing stages; ii) machine eligibility (M j), since each machine is qualified to perform only a subset of opera-
+tions; iii) setup-times (s j), needed whenever consecutive jobs require different dopants; iv) Q-time constraints (QW)
+(see e.g., Wang et al., 2015; Chen et al., 2022a). Wang et al. (2025a) are among the first to explicitly account for
+Q-time violations in an RL dispatching framework.
+Several relevant aspects of ion implantation scheduling remain largely unexplored in the literature. Realistic
+machine degradation models are still missing from existing scheduling approaches. In practice, machine degradation
+depends on the characteristics of the operations performed, particularly the dopant species (e.g., boron, phosphorus)
+and implantation energy; also, the resulting machine state can affect processing times, setup times, and maintenance
+duration. A realistic degradation model should therefore capture these dependencies and allow maintenance to be
+modeled as a variable and flexible periodic decision. Notably, a maintenance task would be necessary whenever the
+machine degradation exceeds a given threshold; however, it can be performed in advance to reduce the maintenance
+duration and increase machine reliability as well.
+According to the industrial practice, jobs requiring the same dopant species are typically grouped into serial
+batches (s-batch) to minimize setup times due to dopant species changeover. This means an s-batch problem with
+incompatible job families, which has not been explicitly investigated in ion implantation scheduling so far. Interest-
+ingly, lot pre-loading in ion implantation equipment is allowed, thus affecting any sequencing and batching decisions.
+Finally, due to the large dimension of semiconductor fabs, lots to be processed could be located far away from the
+ion implantation work area. Therefore, transportation times due to AMHS may significantly impact on the dispatch-
+ing/scheduling decisions to be undertaken.
+Planarization work area
+Planarization, or CMP, is a critical process that smooths wafer surfaces by removing excess material to achieve
+a uniform thickness through the combination of polish pads and a chemical abrasive solution named slurry. This
+step ensures substrate flatness and prevents defects during subsequent operations. Since polishing pads have limited
+lifetimes, preventive maintenance must be scheduled to replace them before the usage threshold is exceeded. Only
+34
+Journal Pre-proof
+Journal Pre-proof
+one study appears in the SSRD (Ramakrishnan et al., 2020), i.e., a CMP parallel-machine scheduling problem with
+maintenance activities that can be denoted as Pm | unavail| simult(maint). The objective function is to minimize
+the number of simultaneous maintenance operations across the machines. As for the solution approach, three dis-
+patching algorithms are compared to improve the overall equipment utilization. Up to date, the literature overlooks
+the sequence-dependent setup times issue. Indeed, CMP applications make use of slurry with specific chemical and
+abrasive properties that must be replaced whenever a different operation has to be performed. The integration of setup
+times with maintenance tasks would deserve to be further studied by the literature.
+Metalization work area
+Metalization consists of depositing metallic thin films onto the wafer surface to form electrical interconnections
+among circuit components. The main operational challenge lies in the process sensitivity to contamination, which
+can severely affect product quality. Within the SSRD, only four studies deal with the scheduling problem this work
+area (Costa et al., 2025; Corsini et al., 2025b; Hsu and Chang, 2025; Cheng et al., 2026). Specifically, Costa et al.
+(2025) and Corsini et al. (2025b) address the joint scheduling and maintenance problem in metalization, motivated
+by maintenance requirements in CVD process. Both works examine a single-machine scheduling problem with non-
+zero job arrival times (r j) and setup times (s j). The single-machine scheduling problem is studied by Cheng et al.
+(2026), who include the aging effect of the equipment. On the other hand, Hsu and Chang (2025) focus solely on
+the dynamic machine allocation problem and propose a two-stage approach with PPO and the Hungarian Algorithm
+(HA). (Pappert et al., 2016) emphasizes the role of Q-time constraint from/to upstream/downstream stages as it allows
+preserving material properties from surface oxidation.
+Unidentified work area
+This section reviews contributions on SFSMS problems that are not associated with a specific work area. The
+reviewed studies can be grouped into three main categories based on the type of problem they deal with.
+The first group focuses on the scheduling of Front Opening Unified Pods (FOUPs), i.e., physical carriers used to
+transport and group wafers from different customer orders within the AMHS. Since the number of available FOUPs
+is deliberately kept limited to prevent congestion of the AMHS, their allocation directly affects the throughput of the
+system, making FOUP management a scheduling decision of practical relevance. Contributions in this group refer to
+both single-machine (Sobeyko and Mönch, 2015) and parallel-machine (Rocholl and Mönch, 2018, 2021a) layouts,
+being GA methods the primary solving choice.
+The second group addresses the interaction between scheduling and machine maintenance arising from the ac-
+cumulation of process residues (dirt) on equipment. As dirt accumulates over time, machine performance degrades
+35
+Journal Pre-proof
+Journal Pre-proof
+and maintenance interventions become necessary, introducing unavailability periods that must be integrated into the
+scheduling decision. This problem is industrially relevant and shares conceptual similarities with the condition-aware
+scheduling challenges discussed for several work areas, such as ion implantation or metalization. However, the con-
+tributions in this group model the problem under simplified layout assumptions, focusing exclusively on the dirt
+accumulation mechanism without considering other constraints that characterize specific work areas, such as batch
+processing, or Q-time requirements. Such studies represent a promising starting point that would benefit from being
+extended to specific and industrially relevant work area issues.
+The third group handles Q-time constraints in flow shop layouts with two or three stages. Nattaf et al. (2019) in-
+vestigate a parallel-machine scheduling problem in which a Q-time violation disqualifies the machine from processing
+that job family. Han and Lee (2023a,b) tackle a flow shop problem with Q-time constraints and job skipping, solved
+by GA and SA respectively.
+Among the remaining contributions, Chien and Lan (2021) and Boydon et al. (2023) adopt DRL algorithms to
+cope with the dynamic scheduling problem in semiconductor work areas. In particular, Chien and Lan (2021) address
+the unrelated parallel machines (Rm) scheduling problem with setup times (s j) and non-zero release times (r j), and
+propose a DQN algorithm for real-time dispatching combined with a GA during the training phase to generate high-
+quality solutions. Recently, more complex and realistic formulations have been developed, which include batch
+processing, machine eligibility, and Q-time constraints (Schorn and Mönch, 2026; Stöckermann et al., 2026).
+5. Fab-wide scheduling
+’Fab-wide scheduling’ is among the most challenging optimization problems in real-life semiconductor manu-
+facturing. Typically, a wafer fabrication facility simultaneously processes thousands of wafers, each one requiring
+hundreds of operations performed on hundreds of machines, which in truns are distributed across multiple work areas.
+The inherent complexity is further amplified by the heterogeneity of semiconductor products. In fact, each wafer be-
+longs to a specific product’s recipe that defines the exact sequence of operations (also denoted as job routing) needed
+to transform raw silicon wafers into finished ICs. These recipes determine distinct routing paths throughout the sys-
+tem, generating a highly interconnected network of operations with diverse process steps, machine capabilities, and
+precedence constraints.
+The following subsections provide a detailed analysis of the literature focusing on the fab-wide scheduling. Sec-
+tion 5.1 formalizes the scheduling problem, Section 5.2 reviews modeling approaches and performance indicators,
+while Section 5.3 describes the solving strategies for different fab-wide decision-making problems. To support this
+review, Figure 16 presents a comprehensive heat map analysis, where: i) Figure 16-a examines the correlation be-
+36
+Journal Pre-proof
+Journal Pre-proof
+tween fab models and different objective functions; ii) Figure 16-b illustrates the relationship between fab models and
+decision-making problems.
+Figure 16: Heat map analysis for the fab-wide approach. a) Fab model-Objective Functions; b) Fab model-Methodology. Acronyms are defined in
+previous sections of the paper or in Appendix C.
+Table 5: Review of works related to the fab-wide scheduling.
+Fab model Time interval N. of articles Articles
+Small-scale fab model 2008-2026 44 Ahn et al. (2025); Ali et al. (2023, 2024); Altenmüller et al. (2020); Bang and
+Kim (2009); Chan et al. (2020); Chen et al. (2025a); El-Kholany et al. (2023);
+Hajo et al. (2024); Hashimoto et al. (2025); Hsieh (2026); Jamrus et al. (2017);
+Jin et al. (2025); Kim et al. (2025); Kovalenko et al. (2022); Lee et al. (2019a,b);
+Li et al. (2017); Liu (2024); Lu et al. (2024); Park and Huh (2026); Pickardt
+et al. (2010, 2013); Qi et al. (2024); Sakr et al. (2023); Shang et al. (2025); Shiue
+(2009); Shiue et al. (2020, 2022); Siebert et al. (2018); Stricker et al. (2018);
+Thiesse and Fleisch (2008); Valet et al. (2022); Wang et al. (2025b); Waschneck
+et al. (2018a,b); Wu et al. (2008); Wu and Liu (2025); Yoon and Jeong (2017); Yu
+et al. (2026); Zhang et al. (2016); Zhang and Wang (2016); Zhang et al. (2017,
+2025a); Zhou et al. (2025)
+Real-scale fab model 2006-2025 24 Bahaji and Kuhl (2008); Barhebwa-Mushamuka et al. (2021, 2023); Chen et al.
+(2025a); Chiang et al. (2006); Chik et al. (2020); Cigolini et al. (2022); Elaoud
+et al. (2023); Immordino et al. (2025a); Komoto et al. (2025); Konstantelos et al.
+(2022); Li et al. (2012); Li and Min (2016); Li et al. (2022); Sood et al. (2024);
+Sourirajan and Uzsoy (2007); Stöckermann et al. (2025); Umlauft et al. (2022);
+Wang et al. (2021, 2025b); Yang et al. (2008); Yu et al. (2023); Zhang et al.
+(2009); Zhong et al. (2017)
+MINIFAB 2005-2025 28 Ao et al. (2019); Bardhan et al. (2021); Braghirolli et al. (2024); Chan et al.
+(2023); El-Khouly et al. (2009); Govind et al. (2008); Hong et al. (2024); Im-
+mordino et al. (2025c); Kim et al. (2020); Li et al. (2020); Liu et al. (2018, 2019,
+2020, 2022); Ma et al. (2023, 2025b,c); Mönch and Drießel (2005); Mönch et al.
+(2007); Qiao et al. (2018, 2021); Singh and Mathirajan (2018, 2020); Stöcker-
+mann et al. (2025); Triska et al. (2021); Wu and Liu (2025); Xing et al. (2023);
+Yoon and Shen (2008)
+MIMAC 2005-2022 9 Freitag and Hildebrandt (2016); Hildebrandt et al. (2014); Kück et al. (2016,
+2017); Ma et al. (2022); Mönch and Drießel (2005); Mönch et al. (2007); Yu
+et al. (2020, 2021)
+SMT2020 2020-2025 13 Immordino et al. (2025c); JiaXin et al. (2025); Kopp et al. (2020b,a); Kovács
+(2022); Kovács et al. (2022a,b, 2023); Laroque et al. (2022); Leißau and Laroque
+(2023); Ma et al. (2025a); Stöckermann et al. (2025); Tassel et al. (2023)
+37
+Journal Pre-proof
+Journal Pre-proof
+5.1. Problem formalization
+In front-end semiconductor manufacturing, the fab-wide scheduling problem can be formalized as a flexible job
+shop scheduling problem where each wafer lot can be represented as a job j (where j ∈ {1, 2,..., N}). Jobs are
+usually classified into high-priority lots (also referred to as hot lots) and normal-priority lots (Kopp et al., 2020b).
+Each job is associated to a product p (where p∈{1, 2,..., P}), which is characterized by a specific recipe πp, with
+πp ∈{1, 2,..., Π}. The recipeπp defines the complete sequence of operations (i.e., the job routing) for jobs of product
+p, i.e., Op,k ={op,1, op,2,..., op,k,..., op,Kp}, required to transform raw wafers into finished ICs; Kp denotes the total
+number of operations in the recipe. Depending on the product variety, semiconductor manufacturing systems are
+commonly classified as: i) Low Volume / High Mix (LV/HM) and ii) High Volume / Low Mix (HV/LM) (Kopp et al.,
+2020b). Each operation op,k must be processed in a work area w ∈ W, i.e., diffusion, photolithography, etching,
+ion implantation, planarization and metalization. Semiconductor manufacturing systems exhibit re-entrant flows,
+as jobs typically visit the same work area multiple times. Within each work area, unrelated parallel machines mw
+(where mw ∈{1, 2,..., Mw}) are available, where Mw denotes the number of machines in work area w. The recipeπp
+specifies not only the operation sequence but also process parameters and the set of eligible machines Mop,k,w ⊆ Mw
+capable of processing operation op,k. Each work area is subject to specific production constraints that further increase
+the complexity of the scheduling problem. These include among the others: i) batch processing requirements for
+selected operations; ii) sequence-dependent setup times; iii) waiting time limits (Q-time constraints) for product
+quality purposes; iv) machine unavailability due to failures or preventive maintenance; v) transportation constraint
+between work area. Detailed descriptions of these constraints are provided in the previous sections pertaining the
+individual work areas.
+5.2. Modeling and evaluation
+The fab-wide scheduling problem has been investigated through different modeling approaches, whose scale sig-
+nificantly influences both computational tractability and practical relevance. Table 5 summarizes the studies included
+in the SSRD on fab-wide scheduling, properly classified in terms of fab model, i.e.: small-scale, real-scale, MINI-
+FAB, MIMAC, and SMT2020. For each category, the table reports the number of contributions and the corresponding
+publication period.
+Contributions that employ small-scale fab models cover the largest portion of the literature. These studies typically
+evaluate problem solutions on reduced-size instances inspired by real manufacturing environments, being useful to
+test new algorithms under simplified conditions.
+Real-scale fab models, based on empirical data and realistic system dimensions, incorporate the full-scale com-
+plexity of semiconductor manufacturing systems, including multiple work areas, diverse product families, and detailed
+38
+Journal Pre-proof
+Journal Pre-proof
+process constraints. The datasets used in such studies often arise from industrial collaborations with semiconductor
+companies or from well-established industrial benchmarks in which the fab-level dynamics are replicated.
+MINIFAB (Kempf, 1994), MIMAC (Fowler and Robinson, 1995), and SMT2020 (Kopp et al., 2020a,b) are pub-
+licly accessible fab-wide testbeds or simulation models widely used by the academic community. The MiniFab model
+represents a simplified wafer fabrication system composed of three work areas (diffusion, ion implantation, and pho-
+tolithography) and five machines, where each job follows a six-steps re-entrant routing. MIMAC and SMT2020
+offer a more detailed simualtion environment, involving up to 200 machines and 2,000 processing steps per prod-
+uct. They differ in the following aspects: i) MIMAC provides benchmark datasets, whereas SMT2020 integrate both
+benchmarked data and simulation platforms; ii) SMT2020 models four manufacturing scenarios reflecting HV/LM
+or LV/HM environments; iii) SMT2020 incorporate additional operational constraints, such as reticle eligibility and
+Q-time constraints. Despite the availability of large-scale benchmark models, MiniFab remains widely adopted in the
+literature. Such a dominant position can be justified by its moderate computational requirements as well as the ten-
+dency of some research groups to build research on a common experimental platform. However, MiniFab represents
+an oversimplified benchmark instance that does not fit both scale and complexity of real front-end semiconductor
+manufacturing systems. More recent and realistic benchmarks, such as SMT2020, provide a more representative
+environment, incorporating larger machine sets, multiple product families, and additional production constraints.
+To evaluate the performance of fab-wide scheduling issues, the same six categories of KPIs introduced earlier for
+individual work areas can be used (TL, TH, TA, MR, EA, and PL). Among these, TL, TH, and TA metrics remain the
+widespread indicators. MR metrics, including MU and OEE, are mainly investigated in small-scale, real-scale and
+MINIFAB studies (see Figure 16-a). Despite the growing interest around sustainable manufacturing related topics, EA
+and PL objectives are rarely considered. A clear example is Sakr et al. (2023) that explicitly incorporates reworked and
+scrapped lots as primary KPIs, directly embedding quality-related waste into the fab-wide dispatching problem. This
+reveals a relevant research gap, suggesting the need for future considerations on EA performance indicators, such as
+EC, and minimization of Q-time violations, which are directly connected to rework and scrap. Finally, MR indicators,
+particularly OEE, deserve broader investigation within MIMAC and SMT2020 models, given their strategic relevance
+for industrial companies.
+5.3. Solving strategies
+The fab-wide literature can be classified according to three main solving strategies: i) wafer lot dispatching (Disp),
+which determines the next lot to be processed when a machine becomes available; ii) machine selection/targeting
+(Targ), which explicitly selects the eligible machine for the next job operation; iii) scheduling (Sched), which gener-
+ates a schedule over a defined time horizon by jointly determining lot sequencing and machine assignments. Figure
+39
+Journal Pre-proof
+Journal Pre-proof
+16-b highlights the dominance of dispatching approaches in the fab-wide literature. Machine selection and target-
+ing problems are almost exclusively investigated in small-scale or MINIFAB settings, with only two contributions
+addressing these decisions in a real-scale environment (Chiang et al., 2006; Elaoud et al., 2023). A similar pattern
+emerges for scheduling problems, which are primarily studied on small-scale fab models. Contributions tackling
+scheduling in real-scale or MIMAC environments rely on decomposition methods to mitigate computational com-
+plexity, whereas contributions based on SMT2020 make use of backward scheduling mechanisms. Table 6 provides
+a structured overview of the proposed classification, reporting for each solving strategy, publication period, number
+of contributions, and corresponding references. The following subsections provide a detailed examination of algo-
+rithms proposed for each category, outlining the gradual transition from traditional formulations (e.g., mathematical
+and HEUR techniques) to more advanced methods (e.g., ML paradigms).
+Table 6: Classification of fab-wide papers based on the solving strategy.
+Solution approach Time interval N. of articles Articles
+Lot dispatching 2006-2026 75 Ahn et al. (2025); Altenmüller et al. (2020); Bahaji and Kuhl
+(2008); Bardhan et al. (2021); Braghirolli et al. (2024); Chan
+et al. (2020, 2023); Chen et al. (2025a); Chiang et al. (2006);
+Chik et al. (2020); Cigolini et al. (2022); El-Khouly et al. (2009);
+Freitag and Hildebrandt (2016); Govind et al. (2008); Hashimoto
+et al. (2025); Hildebrandt et al. (2014); Hong et al. (2024);
+Hsieh (2026); Immordino et al. (2025a,c); JiaXin et al. (2025);
+Kopp et al. (2020b,a); Kovács (2022); Kovács et al. (2022a,b,
+2023); Kück et al. (2016, 2017); Li et al. (2012); Li and Min
+(2016); Li et al. (2017, 2020, 2022); Liu et al. (2018, 2019,
+2020, 2022); Lu et al. (2024); Ma et al. (2022, 2023, 2025c,b);
+Pickardt et al. (2010, 2013); Qiao et al. (2018); Sakr et al. (2023);
+Shang et al. (2025); Shiue (2009); Shiue et al. (2020, 2022);
+Siebert et al. (2018); Singh and Mathirajan (2018, 2020); Sood
+et al. (2024); Stricker et al. (2018); Stöckermann et al. (2025);
+Tassel et al. (2023); Thiesse and Fleisch (2008); Triska et al.
+(2021); Valet et al. (2022); Wang et al. (2021, 2025b); Wasch-
+neck et al. (2018a,b); Wu et al. (2008); Wu and Liu (2025); Xing
+et al. (2023); Yang et al. (2008); Yoon and Jeong (2017); Yu
+et al. (2020, 2021, 2023); Zhang et al. (2009); Zhang and Wang
+(2016); Zhang et al. (2017)
+Machine targeting 2006-2026 10 Chen et al. (2025a); Chiang et al. (2006); Elaoud et al. (2023);
+Govind et al. (2008); Hsieh (2026); Kim et al. (2020); Lee et al.
+(2019a); Lu et al. (2024); Siebert et al. (2018); Wu and Liu
+(2025)
+Scheduling 2005-2026 34 Ali et al. (2023, 2024); Ao et al. (2019); Bang and Kim (2009);
+Barhebwa-Mushamuka et al. (2021, 2023); El-Kholany et al.
+(2023); Elaoud et al. (2023); Govind et al. (2008); Hajo et al.
+(2024); Jamrus et al. (2017); Jin et al. (2025); Kim et al. (2025);
+Komoto et al. (2025); Konstantelos et al. (2022); Kovalenko
+et al. (2022); Laroque et al. (2022); Lee et al. (2019b); Leißau
+and Laroque (2023); Liu (2024); Zhang et al. (2016); Ma et al.
+(2025a); Mönch et al. (2005, 2007); Park and Huh (2026); Qi
+et al. (2024); Qiao et al. (2021); Sourirajan and Uzsoy (2007);
+Umlauft et al. (2022); Yoon and Shen (2008); Yu et al. (2026);
+Zhang et al. (2025a); Zhong et al. (2017); Zhou et al. (2025)
+40
+Journal Pre-proof
+Journal Pre-proof
+Dispatching
+As mentioned earlier, dispatching approached dominate the fab-wide literature, likely due to the computational
+intractability of the real-scale scheduling problem. Notably, most contributions make full use of regular heuristics
+or composite dispatching rules that assign priority indices to waiting lots based on job- and system-related attributes
+(Chik et al., 2020; Cigolini et al., 2022; Kopp et al., 2020b,a; Li et al., 2017; Liu et al., 2018; Yoon and Jeong, 2017;
+Shang et al., 2025; Wu et al., 2008; Yu et al., 2026, 2021; Zhang et al., 2009, 2017). Kopp et al. (2020a) propose
+two Q-time-based dispatching rules for the LV/HM SMT2020 scenario, while Cigolini et al. (2022) integrate batching
+decisions in the proposed dispatching strategy.
+Another research stream leverages metaheuristic techniques to either identify the most effective dispatching rule
+or determine the optimal weight configuration of composite rules (Chiang et al., 2006; Freitag and Hildebrandt, 2016;
+Hildebrandt et al., 2014; Kovács et al., 2023; Kück et al., 2016, 2017; Liu et al., 2019; Pickardt et al., 2010, 2013;
+Yang et al., 2008).
+As a subfield of the broader family of metaheuristics, the Genetic Programming (GP) algorithm is widely em-
+ployed to generate new dispatching rules (Pickardt et al., 2010, 2013; Freitag and Hildebrandt, 2016; Yang et al.,
+2008). Pickardt et al. (2013) use GP to select the best combination of dispatching rules to be assigned to each in-
+dividual work area, while Freitag and Hildebrandt (2016) propose a hyper-heuristic GP to automatically generate
+dispatching rules, combining arithmetic operators (e.g., +, -, max) with system attributes (e.g., processing time, setup
+time).
+Other contributions integrate dispatching decisions (wafer lot allocation to available machines) with lot release
+mechanisms (timing or quantity of job to be released into the fab) (Bahaji and Kuhl, 2008; El-Khouly et al., 2009;
+Singh and Mathirajan, 2018, 2020).
+Some works combine higher-level planning decisions with dispatching policies within hierarchical frameworks
+(Bardhan et al., 2021; Zhang and Wang, 2016). In this context, MP is typically employed to determine production
+targets.
+Dispatching is also integrated with maintenance decision-making for jointly selecting production and maintenance
+actions (Braghirolli et al., 2024; Li et al., 2022; Triska et al., 2021). Li et al. (2022) present a new composite dis-
+patching rule equipped with maintenance urgency attributes, while Triska et al. (2021) propose a GA wherein each
+chromosome jointly handles lot dispatching and maintenance starting time.
+Finally, Thiesse and Fleisch (2008) and Yang et al. (2008) strengthen their dispatching formulation by considering
+wafer location and material handling constraints.
+Among the various dispatching methods, ML is playing a key role in the recent literature. Up to date, several
+41
+Journal Pre-proof
+Journal Pre-proof
+ML dispatching methods have been proposed, as reported in Table 7, where the following information are used for
+classification purposes: i) authors and years of the paper; ii) fab model (e.g., MINIFAB, SMT2020, etc.); iii) ML
+family, i.e., Supervised Learning (SL), Unsupervised Learning (USL) or Deep Reinforcement Learning (DRL); iv)
+proposed ML algorithm (e.g., DQN, PPO); v) definition of the action space; vi) objective function. Any integration of
+ML with MHEURs is denoted as a combination of acronyms (e.g., SVC-GA is the integrated method combining SVC
+and GA). These works are systematically grouped into three main methodological classes, depending on the actions
+taken by ML agents, as follows:
+• Dispatching rule selection: algorithms learn to make a choice among different predefined rules, such as First In
+First Out (FIFO), Earliest Due Date (EDD), Short Remaining Processing Time (SRPT), or Critical Ratio (CR),
+based on the current conditions of the manufacturing system (Ahn et al., 2025; Chan et al., 2020, 2023; Hsieh,
+2026; Kovács, 2022; Kovács et al., 2022a; Li et al., 2020; Lu et al., 2024; Qiao et al., 2021; Shiue, 2009; Shiue
+et al., 2020, 2022; Wu and Liu, 2025). A significant methodological diversity emerges from these contributions.
+Early papers, such as Shiue (2009) and Chan et al. (2020), rely on Supervised Learning (SL) paradigms based
+on Support Vector Classification (SVC). Chan et al. (2023) use a RF algorithm powered by historical data and
+real-time system data to dynamically select among predefined dispatching rules, i.e. FIFO, EDD and SRPT.
+Recent studies progressively focus on DRL, which allows agents to select the most suitable dispatching policy
+through a continuous interaction with the manufacturing environment. Among these, Shiue et al. (2020, 2022)
+test RL models for lot dispatching and release control rules, while Lu et al. (2024) and Hsieh (2026) employ
+DRL algorithms to make decisions on lot selection and machine assignment.
+• Tuning of composite dispatching rules: it aims at dynamically adjusting the relative priority (weights) of
+multiple dispatching criteria to improve scheduling performance under varying fab conditions (Hong et al.,
+2024; Li et al., 2012; Li and Min, 2016; Liu et al., 2020, 2022; Ma et al., 2022, 2023, 2025b,c; Sood et al.,
+2024; Xing et al., 2023; Yu et al., 2020, 2023). As for the SL studies, Li et al. (2012) and Li and Min (2016)
+introduce the concept of Adaptive Dispatching Rule (ADR) and optimize its weights by means of a Deep
+Neural Network (DNN) combined with MHEURs, such as Particle Swarm Optimization (PSO) and GA. Sood
+et al. (2024) benefit from the same ADR framework to implement a PPO algorithm to automatically tune the
+dispatching policy parameters. Xing et al. (2023) and Ma et al. (2023) use QMIX and DDQN, respectively,
+to determine weights of a composite dispatching rule based on EDD, SRPT and CR. Ma et al. (2025c) are the
+only authors to adopt an Unsupervised Learning (UL) paradigm, leveraging the Robust Clustering Using Links
+(ROCK) algorithm to cluster the training data. The resulting clusters are then used to support the generation of a
+composite dispatching rule through a Multi-layer Feedforward Neural Network (MFNN). Notably, the training
+42
+Journal Pre-proof
+Journal Pre-proof
+procedure is further enhanced by employing a Generative Adversarial Network (GAN) to augment the training
+dataset. Yu et al. (2023) and Hong et al. (2024) respectively employ SL DRL algorithms to integrate dispatching
+and maintenance decisions within the same action space.
+• Wafer lot selection: represents the most granular level of dispatching control, where ML algorithms are used
+to identify the specific lot or batch to be loaded whenever a machine becomes available (Altenmüller et al.,
+2020; Chen et al., 2025a; Hashimoto et al., 2025; Immordino et al., 2025a,c; JiaXin et al., 2025; Kovács et al.,
+2022b; Sakr et al., 2023; Stöckermann et al., 2025; Stricker et al., 2018; Tassel et al., 2023; Valet et al., 2022;
+Wang et al., 2021, 2025b; Waschneck et al., 2018a,b). DRL in this category plays a key role being DQN and
+its variants the leading algorithmic choice over several studies. Kovács et al. (2022a) implement a configurable
+PPO framework capable of handling multiple actions, i.e., dispatching rule selection or lot selection before
+being processed on the available machine. Valet et al. (2022) develop a DRL algorithm to train an agent able to
+decide if starting preventive maintenance activities or selecting a new job to be processed in a certain machine.
+Immordino et al. (2025a) train a DNN agent which evaluates all eligible lots and selects the one with the highest
+score. The same logic is extended to batch formation (if required), grouping lots with the highest scores.
+ML approaches to fab-wide dispatching can be further examined along three complementary dimensions: i) de-
+sign, concerning how the state, action, and reward spaces are formulated; ii) generalizability, regarding the ability
+of a trained agent to reliably perform under conditions different from those used for training; and iii) deployment,
+that is the practical requirement for adopting a trained agent in a real production environment. Each dimension offers
+relevant opportunities for future research:
+• Design. Fab-wide ML formulations typically adopt a simplified representation of the production system. Pro-
+duction constraints that are central to individual work areas, such as Q-time violations, batch compatibility,
+reticle availability, and sequence-dependent setups, are rarely embedded in the state or action space. Recent
+contributions are moving toward a closer integration between the work-area and the fab-wide perspectives. Ji-
+aXin et al. (2025) embed work-area-specific constraints, including Q-time limits and machine dedication for
+photomasks, directly within the state representation. Wang et al. (2025b) further decompose the global state
+and action space into five sub-states and sub-actions, one for each work area. In their approach, local agents
+capture the area-related dynamics while a cooperative agent coordinates the global decisions. Such a hierar-
+chical multi-agent architecture represents a promising directions towards an effective compromise to integrate
+work-area and fab-wide scheduling issues. Graph-based state representations are also emerging as a way to
+capture the complex structure of the problem. Chen et al. (2025a) and Hashimoto et al. (2025) employ Graph
+43
+Journal Pre-proof
+Journal Pre-proof
+Neural Networks (GNN) to encode job and machine relationships within a PPO policy, building on similar
+approaches previously explored at the work-area level by Knopp et al. (2017) and Tamssaouet et al. (2022) for
+the diffusion scheduling problem. Finally, a few contributions extend the action space to the batch formation, to
+fulfill the operational requirements of batch-processing work areas such as diffusion. In this context, Immordino
+et al. (2025c), Immordino et al. (2025a), and Wang et al. (2025b) incorporate batch selection logic, consisting
+of grouping the highest-priority lots with other compatible lots up to the batch capacity.
+• Generalizability. The concept of generalizability can be further distinguished into two complementary prop-
+erties, namely robustness and transfer learning (Zhu et al., 2023; Pan et al., 2026). Robustness can be defined
+as the agent’s ability to maintain performance under uncertain conditions unseen during the training but within
+the same simulated environment, such as different Work-In-Process (WIP) levels, product mixes, or machine
+configurations. Transfer learning instead can be defined as applying a policy trained in a specific environment
+to a structurally different one. Most reviewed contributions deal with the robustness testing, mainly on small-
+scale instances or simplified benchmarks such as MiniFab. JiaXin et al. (2025) stand out by validating their
+agent on the SMT2020 testbed under varying WIP levels and over a scheduling horizon longer than that used
+for training, thus confirming a good adaptability to unseen temporal conditions. Robustness analyses based on
+real industrial data remain rarely explored by the literature. Immordino et al. (2025c) and Stöckermann et al.
+(2025) are the only studies to assess the robustness of the proposed DRL algorithm across both MINIFAB and
+SMT2020 benchmark scenarios. On the other hand, transfer learning remains largely unexplored in this con-
+text. A partial exception is Chen et al. (2025a), where the proposed agent is trained exclusively on small-scale
+instances and then tested on larger, structurally different configurations without any re-training. The recent
+contribution of Lee et al. (2026) addresses this issue at the work-area level by proposing a graph reinforcement
+learning approach with edge pruning and rollout enhancement. The authors show that a policy, trained on in-
+stances with up to 50 jobs and 5 machines, can be applied to larger instances with 200 jobs and 30 machines
+without any re-training. Although it addresses a static, work-area-level problem, this work shows that transfer-
+ring a trained agent to unseen and larger production environments is feasible, while such evidence has yet to
+be demonstrated at the fab-wide level. Similar results have been obtained in back-end operations by Park and
+Park (2023), whose scale-independent state representation allows the agent to cope with different problem sizes,
+although re-training is still required when operation types or routes change. Further methodological evidence
+that confirm agent scalability in scheduling issues comes from job shop and flow shop contributions (Zhang
+et al., 2025d; Wang et al., 2026).
+44
+Journal Pre-proof
+Journal Pre-proof
+• Deployment. Computational times for training are rarely claimed by authors, despite their relevance for an
+effective industrial deployment. JiaXin et al. (2025) report training times approximately equal to 75 hours, while
+Immordino et al. (2025c) highlight that training time depends on the complexity of the benchmark instance,
+ranging from hours on MiniFab to several days on SMT2020. In general, evidence of integration with real
+fab systems is also quite scarce. Liu et al. (2022) and Wang et al. (2025b) discuss how their algorithms could
+interact with real production systems, including Manufacturing Execution System (MES) interfaces, but neither
+of them analyze any fab performance after the tool deployment. The interpretability (or explainability) of
+learned policies remains largely unexplored, as well. Immordino et al. (2025a,c) can be considered the pioneers
+of explainable AI application for DRL dispatching, where the agent actions are unfolded through several post-
+hoc analyses, such as feature importance rankings. Hence, under a future perspective, using LLM to generate
+natural-language explanations of each dispatching decision could be a research stream worthy to deepen.
+45
+Journal Pre-proof
+Journal Pre-proof
+Table 7: Works addressing the fab-wide dispatching problem with ML.
+Authors and Years Fab model ML class Algorithm Action Space Objective Function
+Dispatching rule selection
+Ahn et al. (2025) Small-scale RL RL Selecting among FIFO, SPT, EDD, CR, SRPT T H, CT, T, MU, WIP
+Chan et al. (2020) Small-scale SL SVC Selecting among SIO, SPT, CR CT
+Chan et al. (2023) MINIFAB SL LSTM+RF Selecting among FIFO, EDD, SRPT T
+Hsieh (2026) Small-scale DRL CSL-DRL Selecting among 12 combinations of lot dispatching rules and machine selection rules Cmax
+Kovács (2022) SMT2020 RL RL+GP Dispatching rule selection CT, T, U
+Kovács et al. (2022a) SMT2020 DRL PPO Selecting among FIFO, CR, SAV, EDD T, WIP, MU
+Li et al. (2020) MINIFAB DRL DQN Selecting among FSVCT, SRPT, CR NM, PROD, OEE
+Lu et al. (2024) Small-scale DRL DDQN Selecting among 4 dispatching rule and 2 machine selection rule + priority to hot lot T, C
+Qiao et al. (2021) MINIFAB SL KNN-GA Selecting among EDD, SRPT and CR CT, OT D, PROD, NM, WIP
+Shiue (2009) Small-scale SL SVC-GA Selecting among FIFO, CR, DS, EDD, SPT, SRPT T H, CT, U
+Shiue et al. (2020) Small-scale RL Qlearn+SOM Selecting among DS, EDD, SIO, SPT, SRPT and 5 order release control rules T H, CT, U
+Shiue et al. (2022) Small-scale RL Qlearn+SOM Selecting among FIFO, DS, EDD, SIO, SPT, SRPT and 5 order release control rules T H, CT, U
+Wu and Liu (2025) Small-scale; MINIFAB DRL MMAPPO Selecting among 4 dispatching rule and 4 machine selection rule Cmax, EC, MU
+Weights selection for composite dispatching rules
+Hong et al. (2024) MINIFAB DRL QMIX Selecting if start maintenance. Otherwise, weights for EDD, SPT, SRPT, FIFO, CR CT, MU
+Li et al. (2012) Real-scale SL DNN-PSO Weights for ad-hoc ADR NM, MU
+Li and Min (2016) Real-scale SL DNN+LR-GA+EDA Weights for ad-hoc ADR. DNN for validation, LR for weight selection NM
+Liu et al. (2020) MINIFAB DRL A3C Weights for FIFO, EDD, SRPT and CR NM, F, CT, PROD
+Liu et al. (2022) MINIFAB DRL A3C + CNN Weights for composite dispatching rule and lot release T H, WT
+Ma et al. (2022) MIMAC SL ELM Weights for EDD, SRPT and CR PROD, NM, WIP
+Ma et al. (2023) MINIFAB DRL DDQN Weights for EDD, SRPT and CR PROD, NM
+Ma et al. (2025b) MINIFAB DRL QMIX + DDPM Weights for EDD, SRPT and CR CT, NM
+Ma et al. (2025c) MINIFAB UL+SL ROCK+GAN+DNN Weights for EDD, SRPT and CR. ROCK for data clustering, GAN for data generation.
+DNN for weight selection
+PROD, NM, CT
+Sood et al. (2024) Real-scale DRL PPO Weights for ad-hoc ADR from Li et al. (2012) PROD, NM, T H, MU
+Xing et al. (2023) MINIFAB DRL QMIX Weights for EDD, SRPT and CR NM, OEE
+Yu et al. (2020) MIMAC SL NN NN provides a predictive value of queue length that is used within the dispatching rule WIP, OT D, MU, CT
+Yu et al. (2023) Real-scale SL IWOA-MLP Weights for composite lot and maintenance dispatching rules CT, OT D, MU
+Lot selection
+Altenmüller et al. (2020) Small-scale DRL DQN Lot selection among 20 lots or idle selection QTV
+Chen et al. (2025a) Small-scale; Real-scale DRL PPO+GNN Lot selection and machine assignment Cmax, QTV
+Hashimoto et al. (2025) Small-scale DRL PPO+GIN Operation selection Cmax
+Immordino et al. (2025a) Real-scale SL DNN-CMA-ES Priority assignment for lot or batch selection T, T HR
+Immordino et al. (2025c) SMT2020 SL DNN-CMA-ES Priority assignment for lot or batch selection T, T HR
+JiaXin et al. (2025) SMT2020 DRL PPO Lot selection. Max priority to photomask-machine dedication and hot lots OT D
+Kovács et al. (2022a) SMT2020 DRL PPO Lot selection T, WIP, MU
+Sakr et al. (2023) Small-scale DRL DQN Lot selection CT, WT, MU, QTV
+Stöckermann et al. (2025) MINIFAB; SMT2020 DRL PPO-CMA-ES Lot selection T, NM
+Stricker et al. (2018) Small-scale DRL RL+NN Lot selection and transport-related decisions LT, MU
+Tassel et al. (2023) SMT2020 DRL DNN Priority assignment to each lot NM
+Valet et al. (2022) Small-scale DRL DQN Lot selection or starting maintenance CT, MU
+Wang et al. (2021) Real-scale RL FHRL Priority assignment to each lot C
+Wang et al. (2025b) Small-scale; Real-scale DRL DDQN Lot and batch selection Cmax, WT
+Waschneck et al. (2018a) Small-scale DRL DQN Lot or idle selection T
+Waschneck et al. (2018b) Small-scale DRL DQN Lot or idle selection WIP, MU, CT
+A3C = Asynchronous Advanced Actor Critic, ADR = Adaptive Dispatching Rule, Cmax= Makespan, CMA-ES = Covariance Matrix Adaptation Evolution Strategies, CNN = Convolutional Neural Networks, CR = Critical Ratio, CSL-DRL = Contextual Snapshot Learning-based DRL, CT = Cycle time,
+DDQN = Double Deep Q-Network, DDPM = Denoising Diffusion Probabilistic Model, DNN = Deep Neural Network, DQN = Deep Q-Network, DRL = Deep Reinforcement Learning, DS = Minimum slack time, EC = Energy Consumption, EDA = Estimation of Distribution Algorithm, EDD = Earliest Due
+Date, ELM = Extreme Learning Machine, ES = Evolutionary Strategy, FHRL = Fuzzy Hierarchical Reinfocerment Learning, F = Flow time, FIFO = First-In-First-Out, FSVCT = Manufacturing Cycle Variance Minimum, GA = Genetic Algorithm, GAN = Generative Adversarial Network, GIN = Graph
+Isomorphism Network, GNN = Graph Neural Network, GP = Genetic Programming, IWOA = Improved Whale Optimization Algorithm, KNN = K-Nearest Neighbors, LR = Linear Regression, LSTM = Long Short-Term Memory, LT = Lead Time, MLP = Multi-Layer Perceptron, MMAPPO = Modified
+Multi-Agent Proximal Policy Optimization, MU = Machine Utilization, NM = Number of Moves, NN = Neural Network, OT D = On-Time Delivery, PPO = Proximal Policy Optimization, PROD = Productivity, PSO = Particle Swarm Optimization, Qlearn = Q-learning, QMIX = Qvalue mixing - DRL, QTV
+= Q-time violations, RF = Random Forest, RL = Reinforcement Learning, ROCK = Robust clustering using links algorithm, SAV = Setup Avoidance, SIO = Shortest Operation Time, SL = Supervised Learning, SOM = Self-Organizing Map, SPT = Shortest Processing Time, SRPT = Shortest Remaining
+Processing Time, SVC = Support Vector Classification, T = Tardiness, T H = Throughput, U = Number of tardy jobs, UL = Unsupervised Learning, WT = Waiting Time.
+46
+Journal Pre-proof
+Journal Pre-proof
+Targeting and selection
+The targeting problem in semiconductor scheduling has been framed at several levels, and the same decisions
+often recurs under different names: choosing the machine for a lot, and choosing the lot for a machine. Govind
+et al. (2008) treat targeting as a fab-level planning function above scheduling and dispatching. A linear program
+converts demand forecasts, WIP positions and estimated tool capacities into shiftly product-operation targets, which
+guide area-level schedulers and dispatchers. Siebert et al. (2018) and Kim et al. (2020) instead define lot targeting
+as the real-time choice of the next machine when a lot finishes a step, and lot dispatching as the choice of which
+waiting lot a freed machine pulls. If taken independently, these two decisions may produce long-distance transfers
+and machine starvation in automated material handling systems. Siebert et al. (2018) align them through a fluid-
+model linear program re-solved each period, and Kim et al. (2020) replace that model with a deep neural network
+that selects the target machine group. More recent reinforcement-learning studies address the same coupling with the
+vocabulary of machine selection (or assignment) and job selection (or sequencing). Lu et al. (2024) and Hsieh (2026)
+merge the two into one compound action: at each decision point the agent picks a job rule-machine rule pair, from
+nine and twelve combinations respectively. Lu et al. (2024) observe that classical dispatching rules cannot select a
+machine, so they must be completed with a machine rule to be compared fairly. Wu and Liu (2025) keep the decisions
+separate: a routing agent assigns a machine when a job arrives or finishes a layer, and a sequencing agent picks the
+job when a machine frees up, conforming to its own reward. Machine selection also determines secondary objectives.
+Wu and Liu (2025) focus on energy consumption and workload balance, while Hsieh (2026) derives machine and
+station reliability from each machine’s operating duration and operation frequency, although reliability is not part of
+the reward. Promising directions include hierarchical schemes in which fab-level targets bias or constrain learned
+machine selection, making selection aware of qualification, setups and transport, and in-loop treatment of energy and
+reliability.
+Scheduling
+As the fab-wide scheduling problem is computationally intractable at an industrial scale, a subset of the literature
+investigates scheduling algorithms on small-scale models, typically involving a restricted number of tools, stages,
+products, or process steps. Metaheuristic algorithms plays a leading role in this context (Ali et al., 2023, 2024; El-
+Kholany et al., 2023; Jamrus et al., 2017; Kim et al., 2025; Komoto et al., 2025; Kovalenko et al., 2022; Lee et al.,
+2019b; Ma et al., 2025a; Park and Huh, 2026; Umlauft et al., 2022; Yoon and Shen, 2008; Zhang et al., 2016). Jamrus
+et al. (2017) propose a hybrid PSO-GA algorithm to solve small-scale scheduling issues by jointly handling machine
+assignment and operation sequencing for Cmax minimization under uncertain processing times. Some works integrate
+the scheduling problem with planning (Bang and Kim, 2009; Barhebwa-Mushamuka et al., 2021, 2023; Hajo et al.,
+47
+Journal Pre-proof
+Journal Pre-proof
+2024) or maintenance (Ao et al., 2019). Ao et al. (2019) propose a bi-level scheduling framework working as follows.
+At the machine level, the machine dynamics subject to degradation is modeled via a Markov Decision Process (MDP)
+to determine the appropriate maintenance action, whereas at the system level, the framework allows solving every
+conflict due to maintenance versus production activities overlaps.
+A further research stream bets on decomposition methods to mitigate the computational drawbacks due to the
+big computational complexity (Elaoud et al., 2023; Konstantelos et al., 2022; Mönch and Drießel, 2005; Mönch et al.,
+2007; Sourirajan and Uzsoy, 2007; Zhong et al., 2017; Zhou et al., 2025). To this end, the fab-wide scheduling problem
+is partitioned into smaller subproblems (typically at the individual work-area level), which are solved separately and
+coordinated through hierarchical or iterative schemes. As for example, Sourirajan and Uzsoy (2007) introduce a two-
+level decomposition approach: the first level addresses the partitioning of the scheduling time horizon, whereas the
+second level decomposes the fab-wide problem into work-area-level subproblems that are solved independently.
+Laroque et al. (2022) and Leißau and Laroque (2023) study the backward scheduling mechanisms within the
+SMT2020 simulation environment, while other works propose new rescheduling strategies in response to system’s
+changes (e.g., machine breakdowns, new high-priority lots) (Qi et al., 2024; Qiao et al., 2018). Interestingly, Liu
+(2024) and Jin et al. (2025) develop an ML surrogate model as a valid alternative to computationally expensive
+simulation models, so reducing the computational cost typical of wafer fabrication scheduling issues.
+6. Industrial and academic perspectives
+This section extends the analysis beyond the identification of gaps in the literature by explicitly comparing aca-
+demic research trends with the needs expressed by industry practitioners. The objective is to translate this analysis
+into an actionable research agenda, organized in a set of "Research Directions" at both work-area and fab-wide levels.
+For each research direction, the corresponding literature gap, industrial need, and future research opportunities are
+explicitly identified, so as to highlight underexplored research areas as well as industrial priorities that remain only
+partially investigated, or entirely overlooked, by the existing literature. The industrial needs presented in this section
+were outlined by three people of a semiconductor fab who work in quality & process control, production control,
+and engineering data analysis & monitoring, coordinated by the industrial co-author of this manuscript.. Figure 17
+provides a visual summary of the research agenda.
+6.1. Work-area level research agenda
+Scheduling in diffusion and photolithography work areas is extensively studied in the literature, mainly focused on
+industrial case studies that emphasize the relevance of the problem and the applicability of the approaches proposed.
+48
+Journal Pre-proof
+Journal Pre-proof
+Research Directions Literature Gaps
+ Industrial Needs
+ + Future Research
+RD1: Consistent layouts in diffusion
+and photolithography
+Parallel-machine, single-stage models
+are preferred to job shop layouts.
+Coordinating dowstream/upstream
+stages influencing specific
+work-areas.
+Developing high-fidelity multi-stage
+job shop scheduling models.
+RD2: Realistic constraints in diffusion
+and photolithography
+Production constraints such as
+eligibility, Q-time, and ARHS are often
+neglected.
+High fidelity scheduling models are
+expected to reduce solution
+unceertainty and scrap/reworks as
+well.
+High fidelity scheduling models
+including constraints responsible for
+lot scrap/rework.
+RD3: Energy-aware, timeliness, and
+machine-related performance
+indicators
+Limited attention to EA and MR
+objectives; TL objectives overlooked
+on realistic instances.
+Meeting sustainability targets,
+maximizing OEE, and enhancing
+customer service level.
+Developing multi-objective models
+(throughput, energy, OEE) and
+defining work-area due-date metrics.
+RD4: Maintenance-integrated
+scheduling
+Machines typically assumed as
+always available; maintenance tasks
+rarely included in the scheduling
+decisions.
+Preventing quality loss due to
+equipment deterioration.
+Jointly scheduling lots and
+maintenance tasks under machine
+deterioration.
+RD5: Underexplored work areas Implantation, etching, planarization, and metalization undervalued. Q-time, setups, and maintenance tasks affect production yield. Developing scheduling models respectful of the real-life fab operational conditions.
+RD6: Integration of off-line/on-line
+algorithms
+DRL never used for dispatching within
+2-layers frameworks.
+Integrated planning and dispatching
+tools to promptly respond to
+production variability and uncertainty.
+Testing AI dispatching agents into
+two-layer scheduling frameworks.
+Work-area level
+RD1: DRL design and integration at
+the work-area level
+DRL trained in simplified environments
+relaxing work-area constraints.
+Fab wide agents must be consistent
+with the work areas operational
+conditions.
+Training agents by realistic
+environments replicating work-area
+constraints and AMHS.
+RD2: Generalizability of fab-wide DRL
+policies
+Training on small-scale, low-variability
+scenarios makes transferability to real
+fabs uncertain.
+Fitting product mix and machine
+availability issues without frequent
+training runs.
+Developing robust DRL agents with
+low training cost.
+RD3: Deployment and interpretability
+of DRL dispatching agents
+Training effort, fab integration, and
+explainability marginally discussed.
+Understanding and being confident on
+the dispacthing agent actions.
+Explainable agents for
+human-in-the-loop digital twins.
+RD4: Energy-aware and
+machine-related objectives
+EA, PL, and MR objectives scarcely
+investigated at fab level.
+Meeting sustainability targets and
+reducing Q-time violations.
+Fab-wide dispatching methods with
+energy, OEE, and Q-time objectives.
+RD5: Systematic benchmarking of
+fab-wide algorithms
+No systematic comaprison analysis of
+dispatching methods at varying the
+production scenarios.
+Selecting the appropriate dispatching
+method depending on production
+scenarios.
+Benchmarking dispatching solutions
+on public testbeds (e.g., SMT2020).
+Fab-wide level
+Figure 17: Research agenda: summary of research directions, literature gaps, industrial needs, and future research opportunities at work-area and
+fab-wide levels.
+Despite this extensive research effort, several gaps persist. To this end, the major research directions are outlined as
+follows:
+Research Direction 1: Consistent layouts in diffusion and photolithography.
+• Gap: Both diffusion and photolithography work areas are typically modeled as identical or unrelated parallel-
+machines even though a job shop layout is better suited to capturing the recipe-dependent routing of wafers.
+The majority of existing studies focus on a single manufacturing stage, (e.g., furnace operations in diffusion and
+exposure step in photolithography), while connections with upstream or downstream processing stages, (e.g.,
+cleaning in diffusion and coating/development in photolithography) have been overlooked so far.
+• Industrial need: Coordinating cleaning with diffusion operations would allow lots released from the former
+stage to be batched with those already waiting for the latter stage operations. As a result, batch efficiency is
+49
+Journal Pre-proof
+Journal Pre-proof
+improved and reworks/scraps due to Q-time violations can be minimized, as well. Similarly, jointly modeling
+coating, exposure, and development operations in photolithography would allow a better investigation of their
+effect on the work area performance.
+• Future research opportunities: Developing multi-stage job shop scheduling models, respectful of the wafer
+recipes and consistent with the industrial process requirements.
+Research Direction 2: Realistic constraints in diffusion and photolithography.
+• Gap: Several production constraints, which are relevant to the diffusion work area, are not always included
+in existing formulations. For instance, machine eligibility should be systematically included in the problem
+structure. The incompatibility constraint used for batch formation should be more consistent with the indus-
+trial practice. Q-time constraints are rarely taken into account in the literature, despite their key role in job
+reworking/scrapping. As for photolithography, ARHS related issues would deserve more attention and deeper
+investigations.
+• Industrial need: Lot incompatibility and machine eligibility at the diffusion stage should be modeled to reflect
+the real-life system under consideration. Indeed, depending on the recipe, certain lots may only be processed
+in specific furnace chambers. Similarly, minimum batch size and pre-loading tasks should be incorporated in
+the system model if allowed by the fab furnace technology. Under the photolithography viewpoint, photomask
+is a critical resource to be daily managed to improve the scheduling performance and throughput as well.
+In addition, the impact of photomask handling in the scheduling/dispatching decisions should be adequately
+evaluated as it may significantly affect the overall system output.
+• Future research opportunities: New diffusion scheduling models integrating a series of key process restrictions,
+such as eligibility, incompatibility, and Q-time constraints should be investigated to make reliable the perfor-
+mance evaluation not only in terms of canonical KPIs, but also in terms of scraps and reworks that are held in
+high regards because of their potential impact on both economic and sustainability fab targets. On the other
+hand, photomask and ARHS related issues could be jointly modeled to capture the actual system dynamics of
+the photolithography manufacturing stage.
+Research Direction 3: Energy-aware, timeliness and machine related performance indicators.
+• Gap: The literature review reveals an increasing but still insufficient trend on the use of energy-aware objec-
+tives across most work areas. TL performance indicators are slightly considered by scholars when realistic
+50
+Journal Pre-proof
+Journal Pre-proof
+instances are investigated as lot due date estimation at intermediate manufacturing stages is a quite demanding
+and uncertain task. In addition, MR indicators met a weak attention in the literature so far.
+• Industrial need: Semiconductor fabs are energy-intensive manufacturing facilities, so energy-aware scheduling
+allows firms to increase their sustainability performance as well as the energy-saving targets. Beyond the energy
+consumption, OEE is a well-established industrial metric for machine utilization assessment. A greater attention
+to due-dates dependent objectives would be appreciated to enhance the service level to customers.
+• Future research opportunities: Effective multi-objective scheduling methods focusing on throughput, energy
+consumption and MR indicators (e.g., OEE) should be developed in the future. Due date metrics defined at the
+work-area level could be devised to allow a robust and reliable investigation of timeliness indicators.
+Research Direction 4: Maintenance-integrated scheduling.
+• Gap: Maintenance scheduling received a limited consideration in the work-area scheduling literature. Machines
+are typically modeled as always available (no breakdown is allowed) during the scheduling time horizon, and
+preventive maintenance tasks are rarely scheduled along with the wafer lots in most studies.
+• Industrial need: Beyond the importance of scheduling preventive maintenance activities, it is worth pointing
+out that in some work areas equipment accumulate process residues over time, which affect the product quality.
+Hence, scheduling models sensitive to machine deterioration are needed to limit the risk of quality issues in
+several work-areas of semiconductor manufacturing fabs.
+• Future research opportunities: Future research efforts should be focused on developing new models capable of
+jointly scheduling maintenance tasks and wafer lots, without ignoring the machine deterioration issue that often
+influence front-end manufacturing equipment and the product quality as well.
+Research Direction 5: Underexplored work areas.
+• Gap: Despite their industrial relevance, ion implantation, etching, planarization, and metalization remain under-
+explored in the scheduling literature. The existing contributions deal with these work areas without capturing
+the full complexity of the related scheduling problems. Ion implantation should be modeled as a scheduling
+problem with periodic maintenance, deteriorating machines and sequence-dependent setup times. As for the
+wet etching scheduling problem, it has never been studied under a job shop layout with Q-time constraints and
+tank maintenance tasks. Dry etching problem is totally missing in the SSRD. Sequence-dependent setup times
+due to slurry changes have never been considered in planarization studies. Finally, the SSRD reveals that ex-
+51
+Journal Pre-proof
+Journal Pre-proof
+isting works on metalization overlook the scheduling challenges on combining sequence-dependent setups and
+bidirectional Q-time constraints.
+• Industrial need: Ion implantation performance is highly sensitive to process parameters such as beam current,
+implant energy, ion species; so, their relationship with processing times, setup times, and preventive mainte-
+nance should be studied in advance to design the best scheduling/dispatching strategy for performance maxi-
+mization. Time constraint violations in specific etching tanks can damage wafers and lead to yield loss as well.
+As for planarization, the lack of coordination in slurry changes and maintenance activities can affect the polish-
+ing uniformity. Poor equipment conditions and Q-time violations can increase contamination of metalization
+processes, potentially affecting electrical integrity of interconnections and final testing.
+• Future research opportunities: Future research should be directed towards scheduling models respectful of the
+real-world process conditions, incorporating the key operational constraints of each work area. Managing these
+constraints is essential to improve production efficiency, reduce operational disruptions, and ensure that product
+quality meets the expected standards.
+Research Direction 6: AI for integration of off-line/on-line algorithms.
+• Gap: Over the last decade, DRL dispatching strategy has been extensively investigated in photolithography,
+while only a limited number of studies have evaluated its application to other manufacturing stages. A modest
+though growing number of studies have combined off-line scheduling and on-line dispatching within a two-
+layer framework, where a metaheuristic algorithm generates the production schedule for a relatively short time
+horizon (e.g., a working shift), and a heuristic dispatching rule makes real-time decisions to overcome the
+variability and uncertainty of real-life manufacturing systems. High response time and low responsiveness of
+MHEURs are the main practical reasons, while HEUR stability and robustness to uncertainty are the main
+structural reasons. Up to date, DRL has never been used as a dispatching method in a two-layers architecture
+of this type.
+• Industrial need: Real production environments are inherently subject to uncertainties. Since off-line sched-
+ules cannot fully account for unpredictable events such as machine failures, processing delays or urgent lot
+arrivals, combining off-line scheduling with more reactive on-line methods could improve both turnaround and
+timeliness measures of specific work-areas. Various sources of variability and uncertainty affect real-world pro-
+duction environments, necessitating planning and dispatching tools to promptly respond to such unpredictable
+changes in the system state. Such tools should be able to adapt production decisions to frequent changes in
+WIP, machine availability, and other operational conditions.
+52
+Journal Pre-proof
+Journal Pre-proof
+• Future research opportunities: Combining scheduling and dispatching tools is a way to dampen the negative
+effects due to high variability of operational conditions, typical of semiconductor manufacturing work areas.
+To this end, existing two-layer frameworks could be improved by implementing AI dispatching agents into the
+on-line layer.
+6.2. Fab-wide level research agenda
+The fab-wide scheduling problem has attracted significant research attention over the past two decades, with a
+marked shift towards ML approaches in more recent years. Despite this considerable research effort, several gaps still
+exist, which in turns may represent good opportunities for future investigations. A series of main research directions
+are in the following.
+Research Direction 1: DRL design and integration at the work-area level.
+• Gap: The majority of DRL studies for fab-wide dispatching are trained and validated over simplified simulation
+environments that omit many work-area constraints (such as batching, Q-time windows, or reticle availability),
+which limits the evidence for their transferability to real fabs. Recently, a few contributions began to fill this
+gap by using real industry datasets or modeling multi-area constraints like batching, re-entrance and residency
+times. In DRL applications, the environment and the training process are coupled, so if something goes wrong
+the environment is usually the cause while the training difficulties are the symptom. The simulator specifies the
+MDP the agent learns: what it can observe, what it can do, how the system responds, and what it is rewarded
+for. Anything left out of the simulator cannot be learned, so each omitted constraint removes information from
+the state space the policy would need. As for example, the agent cannot learn urgency if Q-time constraints
+are ignored. Likewise, simplified environments negatively impact on the efficacy of any agents’ action. On the
+other hand, increasing the fidelity of a simulation environment implies a greater computational burden to be
+managed. So, the practical question is how to keep fidelity while keeping training tractable.
+• Industrial need: Dispatching agents that overlooks work-area constraints may be globally efficient but locally
+infeasible, so more effective and reliable AI agents are desired. Beyond work-area constraints, lot location in
+the fab and material handling dynamics (i.e., AMHS) play a key role in the overall system’s performance, so
+they should be considered in the development of new dispatching agents.
+• Future research opportunities: More realistic simulation environments should be developed for the training
+and validation of AI agents, explicitly taking into account the most impactful constraints at the work-area
+level. In fabs where material handling significantly affects lot arrival times, queue times and batch formation,
+53
+Journal Pre-proof
+Journal Pre-proof
+transport dynamics should be represented in the MDP, either in the state (arrival estimates, congestion, stocker
+availability) or through joint or hierarchical control of dispatching and transport, at the cost of larger state and
+action spaces, and higher computational burden, as well.
+Research Direction 2: Generalizability of fab-wide DRL policies.
+• Gap: Semiconductor fabs are subject to extremely variable manufacturing conditions. So, DRL agents trained
+on a limited set of scenarios tend to generalize poorly to conditions that differ substantially from training, such
+as a different product mix or load, which limits their scalability and robustness. Up to date, the literature pro-
+poses agents trained over small-scale or simplified benchmark environments with low variability in terms WIP
+conditions or product mixes. As a result, their transferability to real fabs remains uncertain and risky. Some
+contributions have demonstrated the feasibility of transferable DRL scheduling agents at the photolithogra-
+phy work area or in back-end manufacturing systems (Lee et al., 2026; Park and Park, 2023). However, this
+feasibility has yet to be proven for fab-wide dispatching problems in front-end fabs.
+• Industrial need: Training a dispatching agent whenever the production environment changes (product-mix,
+machine availability, WIP conditions, etc.) can be computationally demanding and time consuming. Therefore,
+any industrial implementation requires agents that can be transferred or adapted to different production scenarios
+without the need for frequent trainings.
+• Future research opportunities: Scalability and generalizability of AI agents should be pursued to assure the
+transferability to real fabs. Future research should focus on developing DRL agents that maintain their effec-
+tiveness under different production scenarios, or that can be efficiently re-trained with limited computational
+time. Furthermore, further studies should be useful to investigate how agents trained in simplified environments
+perform in larger and more realistic production scenarios.
+Research Direction 3: Deployment and interpretability of DRL dispatching agents.
+• Gap: DRL training times and integration with real fab systems are rarely discussed in the literature. Further-
+more, operators and industrial engineers who work with rules they understand are reluctant to accept any AI
+agent decision without being aware about that. So, explanations serve as a partial audit of what the agent actu-
+ally learned. Interestingly, only few contributions in the SSRD deal with the interpretability (or explainability)
+of learned dispatching policies.
+• Industrial need: Fab operators and engineers may be unsure to make use of a dispatching agent whether its deci-
+sions are difficult to understand and justify. Infeasible or risky decisions (for example a Q-time violation leading
+54
+Journal Pre-proof
+Journal Pre-proof
+to scrap) are unacceptable, so a safety or masking filters on the agent actions are needed. Also, awareness about
+the computational time for training is useful to estimate any policy update frequency.
+• Future research opportunities: Systematic and exhaustive studies should be performed on the estimation of the
+actual computational times for training AI agents dedicated to complex semiconductor manufacturing prob-
+lems. Moreover, explainability techniques should be further explored, including natural-language explanations
+generated by LLMs. Such techniques could facilitate the adoption of DRL dispatching agents within "human-
+in-the-loop" digital twin architectures, where production planners retain the authority to accept or reject the
+agents’ suggestions.
+Research Direction 4: Energy-aware and sustainability objectives.
+• Gap: Up to date, EA and PL objectives have been somewhat neglected by scholars, despite their growing
+industrial as well as social importance. EA optimization would play a strategic role in every firm, and much
+more in semiconductor fabs that are among the most energy-intensive manufacturing facilities. As for example,
+PL indicators such as Q-time violations remain quite underexplored in the literature, despite their direct impact
+on operational efficiency. In addition, MR performance indicators (e.g., OEE) are not supported by well-known
+fab models, such as MIMAC and SMT2020.
+• Industrial need: Energy consumption and OEE are strategic performance indicators for semiconductor manu-
+facturers, who have stepped up their research and investment in sustainability in recent years, partly thanks to
+numerous public funding instruments. Violating certain operational constraints can lead to the generation of
+waste (e.g., Q-time violation); therefore, process scrap and rework serve as indirect indicators of sustainability
+and energy consumption reduction.
+• Future research opportunities: New fab-wide dispatching methods focused on energy-aware, OEE, and Q-time
+related indicators should be developed and tested in the near future to meet the ever-increasing sustainability
+standards of semiconductor firms.
+Research Direction 5: Systematic benchmarking of fab-wide algorithms.
+• Gap: Despite the large number of dispatching methods proposed for the fab-wide issue, systematic comparison
+analyses gathering different approaches remain limited. Most studies evaluate their solutions against a small set
+of basic rules, making it difficult to identify the most effective approaches to be tested on real-world scenarios.
+• Industrial need: In the industrial context, selecting an appropriate dispatching approach is not straightforward as
+the performance of any method can vary depending on the current production conditions. Without a systematic
+55
+Journal Pre-proof
+Journal Pre-proof
+comparison under consistent scenarios, fab managers have limited information to assess the validity of each
+approach at varying the fab operational conditions. A systematic comparison analysis could be useful to identify
+the most suitable dispatching methods for practical fab applications.
+• Future research opportunities: Publicly available testbeds, such as SMT2020, should be used to systematically
+compare both existing and novel fab-wide dispatching methods under common experimental conditions.
+7. Conclusion
+The ML-SLR allows drawing a comprehensive collection of scheduling approaches in front-end semiconductor
+manufacturing systems, based on 236 selected papers from the relevant literature. By integrating an ML-based ranking
+model with automated Python® procedures, the framework ensures an objective, transparent, reproducible selection
+and classification of studies. The proposed ML-SLR framework offers several advantages over the conventional
+human-curated review processes. In terms of coverage, the framework screens 15,164 initial records across three bib-
+liographic databases, guaranteeing a significant workload reduction compared to a fully manual review, which can be
+roughly estimated as a saving of 15 working days. In terms of reproducibility, the release of DEX and HFP codes as
+well as the MLR output files support the replicability and the full comprehension of the entire paper selection frame-
+work. Besides, the ML ranking procedure embedded in the proposed human-in-the-loop active workflow mitigates
+the risk of selection bias typical of manual screening process. A sensitivity check on the MLR stopping threshold
+confirms that such limit does not affect the quality of the assisted screening process, and consolidates the negligible
+risk of missing any relevant and consistent contribution during the screening phase. Overall, these results demonstrate
+the benefits of the proposed ML-SLR methodology over conventional manual approaches. Coverage ability, repro-
+ducibility, negligible bias sensitivity and screening reliability prove as the proposed ML-SLR framework stands as a
+potentially effective tool for the automated selection of scientific contributions across numerous fields of knowledge.
+Beyond the numerous positive aspects and objective advantages associated with the proposed framework, it is nec-
+essary to highlight some potential weaknesses and methodological limitations. Number and choice of bibliographic
+databases in the DEX procedure has a direct impact on the completeness of the review. For this reason, three major
+databases were considered in this work (Scopus®, Web of Science®, and IEEE Xplore®). Nevertheless, a residual
+risk that contributions indexed exclusively in other repositories may not be captured cannot be excluded. As expected,
+completeness and generalizability of the review also depend on the type and number of keywords adopted in the DEX
+procedure. A further risk concerns the MLR procedure, which may occasionally misclassify relevant papers by la-
+beling those as not relevant. Although the sensitivity check confirms that varying the stopping threshold from 2% to
+5% does not affect the number of relevant articles identified (1,344 in both cases), the residual misclassification risk
+56
+Journal Pre-proof
+Journal Pre-proof
+cannot be considered equal to zero. Finally, the manual screening decisions, although conducted by two authors for
+borderline cases, may introduce a residual uncertainty that cannot be entirely eliminated.
+The resulting SSRD consolidates two decades of research, providing a robust foundation for both quantitative and
+qualitative analyses. The review reveals two main research streams within semiconductor manufacturing scheduling:
+the work area scheduling, which focuses on specific bottleneck stages, and the fab-wide scheduling, which regards
+the entire production system. This twofold perspective enables a structured understanding of how the complexity of
+models and diversity of solution methods evolve across different production levels. A clear trend emerges towards hy-
+brid and AI-driven scheduling methods, reflecting the gradual shift from traditional heuristics to more recent machine
+learning techniques.
+However, the proposed review goes beyond the simple identification of research gaps as it provides a series of
+insights obtained by analyzing actual research trends and the needs expressed by industry practitioners. In particular,
+an operational research agenda — structured around a series of "research directions" — enables a cross-analysis
+of literature gaps, industrial needs, and future research opportunities, with the aim of highlighting under-explored
+research areas and industrial priorities.
+Scheduling in semiconductor manufacturing remains a challenging and rapidly evolving problem whose impor-
+tance continues to grow with the strategic expansion of the semiconductor industry. In this context, the integration of
+AI algorithms and digital twin technologies is expected to play an increasingly pivotal role. Overall, this review aims
+at working a pillar for researchers and practitioners by consolidating prior knowledge, identifying the current gaps,
+and outlining valuable directions for future studies on scheduling of semiconductor manufacturing systems.
+Acknowledgment
+The work presented has received funding from Chips Joint Undertaking (Chips JU) under grant agreement No
+101097296. Chips JU receives support from the European Union’s Horizon Europe research and innovation pro-
+gramme and Austria, Italy, Germany, Netherlands, Israel, Finland, Switzerland, Hungary, Sweden, Turkey, France,
+Denmark and Romania.
+57
+Journal Pre-proof
+Journal Pre-proof
+References
+Ahn, H., Lee, T.H., Kim, J., 2025. Reinforcement learning for semiconductor wafer scheduling, in: 2025 16th International Conference on
+Information and Communication Technology Convergence (ICTC), IEEE. pp. 143–145. doi:10.1109/ICTC66702.2025.11388461.
+Ali, R., El-Kholany, M.M., Gebser, M., 2023. Flexible job-shop scheduling for semiconductor manufacturing with hybrid answer set program-
+ming (application paper), in: International Symposium on Practical Aspects of Declarative Languages, Springer. pp. 85–95. doi:10.1007/
+978-3-031-24841-2_6.
+Ali, R., Qaiser, S., El-Kholany, M.M., Gebser, M., Leitner, S., Leitner, S., Friedrich, G., 2024. A greedy search based ant colony optimization
+algorithm for large-scale semiconductor production, in: Proc. of the Int. Conference on Simulation and Modeling Methodologies, Technologies
+and Applications, pp. 138–149. doi:10.5220/0012813100003758.
+Altenmüller, T., Stüker, T., Waschneck, B., Kuhnle, A., Lanza, G., 2020. Reinforcement learning for an intelligent and autonomous production
+control of complex job-shops under time constraints. Production Engineering 14, 319–328. doi:10.1007/s11740-020-00967-8.
+Ao, Y., Zhang, H., Wang, C., 2019. Research of an integrated decision model for production scheduling and maintenance planning with economic
+objective. Computers & Industrial Engineering 137, 106092. doi:10.1016/j.cie.2019.106092.
+Arima, S., Kobayashi, A., Wang, Y.F., Sakurai, K., Monma, Y., 2015. Optimization of re-entrant hybrid flows with multiple queue time constraints
+in batch processes of semiconductor manufacturing. IEEE Transactions on Semiconductor Manufacturing 28, 528–544. doi:10.1109/TSM.
+2015.2478281.
+Bahaji, N., Kuhl, M., 2008. A simulation study of new multi-objective composite dispatching rules, conwip, and push lot release in semiconductor
+fabrication. International Journal of Production Research 46, 3801–3824. doi:10.1080/00207540600711879.
+Balasubramanian, H., Mönch, L., Fowler, J., Pfund, M., 2004. Genetic algorithm based scheduling of parallel batch machines with incom-
+patible job families to minimize total weighted tardiness. International Journal of Production Research 42, 1621–1638. doi:10.1080/
+00207540310001636994.
+Bang, J.Y., Kim, Y.D., 2009. Hierarchical production planning for semiconductor wafer fabrication based on linear programming and discrete-event
+simulation. IEEE Transactions on Automation Science and Engineering 7, 326–336. doi:10.1109/TASE.2009.2021462.
+Bardhan, R., Xu, C., Cao, Z., Tan, P.S., 2021. An iterative scheme for hierarchical production planning in semiconductor wafer fabrication, in:
+2021 IEEE International Conference on Industrial Engineering and Engineering Management (IEEM), IEEE. pp. 673–677. doi:10.1109/
+IEEM50564.2021.9672987.
+Barhebwa-Mushamuka, F., Dauzère-Pérès, S., Yugma, C., 2021. Push and time at operation strategies for cycle time minimization in global fab
+scheduling for semiconductor manufacturing, in: 2021 IEEE 17th International Conference on Automation Science and Engineering (CASE),
+IEEE. pp. 1309–1314. doi:10.1109/CASE49439.2021.9551497.
+Barhebwa-Mushamuka, F., Dauzère-Pérès, S., Yugma, C., 2023. A global scheduling approach for cycle time control in complex manufacturing
+systems. International Journal of Production Research 61, 559–579. doi:10.1080/00207543.2021.2010828.
+Bilyk, A., Mönch, L., Almeder, C., 2014. Scheduling jobs with ready times and precedence constraints on parallel batch machines using meta-
+heuristics. Computers & Industrial Engineering 78, 175–185. doi:10.1016/j.cie.2014.10.008.
+Bitar, A., Dauzère-Pérès, S., Yugma, C., 2021. Unrelated parallel machine scheduling with new criteria: Complexity and models. Computers &
+Operations Research 132, 105291. doi:10.1016/j.cor.2021.105291.
+Bitar, A., Dauzère-Pérès, S., Yugma, C., Roussel, R., 2016. A memetic algorithm to solve an unrelated parallel machine scheduling problem with
+auxiliary resources in semiconductor manufacturing. Journal of Scheduling 19, 367–376. doi:10.1007/s10951-014-0397-6.
+Bixby, R., Burda, R., Miller, D., 2006. Short-interval detailed production scheduling in 300mm semiconductor manufacturing using mixed integer
+and constraint programming, in: The 17th Annual SEMI/IEEE ASMC 2006 Conference, IEEE. pp. 148–154. doi:10.1109/ASMC.2006.
+1638740.
+Boydon, C.J.I.S., Zhang, B., Wu, C.H., 2023. Deep learning agents for efficient dynamic production control in semiconductor manufacturing, in:
+2023 IEEE 19th International Conference on Automation Science and Engineering (CASE), IEEE. pp. 1–6. doi:10.1109/CASE56687.2023.
+10260575.
+Braghirolli, L.F., Mendes, L.G., Engbers, H., Leohold, S., Triska, Y., Flores, M.R., de Souza, R.O., Freitag, M., Frazzon, E.M., 2024. Improving
+production and maintenance planning with meta-learning-based failure prediction. Journal of Manufacturing Systems 75, 42–55. doi:10.1016/
+j.jmsy.2024.05.014.
+Cakici, E., Mason, S., 2007. Parallel machine scheduling subject to auxiliary resource constraints. Production Planning and Control 18, 217–225.
+doi:10.1080/09537280601035836.
+58

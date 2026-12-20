@@ -1,0 +1,1781 @@
+TITLE: A robust fuzzy optimization framework for circular supply chain network design under uncertainty
+AUTHORS: Doan Hoang Tuan, Jirachai Buddhakulsomsiri, Pham Duc Tai, Linh Thi Truc Doan
+VENUE: Supply Chain Analytics (2026-11-07)
+DOI: https://doi.org/10.1016/j.sca.2026.100252
+LICENCE: cc-by-nc-nd
+LINK: https://doi.org/10.1016/j.sca.2026.100252
+
+Journal Pre-proof
+A Robust Fuzzy Optimization Framework for
+Circular Supply Chain Network Design under
+Uncertainty
+Doan Hoang Tuan, Jirachai Buddhakulsomsiri,
+Pham Duc Tai, Linh Thi Truc Doan
+PII: S2949-8635(26)00061-0
+DOI: https://doi.org/10.1016/j.sca.2026.100252
+Reference: SCA100252
+To appear in: Supply Chain Analytics
+Received date: 15 August 2026
+Revised date: 17 October 2026
+Accepted date: 4 November 2026
+Please cite this article as: Doan Hoang Tuan, Jirachai Buddhakulsomsiri, Pham
+Duc Tai and Linh Thi Truc Doan, A Robust Fuzzy Optimization Framework for
+Circular Supply Chain Network Design under Uncertainty, Supply Chain
+Analytics, (2026) doi:https://doi.org/10.1016/j.sca.2026.100252
+This is a PDF of an article that has undergone enhancements after acceptance,
+such as the addition of a cover page and metadata, and formatting for readability.
+This version will undergo additional copyediting, typesetting and review before it
+is published in its final form. As such, this version is no longer the Accepted
+Manuscript, but it is not yet the definitive Version of Record; we are providing
+this early version to give early visibility of the article. Please note that Elsevier’s
+sharing policy for the Published Journal Article applies to this version, see:
+https://www.elsevier.com/about/policies-and-standards/sharing#4-published-
+journal-article. Please also note that, during the production process, errors may be
+discovered which could affect the content, and all legal disclaimers that apply to
+the journal pertain.
+© 2026 Published by Elsevier Ltd.
+
+1 
+ 
+A Robust Fuzzy Optimization Framework for Circular Supply Chain Network 
+Design under Uncertainty 
+ 
+ 
+ 
+Doan Hoang Tuana, Jirachai Buddhakulsomsiria, Pham Duc Taia*, Linh Thi Truc Doanb,c 
+a School of Manufacturing Systems and Mechanical Engineering, Sirindhorn International Institute of 
+Technology, Thammasat University, Pathum Thani, Thailand 
+b School of Electrical and Mechanical Engineering, College of Engineering and Information Technology, 
+Adelaide University, South Australia, Australia 
+c Faculty of Engineering and Technology, Nam Can Tho University, Viet Nam 
+ 
+ 
+Author contributions 
+Doan Hoang Tuan: Conceptualization, Formal analysis, Methodology, Validation, Visualization, Software, 
+Writing – original draft, Writing – review & editing. Jirachai Buddhakulsomsiri: Conceptualization, Data 
+curation, Methodology, Formal analysis, Supervision, Validation, Writing – review & editing. Pham Duc Tai: 
+Conceptualization, Data curation, Methodology, Formal analysis, Supervision, Validation, Writing – review & 
+editing. Linh Thi Truc Doan: Supervision, Validation, Writing – review & editing. 
+Funding details 
+This work is supported by the SIIT Young Researcher Grant, under a contract number [LSCPT-SI2024001] 
+Disclosure statement 
+The authors state that they have no conflicts of interest to disclose. 
+Acknowledgements 
+The first authors would like to express gratitude for the EFS (Excellent Foreign Students) scholarship awarded 
+by Sirindhorn International Institute of Technology (SIIT), Thammasat University, Thailand. 
+Data availability 
+All required data to support the findings of this study are provided within the text and the supplementary 
+material. 
+ 
+*Corresponding author: P.O. Box 22, Khlong Luang, Pathum Thani 12120, Thailand; Tel.: +66 2986 9009 ext 2108; fax 
++66 2986 9009 ext 2103, 
+E-mail addresses: d6522300026@g.siit.tu.ac.th (D.H. Tuan), jirachai@siit.tu.ac.th (J. Buddhakulsomsiri), 
+tai.pham@siit.tu.ac.th (P.D. Tai), linh.doan@adelaide.edu.au (L.T.T. Doan) 
+ 
+ORCID 
+Doan Hoang Tuan http://orcid.org/0000-0002-6129-1863, Jirachai Buddhakulsomsiri http://orcid.org/0000-0003-1028-0950, 
+Pham Duc Tai http://orcid.org/0000-0003-0131-6835, Linh Thi Truc Doan http://orcid.org/0000-0001-9373-5951 
+ 
+ 
+Journal Pre-proof
+2 
+ 
+Abstract 
+Circular supply chain network design requires not only the coordination of forward and reverse networks but also 
+an explicit representation of how products are manufactured, recovered, and reintegrated across multiple life 
+cycles. However, many existing models often treat manufacturing and recycling in an aggregated manner, limiting 
+their ability to capture operational circularity, particularly under uncertainty. This study proposes a multi-period, 
+multi-product network design model for circular supply chains that integrates forward and reverse bill of materials 
+with manufacturing and recycling process networks. The model jointly optimizes facility locations, technology 
+choices, capacity levels, and commodity flows. Uncertainties in product demand, material supply, return rates, 
+returned product quality, and economic parameters are represented using fuzzy numbers to capture epistemic 
+uncertainty when reliable probability distributions are difficult to establish. A modified hybrid robust possibilistic 
+chance-constrained programming approach is developed using possibility and credibility measures, together with 
+a linearization scheme to ensure consistency in feasibility degrees. The applicability of the model is demonstrated 
+through a lead-acid battery supply chain case study, followed by comparative and sensitivity analyses. Under 
+deterministic conditions, the integrated circular network obtains a 7.68% reduction in total cost compared with 
+the linear network. Furthermore, an evaluation across different uncertainty realizations shows that the proposed 
+robust fuzzy approach obtains lower average total cost and standard deviations than its conventional fuzzy and 
+deterministic counterparts. These results demonstrate the potential of the proposed framework in improving cost 
+efficiency and solution stability while supporting strategic circular supply chain decisions under uncertainty. 
+Keywords: Supply chain network design; Fuzzy optimization; Circular supply chain; Robust optimization; 
+Credibility measure; Uncertainty modeling. 
+ 
+1. Introduction 
+In today’s competitive and ever-changing business environment, having a well-planned supply chain (SC) 
+plays a vital role in securing a firm’s operational performance and long-term competitiveness [1]. The planning 
+of a supply chain network (SCN) is also known as supply chain network design (SCND). This is a strategic 
+decision that involves finding the optimal configuration of supply chains, including the locations, capacities, and 
+technologies of facilities (e.g., plant and warehouse), and the movement of commodities (e.g., raw materials, 
+intermediate goods, and final goods) across the network as well [2,3]. Such decisions typically require a substantial 
+amount of capital investment and are often time-consuming to implement, which, consequently, makes it difficult 
+to change or revert once executed. Moreover, they profoundly influence downstream tactical and operational 
+decisions, reinforcing their strategic significance [4]. The main objective of most firms in dealing with SCND is 
+to minimize total costs. Well-designed SCNs enable firms to achieve considerable cost savings, more effective 
+logistics management, and better customer service [5]. While cost minimization has traditionally been the primary 
+focus, growing environmental concerns about pollution prevention, waste reduction, and natural resource 
+conservation have emerged as a parallel priority in many industries. In response, many firms are aligning their SC 
+strategies with the circular economy (CE) paradigm, which promotes resource efficiency through reuse, recycling, 
+and the creation of closed-loop systems [6,7]. In this context, designing an effective circular supply chain network 
+(CSCN) has become indispensable for achieving CE objectives and fostering sustainable industrial systems. 
+The overarching goal of a CSCN is to keep as much of the raw materials used in circulation as possible. 
+Journal Pre-proof
+3 
+ 
+Achieving this objective requires an integrated planning of forward and reverse logistics as a unified system, in 
+which efficient flows of products from suppliers to customers are coordinated with the return of end-of-use and 
+end-of-life products for remanufacturing, recycling, or proper disposal. Such integration thus reduces dependence 
+on virgin materials and minimizes waste, thereby contributing to resource conservation and lower environmental 
+impacts, while also preventing sub-optimal solutions that arise when forward and reverse networks are designed 
+separately [8]. 
+In practical CSCNs, where manufacturing and recycling are tightly coupled, products are assembled or 
+disassembled from several subcomponents and raw materials via a sequence of interconnected processes. Each 
+product is associated with a bill of materials (BOM) and a corresponding set of process steps for either 
+manufacturing or recycling, both of which are important inputs for network configuration. Specifically, BOMs 
+help guide material sourcing decisions, while the manufacturing and recycling processes inform decisions related 
+to capital investment, deployment, and resource allocation [9]. Therefore, the lack of proper integration of product 
+BOMs and their manufacturing (or recycling) process into SCND models can significantly impair their accuracy 
+and effectiveness. This may result in sub-optimal network configurations. As emphasized by Zhang et al. [10], 
+the consideration of BOMs and associated processes is essential for designing efficient SCNs. Their incorporation 
+also enhances the realism and applicability of SCND models, particularly in industrial contexts where product 
+structures heavily influence logistics, capacity planning, and process design [11]. Despite their necessity, many 
+SCND models still overlook these elements. For example, Atabaki et al. [6] model a single-period closed-loop 
+supply chain (CLSC) with assembling and disassembling centers. However, their approach relies on simplified 
+BOMs to represent material flows and does not capture the corresponding transformation processes. Likewise, 
+Diabat and Jebali [12] emphasize the importance of reverse BOM in recycling network design; however, their 
+framework also limits the use of BOMs to flow representation without fully modeling the product recovery 
+processes. More recently, Govindan et al. [13] and Dehshiri and Amiri [14] focus on designing CLSC networks 
+toward the circular economy by integrating manufacturing and recycling operations, but they still overlook the 
+integration of BOMs into both processes. This limitation significantly reduces the practicality and applicability of 
+current CSCN design models. 
+Another major challenge in a network design (ND) problem is the uncertainty associated with future operating 
+conditions. Numerous input parameters, such as customer demand, return rates, return product quality, material 
+prices, resource availability, and facility and operational costs, are often uncertain or subject to sizable fluctuations 
+in practice. Despite this inherent uncertainty, many SCND models still assume these parameters to be 
+deterministic [15–17], which limits their applicability in real-world settings. Network configurations optimized 
+under deterministic assumptions may perform poorly or even become infeasible when exposed to variability of 
+the operational environment [8]. Furthermore, as mentioned earlier that SCND decisions are capital-intensive and 
+often last for a relatively long planning horizon (i.e., spanning a period of several years), making frequent 
+adjustments in response to environmental or market fluctuations is obviously impractical. This long-term rigidity 
+of the ND’s decisions signifies the need for robust SCND approaches. The uncertainty of input data is even more 
+important matter for designing CSCNs as the circulation of materials in the SCN compounds the impact of 
+uncertainty on the structure and operations of the network [18]. As a result, designing such kinds of networks 
+under uncertainty remains a significant challenge for both researchers and practitioners. 
+To address such uncertainty, stochastic optimization approaches have been broadly employed. However, their 
+Journal Pre-proof
+4 
+ 
+applicability to strategic CSCND may be limited by two considerations. First, stochastic models generally require 
+probability distributions or scenario probabilities to model uncertain parameters. Although historical data may be 
+available for existing supply chains, they may not adequately represent the future conditions of newly designed 
+networks, especially as new technologies, recovery processes, or network configurations are introduced. Second, 
+scenario-based stochastic formulations may become computationally challenging when numerous scenarios are 
+required to represent complex supply chain systems [18]. On the other hand, some uncertain parameters are largely 
+characterized by epistemic uncertainty arising from incomplete knowledge and imprecise assessments rather than 
+well-established probability distributions. Under these circumstances, fuzzy optimization offers an alternative by 
+representing uncertain parameters as fuzzy numbers, allowing expert knowledge and approximate estimates to 
+enter the optimization process without requiring fully specified probability distributions [5]. 
+Given the complexity of a CSCN planning problem, the development of rigorous and flexible computational 
+tools to support the related decisions is highly desirable. The purpose of this study is to contribute to the body of 
+literature, which tries to bridge the mentioned gap in designing a CSCN by using the mean of mathematical 
+modeling with consideration of practical features such as multi-period, multi-product, multi-echelon, product’s 
+BOM, manufacturing and recycling process networks, and uncertain parameters. The model aims to determine an 
+optimal network configuration, including facility locations, selected technologies and capacity levels, along with 
+the movement of commodities (e.g., raw materials, intermediate goods, final goods, used products, and recycled 
+materials) throughout the network within a pre-defined planning horizon. Furthermore, a modified robust fuzzy 
+optimization approach is adopted to support cost-efficient and reliable network design decisions under uncertainty. 
+Generally, the motivation of this research is to address the following questions: 
+• How can forward and reverse BOMs be integrated with manufacturing and recycling process networks 
+to support strategic CSCN decisions? 
+• What are the benefits of integrating forward and reverse supply chain networks? 
+• How can a CSCN be designed under epistemic uncertainty to support robust network configuration? 
+By addressing these questions, the main contributions of this study can be summarized as follows: 
+• A CSCND model is developed that integrates products’ BOMs into their transformation processes across 
+both forward and reverse supply chain networks. The integration of these BOMs, especially at high-level 
+details, plays an important role in accommodating and increasing the circulation of materials in the 
+supply chain. 
+• A modified robust fuzzy programming optimization model is proposed to deal with the effects of 
+uncertain parameters, modelled as fuzzy numbers, on the CSCN configuration. 
+• The application of robust fuzzy optimization often results in two types of nonlinearity in the model. One 
+of them involves the transformation of model’s constraints, having decision variables with fuzzy 
+coefficients. This operation results in the multiplications between the feasibility degree of coefficients 
+and decision variables. Since each feasibility degree is a variable by itself, the multiplication is a 
+nonlinear term. This nonlinearity is addressed by substitution-based linearization using auxiliary 
+variables [6,19,20]. Despite its popularity, the technique does not offer a satisfactory result as it produces 
+solutions with multiple values for a degree of feasibility while only one is expected. To deal with this 
+issue, this study introduces an alternative linearization, referred to as binary-discretized, which can 
+provide solutions with a single value for a given feasibility degree. Another nonlinear type is related to 
+Journal Pre-proof
+5 
+ 
+the product of two fuzzy parameters. Such a product is usually estimated by a synthetic fuzzy parameter 
+whose membership function is assumed to be monotonic (e.g., [21] and [22]). This estimation falls short 
+of expectation as it yields an inaccurate membership measure, which, in turns, affects the quality of 
+solution in terms of robustness and optimality. To avoid this adverse impact, this study adopts an 
+arithmetic fuzzy multiplication method based on credibility measures, which offers a better 
+approximation of the membership function. 
+• A real-life case study of a lead-acid battery supply chain is employed to validate the practicability and 
+effectiveness of the proposed model and solution approach. 
+• The developed model functions as an effective analytical tool for supporting decision-making processes 
+in CSCN design, configuration, planning, and optimization that reflects practical problems. 
+The subsequent sections of this paper are organized as follows. The review of related works is presented in 
+Section 2. In Section 3, the conceptual design and its associated mathematical models are explained. The solution 
+approach is elaborated in Section 4. Then, the information on the real case study is provided in Section 5. Results 
+and discussion are presented in Section 6. Finally, Section 7 concludes the study and discusses its limitations and 
+directions for future research. 
+2. Literature review 
+A CLSC network is a CSCN that adheres to environmental issues while extracting the values from the 
+economic aspect [13]. This section reviews recent literature relevant to the scope of this study, with a focus on 
+mathematical models for designing CLSCNs. First, the characteristics of CLSCNs, including integrated features 
+and decision-making that enhance their applicability to practical settings, are examined. Second, the incorporation 
+of CE principles in SCND is reviewed. Third, approaches for modeling uncertainty in SCND models are discussed. 
+Finally, existing research gaps that give rise to the need for developing a more comprehensive and robust approach 
+for CSCND are identified. 
+2.1 CLSC’s characteristics and decisions 
+CLSCs can be characterized by various structural and operational features, including the number of echelons, 
+facility types, products, planning periods, and nature of input parameters [23]. Closed-loop supply chain network 
+design (CLSCND) models with simplified features, such as single-echelon, single-product, single-period, and 
+deterministic settings, may not adequately reflect the complexity of the real-world CLSC networks. Therefore, 
+this subsection reviews modeling features and decisions relevant to practical CLSCND, which focus on multi-
+echelon structure, multi-period planning, multiple products, product structures, and integrated strategic decisions. 
+In a typical CLSC network, facilities in both forward and reverse supply chains serve different functions, i.e., 
+material supply, manufacturing, warehousing, and recycling. These facilities form multiple echelons connected 
+by material flows. Multi-echelon structures have been widely considered in CLSCND models [24-27]. However, 
+most studies primarily focus on inter-echelon flows, while intra-echelon material flows between facilities with 
+similar functions receive limited attention. Such flows are important for flow balancing, facility utilization, and 
+inventory consolidation, which can influence overall network performance [28]. 
+CLSCNs are generally designed to operate over an extended planning horizon, during which operating costs, 
+market demand, and product return rates may change. However, many studies still formulate CLSCND as a single-
+period problem [15,29], overlooking the effects of changing operating conditions. Multi-period models address 
+Journal Pre-proof
+6 
+ 
+this limitation by incorporating time-varying parameters and decisions [16,17,30]. Alternatively, uncertainty 
+modeling can be employed to account for variations in input parameters [24,31,32]. Several studies combine 
+multi-period planning with uncertainty modeling to capture both temporal changes and uncertain operating 
+conditions [13,27,33]. 
+From the product perspective, some CLSCND models simplify the problem by aggregating multiple products 
+into a single item [6,31,32]. Although this reduces modeling complexity, it may overlook differences in product 
+characteristics, material requirements, and resource allocation. Thus, multi-product features are incorporated into 
+CLSCND models to better reflect actual operations [13,24,25]. This approach also supports industrial symbiosis, 
+in which different product supply chains exchange materials to improve resource efficiency and circularity [34]. 
+Supply chain operations involve not only the movement of commodities but also their transformation through 
+manufacturing and recycling processes. In forward logistics, materials and components undergo manufacturing 
+processes to manufacture finished products. Similarly, reverse logistics involves the collection, disassembly, and 
+recovery of used products through multiple processes [35]. These operations create heterogeneous material flows 
+across and within facilities, depending on product structures and processing requirements. Thus, manufacturing 
+and recycling bills of materials (BOMs), together with their associated processes, are important for representing 
+product composition, material transformations, and process interdependencies in SCND models. Previous studies 
+have highlighted the importance of integrating manufacturing BOMs and processes [9,11,36] and reverse BOMs 
+and recovery processes [12,37,38] into network design. 
+In addition to network structures and product characteristics, capacity, production, and procurement decisions 
+are important aspects of strategic network planning. Rather than assuming fixed or unlimited capacities, several 
+CLSCND studies incorporate capacity decisions to account for facility investment and resource allocation. Diabat 
+and Jebali [12] consider capacity expansion, while Das et al. [39] and Battaïa et al. [15] examine alternative 
+capacity levels. Srinivasan and Khan [40] and Sahebjamnia et al. [41] address capacity allocation through modular 
+processing units or predefined facility capacities. Pishvaee et al. [42] further integrate capacity planning and 
+technology selection into CLSCND. Manufacturing and recycling planning decisions have also been considered 
+in multi-product models [6,14,32]. Similarly, procurement decisions involve supplier selection and raw material 
+acquisition [24,31,43], as well as sourcing finished products from external suppliers [41,44]. 
+Overall, CLSCND studies have progressively incorporated more comprehensive network structures, product 
+characteristics, and strategic decisions. These features provide an important foundation for CSCND. However, 
+their ability to support circular operations also depends on how manufacturing, recovery, and material circulation 
+are represented, as discussed in the following section. 
+2.2 SCND in the context of CE 
+Rapid industrialization and globalization have intensified resource consumption and waste generation, rendering 
+the traditional linear SCs, characterized by one-way flows from resource extraction to disposal, environmentally 
+and economically unsustainable. In response, growing attention has been directed toward the CE, which seeks to 
+keep materials and products in circulation through various treatments (e.g., reusing, repairing, refurbishing, 
+remanufacturing, and recycling) in order to maximize value retention across the product life cycle [34]. Integrating 
+CE principles into SCs has led to the emergence of circular supply chains (CSCs), in which SCND decisions (i.e., 
+network structures, configurations, and commodity flows) play a fundamental role in enabling circular practices 
+[2]. Such decisions are commonly formulated as an integral part of circular supply chain network design (CSCND) 
+Journal Pre-proof
+7 
+ 
+problems. Despite growing interest, however, the CSCND literature remains limited, particularly in the area of 
+incorporating detailed structural and operational features that truly reflect real-world CSC systems [45]. Besides, 
+many of these models are developed for specific case studies, which limits their generalizability in various 
+industries and application contexts [6]. 
+From a modeling perspective, although CLSCs are often regarded as a desired topology of CSCs, their 
+implementation does not always guarantee effective material recycling or circulation. In several cases, CLSCs are 
+designed where products are collected after use but subsequently disposed of without undergoing material 
+recovery [24,39,46]. Even when recycling is included, many models do not specify how recovered materials are 
+reused in future production cycles [6,41,47]. This deficiency arises from the omission of product structure and the 
+associated manufacturing and recycling processes in CSCND modeling. Without explicitly modeling how 
+products are manufactured, how their materials are recovered at the end of use, and how these recovered materials 
+are reintegrated into subsequent production, circularity remains largely conceptual. To truly facilitate material 
+circulation, CSCND models must incorporate product architecture and process level information. This enables 
+not only the selection of facility locations but also the configuration of manufacturing and recycling processes 
+that ensure high levels of material circulation and overall supply chain performance. Unfortunately, existing 
+CSCND studies have not yet addressed this issue, thus revealing a critical research gap that motivates the present 
+study. 
+2.3 Uncertainty modeling in SCND 
+Because of the increasingly dynamic nature of modern business environments, uncertainty has become an 
+intrinsic and inevitable characteristic of SCM, which apparently increases the complexity of designing effective 
+and reliable SCNs. This challenge becomes even more pronounced in CLSCNs, where both forward and reverse 
+logistics activities must be coordinated simultaneously. As a result, CLSCND problems are generally more 
+complex under uncertain conditions than traditional SCND problems. Ignoring uncertainties in the design and 
+planning of such networks may result in a fragile or inefficient network, which obviously leads to serious negative 
+impacts on the overall performance [1,48]. In contrast, incorporating uncertainty into SCND problems can 
+enhance the ability of SCNs in coping with unforeseen events such that the potential rise in operating costs due to 
+issues like overcapacity or underutilization is mitigated. To facilitate the incorporation of uncertainties, either in 
+the forms of fuzzy sets (based on fuzzy theory) or random variables (based on probability theory), into SCND 
+problems, several modeling approaches, including stochastic, fuzzy, and robust programming as well as the 
+combinations of them (known as hybrid techniques), have been proposed. 
+Among these approaches, fuzzy mathematical programming (FMP) has attracted significant attention in 
+CLSCND research. This is mainly because many supply chain parameters, such as supply, demand, return rates, 
+used product quality, and operational costs, are often difficult to estimate accurately from historical data and are 
+therefore better represented through imprecise or linguistic information. In FMP, two main aspects are typically 
+considered: fuzziness in constraints that reflects the need for flexibility in system requirements, and epistemic 
+uncertainty in input parameters due to limited or imprecise knowledge. These aspects are typically handled 
+through flexible and possibilistic programming, respectively. In some cases, both aspects are integrated to provide 
+a more comprehensive treatment of uncertainty [27]. In general, fuzzy approaches are widely adopted in CLSCND 
+problems to handle uncertainty in both the objective function and constraints. These models often utilize the 
+expected values (average) or satisfaction measures (e.g., possibility and necessity) derived from fuzzy numbers 
+Journal Pre-proof
+8 
+ 
+to incorporate the DM’s preferences into the optimization process. 
+Building on this modeling approach, many studies have investigated the impact of data uncertainty on 
+CLSCND by using fuzzy or possibilistic mathematical programming approaches. As a pioneering study, Pishvaee 
+and Torabi [21] introduce a possibilistic MILP model that incorporates uncertainty in CLSCND by modeling 
+imprecise parameters using fuzzy sets. Subsequently, several studies extend fuzzy optimization models to various 
+CLSCND settings, such as multi-commodity and multi-echelon network structures, sustainable supply chains, and 
+environmentally conscious network configurations [35,42,49,50]. Collectively, these studies demonstrate the 
+flexibility of FMP in representing uncertain parameters while incorporating DM’s preferences into the 
+optimization process. Despite these advantages, traditional FMP models may not fully guarantee the stability of 
+solutions under changing conditions. In particular, solutions obtained from fuzzy models may remain sensitive to 
+unfavorable realizations of uncertain parameters. 
+In order to address this limitation, robust fuzzy programming has emerged as an integrative approach that 
+combines fuzziness with robustness to provide more reliable solutions [51]. Following this line of research, several 
+studies have applied robust fuzzy programming approaches to CLSCND problems across different industrial 
+contexts. For example, robust possibilistic or fuzzy robust optimization approaches have been used to design 
+CLSC networks for electronics [48], copier [52], water tanker production [24], and apparel manufacturing [53]. 
+However, incorporating detailed manufacturing and recycling processes, technology selection, and capacity 
+decisions into these formulations may increase modeling complexity and computational requirements. 
+In addition to replying on fuzzy theory as the primary approach for modeling data uncertainty, several other 
+studies have proposed hybrid approaches that handle uncertain input parameters by both fuzzy and probability 
+theories. Specifically, certain input parameters are fitted using probability distributions based on available 
+historical data, while others remain imprecise due to limited information and are represented by fuzzy sets. For 
+example, robust stochastic-possibilistic programming approaches have been applied to CLSCND problems to 
+capture both random and fuzzy uncertainties concurrently [33,54]. Similar hybrid formulations have also been 
+developed to support circular economy-oriented SCND while considering economic and environmental objectives 
+under mixed uncertainty conditions [6]. More recent studies further extend these approaches by incorporating 
+credibility-based fuzzy measures and alternative uncertainty representations to enhance modeling flexibility in 
+complex CLSCND settings [1,8,14]. Although these approaches accommodate different uncertainty types and 
+decision-maker’s preferences, challenges remain concerning the computational tractability of complex network 
+formulation, the treatment of interactions among fuzzy parameters, and the consistent application of constraint 
+satisfaction levels. 
+Alongside mathematical programming, machine learning (ML) has been explored to improve uncertainty 
+estimation and computational efficiency in supply chain optimization. Kumar et al. [55] combine an adaptive 
+neuro-fuzzy inference system with CLSCN optimization to forecast product returns. Giannelos et al. [56] integrate 
+ML-based clustering with mixed-integer programming and simulation for SCND under uncertainty, while 
+Suemitsu and Izui [57] propose surrogate-assisted scenario generation for simulation-based optimization under 
+uncertainty, demonstrating its potential to improve computational efficiency in supply chain planning. Zhao et al. 
+[58] combine neural networks and fuzzy logic for logistics distribution path optimization. These studies illustrate 
+how learning-based methods can support parameter estimation, scenario generation, and optimization. However, 
+their application to robust fuzzy CSCND requires further consideration of prediction accuracy, approximation 
+Journal Pre-proof
+9 
+ 
+errors, and solution feasibility. 
+2.4 Research gaps 
+Based on the reviewed literature summarized in Table 1, this study identifies and addresses two key research 
+gaps in CSCND modeling. 
+The first gap concerns the insufficient integration of product structure and process-level circularity into 
+SCND models. As discussed in Section 2.2, many CLSCND models collect used products but dispose of them or 
+do not specify how recycled materials re-enter manufacturing. Product structure and the associated manufacturing 
+and recycling processes are not explicitly modeled; these models, thus, may not fully represent the material 
+transformations and interdependencies required to support circular operations. This gap highlights the need for 
+CSCND models that integrate product structures, process technologies, and material flows to explicitly capture 
+the material circulation between forward and reverse supply chains. 
+The second gap relates to the treatment of uncertainty in CSCND models. CSCND involves strategic, capital-
+intensive investments that are difficult to adjust or change in a short time once implemented, making network 
+configurations particularly sensitive to uncertain market and operational conditions. Nevertheless, many previous 
+studies still rely on deterministic assumptions or provide only limited representations of uncertainty in CSCND 
+optimization models [45]. Although uncertainty-based optimization approaches have been developed, important 
+methodological limitations remain when applying them to complex circular networks. Conventional possibilistic 
+chance-constrained formulations normally require predefined satisfaction levels, limiting flexibility in uncertainty 
+management. Robust fuzzy optimization formulations may introduce nonlinearities as feasibility degrees interact 
+with multidimensional decision variables. Previous substitution-based linearization approaches [6,19,20] may not 
+maintain a consistent feasibility degree across these interactions, while simplified treatments of fuzzy parameter 
+multiplication [21,22] may introduce approximation errors. These limitations highlight the need for an uncertainty 
+handling framework that supports flexible feasibility requirements while preserving mathematical consistency 
+and computational tractability. 
+To address these gaps, this study develops a comprehensive, multi-period, multi-product CSCND model that 
+integrates product-level processes under the presence of uncertainty. Specifically, the model incorporates 
+manufacturing and recycling BOMs together with their associated process networks, explicitly modeling material 
+flows across production, recovery, and reintegration cycles. In addition, a modified fuzzy robust optimization 
+framework is employed to account for uncertainty and enhance decision robustness under the fluctuations of the 
+operational environment as the solution method. The effectiveness and applicability of the proposed model, as 
+well as the adopted solving approach, are demonstrated through comparative computational experiments and a 
+case-study analysis. 
+Journal Pre-proof
+ 
+10 
+ 
+Table 1. Summary of the relevant papers about SCND problems. 
+Author(s) Feature(s) Decision(s) Modeling 
+method(s) 
+ Fuzzy measure(s) Uncertain 
+parameter(s) 
+ Application 
+ F1 F2 F3 F4 F5 F6 F7 F8 D1 D2 D3 D4 D5 D6 FP PP SP RO Pos Nec Cr Me (Industry/Product) 
+Devika et 
+al. [4] 
+CL M √ √ √ √ – Glass 
+Pishvaee et 
+al. [42] 
+CL M √ √ √ √ √ √ √ √ De, Rr, Tc, Oc, 
+Pc, Fc, Df 
+ Medical syringe 
+Talaei et 
+al. [48] 
+CL M √ √ √ √ √ √ √ De, Oc, Tc, Dc, 
+Pc, Fc 
+ Electronics 
+industry 
+Jeihoonian 
+et al. [37] 
+CL S √ √ √ √ √ √ √ √ Qu Durable products 
+Farrokh et 
+al. [33] 
+CL M √ √ √ √ √ √ √ √ √ De, Oc, Tc, Pc, 
+Fc 
+ – 
+Dehghan 
+et al. [54] 
+CL S √ √ √ √ √ √ √ √ √ √ √ √ √ √ De, Cs, Ps, Oc, 
+Tc, Pc 
+ Edible oil 
+Lu et al. 
+[35] 
+CL S √ √ √ √ √ √ √ √ √ √ √ Tc, Rr, Qu Electronics 
+industry 
+Govindan 
+et al. [49] 
+CL M √ √ √ √ √ De Automotive part 
+industry 
+Nayeri et 
+al. [24] 
+CL M √ √ √ √ √ √ √ √ √ √ √ De, Ec Water tank 
+Atabaki et 
+al. [6] 
+CL M √ √ √ √ √ √ √ √ √ √ √ √ De, Qu, Re, Oc, 
+Pc 
+ Durable products 
+Diabat and 
+Jebali [12] 
+CL S √ √ √ √ √ √ √ √ – WEEE 
+Boronoos 
+et al. [52] 
+CL M √ √ √ √ √ √ √ De, Tc, Oc, Fc Electronics 
+industry 
+Dehshiri et 
+al. [8] 
+CL M √ √ √ √ √ √ √ √ √ √ De, Rr, Qu, Tc, 
+Pc, Fc, Df 
+ Stone paper 
+Tavana et 
+al. [25] 
+CL M √ √ √ √ √ √ De – 
+Tirkolaee 
+et al. [30] 
+CL M √ √ √ √ √ – Face masks 
+Ali et al. 
+[32] 
+CL M √ √ √ √ √ √ De Light engineering 
+industry 
+Battaïa et 
+al. [15] 
+CL M √ √ √ √ – Numerical 
+example 
+Dehshiri et 
+al. [1] 
+CL M √ √ √ √ √ √ √ √ √ √ De, Rr, Qu, Oc, 
+Tc, Pc, Fc, Df 
+ Stone paper 
+Scheller et 
+al. [16] 
+CL S √ √ √ √ √ √ – Lithium-ion 
+battery 
+Govindan 
+et al. [13] 
+CL M √ √ √ √ √ √ De A cable and wire 
+industry 
+Rouhani et 
+al. [53] 
+CL M √ √ √ √ √ √ √ √ √ De, Re, Qu Apparel 
+Shahsavani 
+et al. [17] 
+CL S √ √ √ √ √ – Citrus fruit 
+Gao et al. 
+[26] 
+CL S √ √ √ √ √ √ √ √ Rr – 
+Rajabi-
+Kafshgar 
+et al. [29] 
+CL S √ √ – PET bottle 
+Dehshiri 
+and Amiri 
+[14] 
+CL M √ √ √ √ √ √ √ √ √ √ De, Rr, Qu, Ps, 
+Tc, Pc, Oc 
+ Stone paper 
+Dehshiri 
+and Amiri 
+[27] 
+CL M √ √ √ √ √ √ √ √ √ De, Rr, Qu, Tc, 
+Pc, Oc, Fc 
+ Stone paper 
+This study CL S √ √ √ √ √ √ √ √ √ √ √ √ √ √ √ √ √ De, Rr, Qu, Cs, 
+Ps, Tc, Dc, Oc, 
+Ic, Pc, Sv, Inc 
+ Lead-acid battery 
+industry 
+Abbreviation: Feature(s): F1: Network type, F2: Number of objectives, F3: Multi-echelon, F4: Multi-product, F5: Multi-period, F6: Forward BOM, F7: Reverse 
+BOM, F8: Uncertainty. Decision(s): D1: Location-allocation, D2: Capacity, D3: Procurement, D4: Technological type, D5: Manufacturing process, D6: Recycling 
+process. Modeling method(s): FP: Fuzzy Programming, PP: Possibilistic Programming, RO: Robust optimization. Fuzzy measure(s): Pos: Possibility, Nec: 
+Necessity measure, Cr: Credibility measure, Me: Me measure. Uncertain parameter(s): De: Demand, Rr: Return rate, Qu: Return quality, Re: Return quantity, 
+Cs: Supply capacity, Ps: Supply price, Tc: Transportation cost, Dc: Disposal cost; Oc: Opening cost; Ic: Installing cost, Pc: Processing cost, Sv: Salvage value, 
+Inc: Income, Ec: Emission capacity, Fc: Facility capacity, Df: Others. 
+Note: Manufacturing and recycling process decisions (D5, D6) involve determining, for each process, both the appropriate technology option (e.g., manual or 
+automated) and the corresponding capacity level. 
+ 
+ 
+3. Problem description and mathematical formulation 
+3.1 Problem description 
+This study considers a design problem of multi-period circular supply chain network that contains several 
+Journal Pre-proof
+ 
+11 
+ 
+echelons, including suppliers, manufacturing plants, markets, recycling centers, disposal points, and salvage 
+points. In the forward flow, manufacturing plants receive virgin and/or recycled raw materials to produce finished 
+goods. Each manufacturing plant produces various types of products that share common raw materials and sub-
+assemblies, as described in the forward bill of materials (BOMs). The manufacturing of a product involves 
+multiple processes having different options of technologies and capacity levels. In the reverse flow, end-of-use 
+products are gathered and brought to recycling centers, where they are passed through a series of processes for 
+raw material reclamation, following the reverse BOMs. These processes, such as inspection, separation, and 
+recycling, also come with different choices of technologies and capacity levels. Recycled materials are either put 
+back to manufacturing or directed to salvage points for capital recovery. 
+The dynamic environment, where a supply chain operates, often introduces a degree of uncertainty to various 
+input parameters required in the planning of such a network. Therefore, neglecting these uncertainties during the 
+design phase can substantially hinder supply chain performance [5,59] when in operations. To tackle this 
+challenge, two common approaches, i.e., stochastic and fuzzy are usually employed. The stochastic approach 
+utilizes probability distributions to model uncertainties based on historical data. Unfortunately, this is difficult to 
+gather in practice, especially for a network design problem, where the supply chain does not exist. Additionally, 
+this stochastic approach is known to be computationally intensive and may be inadequate for representing the 
+imprecision inherent in estimating input parameters when only qualitative or expert-based assessments are 
+available. In contrast, the fuzzy approach offers a more flexible and practical alternative by representing 
+uncertainties as fuzzy sets [60]. This allows for the modeling of imprecision and ambiguity in input parameters 
+without the need for exact data. The fuzzy approach effectively incorporates expert knowledge and qualitative 
+insights, enabling decision-makers to integrate subjective assessments and preferences into the optimization 
+models [6,21,42]. 
+Given these advantages, this study adopts the fuzzy approach to addressing the uncertain parameters involved. 
+In other words, we aim at formulating a mathematical model that minimizes the total system costs under an 
+uncertain environment by finding an optimal network configuration, including number and location of each 
+facility type, technology type, and its capacity levels in each facility, along with the flows of commodities (e.g., 
+raw materials, intermediate goods, final goods, used products, and recycled materials) over a multi-period 
+planning horizon. To facilitate the formulation, conceptual models, which involve the integration of forward and 
+reverse BOMs in both manufacturing and recycling processes for the purpose of accurately tracking material flows 
+throughout the supply chain, are introduced. The details are provided in the next subsection. Although the problem 
+considered in this research is motivated by an industrial case, the proposed model and approach are developed in 
+a generalized manner to facilitate their application to other industries with similar characteristics. 
+3.2 Conceptual circular supply chain network design 
+To support the proposed approach, a hybrid conceptual model is developed that integrates process network 
+structures with detailed BOM information. Its implementation, as illustrated in Figure 1, is applied to both the 
+forward and reverse flows within the circular supply chain. Figure 1(a) and Figure 1(b) systematically depict all 
+possible configurations of potential manufacturing and recycling technologies, such as manual or automated. In 
+addition, the manufacturing and recycling BOMs are included in the diagrams to specify the input and output 
+items of each process [9]. This integration accommodates the accurate estimation of product costs, sourcing 
+requirements, and production planning for multi-stage manufacture and re-manufacture in circular supply chains. 
+Journal Pre-proof
+ 
+12 
+ 
+ 
+Figure 1. Conceptual model. 
+A supply chain network is typically represented by using a diagram with nodes and arcs. Nodes represent 
+different combinations of facility locations across geographical regions within the supply chain from upstream 
+suppliers to downstream markets, through manufacturing plants, recycling centers, disposal and salvage points. 
+Arcs represent transportation routes for materials and products among the nodes (or facilities). To achieve network 
+configuration purpose in this study, the intermediate nodes, facility locations for manufacturing or recycling, in 
+the supply chain network under consideration are enclosed with the corresponding hybrid conceptual models for 
+manufacturing or recycling from Figure 1. An example of the circular supply chain network configuration diagram 
+is shown in Figure 2. 
+ 
+Figure 2. Structure of circular supply chain. 
+3.3 Model development 
+3.3.1 Model assumptions 
+To formulate the supply chain design problem with respect to the network configuration diagram presented 
+in Section 3.2, the following assumptions are considered: 
+1. Materials, which are recycled from used products in a period, will be available for use in manufacturing in 
+the following period. 
+Journal Pre-proof
+ 
+13 
+ 
+2. As used products returned from customers may vary in quality, it is assumed that a fraction of them is 
+unusable and is discarded with an associated cost. 
+3. Recycled materials are assumed to possess quality equivalent to that of virgin materials. This assumption is 
+suitable for the industry, where recycled materials can be refined to achieve quality comparable to that of 
+virgin materials. For other industries in which recycled materials experience quality degradation, additional 
+modeling components (e.g., multiple quality grades, blending requirements, or quality-dependent material 
+substitution) can be incorporated without loss of generality. 
+4. Any recycled materials not used in manufacturing are sent to salvage points. 
+5. Once established, manufacturing and recycling facilities remain operational, with their selected technologies 
+and capacity levels fixed until the end of the planning horizon. 
+6. Each uncertain parameter is modeled as a triangular fuzzy number with three values, i.e., optimistic, most 
+likely, and pessimistic, that represent the range the parameter belongs to. 
+3.3.2 Notations 
+In our circular supply chain network (CSCN), we represent the network as a directed graph 𝐺(𝑁, 𝐴), where 
+𝑁 is the set of nodes (including supply, manufacturing, recycling, market, etc.) and 𝐴 is the set of arcs that connect 
+these nodes. In addition, there are other sets associating different aspects of the design problem, such as processing 
+technologies, raw materials, intermediate items, end products, and so on. From these sets, corresponding 
+parameters (i.e., the input) and decision variables (i.e., the output) are defined. The sets, parameters, and decisions 
+are listed as follows. 
+Sets and indices: 
+𝑆 Set of supply nodes, indexed by 𝑖. 
+𝐶 Set of market nodes, indexed by 𝑖 or 𝑗. 
+𝑀 Set of salvage points, indexed by 𝑗. 
+𝐷 Set of disposal points, indexed by 𝑗. 
+𝑁\(𝑆 ∪ 𝐶 ∪ 𝑀 ∪ 𝐷) Set of intermediate nodes representing manufacturing or recycling processes with 
+technologies at potential locations, indexed by 𝑖 or 𝑗 or ℎ. 
+𝑁𝐹 Set of intermediate nodes in the forward supply chain, indexed by 𝑖 or 𝑗 or ℎ, 𝑁𝐹 ⊂
+𝑁\(𝑆 ∪ 𝐶 ∪ 𝑀 ∪ 𝐷 ∪ 𝑁𝑅). 
+𝑁𝑅 Set of intermediate nodes in the reverse supply chain, indexed by 𝑖 or 𝑗 or ℎ, 𝑁𝑅 ⊂
+𝑁\(𝑆 ∪ 𝐶 ∪ 𝑀 ∪ 𝐷 ∪ 𝑁𝐹). 
+𝑂 Set of capacity levels, indexed by 𝑜. 
+𝐿𝐹 Set of potential locations for manufacturing plants, covering a group of intermediate 
+nodes in the forward network, indexed by 𝑙. 
+𝐿𝑅 Set of potential locations for recycling centers, covering a group of intermediate nodes 
+in the reverse network, indexed by 𝑙. 
+𝐾 Set of virgin raw materials, recycled materials, and semi-products, indexed by 𝑘 or 𝑘′ 
+𝑆′(𝑖) Set of virgin raw materials provided by supply node 𝑖, indexed by 𝑘, ∀𝑖 ∈ 𝑆. 
+𝐹 Set of finished products, indexed by 𝑘. 
+𝑂𝑢𝑡𝑝𝑢𝑡(𝑖) Set of output items at each node 𝑖, indexed by 𝑘, ∀𝑖 ∈ 𝑁\(𝑆 ∪ 𝐶 ∪ 𝑀 ∪ 𝐷). 
+𝑃[(𝑖, 𝑗)] Set of items shipped from node 𝑖 to node 𝑗, indexed by 𝑘 or 𝑘′, ∀𝑖, 𝑗 ∈ 𝑁, (𝑖, 𝑗) ∈ 𝐴. 
+𝑇 Set of periods in the planning horizon, indexed by 𝑡. 
+Parameters: 
+Journal Pre-proof
+ 
+14 
+ 
+𝐷𝑒̃ 𝑖𝑘𝑡 Fuzzy demand of market node 𝑖 for finished product 𝑘 in period 𝑡, ∀𝑖 ∈ 𝐶, ∀𝑘 ∈ 𝐹, ∀𝑡 ∈ 𝑇. 
+𝑆𝑢𝑝̃ 𝑖𝑘𝑡 Fuzzy capacity of supply node 𝑖 for raw material 𝑘 in period 𝑡, ∀𝑖 ∈ 𝑆, ∀𝑘 ∈ 𝑆′(𝑖), ∀𝑡 ∈ 𝑇. 
+𝑅𝑀𝑃𝐶̃ 𝑖𝑘𝑡 Fuzzy unit purchase cost of virgin raw material 𝑘 provided by supply node 𝑖 in period 𝑡, ∀𝑘 ∈
+𝐾, ∀𝑖 ∈ 𝑆, ∀𝑡 ∈ 𝑇. 
+𝑇𝑟𝑎𝑛𝐶̃ 𝑖𝑗𝑡 Fuzzy unit transport cost from node 𝑖 to node 𝑗 in period 𝑡, ∀𝑖, 𝑗 ∈ 𝑁, (𝑖, 𝑗) ∈ 𝐴, ∀𝑡 ∈ 𝑇. 
+𝑂𝑝𝑒𝑛𝐶𝐹̃ 𝑙𝑡 Fuzzy fixed cost for opening a manufacturing plant at location 𝑙 in period 𝑡, ∀𝑙 ∈ 𝐿𝐹, ∀𝑡 ∈ 𝑇. 
+𝑂𝑝𝑒𝑛𝐶𝑅̃ 𝑙𝑡 Fuzzy fixed cost for opening a recycling center at location 𝑙 in period 𝑡, ∀𝑙 ∈ 𝐿𝑅, ∀𝑡 ∈ 𝑇. 
+𝑆𝑒𝑡𝑢𝑝𝐶𝐹̃ 𝑖𝑜𝑡 Fuzzy fixed setup cost for selecting node 𝑖, equivalent to choosing a manufacturing technology 
+with capacity level 𝑜 in period 𝑡, ∀𝑖 ∈ 𝑁𝐹, ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇. 
+𝑆𝑒𝑡𝑢𝑝𝐶𝑅̃ 𝑗𝑜𝑡 Fuzzy fixed setup cost for selecting node 𝑗, equivalent to choosing a recycling technology with 
+capacity level 𝑜 in period 𝑡, ∀𝑖 ∈ 𝑁𝑅, ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇. 
+𝐶𝑎𝑝𝑀𝑖𝑜 Capacity of manufacturing process node 𝑖 at level 𝑜, ∀𝑖 ∈ 𝑁𝐹, ∀𝑜 ∈ 𝑂. 
+𝐶𝑎𝑝𝑅𝑗𝑜 Capacity of recycling process node 𝑗 at level 𝑜, ∀𝑗 ∈ 𝑁𝑅, ∀𝑜 ∈ 𝑂. 
+𝑈𝑛𝑖𝑡𝑀𝐶̃ 𝑖𝑘𝑜𝑡 Fuzzy unit cost of manufacturing component 𝑘 with capacity level 𝑜 at node 𝑖 in period 𝑡, ∀𝑖 ∈
+𝑁𝐹, ∀𝑘 ∈ 𝐾 ∪ 𝐹, ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇. 
+𝑈𝑛𝑖𝑡𝑅𝐶̃ 𝑗𝑘𝑜𝑡 Fuzzy unit cost of recycling component 𝑘 with capacity level 𝑜 at node 𝑗 in period 𝑡, 
+∀𝑗 ∈ 𝑁𝑅, ∀𝑘 ∈ 𝐾 ∪ 𝐹, ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇. 
+𝑅𝑒𝑐𝑖𝑝𝑒𝐹𝑘𝑘′ Amount of component 𝑘 needed to produce component 𝑘′, where 𝑘 can be a virgin or recycled 
+raw material or semi-product, ∀𝑘, 𝑘′ ∈ 𝐾 ∪ 𝐹. 
+𝑅𝑒𝑐𝑖𝑝𝑒𝑅𝑘′𝑘 Amount of component 𝑘′ recovered/recycled from component 𝑘, ∀𝑘, 𝑘′ ∈ 𝐾 ∪ 𝐹. 
+𝑅𝑒𝑡𝑢𝑟𝑛𝑅̃ 𝑖𝑘𝑡 Fuzzy return proportion of used product 𝑘 at market node 𝑖 in period 𝑡, ∀𝑘 ∈ 𝐹, ∀𝑖 ∈ 𝐶, ∀𝑡 ∈ 𝑇. 
+𝑈𝑡𝑖𝑇 Minimum capacity usage if selected. 
+𝐺𝑜𝑜𝑑𝑄̃ 𝑘𝑡 Fuzzy proportion of component 𝑘 that is recycled in period 𝑡, ∀𝑘 ∈ 𝐾 ∪ 𝐹, ∀𝑡 ∈ 𝑇. 
+𝑆𝑃̃𝑗𝑘𝑡 Fuzzy unit salvage value of recycled component 𝑘 for salvage node 𝑗 in period 𝑡, 
+∀𝑗 ∈ 𝑀, ∀𝑘 ∈ 𝐾, ∀𝑡 ∈ 𝑇. 
+𝐷𝑖𝑠̃ 𝑗𝑘𝑡 Fuzzy unit disposal cost of non-recyclable product 𝑘 at disposal center node 𝑗 in period 𝑡, ∀𝑗 ∈
+𝐷, ∀𝑘 ∈ 𝐾 ∪ 𝐹, ∀𝑡 ∈ 𝑇. 
+Decision variables: 
+𝑌𝐹𝑙𝑡 Binary variable, 1 if a facility in the forward supply chain is opened at location 𝑙 in period 𝑡, 
+otherwise 0, ∀𝑙 ∈ 𝐿𝐹, ∀𝑡 ∈ 𝑇. 
+𝑌𝑅𝑙𝑡 Binary variable, 1 if a facility in the reverse supply chain is opened at location 𝑙 in period 𝑡, 
+otherwise 0, ∀𝑙 ∈ 𝐿𝑅, ∀𝑡 ∈ 𝑇. 
+𝑍𝐹𝑖𝑜𝑡 Binary variable, 1 if node 𝑖 (a manufacturing technology at a plant) is included in the forward 
+supply chain with capacity option 𝑜 in period 𝑡, otherwise 0, ∀𝑖 ∈ 𝑁𝐹, ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇. 
+𝑍𝑅𝑗𝑜𝑡 Binary variable, 1 if node 𝑗 (a recycling technology at a center) is included in the reverse supply 
+chain with capacity option 𝑜 in period 𝑡, otherwise 0, ∀𝑗 ∈ 𝑁𝑅, ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇. 
+𝑋𝐹𝑖𝑗𝑘𝑜𝑡 Forward flow of raw material, semi-product, or finished product 𝑘 from node 𝑖 to node 𝑗 with 
+capacity 𝑜 in period 𝑡, ∀𝑖, 𝑗 ∈ 𝑁, (𝑖, 𝑗) ∈ 𝐴, 𝑘 ∈ 𝑃[(𝑖, 𝑗)], ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇. 
+𝑋𝑅𝑖𝑗𝑘𝑜𝑡 Reverse flow of recycled material, semi-product, or used product 𝑘 from node 𝑖 to node 𝑗 with 
+capacity 𝑜 in period 𝑡, ∀𝑖, 𝑗 ∈ 𝑁, (𝑖, 𝑗) ∈ 𝐴, 𝑘 ∈ 𝑃[(𝑖, 𝑗)], ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇. 
+3.3.3 Mathematical model 
+Given the notations defined above, the CSCND problem is formulated as a fuzzy mixed-integer linear 
+programming (FMILP) model as follows. 
+Objective function formulation 
+Journal Pre-proof
+ 
+15 
+ 
+The objective of this model is to minimize the overall cost of the entire circular supply chain network. The total 
+cost function is computed as the sum of multiple cost components, including opening, setup, purchasing, 
+manufacturing, recycling, transport, and disposal costs, minus the revenue from selling the recycled materials. 
+The function is expressed as in Equation (1). It should be noted that flow variables are defined only over feasible 
+arcs (𝑖, 𝑗) ∈ 𝐴 in the network. Hence, summations over unions of node sets include only physically admissible 
+flows and do not introduce infeasible connections. 
+𝑀𝑖𝑛𝑖𝑚𝑖𝑧𝑒 𝑇𝐶 = ∑ ∑ 𝑂𝑝𝑒𝑛𝐶𝐹̃ 𝑙𝑡 × 𝑌𝐹𝑙𝑡
+𝑡∈𝑇
++ ∑ ∑ 𝑂𝑝𝑒𝑛𝐶𝑅̃ 𝑙𝑡 × 𝑌𝑅𝑙𝑡
+𝑡∈𝑇𝑙∈𝐿𝑅𝑙∈𝐿𝐹
+ 
++ ∑ ∑ ∑ 𝑍𝐹𝑖𝑜𝑡 × 𝑆𝑒𝑡𝑢𝑝𝐶𝐹̃ 𝑖𝑜𝑡
+𝑡∈𝑇𝑜∈𝑂𝑖∈𝑁𝐹
++ ∑ ∑ ∑ 𝑍𝑅𝑗𝑜𝑡 × 𝑆𝑒𝑡𝑢𝑝𝐶𝑅̃ 𝑗𝑜𝑡
+𝑡∈𝑇𝑜∈𝑂𝑖∈𝑁𝑅
+ 
++ ∑ ∑ ∑ ∑ ∑ 𝑅𝑀𝑃𝐶̃ 𝑖𝑘𝑡 × 𝑋𝐹𝑖𝑗𝑘𝑜𝑡
+𝑡∈𝑇𝑜∈𝑂𝑘∈𝑃[(𝑖,𝑗)]𝑗∈𝑁𝐹𝑖∈𝑆
+ 
++ ∑ ∑ ∑ ∑ ∑ 𝑈𝑛𝑖𝑡𝑀̃ 𝐶𝑖𝑘𝑜𝑡 × 𝑋𝐹𝑖𝑗𝑘𝑜𝑡
+𝑡∈𝑇𝑜∈𝑂𝑘∈𝑃[(𝑖,𝑗)]𝑗∈𝑁𝐹∪𝐶𝑖∈𝑁𝐹
++ ∑ ∑ ∑ ∑ ∑ 𝑈𝑛𝑖𝑡𝑅𝐶̃ 𝑗𝑘𝑜𝑡 × 𝑋𝑅𝑖𝑗𝑘𝑜𝑡
+𝑡∈𝑇𝑜∈𝑂𝑘∈𝐾∪𝐹𝑗∈𝑁𝑅𝑖∈𝐶∪𝑁𝑅
+ 
++ ∑ ∑ ∑ ∑ ∑ 𝑇𝑟𝑎𝑛𝐶̃ 𝑖𝑗𝑡 × 𝑋𝐹𝑖𝑗𝑘𝑜𝑡
+𝑡∈𝑇𝑜∈𝑂𝑘∈𝑃[(𝑖,𝑗)]𝑗∈𝑁𝐹∪𝐶𝑖∈𝑁𝑅∪𝑆∪𝑁𝐹
+ 
++ ∑ ∑ ∑ ∑ ∑ 𝑇𝑟𝑎𝑛𝐶̃ 𝑖𝑗𝑡 × 𝑋𝑅𝑖𝑗𝑘𝑜𝑡
+𝑡∈𝑇𝑜∈𝑂𝑘∈𝑃[(𝑖,𝑗)]𝑗∈𝑁𝑅∪𝐷∪𝑀𝑖∈𝐶∪𝑁𝑅
+ 
++ ∑ ∑ ∑ ∑ ∑ 𝐷𝑖𝑠̃ 𝑗𝑘𝑡 × 𝑋𝑅𝑖𝑗𝑘𝑜𝑡
+𝑡∈𝑇𝑜∈𝑂𝑘∈𝑃[(𝑖,𝑗)]𝑗∈𝐷𝑖∈𝑁𝑅
+ 
+− ∑ ∑ ∑ ∑ ∑ 𝑆𝑃̃𝑗𝑘𝑡 × 𝑋𝑅𝑖𝑗𝑘𝑜𝑡
+𝑡∈𝑇𝑜∈𝑂𝑘∈𝑃[(𝑖,𝑗)]𝑗∈𝑀𝑖∈𝑁𝑅
+ 
+(1) 
+Model constraints 
+The model constraints are presented as follows. 
+Supply constraint 
+∑ ∑ 𝑋𝐹𝑖𝑗𝑘𝑜𝑡 ≤ 𝑆𝑢𝑝̃ 𝑖𝑘𝑡, ∀𝑖 ∈ 𝑆, ∀𝑘 ∈ 𝑆′(𝑖), ∀𝑡 ∈ 𝑇
+𝑜∈𝑂𝑗∈𝑁𝐹,
+ (2) 
+Demand constraint 
+∑ ∑ 𝑋𝐹𝑖𝑗𝑘𝑜𝑡 ≥ 𝐷𝑒̃𝑗𝑘𝑡, ∀𝑗 ∈ 𝐶, ∀𝑘 ∈ 𝐹, ∀𝑡 ∈ 𝑇
+𝑜∈𝑂𝑖∈𝑁𝐹
+ (3) 
+Return constraint 
+∑ ∑ 𝑋𝑅𝑖𝑗𝑘𝑜𝑡 ≥ 𝑅𝑒𝑡𝑢𝑟𝑛𝑅̃ 𝑖𝑘𝑡 × 𝐷𝑒̃ 𝑖𝑘𝑡
+𝑜∈𝑂𝑗∈𝑁𝑅
+, ∀𝑖 ∈ 𝐶, ∀𝑘 ∈ 𝐹, ∀𝑡 ∈ 𝑇 (4) 
+Balance constraints 
+Manufacturing flow 
+∑ ∑ 𝑋𝐹𝑖ℎ𝑘𝑜𝑡
+𝑜∈𝑂𝑖∈𝑆∪𝑁𝑅∪𝑁𝐹
+= ∑ ∑ 𝑋𝐹ℎ𝑗𝑘′𝑜𝑡 × 𝑅𝑒𝑐𝑖𝑝𝑒𝐹𝑘𝑘′
+𝑜∈𝑂𝑗∈𝑁𝐹∪𝐶
+, 
+∀ℎ ∈ 𝑁𝐹, ∀𝑘 ∈ 𝑃[(𝑖, ℎ)], ∀𝑘′ ∈ 𝑃[(ℎ, 𝑗)], ∀𝑡 ∈ 𝑇 
+(5) 
+Recycling flow 
+∑ ∑ 𝑋𝑅𝑖ℎ𝑘𝑜𝑡 × 𝑅𝑒𝑐𝑖𝑝𝑒𝑅𝑘𝑘′ = ∑ ∑ 𝑋𝑅ℎ𝑗𝑘′𝑜𝑡
+𝑜∈𝑂𝑗∈𝑁𝑅𝑜∈𝑂
+,
+𝑖∈𝑁𝑅
+ 
+∀ℎ ∈ 𝑁𝑅, ∀𝑘 ∈ 𝑃[(𝑖, ℎ)], ∀𝑘′ ∈ 𝑃[(ℎ, 𝑗)], ∀𝑡 ∈ 𝑇 
+(6) 
+Journal Pre-proof
+ 
+16 
+ 
+∑ ∑ 𝐺𝑜𝑜𝑑𝑄̃ 𝑘𝑡 × 𝑋𝑅𝑖ℎ𝑘𝑜𝑡 × 𝑅𝑒𝑐𝑖𝑝𝑒𝑅𝑘𝑘′ = ∑ ∑ 𝑋𝑅ℎ𝑗𝑘′𝑜𝑡
+𝑜∈𝑂𝑗∈𝑁𝑅𝑜∈𝑂
+,
+𝑖∈𝐶∪𝑁𝑅
+ 
+∀ℎ ∈ 𝑁𝑅, ∀𝑘 ∈ 𝑃[(𝑖, ℎ)], ∀𝑘′ ∈ 𝑃[(ℎ, 𝑗)], ∀𝑡 ∈ 𝑇 
+(7) 
+∑ ∑(1 − 𝐺𝑜𝑜𝑑𝑄̃ 𝑘𝑡) × 𝑋𝑅𝑖ℎ𝑘𝑜𝑡 × 𝑅𝑒𝑐𝑖𝑝𝑒𝑅𝑘𝑘′ = ∑ ∑ 𝑋𝑅ℎ𝑗𝑘′𝑜𝑡
+𝑜∈𝑂𝑗∈𝐷
+,
+𝑜∈𝑂𝑖∈𝐶∪𝑁𝑅
+ 
+∀ℎ ∈ 𝑁𝑅, ∀𝑘 ∈ 𝑃[(𝑖, ℎ)], ∀𝑘′ ∈ 𝑃[(ℎ, 𝑗)], ∀𝑡 ∈ 𝑇 
+(8) 
+∑ ∑ 𝑋𝑅𝑖ℎ𝑘𝑜𝑡 × 𝑅𝑒𝑐𝑖𝑝𝑒𝑅𝑘𝑘′ = ∑ ∑ 𝑋𝑅ℎ𝑗𝑘′𝑜𝑡
+𝑜∈𝑂
+,
+𝑗∈𝑀
+ 
+∀𝑜∈𝑂𝑖∈𝑁𝑅
+ 
+∀ℎ ∈ 𝑁𝑅, ∀𝑘 ∈ 𝑃[(𝑖, ℎ)], ∀𝑘′ ∈ 𝑃[(ℎ, 𝑗)], ∀𝑡 ∈ 𝑇 
+(9) 
+Link constraint 
+∑ ∑ 𝑋𝑅𝑖ℎ𝑘𝑜(𝑡−1) × 𝑅𝑒𝑐𝑖𝑝𝑒𝑅𝑘𝑘′ ≥ ∑ ∑ 𝑋𝐹ℎ𝑗𝑘′𝑜𝑡
+𝑜∈𝑂𝑗∈𝑁𝐹
+,
+𝑜∈𝑂𝑖∈𝑁𝑅
+ 
+∀ℎ ∈ 𝑁𝑅, ∀𝑘 ∈ 𝑃[(𝑖, ℎ)], ∀𝑘′ ∈ 𝑃[(ℎ, 𝑗)], ∀𝑡 > 1 ∈ 𝑇 
+(10) 
+Sink constraints 
+∑ ∑ 𝑋𝑅𝑖𝑗𝑘𝑜𝑡 ≥ 0
+𝑜∈𝑂𝑖∈𝑁𝑅
+, ∀𝑗 ∈ 𝐷, ∀𝑘 ∈ 𝑃[(𝑖, 𝑗)], ∀𝑡 ∈ 𝑇 (11) 
+∑ ∑ 𝑋𝑅𝑖𝑗𝑘𝑜𝑡 ≥ 0
+𝑜∈𝑂𝑖∈𝑁𝑅
+, ∀𝑗 ∈ 𝑀, ∀𝑘 ∈ 𝑃[(𝑖, 𝑗)], ∀𝑡 ∈ 𝑇 (12) 
+Node constraints 
+Capacity utilization 
+∑ ∑ 𝑋𝐹𝑖𝑗𝑘𝑜𝑡 ≥ 𝑍𝐹𝑖𝑜𝑡 × 𝐶𝑎𝑝𝑀𝑖𝑜
+𝑘∈𝑃[(𝑖,𝑗)]
+× 𝑈𝑡𝑖𝑇
+𝑗∈𝑁𝐹∪𝐶
+, ∀𝑖 ∈ 𝑁𝐹, ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇 (13) 
+∑ ∑ 𝑋𝑅𝑖𝑗𝑘𝑜𝑡 ≥ 𝑍𝑅𝑗𝑜𝑡 × 𝐶𝑎𝑝𝑅𝑗𝑜
+𝑘∈𝑃[(𝑖,𝑗)]𝑖∈𝑁𝑅∪𝐶
+× 𝑈𝑡𝑖𝑇, ∀𝑗 ∈ 𝑁𝑅, ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇 (14) 
+Capacity limitation 
+∑ ∑ 𝑋𝐹𝑖𝑗𝑘𝑜𝑡 ≤ 𝑍𝐹𝑖𝑜𝑡 × 𝐶𝑎𝑝𝑀𝑖𝑜
+𝑘∈𝑃[(𝑖,𝑗)]
+,
+𝑗∈𝑁𝐹∪𝐶
+ ∀𝑖 ∈ 𝑁𝐹, ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇 (15) 
+∑ ∑ 𝑋𝑅𝑖𝑗𝑘𝑜𝑡 ≤ 𝑍𝑅𝑗𝑜𝑡 × 𝐶𝑎𝑝𝑅𝑗𝑜
+𝑘∈𝑃[(𝑖,𝑗)]𝑖∈𝑁𝑅∪𝐶
+, ∀𝑗 ∈ 𝑁𝑅, ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇 (16) 
+Capacity selection 
+∑ 𝑍𝐹𝑖𝑜𝑡 ≤ 1
+𝑜∈𝑂
+, ∀𝑖 ∈ 𝑁𝐹, ∀𝑡 ∈ 𝑇 (17) 
+∑ 𝑍𝑅𝑗𝑜𝑡 ≤ 1
+𝑜∈𝑂
+, ∀𝑗 ∈ 𝑁𝑅, ∀𝑡 ∈ 𝑇 (18) 
+Technology selection 
+𝑍𝐹𝑖𝑜𝑡 ≤ 𝑌𝐹𝑙𝑡, ∀𝑖 associated with 𝑙, ∀𝑙 ∈ 𝐿𝐹, ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇 (19) 
+𝑍𝑅𝑗𝑜𝑡 ≤ 𝑌𝑅𝑙𝑡, ∀𝑗 associated with 𝑙, ∀𝑙 ∈ 𝐿𝑅, ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇 (20) 
+Facility maintenance 
+𝑌𝐹𝑙𝑡 ≥ 𝑌𝐹𝑙(𝑡−1), ∀𝑙 ∈ 𝐿𝐹, ∀𝑡 > 1 ∈ 𝑇 (21) 
+𝑌𝑅𝑙𝑡 ≥ 𝑌𝑅𝑙(𝑡−1), ∀𝑙 ∈ 𝐿𝑅, ∀𝑡 > 1 ∈ 𝑇 (22) 
+𝑍𝐹𝑖𝑜𝑡 ≥ 𝑍𝐹𝑖𝑜(𝑡−1), ∀𝑖 ∈ 𝑁𝐹, ∀𝑜 ∈ 𝑂, ∀𝑡 > 1 ∈ 𝑇 (23) 
+𝑍𝑅𝑗𝑜𝑡 ≥ 𝑍𝑅𝑗𝑜(𝑡−1), ∀𝑗 ∈ 𝑁𝑅, ∀𝑜 ∈ 𝑂, ∀𝑡 > 1 ∈ 𝑇 (24) 
+Non-negativity, binary, and integer conditions 
+Journal Pre-proof
+ 
+17 
+ 
+𝑌𝐹𝑙𝑡 ∈ {0,1}, ∀𝑙 ∈ 𝐿𝐹, ∀𝑡 ∈ 𝑇 (25) 
+𝑌𝑅𝑙𝑡 ∈ {0,1}, ∀𝑙 ∈ 𝐿𝑅, ∀𝑡 ∈ 𝑇 (26) 
+𝑍𝐹𝑖𝑜𝑡 ∈ {0,1}, ∀𝑖 ∈ 𝑁𝐹, ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇 (27) 
+𝑍𝑅𝑗𝑜𝑡 ∈ {0,1}, ∀𝑗 ∈ 𝑁𝑅, ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇 (28) 
+𝑋𝐹𝑖𝑗𝑘𝑜𝑡 ≥ 0, ∀𝑖, 𝑗 ∈ 𝑁, (𝑖, 𝑗) ∈ 𝐴, ∀𝑘 ∈ 𝑃[(𝑖, 𝑗)], ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇 (29) 
+𝑋𝑅𝑖𝑗𝑘𝑜𝑡 ≥ 0, ∀𝑖, 𝑗 ∈ 𝑁, (𝑖, 𝑗) ∈ 𝐴, ∀𝑘 ∈ 𝑃[(𝑖, 𝑗)], ∀𝑜 ∈ 𝑂, ∀𝑡 ∈ 𝑇 (30) 
+Constraint (2) limits the supply of raw materials from each supplier to not exceed their available capacity. 
+Constraint (3) requires that each market’s demand must be satisfied, potentially from multiple manufacturing 
+plants. Constraint (4) indicates that market demands are the sources for returned products, which in turn serve as 
+input materials for the reverse supply chain. 
+Constraint (5) ensures balance between inflows (e.g., raw materials and semi-products) and outflows (e.g., 
+semi- and final products) in the forward supply chain. These flows are calculated based on the forward BOM. 
+Constraint (6) maintains the balance between inflows (returned products) and outflows (recycled materials) in the 
+reverse supply chain. Similarly, the flows in this part of the supply chain are determined based on the reverse 
+BOM. Constraint (7) deals with a practical issue that not all collected used products are fully recyclable. That is, 
+non-recyclable products should be disposed. Constraint (8) manages the flow of non-recycled products from 
+recycling centers to disposal points, while Constraint (9) handles the flow of unused recycled materials to salvage 
+points. Constraint (10) regulates the flow of recycled materials back to manufacturing plants. 
+Constraints (11) and (12) determine the flow of non-recyclable products received at disposal points and that 
+of unused recycled materials to salvage points, respectively. Constraints (13) and (14) are designed to ensure that 
+manufacturing and recycling processes achieve economies of scale (or a desired level of efficiency). Constraints 
+(15) and (16) limit the amounts of items that manufacturing or recycling processes can handle with respect to the 
+choice of their capacities. Constraints (17) and (18) hold each manufacturing or recycling process to one level of 
+capacity. Constraints (19) and (20) allow a facility at a location to be configured upon selection. Constraints (21) 
+– (24) imply that any chosen location or technology remains operational until the end of the planning horizon. 
+Constraints (25) – (30) enforce binary and non-negativity restrictions on decision variables. 
+4. The proposed solution approach 
+The design and configuration of CSCNs are inherently affected by uncertainty due to the variability and 
+limited availability of data in practice. In the network considered in this study, several key parameters, including 
+market demand, material prices, resource availability, return rates, and operational costs, are challenging to 
+estimate accurately due to the dynamic business environment driven by economic fluctuations, competitive 
+pressures, and shifts in consumer behavior. Ignoring such uncertainties in network design may result in solutions 
+that perform poorly when implemented under real-world conditions. 
+To address parameter uncertainty in the CSCND model, this study adopts a modified robust possibilistic 
+chance-constrained programming (MRPCCP) approach, originally proposed by Pishvaee et al. [51] and later 
+extended by Habib et al. [61]. The adopted approach integrates possibilistic chance-constrained programming 
+(PCCP), defuzzification grounded on fuzzy credibility and possibility measures, with robust optimization (RO) 
+technique. The PCCP allows decision makers (DMs) to specify the satisfaction degrees, which match with their 
+Journal Pre-proof
+ 
+18 
+ 
+risk preferences under fuzzy uncertainties, for the left-hand side, right-hand side, or both sides of the constraints. 
+However, the objective function is primarily evaluated in terms of expected values under PCCP. This may provide 
+the DMs with a solution that may not perform well, especially when unfavorable realizations occur. In other 
+words, the solution obtained under PCCP is considered as a non-robust solution due to the subjective risk 
+perception of the DMs. 
+To avoid such situations, in which the ill-defined risk preference by DMs results in undesirable solutions, the 
+RO technique is introduced as a means to optimize the satisfaction degree (or risk preference) with respect to the 
+uncertainties in the input data such that the solution acquired remains reliable across a wide range of uncertain 
+scenarios [51]. That is, RO helps maintain both the feasibility and optimality robustness of the solution. As such, 
+the RPCCP has the advantages of both PCCP and RO concept. 
+To further demonstrate the effectiveness of the proposed approach, both the RPCCP and PCCP models are 
+also formulated and compared in this study. A key challenge in the formulation of the RPCCP model arises from 
+the multiplication of two continuous variables, namely the confidence level variable (𝛼) and a decision variable, 
+as well as the multiplication of two fuzzy numbers. A detailed development of these two models is presented in 
+the supplementary material (Section S2). 
+4.1 Proposed modified robust possibilistic chance-constrained programming (MRPCCP) model 
+For brief discussion, the RPCCP formulation becomes nonlinear, as shown in Equation (34) of the 
+supplementary material. This is due to the presence of the quadratic term 𝛼3 2 and the uncertain technological 
+parameter 𝐻 in the term [(1 −
+𝛽
+2) (
+𝐻𝑜+ 𝐻𝑚
+2 ) +
+𝛽
+2 (
+𝐻𝑚+ 𝐻𝑝
+2 )] 𝑥. To maintain computational tractability, these 
+nonlinear elements are linearized. The attempt is outlined in the following subsection. 
+4.1.1 Linearization process 
+The linearization process first approximates the quadratic term 𝛼3 2 using a piecewise linear function. Since 
+𝛼3 ∈ [0.5, 1], this interval is divided into 𝑆𝑀 segments with breakpoints 𝛼3,𝑠 and 𝛼3,𝑠+1. For each segment 𝑠, the 
+approximation of 𝛼3 2 is defined as: 
+𝛼3 2 ≈ 𝛼̂3 = intercept𝑠 + slope𝑠 × 𝛼3 (31) 
+where 
+slope𝑠 = (𝛼3,𝑠+1 2 − 𝛼3,𝑠 2 ) ∕ (𝛼3,𝑠+1 − 𝛼3,𝑠) and (32) 
+intercept𝑠 = 𝛼3,𝑠 2 − slope𝑠 × 𝛼3,𝑠 (33) 
+Since only one segment is needed for the estimation of 𝛼3 2, binary variables 𝑦𝑠 are introduced to identify the 
+required segment. The following constraints are included: 
+∑ 𝑦𝑠 = 1𝑠∈𝑆𝑀 (34) 
+𝛼3 ≥ ∑ 𝛼3,𝑠𝑦𝑠𝑠∈𝑆𝑀 (35) 
+𝛼3 ≤ ∑ 𝛼3,𝑠+1𝑦𝑠𝑠∈𝑆𝑀 (36) 
+𝛼̂3 ≥ intercept𝑠 + slope𝑠 × 𝛼3 − 𝑀(1 − 𝑦𝑠), ∀𝑠 ∈ 𝑆𝑀 (37) 
+𝛼̂3 ≤ intercept𝑠 + slope𝑠 × 𝛼3 + 𝑀(1 − 𝑦𝑠), ∀𝑠 ∈ 𝑆𝑀 (38) 
+where 𝑀 denotes a large number. Constraints (34) – (38) ensure that the correct segment for linear approximation 
+is chosen corresponding to the value of 𝛼3. 
+For the term [(1 −
+𝛽
+2) (
+𝐻𝑜+ 𝐻𝑚
+2 ) +
+𝛽
+2 (
+𝐻𝑚+ 𝐻𝑝
+2 )] 𝑥, the presence of uncertain technological parameters leads to 
+Journal Pre-proof
+ 
+19 
+ 
+an introduction of an additional variable, i.e., 𝛽, during the transformation process. This consequently results in a 
+nonlinear term, in which 𝛽 is multiplied by 𝑥. To linearize this product, several studies, including [6], [19], and 
+[20], propose the inclusion of an auxiliary variable 𝑢, where 𝑢 = 𝛽𝑥 and 0.5𝑥 ≤ 𝑢 ≤ 𝑥. Although this 
+linearization allows the model to be solved to optimality, this approach does not guarantee that the value of 𝛽 
+remains consistent throughout the solution process. Specifically, when 𝑥 is a multi-dimensional vector, the 
+linearization results in different values of the same 𝛽 across different dimensions of 𝑥. This issue is numerically 
+illustrated in the supplementary material (Section S3). 
+To effectively linearize the term [(1 −
+𝛽
+2) (
+𝐻𝑜+ 𝐻𝑚
+2 ) +
+𝛽
+2 (
+𝐻𝑚+ 𝐻𝑝
+2 )] 𝑥, this study offers an alternative approach, 
+namely binary-discretization. The details of our proposed linearization are presented as follows. 
+Suppose that [𝑥1, 𝑥2, … , 𝑥𝑖] ∈ [0, 𝑀], where 𝑖 ∈ 𝐼, represent multi-dimensional decision variables. Let 𝛽 ∈
+[0.5, 1] be divided into a set of discrete estimates {𝛽1, 𝛽2, … , 𝛽𝑣}, where 𝑣 ∈ 𝑉, and let 𝑝𝑣 ∈ {0, 1} be a binary 
+variable indicating which estimate of 𝛽𝑣 is chosen. Given the definition, we have 𝛽 = ∑ 𝛽𝑣𝑝𝑣𝑣∈𝑉 . 
+Let 𝑢𝑖 be an auxiliary continuous non-negative variable such that 𝑢𝑖 = 𝛽𝑣𝑥𝑖 for all 𝑖, and let 𝜙𝑖𝑣 be a helper 
+variable associated with each 𝑢𝑖 and 𝛽𝑣. The following constraints are added to ensure that each 𝑢𝑖 = 𝛽𝑥𝑖 receives 
+the same value of the selected 𝛽𝑣: 
+∑ 𝑝𝑣 = 1𝑣∈𝑉 (39) 
+𝛽 = ∑ 𝛽𝑣𝑝𝑣𝑣∈𝑉 (40) 
+𝑢𝑖 = ∑ 𝛽𝑣𝜙𝑖𝑣𝑣∈𝑉 , ∀𝑖 ∈ 𝐼 (41) 
+𝜙𝑖𝑣 ≤ 𝑀 × 𝑝𝑣, ∀𝑖 ∈ 𝐼, ∀𝑣 ∈ 𝑉 (42) 
+𝜙𝑖𝑣 ≤ 𝑥𝑖, ∀𝑖 ∈ 𝐼, ∀𝑣 ∈ 𝑉 (43) 
+𝜙𝑖𝑣 ≥ 𝑥𝑖 − 𝑀(1 − 𝑝𝑣), ∀𝑖 ∈ 𝐼, ∀𝑣 ∈ 𝑉 (44) 
+𝜙𝑖𝑣 ≥ 0, ∀𝑖 ∈ 𝐼, ∀𝑣 ∈ 𝑉 (45) 
+0 ≤ 𝑥𝑖 ≤ 𝑀, ∀𝑖 ∈ 𝐼 (46) 
+Here, 𝑀 denotes a large number. Constraint (39) ensures that only one 𝛽𝑣 value is selected. Constraint (40) 
+returns the consistent value of 𝛽. Constraint (41) defines 𝑢𝑖 = 𝛽𝑥𝑖 by using helper variables. Constraints (42) – 
+(45) are big-M constraints which guarantee that there is only one 𝛽𝑣 (the chosen one) contributes to the value of 
+𝑢𝑖. Boundary of variable 𝑥𝑖 is presented in Constraint (46). 
+By using the linear approximation approaches discussed above, the nonlinear MRPCCP formulation in this 
+study can be transformed into a linear model as follows: 
+𝑀𝑖𝑛 𝐸𝑉[𝑧] + 𝛾(𝑍𝑚𝑎𝑥 − 𝐸𝑉[𝑧]) + 𝜎1[𝑏𝑝 − {(2 − 2𝛼1)𝑏𝑚 + (2𝛼1 − 1)𝑏𝑝}] 
+ + 𝜎2[{(2𝛼2 − 1)𝑞𝑜 + (2 − 2𝛼2)𝑞𝑚} − 𝑞𝑜] 
+ + 𝜎3[𝑛𝑝𝑠𝑝 − {4(1 − 2𝛼3 + 𝛼̂3)(𝑛𝑚𝑠𝑚 + 𝑛𝑝𝑠𝑝 − 𝑛𝑚𝑠𝑝 − 𝑛𝑝𝑠𝑚) 
+ + 2(1 − 𝛼3)(𝑛𝑚𝑠𝑝 + 𝑛𝑝𝑠𝑚 − 2𝑛𝑝𝑠𝑝) + 𝑛𝑝𝑠𝑝}] 
+ + 𝜎4 ∑ {𝐻𝑚𝑥𝑖 − [(𝑥𝑖 − 𝑢𝑖 2 ) ( 𝐻𝑜+ 𝐻𝑚 2 ) + 𝑢𝑖 2 ( 𝐻𝑚+ 𝐻𝑝 2 )]}𝑖∈𝐼 
+ + 𝜎4 ∑ {[ 𝑢𝑖 2 ( 𝐻𝑜+ 𝐻𝑚 2 ) + (𝑥𝑖 − 𝑢𝑖 2 ) ( 𝐻𝑚+ 𝐻𝑝 2 )] − 𝐻𝑚𝑥𝑖}𝑖∈𝐼 
+𝑆. 𝑡 𝐴𝑥𝑖 ≥ (2 − 2𝛼1)𝑏𝑚 + (2𝛼1 − 1)𝑏𝑝, ∀𝑖 ∈ 𝐼 
+ 𝐵𝑥𝑖 ≤ (2𝛼2 − 1)𝑞𝑜 + (2 − 2𝛼2)𝑞𝑚, ∀𝑖 ∈ 𝐼 
+ 𝑥𝑖 ≥ 4(1 − 2𝛼3 + 𝛼̂3)(𝑛𝑚𝑠𝑚 + 𝑛𝑝𝑠𝑝 − 𝑛𝑚𝑠𝑝 − 𝑛𝑝𝑠𝑚) 
+ +2(1 − 𝛼3)(𝑛𝑚𝑠𝑝 + 𝑛𝑝𝑠𝑚 − 2𝑛𝑝𝑠𝑝) + 𝑛𝑝𝑠𝑝, ∀𝑖 ∈ 𝐼 
+(47) 
+Journal Pre-proof
+ 
+20 
+ 
+ (𝑥𝑖 − 𝑢𝑖 2 ) (𝐻𝑜 + 𝐻𝑚 2 ) + 𝑢𝑖 2 (𝐻𝑚 + 𝐻𝑝 2 ) ≤ 𝑣, ∀𝑖 ∈ 𝐼 
+ 𝑢𝑖
+2 (𝐻𝑜 + 𝐻𝑚 2 ) + (𝑥𝑖 − 𝑢𝑖 2 ) (𝐻𝑚 + 𝐻𝑝 2 ) ≥ 𝑣, ∀𝑖 ∈ 𝐼 
+ ∑ 𝑦𝑠 = 1𝑠∈𝑆𝑀 
+ 𝛼3 ≥ ∑ 𝛼3,𝑠𝑦𝑠𝑠∈𝑆𝑀 
+ 𝛼3 ≤ ∑ 𝛼3,𝑠+1𝑦𝑠𝑠∈𝑆𝑀 
+ 𝛼̂3 ≥ intercept𝑠 + slope𝑠 × 𝛼3 − 𝑀(1 − 𝑦𝑠), ∀𝑠 ∈ 𝑆𝑀 
+ 𝛼̂3 ≤ intercept𝑠 + slope𝑠 × 𝛼3 + 𝑀(1 − 𝑦𝑠), ∀𝑠 ∈ 𝑆𝑀 
+ ∑ 𝑝𝑣 = 1𝑣∈𝑉 
+ 𝛽 = ∑ 𝛽𝑣𝑝𝑣𝑣∈𝑉 
+ 𝑢𝑖 = ∑ 𝛽𝑣𝜙𝑖𝑣𝑣∈𝑉 , ∀𝑖 ∈ 𝐼 
+ 𝜙𝑖𝑣 ≤ 𝑀 × 𝑝𝑣, ∀𝑖 ∈ 𝐼, ∀𝑣 ∈ 𝑉 
+ 𝜙𝑖𝑣 ≤ 𝑥𝑖, ∀𝑖 ∈ 𝐼, ∀𝑣 ∈ 𝑉 
+ 𝜙𝑖𝑣 ≥ 𝑥𝑖 − 𝑀(1 − 𝑝𝑣), ∀𝑖 ∈ 𝐼, ∀𝑣 ∈ 𝑉 
+ 0 ≤ 𝑥𝑖 ≤ 𝑀; 𝑦𝑠, 𝑝𝑣 ∈ {0; 1}; 0.5 ≤ 𝛼1, 𝛼2, 𝛼3, 𝛽 ≤ 1; 0 ≤ 𝛼̂3 ≤ 1; 𝑢𝑖, 𝜙𝑖𝑣 ≥ 0; ∀𝑠 ∈ 𝑆𝑀, ∀𝑖 ∈ 𝐼, ∀𝑣 ∈ 𝑉 
+After applying the proposed linearization approaches, all nonlinear terms in the MRPCCP model are replaced 
+by linear approximations. The piecewise linear approximation represents 𝛼̂3 ≈ 𝛼3 2 via the segment-selection 
+variables 𝑦𝑠, while the discretized binary-selection variables 𝑝𝑣 ensure a consistent scalar value of 𝛽 across all 
+components of 𝑥. As a result, the model is transformed into a fully linear and solvable formulation. 
+5. Case study 
+In this section, the applicability and performance of the proposed approach are illustrated by a case study of 
+a world-leading lead-acid battery (LAB) manufacturer that considers building a new supply chain for its three 
+product families. The network consists of suppliers, markets, disposal points, salvage points, and potential 
+locations for manufacturing plants and recycling centers. Specifically, there are twenty-eight suppliers, twenty 
+markets, four disposal points, eight salvage points, four potential locations for manufacturing plants, and four 
+potential locations for recycling centers. For every choice of technology involved in manufacturing (or recycling), 
+three capacity levels are available. The network is expected to be operational for five years (or periods). The 
+objective is to find an optimal and cost-effective network design and configuration. More details are provided in 
+later section. Although the proposed approach is applied to the LAB supply chain, it can be applied to other 
+industries without loss of generality. 
+5.1 Data description 
+The dataset described in this study is aggregated and anonymized to protect the manufacturer’s identity. The 
+data are organized into six categories, including location, product, process, demand, supply, and transportation. 
+Each represents an operational dimension of the manufacturer’s supply chain. In addition, some parameters 
+associated with this data are regarded as uncertain, particularly when estimating parameters for future planning 
+purposes. Therefore, each of these parameters is modelled as a triangular fuzzy number covering the parameter’s 
+uncertainty by a range value. These values represent possible future values for the parameter, such as optimistic, 
+most likely, and pessimistic. All required data are provided in the supplementary material. It should be noted that 
+the supplementary material reports only the most likely values of the uncertain (or fuzzy) parameters. Their 
+optimistic and pessimistic values can be estimated by using the following equations: 
+Journal Pre-proof
+ 
+21 
+ 
+𝑎𝑜 = (1 − 𝜌𝑜)𝑎𝑚 (48) 
+𝑎𝑝 = (1 + 𝜌𝑝)𝑎𝑚 (49) 
+where 𝑎𝑜, 𝑎𝑚, and 𝑎𝑝 are the optimistic, most likely, and pessimistic values, respectively, of a given fuzzy 
+parameter and 𝜌𝑜, 𝜌𝑝 ∈ [0.1, 0.3] represent the corresponding level of uncertainty. 
+6. Computational results and analysis 
+The computational performance, solution quality, and practical applicability of the proposed mathematical 
+model and solving approach are illustrated by the results from the case study. The mathematical models were 
+implemented in Python using IBM’s DOcplex library and solved using IBM ILOG CPLEX Optimization Studio 
+(version 20.1.0). All computational experiments were conducted on a computer equipped with an Intel Core i5-
+12500T processor and 16 GB of RAM. The case study formulations consist of 956 binary variables, 673,205 
+continuous variables, and 692,297 constraints, with computational time ranging from 2,062 to 3,809 seconds. All 
+models were solved to optimality. This implies that the mathematical models from the proposed approaches can 
+be solved for practical problems within a reasonable amount of time. 
+The computational analysis is presented as follows. First, the deterministic CSCND model is examined to 
+evaluate the economic effects of circularity and integrated network optimization. Second, sensitivity analyses are 
+performed to investigate the impact of key parameters on the model’s solution. Third, the PCCP and MRPCCP 
+models are examined to evaluate their performance under the effects of uncertainty. Finally, the robustness of the 
+resulting solutions is evaluated under random realizations [51]. 
+6.1. Deterministic model’s results 
+Using the case study data, the CSCND problem is solved under three different scenarios: (i) optimization of 
+only the forward supply chain (a non-circular approach); (ii) sequential approach, where the reverse network is 
+first optimized based on the return rate of used products, and the recycled materials are then treated as additional 
+supply sources in the subsequent forward network optimization; and (iii) integrated approach, where both forward 
+and reverse networks are optimized simultaneously. 
+These scenarios are designed to examine two key aspects of the SCND problem: the benefit of integrated 
+optimization over separate optimization, and the advantage of adopting a circular rather than a conventional linear 
+supply chain network. This comparative analysis provides a systematic foundation for evaluating how integration 
+and circularity impact overall supply chain network performance in terms of total cost, resource utilization, and 
+material recovery, while supporting the transition toward more sustainable supply chain networks. 
+6.1.1 Linear versus circular supply chain network models 
+The supply chain costs obtained from the three optimization approaches are summarized in Table 2. It can be 
+seen that both the sequential and integrated approaches outperform the non-circular approach, with cost reductions 
+of 5.16% and 7.68%, respectively. These results highlight the economic advantage of adopting circular supply 
+chain principles, which enable recycled materials to return manufacturing. This lessens its reliance on virgin raw 
+materials, thus reducing procurement costs and enhancing resource efficiency. 
+Furthermore, the integrated approach achieves an additional 2.65% reduction in total cost compared to the 
+sequential approach. This improvement indicates that the sequential method, which optimizes the forward and 
+reverse supply chains separately, fails to achieve global optimality due to a lack of synchronization between them. 
+Journal Pre-proof
+ 
+22 
+ 
+Therefore, integrating both flows within the optimization framework leads to a more efficient and cost-effective 
+network configuration. 
+Table 2. Supply chain cost summary. 
+*Return rate = 65% 
+Figure 3 illustrates the network configuration of circular model under the integrated approach. The respective 
+network configurations and commodity flows for the non-circular model and circular model under the sequential 
+approach are provided in the supplementary material. 
+ 
+Figure 3. Optimal circular supply chain network configuration under deterministic integrated approach. 
+6.1.2 Sensitivity analysis of important parameters 
+In this section, changes in input parameters, including the demand, return rate, returned product quality, 
+Supply chain models Cost components ($) Approach 
+Non-circular Sequential Integrated 
+Forward SC Total fixed costs of opening manufacturing plants 17,910,400 17,910,400 17,910,400 
+Total fixed costs of using capacity levels 38,209,314 38,720,334 38,720,334 
+Total procurement cost 109,565,011 95,679,550 88,193,968 
+Total manufacturing cost 32,960,130 30,515,231 30,489,302 
+Total forward transportation cost 14,007,764 14,599,049 12,962,630 
+Total forward cost 212,652,619 197,424,563 188,276,634 
+Reverse SC Total fixed costs of opening recycling centers - 2,221,632 2,221,632 
+Total fixed costs of using capacity levels - 4,813,330 5,078,098 
+Total recycling cost - 4,712,235 5,216,687 
+Total reverse transportation cost - 1,529,712 1,526,627 
+Total disposal cost - 259,497 259,497 
+Total revenue obtained from selling recycled materials - -9,290,970 -6,252,148 
+Total reverse cost - 13,536,406 14,302,541 
+Total costs (forward & reverse) 212,652,619 201,669,999 196,327,027 
+Journal Pre-proof
+ 
+23 
+ 
+purchase price, and salvage in the circular supply chain, are analysed to measure how they influence the results 
+of the mathematical model. 
+(i) Effects of product demand 
+The sensitivity of the proposed CSCND model to changes in product demand is examined first. Figure 4 
+illustrates the effects of demand variations on the total cost and its cost components. As demand increases, the 
+total cost also increases. Although the fixed costs of opening manufacturing plants and recycling centers remain 
+unchanged across all demand scenarios, the installation costs within these facilities increase. This is because 
+higher demand requires larger capacity and, in some case, the use of more efficient alternative technologies. 
+Higher demand also increases operating activities, this leads to higher procurement, production, and transportation 
+costs. These results show that product demand affects both operating costs and configuration-related decisions. If 
+demand exceeds the available capacity, further changes in the network configuration may be required. 
+ 
+Figure 4. Effects of product demand on supply chain costs. 
+(ii) Effects of return rate 
+One of the most important parameters playing a significant role in CSCND is the product return rate. As the 
+return rate increases, a larger volume of end-of-life or end-of-use products becomes available for recovery, leading 
+to greater quantities of recycled materials. This, in turn, decreases the need for virgin raw materials and reduces 
+procurement costs. To examine this effect, sensitivity analyses are conducted for both the sequential and integrated 
+approaches by varying return rates from 20% to 80% with gradual increments of 10%. The respective results are 
+given in Tables 3 and 4. 
+Table 3. Sensitivity of change in return rate under the sequential approach. 
+Return rate From suppliers Recycled Total procurement 
+costs ($) 
+Total cost 
+of CSC ($) 
+Cost savings* 
+(%) Lead (Kg) PP (Kg) Lead (Kg) PP (Kg) 
+20% 132,946,600 13,951,684 6,403,450 1,920,995 105,318,169 212,267,400 0.18% 
+30% 129,744,875 12,991,187 9,605,175 2,881,492 102,972,870 207,193,624 2.57% 
+40% 126,543,150 12,030,690 12,806,900 3,841,989 100,859,038 205,258,812 3.48% 
+50% 123,341,425 11,070,192 16,008,625 4,802,487 98,733,695 204,775,706 3.70% 
+60% 120,139,699 10,147,830 19,210,351 5,724,849 96,634,246 202,357,337 4.84% 
+70% 116,937,976 9,726,356 22,412,074 6,146,323 94,721,119 200,742,447 5.60% 
+80% 113,736,250 8,746,669 25,613,800 7,126,010 92,644,532 198,824,218 6.50% 
+*Cost savings relative to the non-circular network, with a total cost of 212,652,619. 
+ 
+ 
+Journal Pre-proof
+ 
+24 
+ 
+Table 4. Sensitivity of change in return rate under the integrated approach. 
+Return 
+rate 
+From suppliers Recycled Total procurement 
+costs ($) 
+Total cost 
+ of CSC ($) 
+Cost savings* 
+(%) 
+Cost savings** 
+(%) Lead (Kg) PP (Kg) Lead (Kg) PP (Kg) 
+20% 129,744,166 12,990,998 9,605,884 2,881,681 101,609,511 205,134,536 3.54% 3.36% 
+30% 124,941,225 11,550,158 14,408,825 4,322,521 98,684,238 202,796,195 4.63% 2.12% 
+40% 120,138,283 10,109,318 19,211,767 5,763,362 95,355,732 201,587,415 5.20% 1.79% 
+50% 115,335,341 9,305,188 24,014,709 6,567,491 92,248,001 199,680,010 6.10% 2.49% 
+60% 111,492,135 9,274,483 27,857,915 6,598,241 90,136,449 197,551,811 7.10% 2.37% 
+70% 106,556,313 7,534,911 32,793,737 8,337,768 87,083,144 195,671,785 7.99% 2.53% 
+80% 100,926,516 6,394,791 38,423,534 9,477,888 83,875,696 196,209,579 7.73% 1.32% 
+*Cost savings relative to the non-circular network, with a total cost of 212,652,619. 
+** Cost savings relative to the sequential approach at the respective return rate. 
+As shown in Tables 3 and 4, increasing return rates consistently reduces virgin material procurement and 
+associated costs under both approaches. For the sequential approach, total costs decrease from $212.27 million to 
+$198.82 million as the return rate increases from 20% to 80%, with cost savings of 0.18% to 6.50% relative to the 
+non-circular network. Similarly, the integrated approach achieves cost savings ranging from 3.54% to 7.99%, with 
+the lowest total cost occurring at a return rate of 70%. Although procurement costs continue to decline at 80%, 
+the total cost increases slightly; this indicates that additional recovery activities do not necessarily translate into 
+further overall cost reductions. Furthermore, the integrated approach consistently outperforms the sequential 
+approach across all return rates, which obtains cost savings of 1.32% to 3.36%. This result highlights the economic 
+advantage of synchronously optimizing forward and reverse supply chain decisions rather than treating them 
+separately. 
+ (iii) Effects of returned product quality 
+Figure 5 shows that returned product quality largely affects procurement, recycling, disposal, reverse and 
+transportation costs, as well as income from selling recycled material. As quality is greater, a larger proportion of 
+returned products becomes suitable for recovery and reuse, reducing the need for virgin material procurement and 
+disposal. Concurrently, greater recovery activity increases recycling requirements and changes reverse 
+transportation flows as more returned products are collected and processed. The higher availability of usable 
+recovered materials also increases the income obtained from recycled materials. Generally, returned product 
+quality mainly changes recovery-related material flows and operating costs. 
+ 
+Figure 5. Effects of returned product quality on supply chain costs. 
+(iv) Effects of virgin material purchase price and salvage value 
+The relative economic values of virgin and recycled materials influence decisions regarding material 
+Journal Pre-proof
+ 
+25 
+ 
+procurement, internal reuse, and external salvage. Higher virgin material purchase prices increase the economic 
+benefits of substituting recovered materials for virgin inputs. In contrast, higher salvage values may encourage 
+selling recycled materials to external markets rather than using them internally. These competing incentives create 
+trade-offs in how circular supply chain networks allocate recycled materials. 
+To evaluate these effects, two indicators are considered: the recycled material share of manufacturing inputs 
+and the internal reuse rate of recovered materials. The former measures the contribution of recycled materials to 
+total manufacturing inputs, while the latter measures the proportion of recycled materials allocated to internal 
+reuse rather than external salvage. The calculations of these measures can be found in the supplementary material. 
+Figure 6 shows the effects of varying virgin material purchase prices and salvage values by ±20% from their 
+base case levels. As shown in Figure 6(a), total cost generally increases with virgin material prices and decreases 
+with salvage values, ranging from $168.60 million to $208.56 million. At the base case salvage value, increasing 
+virgin material prices from –20% to +20% raises the recycled material share of manufacturing inputs from 29.8% 
+to 43.9% (Figure 6(b)). This indicates greater reliance on recycled materials as substitutes for virgin inputs. In 
+contrast, at the base case virgin material price, increasing salvage values from –20% to +20% reduces the internal 
+reuse rate from 78.9% to 51.6%, in spite of some nonmonotonic responses (Figure 6(c)). These results demonstrate 
+how changes in the relative economic values of virgin and recycled materials impact material circulation 
+decisions. This highlights the role of integrated optimization in balancing internal reuse and external salvage 
+opportunities. 
+ 
+Figure 6. Effects of virgin material price and salvage value on (a) total cost, (b) recycled material share, and (c) internal 
+reuse rate. 
+6.2. Uncertain model’s results 
+To evaluate the proposed CSCND mode under uncertainty, uncertain parameters are estimated by TFNs with 
+an uncertainty level of 𝝆𝒐 = 𝝆𝒑 = 𝟏𝟎%. This represents a moderate variability, which is commonly observed in 
+many supply chains [33]. For the MRPCCP model, the optimality robustness weight 𝜸 is set to be 𝟎. 𝟑, while the 
+feasibility robustness penalty coefficients are specified as 𝝈𝟏 = $𝟎. 𝟗; 𝝈𝟐 = $𝟏, 𝟏𝟓𝟎; 𝝈𝟑 = $𝟏𝟏𝟎; 𝝈𝟒 = $𝟏𝟎. The 
+optimality robustness weight and feasibility robustness penalties are derived from iterative discussions with the 
+management team of the business that provides the input data for the case study in this research. These values 
+represent the actual economic consequences of violating constraints, such as extra procurement, unmet demand, 
+and excessive returns. Under the setting, the results obtained from the proposed solution approaches are presented 
+and analyzed in the following subsections. 
+6.2.1. Results of the PCCP model 
+Journal Pre-proof
+ 
+26 
+ 
+To examine the performance of the PCCP model for the CSCND problem, the model is solved using different 
+confidence levels, including 0.5, 0.6, 0.7, 0.8, 0.9, and 1. The corresponding total costs are illustrated in Figure 7. 
+ 
+Figure 7. Objective function values of the PCCP model under different confidence levels (𝛼, 𝛽). 
+It is observed that an increment of the confidence level leads to a higher total cost. This is attributed to the 
+fact that higher confidence levels correspond to larger assumed volumes of customer demand and returned 
+products. As a result, it naturally leads to higher commodities flows (e.g., raw materials, intermediate goods, final 
+goods, used products, and recycled materials) across the entire network. To accommodate the increasing flows, 
+the model must allocate additional production, transportation, and handling capacities for the network, which 
+results in the opening new facilities or installing higher capacities. These decisions directly increase both fixed 
+investment and operational costs. This behavior is further confirmed by the network configurations reported in 
+the supplementary material (Section S7, Table S32). It can be seen that higher confidence levels consistently lead 
+to the installation of larger capacities in multiple facilities. 
+6.2.2 Results of the MRPCCP model 
+The MRPCCP model addresses uncertainty in CSCND problem by maintaining fuzzy parameters during the 
+optimization process. This avoids the premature defuzzification of fuzzy parameters, which could lead to the loss 
+of valuable information and limit the model’s ability to handle uncertainties. As identified in this study, constraints 
+of CSCND such as demand, supply, return, and material balance are inherently uncertain. Accordingly, the 
+confidence levels of these constraints (e.g., 𝛼1, 𝛼2, 𝛼3, 𝛽) are treated as decision variables in our MRPCCP model. 
+These variables represent the degree to which each constraint is satisfied and are optimized to achieve the most 
+appropriate balance between robustness and cost efficiency. The optimized confidence levels obtained from the 
+MRPCCP model are 𝛼1 = 1, 𝛼2 = 0.77, 𝛼3 = 1, and 𝛽 = 0.8, as can be seen in Table 5. 
+Table 5. Supply chain cost summary. 
+Cost components 𝐸𝑉[𝑇𝐶] 𝑇𝐶𝑚𝑎𝑥 
+Value ($) % of total cost Value ($) % of total cost 
+Total fixed cost of opening manufacturing plants 17,910,400 8.90% 19,701,440 8.90% 
+Total fixed cost of using capacity levels 38,938,454 19.34% 42,832,299 19.34% 
+Total procurement cost 81,376,967 40.42% 89,510,365 40.42% 
+Total manufacturing cost 33,798,381 16.79% 37,178,218 16.79% 
+Total forward transportation costs 12,900,694 6.41% 14,190,768 6.41% 
+Total fixed cost of opening recycling centers 3,223,872 1.60% 3,546,259 1.60% 
+Total fixed cost of using capacity level 9,360,806 4.65% 10,296,894 4.65% 
+Total recycling cost 9,273,690 4.61% 10,201,059 4.61% 
+Total reverse transportation costs 8,086,178 4.02% 8,894,795 4.02% 
+Total disposal cost 443,319 0.22% 487,650 0.22% 
+Total income obtained from recycling -13,989,495 -6.95% -15,388,445 -6.95% 
+Total cost 201,323,265 100.00% 221,451,303 100.00% 
+ 
+Expected supply chain cost ($) 201,323,265 
+Supply chain optimality robustness cost ($) 6,038,411 
+Supply chain feasibility robustness cost ($) 9,586,281 
+Total supply chain system cost ($) 216,947,958 
+Journal Pre-proof
+ 
+27 
+ 
+ 
+Optimal confidence levels of constraints 𝛼1 = 1; 𝛼2 = 0.77; 𝛼3 = 1; 𝛽 = 0.8 
+𝛾 = 0.3; 𝜎1 = 0.9; 𝜎2 = 1,150; 𝜎3 = 110; 𝜎4 = 10 
+Table 5 summarizes the results of the MRPCCP model. The solution of this model (also referred to as the 
+design of supply chain network) gives a total cost of $216.95 million. In this total cost, $201.32 million comes 
+from the exploration of our model for different network design decisions under a normal situation (that is, expected 
+values are taken for the uncertain parameters). The remaining part of the total cost is the result of including 
+robustness cost components, namely robustness optimality ($6.04 million) and feasibility ($9.59 million). The 
+robustness optimality forces the model to find a solution (or network design) that remains optimal over many 
+situations, in which, the uncertain parameters take different realizations. This can be achieved by minimizing the 
+deviation of the expected total cost 𝐸𝑉[𝑇𝐶] from the worst-case total cost 𝑇𝐶𝑚𝑎𝑥, which is obtained by solving 
+our fuzzy CSCND model with the uncertain parameters taking their pessimistic values as input data. The details 
+of 𝑇𝐶𝑚𝑎𝑥 is also reported in Table 5. Similar to robust optimality, the robust feasibility cost component provides 
+our MRPCCP model with an incentive to look for a solution that remains feasible under different realizations of 
+the uncertain parameters (e.g., supply and demand). 
+ 
+Figure 8. Optimal circular supply chain network configuration under uncertainty. 
+Journal Pre-proof
+ 
+28 
+ 
+Figure 8 illustrates the optimal CSCND network configuration under uncertainty. The decision variables for 
+the commodity flows throughout the network over the planning horizon are given in the supplementary material. 
+Compared with the deterministic solution in Figure 3, the uncertain model still remains three manufacturing plants 
+but open one more recycling center. Manufacturing processes are also reallocated among plants, with adjustments 
+to processing technologies and capacity levels, especially in the recycling network. These changes highlight the 
+impact of uncertainty on facility selection, technology deployment, and capacity planning to better accommodate 
+uncertain operating conditions. 
+6.2.3 Robustness analysis 
+This section assesses the robustness of the adopted MRPCCP model by examining the effects of the optimality 
+robustness weight, feasibility penalty coefficients, and uncertainty levels on solution performance. 
+6.2.3.1. Analysis of the robust optimization parameters 
+Figure 9 illustrates the effect of changing the optimality robustness weight on the average objective value and 
+possibilistic deviation. When 𝛾 is set to zero, the model minimizes the objective without penalizing possibilistic 
+deviation; this leads to the lowest average value, but in turn, the largest exposure to cost variability. As 𝛾 increases, 
+stronger focus on reducing possibilistic deviation, this results in more conservative solutions with higher average 
+values. This behavior demonstrates a trade-off between cost efficiency and optimality robustness, allowing the 
+DMs to adjust 𝛾 according to their risk preferences or decision contexts. 
+ 
+Figure 9. Effects of changing of 𝛾 on the average objective value and possibilistic deviation. 
+To further examine the trade-off, Figure 10 compares the objective function values of the deterministic, PCCP 
+(0.7), PCCP (0.8), PCCP (0.9) and MRPCCP models across different values of 𝛾. 
+ 
+Figure 10. Comparison of results in three modes (Deterministic, PCCP, and MRPCCP). 
+Journal Pre-proof
+ 
+29 
+ 
+According to Figure 10, the total cost obtained from the MRPCCP model increases gradually with higher 
+values of 𝛾, which reflects the cost of enhancing solution stability under uncertainty. In contrast, the deterministic 
+model has the lowest cost since it ignores uncertainty and provides an optimistic, risk-prone solution. The PCCP 
+model holds constant cost levels across different 𝛾 values, as its confidence level is predetermined and does not 
+include a robustness term. The vertical difference between the MRPCCP and deterministic curves represents the 
+robustness price, the additional cost paid to achieve better reliability and protection against uncertainty. As 𝛾 
+increases, the robustness price becomes more pronounced; this indicates that higher robustness leads to enhanced 
+solution reliability but at the expense of increased total cost. 
+On the other hand, the effects of feasibility robustness are examined by varying the penalty coefficients (𝜎1, 
+𝜎2, 𝜎3, 𝜎2) according to the combination provided in Table, with the optimality robustness weight fixed at 𝛾 =
+0.3. The corresponding results are illustrated in Figure 11. 
+Table 6. Feasibility robustness penalty coefficients used in the sensitivity analysis ($). 
+Penalty 1 2 3 4 5 6 7 8 9 10 
+𝜎1 0.90 1.01 1.12 1.23 1.34 1.46 1.57 1.68 1.79 1.90 
+𝜎2 1,150 1,167 1,183 1,200 1,217 1,233 1,250 1,267 1,283 1,300 
+𝜎3 110 127 143 160 177 193 210 227 243 260 
+𝜎4 10 11 12 13 14 16 17 18 19 20 
+As shown in Figure 11, increasing the penalty coefficient leads to higher total costs but lower constraint 
+violation penalties. This behavior can be explained by the fact that, when the penalty associated with constraint 
+violations becomes large, the model avoids relaxing constraints to expand the feasible solution space for 
+improving optimality and instead favors solutions that strictly satisfy feasibility requirements. Consequently, the 
+model shifts toward more conservative network configurations, typically with respect to worst-case scenarios that 
+ensure feasibility under adverse conditions. This shift leads to higher operating and investment costs but 
+substantially lower penalty expenses, resulting in an overall increase in total cost accompanied by a reduction in 
+penalty costs. In general, a worthy advantage is that robustness with high constraint violation fines will make the 
+model quite reliable against changes in uncertain parameters. 
+ 
+Figure 11. Effects of changing in the penalty costs on the total expected and penalty costs. 
+6.2.3.2. Solution robustness evaluation 
+The robustness of proposed MRPCCP model is further evaluated by comparing its solution to those obtained 
+from the fuzzy CSCND model with most likely values are given to uncertain parameters as the input data (also 
+referred to as deterministic model) and from PCCP model with different confidence levels (i.e., 0.7, 0.8, and 0.9) 
+under nominal data. This comparison is conducted following the procedure described in Figure 12, using Ω =
+100 scenarios (or realizations) randomly generated within the ranges of the corresponding uncertain parameters. 
+Journal Pre-proof
+ 
+30 
+ 
+For example, the realizations of a fuzzy parameter 𝑎̃ = (𝑎𝑜, 𝑎𝑚, 𝑎𝑝) are generated from the interval 𝑎𝑟𝑒𝑎𝑙 ∈
+[𝑎𝑜, 𝑎𝑝]. The optimal solutions (𝑥∗) obtained from the models are substituted into the following realization model: 
+𝑀𝑖𝑛 𝑂𝐹𝑟𝑒𝑎𝑙(𝑥) = 𝑐𝑟𝑒𝑎𝑙𝑥∗ + 𝜎1𝑅𝑏 + 𝜎2𝑅𝑞 + 𝜎3𝑅𝑛𝑠 + 𝜎4(𝑅𝐻+ + 𝑅𝐻− ) 
+ 𝑆. 𝑡 𝐴𝑥∗ + 𝑅𝑏 ≥ 𝑏𝑟𝑒𝑎𝑙 
+ 𝐵𝑥∗ ≤ 𝑞𝑟𝑒𝑎𝑙 + 𝑅𝑞 
+ 𝑥∗ + 𝑅𝑛𝑠 ≥ 𝑛𝑟𝑒𝑎𝑙 × 𝑠𝑟𝑒𝑎𝑙 
+ 𝐻𝑟𝑒𝑎𝑙𝑥∗ − 𝑅𝐻+ + 𝑅𝐻− = 𝑣 
+ 𝑅𝑏, 𝑅𝑞, 𝑅𝑛𝑠, 𝑅𝐻 ≥ 0 
+(50) 
+In Equation (50), 𝜎1, 𝜎2, 𝜎3, and 𝜎4 represent the penalty units of possible constraint violations, while the 
+deviation variables 𝑅𝑏, 𝑅𝑞, 𝑅𝑛𝑠, 𝑅𝐻+ and 𝑅𝐻− measure the extent of constraint violations across different random 
+realizations. The performance of the models of interest is assessed by the mean and standard deviation (SD) of 
+the objective function values. 
+ 
+Figure 12. Procedure for validating the robust model. 
+Table 7 summarizes the performance of the deterministic, PCCP, and MRPCCP solutions across the 100 
+realizations. The deterministic model yields the largest average total cost ($252.00 million) and exhibits a 
+considerable amount of variation, with a SD of $9.07 million. This indicates a strong sensitivity to uncertainty 
+and highlights the limitation of the solution from the deterministic model. The solutions from PCCP model, on 
+the other hand, significantly reduce the variability of total costs compared to that from the deterministic. As the 
+confidence levels increases from 0.7 to 0.9, the mean total cost decreases from $234.74 million to $211.67 million, 
+while the SD decreases from $7.06 million to $1.44 million. This pattern reflects the tightening of chance 
+constraints at higher confidence levels, which restricts the feasible solution space and leads to more conservative 
+network configurations with higher expected costs. Overall, compared with the solution from the deterministic 
+model, all PCCP solutions provide substantially more stable cost outcomes. This demonstrates the effectiveness 
+of confidence-based modeling in handling uncertainty-induced volatility. Among all approaches, the solution from 
+MRPCCP model achieves the most desirable balance between cost efficiency and robustness. Specifically, it 
+Journal Pre-proof
+ 
+31 
+ 
+produces the lowest mean total cost ($202.93 million) and the smallest SD ($1.17 million), indicating the expected 
+performance and strong adaptability across realizations. 
+Table 7. Summary of total costs for the models under 100 realizations. 
+Model N Mean ($ million) SD ($ million) Minimum Q1 Median Q3 Maximum 
+Deterministic 100 251.997 9.068 234.172 245.498 251.462 259.195 276.267 
+PCCP (0.7) 100 234.743 7.058 220.270 230.161 234.162 239.940 252.846 
+PCCP (0.8) 100 222.593 4.878 212.465 219.246 222.125 225.199 234.832 
+PCCP (0.9) 100 211.673 1.437 208.839 210.792 211.550 212.460 215.516 
+MRPCCP 100 202.927 1.166 200.746 202.030 202.773 203.672 205.533 
+The distributions of realized total costs are further illustrated in Figure 13. To assess the differences in mean 
+total costs, two-sided paired 𝑡-tests are conducted between MRPCCP and each alternative solution using the same 
+100 realizations. Wilcoxon signed-rank tests are also performed as nonparametric checks. The paired 𝑡-tests 
+indicate significantly lower mean costs for MRPCCP compared to the deterministic, PCCP (0.7), PCCP (0.8), and 
+PCCP (0.9) solutions (all unadjusted 𝑝 < 0.001), with mean reductions of $49.07, $31.82, $19.67, and $8.75 
+million, respectively. The corresponding 95% confidence intervals for these reductions are [47.29, 50.85], [30.43, 
+33.20], [18.72, 20.61], and [8.52, 8.97] million, all excluding zero. The Wilcoxon tests further support these 
+findings (all unadjusted 𝑝 < 0.001). Overall, these results illustrate the effectiveness of MRPCCP in obtaining 
+lower and more stable total costs under the evaluated uncertainty conditions. Detailed statistical results are 
+provided in Table S35 of the supplementary material. 
+ 
+Figure 13. Distributions of realized total costs across realizations. MRPCCP obtains significantly lower mean costs than all 
+alternative models (two-sided paired 𝑡-tests and Wilcoxon signed-rank tests, all unadjusted 𝑝 < 0.001). 
+In general, the experimental results demonstrate that integrating uncertainty explicitly through PCCP approach 
+substantially improves the performance of a solution (or network) compared to deterministic modeling. More 
+importantly, the solution’s performance is greatly increased with the proposed MRPCCP approach as it jointly 
+considers the optimization of not only expected cost but also robustness aspects (i.e., optimality and feasibility). 
+This finding also holds true even when the uncertainty level of input data changes as illustrated in Figure 14. It can 
+be seen from the figure that the MRPCCP model consistently produces solutions (colored in blue) with lowest 
+averages and standard deviations of total costs across different levels of uncertainty (0.1, 0.2, and 0.3) compared 
+to those obtained from the deterministic (colored in red) and PCCP (other colors) models. The results prove that 
+the proposed MRPCCP approach offers a more reliable solution framework for circular supply chain network 
+design under uncertainty. 
+Journal Pre-proof
+ 
+32 
+ 
+ 
+Figure 14. Comparison of deterministic, PCCP and MRPCCP models under different uncertainty levels. 
+6.3. Discussions 
+The computational results provide important insights in both the theoretical and managerial perspectives with 
+respect to designing CSCNs under uncertainty. 
+6.3.1. Theoretical implications 
+From a modeling perspective, this study contributes to the supply chain design literature by modeling CE 
+through the integration of intricate product BOMs into both forward and reverse SCNs. Unlike many existing 
+models that rely on simplified or aggregated product representations, our proposed model captures multi-level 
+structures of a product, which consequently enables a more realistic description of material flows, component 
+recoverability, and transformation processes. The representation also improves the ability of network design 
+models to reflect characteristics of industrial manufacturing and recycling systems, where the design of product 
+directly impacts production and recovery planning as well as material circulation. 
+From a methodological perspective, the proposed MRPCCP formulation addresses two nonlinearities arising 
+from the application of robust fuzzy optimization to the CSCND problem. The first case stems from uncertainty 
+in technological parameters, which lead to the product of a feasibility degree and a decision variable. Prior studies 
+commonly apply a substitution-based linearization technique, in which the product of a feasibility degree and a 
+decision variable is replaced by auxiliary variables. However, when a decision variable is multidimensional, this 
+approach may lead to inconsistent feasibility degrees across different dimensions of the variable, leading to 
+incorrect interpretation of feasibility in robust fuzzy models. The binary-discretized linearization technique 
+proposed in this study overcomes this limitation by enforcing a unique and consistent feasibility degree across 
+different dimensions of a decision variable while maintaining linearity and computational tractability. 
+The second case arises from the multiplicative interactions between fuzzy parameters. Existing approaches 
+often simplify the multiplication of two fuzzy parameters by approximating the result with a synthetic fuzzy 
+parameter whose membership function is monotonic. This approximation distorts the true nature of multiplicative 
+uncertainty, which in turn reduces the solution reliability of the model. By incorporating credibility measure into 
+fuzzy arithmetic, the proposed approach provides a more accurate representation of the multiplication of two fuzzy 
+parameters. Although this introduces additional nonlinearity, the application of piecewise linear approximation 
+ensures that the resulting model remains solvable with standard solvers. 
+Journal Pre-proof
+ 
+33 
+ 
+In the adopted robust possibilistic approach, confidence levels are determined endogenously rather than being 
+pre-specified as in the conventional PCCP model. Building on this feature, the proposed linearization procedures 
+provide a tractable means of implementing the resulting formulation in the proposed CSCND model. This enables 
+the endogenous confidence levels and their associated trade-offs between solution feasibility, robustness, and cost 
+performance to be incorporated within a linear optimization framework. 
+6.3.2. Managerial implications 
+From a managerial perspective, this study provides actionable insights for designing and operating CSCs that 
+are both cost-efficient and robust under uncertain environments. The proposed CSCND model supports strategic 
+decisions regarding facility locations, technology selection, capacity levels, and material flows while explicitly 
+representing material recovery and reintegration. Based on the computational results, several managerial insights 
+are derived to support SC managers and DMs in improving both operational performance and sustainability. 
+First, the results demonstrate that adopting CE principles, particularly reducing virgin material consumption 
+through recycling and reuse, can improve the economic performance of supply chains in industries such as lead-
+acid battery production. In the case study, the integrated circular network reduces total cost by 7.68% compared 
+with the non-circular network and by 2.65% compared with the sequential approach. These savings are mainly 
+attributed to the substitution of virgin materials with recycled materials and improved coordination between 
+manufacturing and recycling activities. The findings highlight the importance of jointly optimizing forward and 
+reverse supply chain decisions, including facility locations, processing technologies, capacities, and material 
+flows. Such integration enables managers to identify cost-effective network configurations that facilitate material 
+recovery and reintegration, reduce dependence on virgin materials, and support circular production practices. 
+Second, the results highlight the importance of considering uncertainty in strategic network design decisions. 
+CSCs face uncertainties in market demand, material supply, return quantities, and returned product quality, which 
+may significantly affect network performance. Under different realizations of uncertain parameters, the proposed 
+fuzzy optimization model obtains an average total cost of $202.93 million with an SD of $1.17 million, compared 
+with $252.00 million and $9.07 million, respectively, for the deterministic model. These findings indicate that 
+network configurations optimized without accounting for uncertainty may be more vulnerable to changing 
+operating conditions. As a result, incorporating uncertainty into strategic planning can assist managers to identify 
+network configurations with better and more stable cost performance. 
+Third, the proposed robust fuzzy optimization framework provides managers with greater flexibility in 
+managing the trade-offs between cost performance and solution robustness. Unlike conventional PCCP 
+approaches, which require predefined confidence levels, the proposed approach determines these levels as part of 
+the optimization process. This reduces the need for repeated trial-and-error adjustments by decision makers while 
+allowing the model to account for feasibility and optimality robustness. Furthermore, the adopted credibility 
+measure and linearization procedures support the consistent treatment of uncertain constraints within a tractable 
+optimization framework. As a result, the framework provides an analytical tool for evaluating strategic network 
+configurations while balancing economic performance and risk coverage. 
+6.3.3. Generalizability of the study 
+Although the proposed model and solving approach are validated through a case study of lead-acid battery 
+supply chain, its structural design and methodological foundation dealing with recoverable materials and 
+operational uncertainty are generalizable for many other industries, such as electronics, automotive parts, 
+Journal Pre-proof
+ 
+34 
+ 
+consumer products, and renewable energy systems. In addition, the model’s flexible architecture allows industry 
+practitioners to calibrate parameters according to the specific operational conditions and strategic objectives. Such 
+adaptability facilitates comparative evaluation between existing and optimized network structures and 
+configurations. By adjusting input parameters, such as capital investment, technological configurations for 
+capacities, degree of material circulation, the degree of environmental changes, and so on, decision makers can 
+systematically explore trade-offs among cost efficiency, system stability, and circularity performance such that a 
+suitable network design that best align with their organizational priorities is identified. 
+7. Conclusion and future research directions 
+7.1. Conclusion 
+This study develops a fuzzy mixed-integer linear programming (FMILP) model for circular supply chain 
+network design (CSCND) under uncertainty. The model integrates multi-product, multi-period, and multi-echelon 
+structures with forward and reverse bills of materials (BOMs) and manufacturing-recycling processes. It jointly 
+optimizes facility locations, technology selection, capacity levels, and material flows. By explicitly representing 
+material transformations across manufacturing, recycling, reuse, salvage, and disposal stages, the model sustains 
+higher levels of material circulation in the supply chain. 
+To address parameter uncertainty, a modified hybrid robust possibilistic chance-constrained programming 
+(MRPCCP) approach is adopted using fuzzy possibility and credibility measures. The approach endogenously 
+determines the confidence levels of soft constraints to balance expected cost with feasibility and optimality 
+robustness. Two linearization procedures are introduced: (i) a piecewise linear approximation for the nonlinear 
+credibility-related term and (ii) a binary-discretization approach that maintains consistent confidence levels across 
+multidimensional decision variables. These procedures result in a tractable linear formulation solvable by standard 
+optimization solvers. 
+The proposed framework is evaluated through a lead-acid battery supply chain case study. Under deterministic 
+conditions, the integrated circular network reduces total cost by 7.68% compared with the non-circular network and 
+achieves an additional 2.65% reduction relative to sequential optimization. These findings demonstrate the economic 
+benefits of material recovery and coordinated forward and reverse network design. Furthermore, comparative 
+evaluations under different realizations of uncertain parameters show that the MRPCCP solution achieves lower 
+average total cost and cost variability than the deterministic MILP and conventional PCCP solutions. Overall, the 
+results demonstrate the potential of integrating product-process information with robust fuzzy optimization to 
+improve the cost efficiency and robustness of circular supply chain networks. However, the applicability of these 
+findings beyond the lead-acid battery industry requires further validation. 
+7.2. Limitations and future directions 
+Several limitations of this study provide opportunities for future research. First, supply chain network design 
+is a multi-objective problem by nature. In other words, there are many objectives apart from cost minimization 
+that decision makers are interested in when considering a supply chain design. For instance, aspects such as 
+environmental and social performance. As a result, future research could extend the approach in its current form 
+to a multi-objective framework that mutually considers economic, environmental, and social objectives as targets, 
+such that a more comprehensive assessment of supply chain, especially circular, design in terms of sustainability 
+conformance can be delivered. 
+Journal Pre-proof
+ 
+35 
+ 
+Second, the model assumes quality equivalence between recycled and virgin materials, which may not hold 
+when recovery losses, material degradation, or blending requirements are present. Incorporating process-specific 
+recovery efficiencies into reverse BOMs and quality-dependent substitution constraints into forward BOMs would 
+allow these factors to influence material balances, virgin material requirements, technology selection, and network 
+configuration. 
+Third, uncertainty is represented using fuzzy theory, which is appropriate for capturing ambiguity in expert-
+driven parameters but may not fully reflect stochastic variability observed in real industrial environments. Future 
+research could investigate hybrid fuzzy-stochastic approaches to account for both types of uncertainty. Machine 
+learning could also be integrated into the proposed robust fuzzy optimization framework; for example, learning-
+based methods could support more accurate estimation and updating of fuzzy parameters. 
+Finally, it is observed that the proposed model becomes a computational challenge for many off-the-shelf 
+solvers, even powerful ones, when the design problem gets bigger (e.g., with more echelons, technologies, 
+products as well as complicated product structures). Future studies could, therefore, explore surrogate-assisted 
+optimization, decomposition-based algorithms, heuristics, or metaheuristics to enhance computational efficiency 
+and facilitate the application of the proposed model to larger CSCND problems. 
+ 
+Appendix A. Supplementary data 
+Supplementary material associated with this article can be found in the attached supplementary material file. 
+ 
+Disclosure statement 
+The authors state that they have no conflicts of interest to disclose. 
+ 
+Acknowledgements 
+The first authors would like to express gratitude for the EFS (Excellent Foreign Students) scholarship awarded by 
+Sirindhorn International Institute of Technology (SIIT), Thammasat University, Thailand. 
+ 
+Funding details 
+This work is supported by the SIIT Young Researcher Grant, under a contract number [LSCPT-SI2024001] 
+ 
+Data availability 
+All required data to support the findings of this study are provided within the text and the supplementary material. 
+References 
+[1] Dehshiri, S. J. H., Amiri, M., Olfat, L., & Pishvaee, M. S. (2023). A robust fuzzy stochastic multi-objective model for stone paper closed-
+loop supply chain design considering the flexibility of soft constraints based on Me measure. Applied Soft Computing, 134, 109944. 
+[2] Costa, Y., & Melo, T. (2022). Facility location modeling in supply chain network design: Current state and emerging trends. The Palgrave 
+Handbook of Supply Chain Management, 1-36. 
+[3] Sheibani, M., & Niroomand, S. (2024). An optimization model for sustainable multi-product multi-echelon supply chain networks with U-
+shaped assembly line balancing under uncertainty. Supply Chain Analytics, 5, 100057. 
+[4] Devika, K., Jafarian, A., & Nourbakhsh, V. (2014). Designing a sustainable closed-loop supply chain network based on triple bottom line 
+approach: A comparison of metaheuristics hybridization techniques. European Journal of Operational Research, 235(3), 594-615. 
+[5] Doan, L. T. T., Amer, Y., Lee, S. H., Phuc, P. N. K., & Dat, L. Q. (2019). A comprehensive reverse supply chain model using an interactive 
+fuzzy approach–A case study on the Vietnamese electronics industry. Applied Mathematical Modelling, 76, 87-108. 
+[6] Atabaki, M. S., Mohammadi, M., & Naderi, B. (2020). New robust optimization models for closed-loop supply chain of durable products: 
+Towards a circular economy. Computers & Industrial Engineering, 146, 106520. 
+Journal Pre-proof
+ 
+36 
+ 
+[7] Caramia, M., & Pizzari, E. (2023). A Bi-objective cap-and-trade model for minimising environmental impact in closed-loop supply chains. 
+Supply Chain Analytics, 3, 100020. 
+[8] Dehshiri, S. J. H., Amiri, M., Olfat, L., & Pishvaee, M. S. (2022). Multi-objective closed-loop supply chain network design: A novel robust 
+stochastic, possibilistic, and flexible approach. Expert Systems with Applications, 206, 117807. 
+[9] Pham, T., & Yenradee, P. (2017). Optimal supply chain network design with process network and BOM under uncertainties: A case study in 
+toothbrush industry. Computers & Industrial Engineering, 108, 177–191. 
+[10] Zhang, L. L., Lee, C., & Zhang, S. (2016). An integrated model for strategic supply chain design: Formulation and ABC-based solution 
+approach. Expert Systems with Applications, 52, 39-49. 
+[11] Govindan, K., & Fattahi, M. (2017). Investigating risk and robustness measures for supply chain network design under demand uncertainty: 
+A case study of glass supply chain. International Journal of Production Economics, 183, 680-699. 
+[12] Diabat, A., & Jebali, A. (2021). Multi-product and multi-period closed loop supply chain network design under take-back 
+legislation. International Journal of Production Economics, 231, 107879. 
+[13] Govindan, K., Salehian, F., Kian, H., Hosseini, S. T., & Mina, H. (2023). A location-inventory-routing problem to design a circular closed-
+loop supply chain network with carbon tax policy for achieving circular economy: An augmented epsilon-constraint approach. International 
+Journal of Production Economics, 257, 108771. 
+[14] Dehshiri, S. J. H., & Amiri, M. (2024). Considering the circular economy for designing closed-loop supply chain under hybrid uncertainty: a 
+robust scenario-based possibilistic-stochastic programming. Expert Systems with Applications, 238, 121745. 
+[15] Battaïa, O., Guillaume, R., Krug, Z., & Oloruntoba, R. (2023). Environmental and social equity in network design of sustainable closed-loop 
+supply chains. International Journal of Production Economics, 264, 108981. 
+[16] Scheller, C., Schmidt, K., & Spengler, T. S. (2023). Effects of network structures on the production planning in closed-loop supply chains–
+A case study based analysis for lithium-ion batteries in Europe. International Journal of Production Economics, 262, 108892. 
+[17] Shahsavani, I., Goli, A., & Hajiaghaei-Keshteli, M. (2024). A circular economy approach to design a citrus supply chain network. Annals of 
+Operations Research, 1-50. 
+[18] Pishvaee, M. S., Rabbani, M., & Torabi, S. A. (2011). A robust optimization approach to closed-loop supply chain network design under 
+uncertainty. Applied Mathematical Modelling, 35(2), 637-649. 
+[19] Ghaderi, H., Moini, A., & Pishvaee, M. S. (2018). A multi-objective robust possibilistic programming approach to sustainable switchgrass-
+based bioethanol supply chain network design. Journal of Cleaner Production, 179, 368-406. 
+[20] Khoshsirat, M., Dabbagh, R., & Bozorgi-Amiri, A. (2021). A multi-objective robust possibilistic programming approach to coordinating 
+procurement operations in the disaster supply chain using a multi-attribute reverse auction mechanism. Computers & Industrial 
+Engineering, 158, 107414. 
+[21] Pishvaee, M. S., & Torabi, S. A. (2010). A possibilistic programming approach for closed-loop supply chain network design under 
+uncertainty. Fuzzy Sets and Systems, 161(20), 2668-2683. 
+[22] Hatefi, S. M., Jolai, F., Torabi, S. A., & Tavakkoli-Moghaddam, R. (2015). A credibility-constrained programming for reliable forward–
+reverse logistics network design under uncertainty and facility disruptions. International Journal of Computer Integrated 
+Manufacturing, 28(6), 664-678. 
+[23] Kim, J., Qiu, R., Jon, J., & Sun, M. (2024). Multi-objective programming for multi-period multi-product closed-loop supply chain network 
+design: a fuzzy robust optimization approach. Environment, Development and Sustainability, 27(5), 10203-10239. 
+[24] Nayeri, S., Paydar, M. M., Asadi-Gangraj, E., & Emami, S. (2020). Multi-objective fuzzy robust optimization approach to sustainable 
+closed-loop supply chain network design. Computers & Industrial Engineering, 148, 106716. 
+[25] Tavana, M., Kian, H., Nasr, A. K., Govindan, K., & Mina, H. (2022). A comprehensive framework for sustainable closed-loop supply chain 
+network design. Journal of Cleaner Production, 332, 129777. 
+[26] Gao, Y., Lu, S., Zhan, S., Hu, C., & Liu, X. (2024). Closed-loop supply chain network design with price-greenness-sensitive demand: A 
+distributionally robust chance-constrained optimization approach. Computers & Operations Research, 172, 106803. 
+[27] Dehshiri, S. J. H., & Amiri, M. (2025). Robust fuzzy programming for designing a closed-loop supply chain under uncertainty and flexible 
+constraints. Cleaner Logistics and Supply Chain, 14, 100209. 
+[28] Melo, M. T., Nickel, S., & Saldanha-Da-Gama, F. (2009). Facility location and supply chain management–A review. European Journal of 
+Operational Research, 196(2), 401-412. 
+[29] Rajabi-Kafshgar, A., Seyedi, I., & Tirkolaee, E. B. (2024). Circular closed-loop supply chain network design considering 3D printing and 
+PET bottle waste. Environment, Development and Sustainability, 27(8), 20345-20381. 
+[30] Tirkolaee, E. B., Goli, A., Ghasemi, P., & Goodarzian, F. (2022). Designing a sustainable closed-loop supply chain network of face masks 
+during the COVID-19 pandemic: Pareto-based algorithms. Journal of Cleaner Production, 333, 130056. 
+[31] Biçe, K., & Batun, S. (2021). Closed-loop supply chain network design under demand, return and quality uncertainty. Computers & 
+Industrial Engineering, 155, 107081. 
+[32] Ali, S. M., Fathollahi-Fard, A. M., Ahnaf, R., & Wong, K. Y. (2023). A multi-objective closed-loop supply chain under uncertainty: An 
+efficient Lagrangian relaxation reformulation using a neighborhood-based algorithm. Journal of Cleaner Production, 423, 138702. 
+[33] Farrokh, M., Azar, A., Jandaghi, G., & Ahmadi, E. (2018). A novel robust fuzzy stochastic programming for closed loop supply chain 
+network design under hybrid uncertainty. Fuzzy Sets and Systems, 341, 69-91. 
+[34] MahmoumGonbadi, A., Genovese, A., & Sgalambro, A. (2021). Closed-loop supply chain design for the transition towards a circular 
+economy: A systematic literature review of methods, applications and current gaps. Journal of Cleaner Production, 323, 129101. 
+[35] Lu, S., Zhu, L., Wang, Y., Xie, L., & Su, H. (2020). Integrated forward and reverse logistics network design for a hybrid assembly-recycling 
+system under uncertain return and waste flows: A fuzzy multi-objective programming. Journal of Cleaner Production, 243, 118591. 
+[36] Ali, S. I., Ali, A., AlKilabi, M., & Christie, M. (2021). Optimal supply chain design with product family: a cloud-based framework with 
+real-time data consideration. Computers & Operations Research, 126, 105112. 
+Journal Pre-proof
+ 
+37 
+ 
+[37] Jeihoonian, M., Zanjani, M. K., & Gendreau, M. (2017). Closed-loop supply chain network design under uncertain quality status: Case of 
+durable products. International Journal of Production Economics, 183, 470-486. 
+[38] Harefah, D. N., Jauhari, W. A., Rosyidi, C. N., & Utama, D. M. (2025). A multi-echelon closed-loop supply chain model with multi-
+recovery systems and carbon regulation. Supply Chain Analytics, 10, 100109. 
+[39] Das, D., Verma, P., & Tanksale, A. N. (2022). Designing a closed-loop supply chain for reusable packaging materials: A risk-averse two-
+stage stochastic programming model using CVaR. Computers & Industrial Engineering, 167, 108004. 
+[40] Srinivasan, S., & Khan, S. H. (2018). Multi-stage manufacturing/re-manufacturing facility location and allocation model under uncertain 
+demand and return. The International Journal of Advanced Manufacturing Technology, 94(5), 2847-2860. 
+[41] Sahebjamnia, N., Fathollahi-Fard, A. M., & Hajiaghaei-Keshteli, M. (2018). Sustainable tire closed-loop supply chain network design: 
+Hybrid metaheuristic algorithms for large-scale networks. Journal of Cleaner Production, 196, 273-296. 
+[42] Pishvaee, M. S., Razmi, J., & Torabi, S. A. (2014). An accelerated Benders decomposition algorithm for sustainable supply chain network 
+design under uncertainty: A case study of medical needle and syringe supply chain. Transportation Research Part E: Logistics and 
+Transportation Review, 67, 14-38. 
+[43] Sadrabadi, M. H. D., Makui, A., Ghousi, R., & Jabbarzadeh, A. (2024). Designing a green-resilient closed-loop supply chain to preserve 
+business continuity under interrelated disruptions (a case study of the automotive battery industry). Computers & Chemical 
+Engineering, 185, 108675. 
+[44] Pourjavad, E., & Mayorga, R. V. (2019). An optimization model for network design of a closed-loop supply chain: a study for a glass 
+manufacturing industry. International Journal of Management Science and Engineering Management, 14(3), 169-179. 
+[45] Shahsavani, I., & Goli, A. (2025). A systematic literature review of circular supply chain network design: application of optimization 
+models. Environment, Development and Sustainability, 27(10), 23483-23514. 
+[46] Rabbani, M., Hosseini-Mokhallesun, S. A. A., Ordibazar, A. H., & Farrokhi-Asl, H. (2020). A hybrid robust possibilistic approach for a 
+sustainable supply chain location-allocation network design. International Journal of Systems Science: Operations & Logistics, 7(1), 60-75. 
+[47] Mehrjerdi, Y. Z., & Shafiee, M. (2021). A resilient and sustainable closed-loop supply chain using multiple sourcing and information 
+sharing strategies. Journal of Cleaner Production, 289, 125141. 
+[48] Talaei, M., Moghaddam, B. F., Pishvaee, M. S., Bozorgi-Amiri, A., & Gholamnejad, S. (2016). A robust fuzzy optimization model for 
+carbon-efficient closed-loop supply chain network design problem: a numerical illustration in electronics industry. Journal of Cleaner 
+Production, 113, 662-673. 
+[49] Govindan, K., Mina, H., Esmaeili, A., & Gholami-Zanjani, S. M. (2020). An integrated hybrid approach for circular supplier selection 
+and closed loop supply chain network design under uncertainty. Journal of Cleaner Production, 242, 118317. 
+[50] Gholamian, N., Mahdavi, I., Mahdavi-Amiri, N., & Tavakkoli-Moghaddam, R. (2021). Hybridization of an interactive fuzzy methodology 
+with a lexicographic min-max approach for optimizing a multi-period multi-product multi-echelon sustainable closed-loop supply chain 
+network. Computers & Industrial Engineering, 158, 107282. 
+[51] Pishvaee, M. S., Razmi, J., & Torabi, S. A. (2012). Robust possibilistic programming for socially responsible supply chain network design: 
+A new approach. Fuzzy Sets and Systems, 206, 1-20. 
+[52] Boronoos, M., Mousazadeh, M., & Torabi, S. A. (2021). A robust mixed flexible-possibilistic programming approach for multi-objective 
+closed-loop green supply chain network design. Environment, Development and Sustainability, 23, 3368-3395. 
+[53] Rouhani, S., Amin, S. H., & Wardley, L. (2024). A novel multi-objective robust possibilistic flexible programming to design a sustainable 
+apparel closed-loop supply chain network. Journal of Environmental Management, 365, 121496. 
+[54] Dehghan, E., Nikabadi, M. S., Amiri, M., & Jabbarzadeh, A. (2018). Hybrid robust, stochastic and possibilistic programming for closed-
+loop supply chain network design. Computers & Industrial Engineering, 123, 220-231. 
+[55] Kumar, D. T., Soleimani, H., & Kannan, G. (2014). Forecasting return products in an integrated forward/reverse supply chain utilizing an 
+ANFIS. International Journal of Applied Mathematics and Computer Science, 24(3), 669-682. 
+[56] Giannelos, S., Konstantelos, I., & Strbac, G. (2025). Optimal supply chain design using machine learning, risk assessment and optimisation 
+applied to coal distribution. EURO Journal on Decision Processes, 100062. 
+[57] Suemitsu, I., & Izui, K. (2025). Surrogate-assisted scenario-generation method for simulation-based stochastic programming problems. 
+IEEE Transactions on Automation Science and Engineering, 22, 13161-13174. 
+[58] Zhao, W., Dong, X., & Li, M. (2025). Hybrid optimization of logistics distribution paths using neural networks and fuzzy logic. Discover 
+Internet of Things, 5(1), 141. 
+[59] Özkır, V., & Başlıgil, H. (2013). Multi-objective optimization of closed-loop supply chains in uncertain environment. Journal of Cleaner 
+Production, 41, 114-125. 
+[60] Zadeh, L. A. (1978). Fuzzy sets as a basis for a theory of possibility. Fuzzy Sets and Systems, 1(1), 3-28. 
+[61] Habib, M. S., Asghar, O., Hussain, A., Imran, M., Mughal, M. P., & Sarkar, B. (2021). A robust possibilistic programming approach toward 
+animal fat-based biodiesel supply chain network design under uncertain environment. Journal of Cleaner Production, 278, 122403. 
+ 
+ 
+ 
+ 
+ 
+Journal Pre-proof
+ 
+38 
+ 
+ 
+ 
+ 
+Declaration of Interest Statement 
+ 
+☒ The authors declare that they have no known competing financial interests 
+or personal relationships that could have appeared to influence the work 
+reported in this paper. 
+ 
+☐ The author is an Editorial Board Member/Editor-in-Chief/Associate 
+Editor/Guest Editor for this journal and was not involved in the editorial review 
+or the decision to publish this article. 
+ 
+☐ The authors declare the following financial interests/personal relationships 
+which may be considered as potential competing interests: 
+ 
+ 
+ 
+ 
+ 
+Highlights 
+• Develop a robust fuzzy optimization model for circular supply chain network design. 
+• Integrate manufacturing and recycling processes to improve supply chain decisions. 
+• Model material flows using product structures across circular supply chain stages. 
+• Optimize constraint satisfaction levels to strengthen decisions under epistemic uncertainty. 
+• Demonstrate robust supply chain decisions using a lead-acid battery case study. 
+ 
+ 
+ 
+ 
+Journal Pre-proof

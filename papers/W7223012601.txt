@@ -1,0 +1,1678 @@
+TITLE: An energy-efficient coordinated procurement, production, and batch delivery scheduling system for sustainable operations with Net-Zero emissions
+AUTHORS: Sayem Ahmed, Ripon Kumar Chakrabortty, Alireza Abbasi, Tsan‐Ming Choi
+VENUE: Transportation Research Part E: Logistics and Transportation Review (2026-10-20)
+DOI: https://doi.org/10.1016/j.tre.2026.105272
+LICENCE: cc-by
+LINK: https://doi.org/10.1016/j.tre.2026.105272
+
+An energy-efficient coordinated procurement, production, and 
+batch delivery scheduling system for sustainable operations with 
+Net-Zero emissions
+Sayem Ahmed a,b, Ripon Kumar Chakrabortty a, Alireza Abbasi a, 
+Tsan-Ming Choi c,*
+a School of Systems and Computing, University of New South Wales, Canberra ACT 2610, Australia
+b Department of Mechanical and Production Engineering, Ahsanullah University of Science and Technology, Dhaka 1208, Bangladesh
+c Centre for Supply Chain Research, University of Liverpool Management School, Liverpool L69 7ZH, United Kingdom
+ARTICLE INFO
+Keywords:
+Carbon emissions
+Energy-efficient
+Coordinated scheduling
+Flexible job shop
+Batch delivery
+Multi-objective optimization
+Sustainable operations
+ABSTRACT
+Over the last decade, rising energy prices, global warming, the harmful effects of energy use, and 
+carbon emissions have highlighted the importance of energy and carbon efficiency. In response to 
+local energy regulations and carbon-sensitive markets, manufacturers and logistics organizations 
+are actively seeking effective methods to improve energy and carbon efficiency. This research 
+enhances supply chain planning and scheduling by combining procurement, production, and 
+delivery decisions to support sustainable operations through simultaneously optimizing costs, 
+energy consumption, and carbon emissions. An Energy-Efficient Coordinated Production-Distri-
+bution System (EE-CPDS) is designed, accounting for a flexible job-shop scheduling environment 
+with inter-machine transport times and sequence-dependent setup times to reflect real production 
+configurations. To address the computational challenge, we propose a novel multi-objective 
+adaptive search memetic algorithm (MOASMA) that outperforms state-of-the-art algorithms in 
+terms of solution quality, i.e., generating global solutions closer to true Pareto front with average 
+hypervolume (HV) value of 0.7131 and Inverted Generational Distance Plus (IGD+) value of 
+0.0249 across nine test instances, which is further endorsed by nonparametric statistical analysis. 
+Among the instances solved by all competing algorithms, MOASMA provides better solutions for 
+77% of them. The correctness and effectiveness of the developed algorithm are verified by 
+comparing the results with an exact solver (Gurobi), which is effective for small and medium- 
+sized instances, while MOASMA proves efficient for larger-scale problems. The proposed sys-
+tem and algorithm will assist enterprises in solving practical-sized instances while rationalizing 
+coordinated procurement, production, and distribution decisions that support sustainable oper-
+ations and drive progress toward net-zero emissions.
+* Corresponding author.
+E-mail addresses: sayem.ahmed@unsw.edu.au (S. Ahmed), r.chakrabortty@unsw.edu.au (R.K. Chakrabortty), a.abbasi@unsw.edu.au
+(A. Abbasi), t.m.choi@liverpool.ac.uk (T.-M. Choi). 
+Contents lists available at ScienceDirect
+Transportation Research Part E
+journal homepage: www.elsevier.com/locate/tre
+https://doi.org/10.1016/j.tre.2026.105272
+Received 31 July 2025; Received in revised form 14 August 2026; Accepted 18 September 2026 
+Transportation Research Part E 217 (2027) 105272 
+Available online 20 October 2026 
+1366-5545/© 2026 The Author(s). Published by Elsevier Ltd. This is an open access article under the CC BY license 
+( http://creativecommons.org/licenses/by/4.0/ ). 
+1. Introduction
+Energy consumption and carbon emissions are critical concerns in supply chain (SC) design, especially as governments and in-
+dustries commit to a net-zero future (NZF). According to the IEA (2023) report, global energy demand is estimated to expand by 30% 
+between 2020 and 2050. Total energy consumption has doubled over the past four decades and is projected to double again by 2030 
+(Mokhtari & Hasani, 2017). In addition to energy generation and consumption, significant amounts of greenhouse gases (GHGs) have 
+been and will be released into the environment, which would create problems such as climate changes (Bayrak et al., 2026). As a result, 
+inefficient energy consumption and excessive GHG emissions have emerged as pressing issues worldwide (Tian et al., 2023). In 
+Australia, the government provides incentives for energy-efficient improvements and carbon offsets to meet emissions-reduction 
+targets of 43% by 2050 (Australia Legislates Emissions Reduction Targets, 2022). According to Australia’s Long-Term Emissions 
+Reduction Plan (2022), industrial and transport emissions will have fallen to 140 Mt CO2 and 39 Mt CO2, respectively, by 2050, helping 
+the global effort to reach net zero emissions (NZE). Amid these global sustainability commitments, manufacturing industries such as 
+automotive assembly, electronics manufacturing, and furniture production operate complex SCs where procurement, production 
+scheduling, and distribution planning are often handled by separate functional units. For example, in automotive manufacturing, 
+delays in component delivery directly disrupt assembly sequencing and increase machine idle time, while unsynchronized dispatch 
+planning leads to partial truckloads and higher fuel consumption (Ya˘gmur & Kesen, 2024). Similarly, in electronics manufacturing, 
+short product life cycles and customized orders intensify the need for tightly coordinated procurement and flexible production 
+scheduling (Pan et al., 2025). Consequently, these coordination gaps not only increase operational costs but also amplify energy 
+consumption and carbon emissions.
+As the road transport sector is responsible for more than 35% of carbon emissions, followed by the production sector with 23% 
+(IEA, 2023), an environmentally sustainable and energy-efficient SC coordinated scheduling can help achieve carbon targets. 
+Therefore, manufacturing firms face a practical coordination challenge: how to simultaneously determine supplier selection, pro-
+duction sequencing, and delivery routing in a way that reduces operational costs while limiting energy consumption and carbon 
+emissions. Accordingly, integrating SC considerations into the production scheduling problem to achieve an energy-efficient, sus-
+tainable development system has emerged as an active research topic in recent years. Coordinating procurement, production, and 
+distribution scheduling not only ensures aligned decision-making across SC but also helps minimize energy use and fuel consumption. 
+In response to these needs, simultaneous decisions of ordering (whom and how much to order), production (operation sequence and 
+machine scheduling), and distribution (when and how to deliver) should be incorporated while designing a supply chain network 
+(SCN) to achieve more efficient, effective, and responsive performance. The integrated approach ensures that all SC activities are 
+synchronized, optimizing overall performance, reducing costs and emissions, and improving customer satisfaction by adhering to just- 
+in-time (JIT) and make-to-order (MTO) requirements.
+However, in an SCN, multiple conflicting objectives, such as profitability, customer satisfaction, environmental regulation, etc., 
+typically make coordination and optimization challenging (Ganji et al., 2020). Notably, the objectives also include integrating energy- 
+efficient and emission-mitigation considerations into the models (Destouet et al., 2023). In this regard, effective coordination among 
+supply, production, and distribution functions is essential to ensure overall profitability and traceability, particularly in complex SC 
+environments such as the electronics, furniture, and automotive industries. Such coordination is especially critical in automotive 
+manufacturing, where just-in-sequence delivery is required (Fathollahi-Fard et al., 2024), in electronics production, characterized by 
+high product variety and short life cycles (Ya˘gmur & Kesen, 2022), and in furniture manufacturing, which uses batch-based distri-
+bution systems (Mohammadi et al., 2020). In these environments, poor synchronization across stages increases machine idle time, 
+excessive setups, and fuel-intensive multi-trip deliveries. All these interconnected supply, production, and distribution stages involve 
+multiple stakeholders, including suppliers, manufacturers, retailers, and customers located across different regions. Consequently, 
+poor SC planning and scheduling among these echelons may result in resource waste, dissatisfied consumers, and extra expenses 
+(Ceylan et al., 2021; Ganji et al., 2022). Hence, it becomes increasingly vital to integrate all SC echelons, from raw material acquisition 
+to product distribution, to reduce resource consumption and increase customer satisfaction (Hashemi-Amiri et al., 2023).
+The continued growth of the manufacturing sector has increasingly drawn attention to issues such as resource scarcity and 
+environmental pollution, underscoring the need for smarter, greener scheduling solutions. To optimize global SCs in light of economic 
+globalization and the growing awareness of sustainable manufacturing, energy-efficient (Wang et al., 2022) and carbon-aware 
+(Hudaifah et al., 2024) scheduling are crucial. From an operational perspective, energy consumption in manufacturing occurs not 
+only during processing but also during machine idle periods, sequence-dependent setups, and inter-machine transportation. In high- 
+mix production systems such as flexible manufacturing systems, these non-processing energy components can account for a substantial 
+share of total energy usage (Azad et al., 2026). Thus, the research on energy-efficient production scheduling has begun in recent times 
+and has concentrated mainly on the scheduling environments for single machines (Hudaifah et al., 2024), parallel machines (Gaggero 
+et al., 2023), flow shops (Yu et al., 2024), job shops (An et al., 2025), and flexible job shop scheduling problems (FJSSP) (Wang et al., 
+2024). To close the gap with the real production system, various practical considerations are made regarding energy consumption, 
+including inter-machine transport times (TT) for jobs and sequence-dependent setup times (SDST) for machines (Meng et al., 2024).
+In real-world operations, procurement decisions, such as supplier selection and order quantity allocation, directly influence pro-
+duction feasibility and distribution performance. Selecting a low-cost but distant supplier may reduce purchasing costs but increase 
+transportation emissions and disrupt production timing. Supplier selection and order allocation (SSOA) are strategic components of 
+procurement decisions that significantly impact SC costs and customer satisfaction (Nasr et al., 2021) and are often done in isolation, 
+without considering downstream impacts on production and distribution (Govindan et al., 2023; Sarvestani et al., 2019). If production 
+schedules do not align well with supply deliveries, leading to increased idle time, setup time, and potential disruptions, which 
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+2 
+contradict the principles of JIT manufacturing and energy efficiency. Thus, to make the problem more realistic, a practical order- 
+allocation decision should also be considered alongside production and distribution schedules (Mahmud et al., 2022a). Besides, 
+traditional batching typically reacts to immediate demands rather than proactively planning optimal batches (Yuan et al., 2025), 
+which requires maintaining higher safety stock levels to buffer against scheduling inefficiencies, thereby increasing inventory holding 
+costs (Bachtenkirch & Bock, 2022). Thus, to boost customer trust and satisfaction, a revised delivery time can be imposed that allows 
+more strategic batch formation, ensuring that batches are fully utilized and aligned with production schedules, thereby lowering 
+overall costs and carbon emissions. Therefore, integrating SSOA, production scheduling, and batch delivery in a unified model is 
+essential to achieving cost, energy, and time efficiency. To the best of our knowledge, none of the existing studies has focused on 
+integrating SC aspects (i.e., material ordering and finished goods distribution) into energy-efficient FJSSP-SDST-TT. Thus, how to 
+design an energy-efficient coordinated production–distribution system (EE-CPDS) that accounts for energy consumption and carbon 
+emissions remains an open question and a novel area of exploration.
+Furthermore, based on the literature, it is evident that no individual metaheuristic algorithm can achieve optimal performance for 
+all variations of energy-conscious FJSSP or for every instance of the same problem. The need to balance exploration and exploitation is 
+widely recognized in the context of metaheuristic algorithms, as it directly impacts their performance. Among the current meta-
+heuristics, certain algorithms exhibit superior global search capabilities, such as Multi-objective Particle Swarm Optimization 
+(MOPSO) and Nondominated Sorting Genetic Algorithm II (NSGA-II), while others demonstrate enhanced local search abilities, such as 
+Simulated Annealing (SA), Variable Neighbourhood Search (VNS), and Tabu Search (TS) (Dauz`ere-P´er`es et al., 2024). To take 
+advantage of both, this research proposes a novel hybrid memetic algorithm that integrates the features of PSO and SA into an NSGA-II 
+framework, which we named the Multi-Objective Adaptive Search Memetic Algorithm (MOASMA).
+Based on the research gaps identified above, this research aims to develop an EE-CPDS that simultaneously optimizes operational 
+decisions to reduce energy consumption and carbon emissions in SC scheduling, thereby maximizing overall SC profitability.
+Thus, the key contributions that differentiate this study from prior research are: 
+▪ A novel EE-CPDS is proposed to simultaneously optimize procurement, production, and batching decisions within a single 
+coordinated SC scheduling problem that accounts for heterogeneous customer needs and time-window constraints. This 
+makes the model highly relevant for real-world MTO and JIT operations, offering improved efficiency and responsiveness.
+▪ This study addresses a major gap in previous models by incorporating machine setup times, job delay times, and inter- 
+machine job transport times in FJSSP. Optimizing energy consumption, carbon emissions, and SC costs not only aligns 
+with NZE targets but also addresses the growing pressure on industries to operate sustainably while maintaining competitive 
+performance.
+▪ Considering problem features, a novel MOASMA is proposed and validated against a classical optimisation approach (i.e., an 
+exact method) and multi-objective evolutionary algorithms (MOEAs). The results demonstrate superior performance, 
+achieving an optimal balance between computational efficiency and solution quality. This makes the approach highly rele-
+vant for industries facing increasing operational complexity, stringent environmental regulations, and the need for enhanced 
+SC optimization in pursuit of an NZF.
+2. Literature review
+Sustainable operations in manufacturing SCs have been well-explored (Farahani et al., 2011). Despite the appealing advantages of 
+incorporating procurement, production, and batching decisions in MTO manufacturing SC, this integration has not been extensively 
+investigated in the literature. Moreover, energy and carbon efficiency have received increasingly more attention to achieve sustainable 
+operational excellence. Typically, solving these coordinated scheduling problems is challenging and computationally expensive; thus, 
+various metaheuristics have been developed. This section critically reviews recent developments in energy-efficient coordinated 
+scheduling problems and existing solution approaches, followed by the research gaps the present work addresses.
+2.1. Advances in coordinated supply chain scheduling
+In conventional SC, products are transferred from one echelon to another to meet the customer demands while optimizing total SC 
+costs and delivery time (Jaigirdar et al., 2022). A cost-only strategy is ineffective at reducing overall SC costs and fails to meet customer 
+expectations in a timely manner (Biuki et al., 2020). Yet much of the literature still treats procurement, production, and distribution 
+scheduling as separate problems that are handled sequentially rather than jointly (Pang & Zhen, 2025; Yuan et al., 2025). To address 
+integrated scheduling problems involving purchasing, in-house production, and batch distribution, Zhong et al. (2022) presented a 
+mixed-integer programming (MIP) formulation and approximation algorithms to solve them. Mahmud et al. (2022b) developed a 
+swarm intelligence metaheuristic for an FJSS model with SSOA that minimizes total SC costs. Hashemi-Amiri et al. (2023) further 
+emphasized that uncoordinated purchasing decisions can hinder JIT production, increase energy consumption, and weaken delivery 
+responsiveness, thereby supporting the need to integrate procurement and production planning.
+Recently, Zhang et al. (2024) investigated a combined scheduling problem of distributed FJSSP and distribution, designed an MIP 
+model to minimize makespan, and introduced a cooperative evolutionary algorithm combining SA, which was validated against an 
+exact solver and other state-of-the-art algorithms. Mahmud et al. (2025) developed a comprehensive mathematical framework that 
+integrates supply, inventory, and production planning in flexible manufacturing systems using a multi‑objective JAYA algorithm 
+(MOJAYA) to minimise overall SC costs and tardiness under due‑date constraints. Although their model captures sequence‑dependent 
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+3 
+setup times, it does not account for transport times or distribution decisions, which limits its suitability for fully coordinated sched-
+uling. Integrating diverse decisions delivers considerable benefits, such as increased manufacturing resource efficiency, decreased lead 
+time, and decreased total cost (Hassanzadeh & Rasti-Barzoki, 2017). However, despite these advantages, several key aspects remain 
+underexplored in the existing literature. Most notably, prior studies rarely incorporate critical operational factors, such as SDST and 
+TT, or procurement decisions, such as SSOA. More importantly, energy consumption and environmental impacts are often overlooked 
+in these coordinated scheduling frameworks, limiting their applicability in the context of coordinated sustainable operations.
+2.2. Advances in energy-efficient production scheduling with or without distribution scheduling
+Energy-efficient scheduling could be a potent and useful tool for operational energy savings, without additional equipment or 
+technological investments to develop energy-efficient machines or processes (Chen et al., 2022). In addition to conventional machine 
+scheduling objectives, such as minimizing completion time, earliness and tardiness, or operational expenses, energy-efficient sched-
+uling aims to utilize limited resources for the specified tasks optimally. As a result, the concepts of green scheduling, energy-awareness, 
+or energy efficiency often emerge in contemporary research (e.g., Heydar et al., 2022; Park & Ham, 2022).
+From a single-machine perspective, Ganji et al. (2022) presented an integrated model for scheduling production, distribution, and 
+delivery in an SC, aiming to minimize costs, fuel consumption, emissions, and delivery time. Later, Hudaifah et al. (2024) formulated a 
+multi-objective problem for early/tardy scheduling considering carbon emissions and proposed a genetic algorithm with normal 
+boundary intersection and provided Pareto optimal solutions in a short computational time. Recently, literature from a parallel ma-
+chine perspective has received much attention. Anghinolfi et al. (2021) used a heuristic combined with local search to schedule jobs on 
+parallel machines, aiming to reduce energy consumption and makespan. Chen et al. (2022) introduced a memetic algorithm that 
+coordinates production and distribution to reduce makespan alongside energy consumption. Later, Fallahi et al. (2023) formulated 
+models for unrelated parallel batch processing machines, carbon reduction rules, and reported that the NSGA-II achieved better results 
+than the Multi-Objective Grey Wolf Optimizer (MOGWO). Gaggero et al. (2023) developed an exact algorithm and a novel heuristic 
+approach for the bi-objective job shop problem (JSP) on identical parallel machines to minimize makespan and total energy 
+consumption.
+In contrast to single- and parallel-machine scheduling, academics have increasingly focused on more intricate production envi-
+ronments, such as flow shops, JSP, and FJSSP, with or without distribution considerations. For example, Wang et al. (2022) introduced 
+an energy-aware distributed flow shop with flexible assembly scheduling and developed a cooperative memetic algorithm to minimize 
+total tardiness and energy consumption simultaneously. Meanwhile, Ghorbanzadeh & Ranjbar (2022) investigated an energy-aware 
+flow shop scheduling problem with SDST, group scheduling, and renewable energy constraints. They targeted the minimum total 
+energy cost under time-of-use tariffs and proposed two mixed-integer linear programming (MILP) formulations, along with a 
+decomposition-based heuristic, to solve the problem.
+To address JSP and FJSSP, Gong et al. (2022) developed a mathematical model for machine restarts and proposed a VNS approach 
+for an energy-efficient FJSSP. In another study by Jiang et al. (2022), a mathematical model aimed at optimizing total energy con-
+sumption in an FJSS environment was investigated, and a modified animal migration algorithm was designed to solve it. Considering 
+coordinated production and distribution, Ya˘gmur & Kesen (2022) studied JSP with two conflicting objectives and solved practical- 
+sized instances using Pareto local search and NSGA-II. However, the model did not consider production and distribution costs. 
+Although numerous energy-efficient scheduling problems have been established over the last decade, the concept of energy-efficient 
+SC-integrated production scheduling systems within the FJSS environment is relatively new (Jiang et al., 2022; Pan et al., 2022), 
+particularly when incorporating SSOA, transportation, setup effects, and batch‑based delivery.
+Energy-efficient FJSSP is a further extension of classical JSP, a characteristically NP-hard combinatorial optimization problem 
+widely used to model real industrial settings (Li & Lei, 2021). Recent work offers a broad range of solution strategies, from exact 
+optimization to approximation techniques such as heuristics and meta-heuristics (Liu & Huang, 2023). In large-scale, time-sensitive 
+environments, approximation methods such as swarm intelligence and evolutionary algorithms have become the practical choice 
+because traditional exact solvers struggle to solve problems of practical size (Meng et al., 2019). As each metaheuristic has its own 
+strengths and limitations, no single method reliably delivers high-quality solutions with fast runtime across all scheduling problems. 
+Therefore, hybridizing several methods can offset these weaknesses and successfully boost performance on large, complex instances. 
+Hybrid memetic algorithms efficiently combine evolutionary algorithms with local search techniques and are widely applied in multi- 
+objective shop-floor scheduling to consistently deliver strong performance (Tang et al., 2024).
+2.3. Summary and research gaps
+To summarize the above reviews, this study makes several contributions to the literature. Most studies on energy-efficient 
+scheduling have focused exclusively on minimizing energy consumption on the shop floor (e.g., processing or idle energy), without 
+considering broader SC-wide coordination (Hao et al., 2025; Pang & Zhen, 2025). Most existing frameworks treat energy-efficient 
+production scheduling and green distribution planning separately, neglecting the synergistic benefits of a unified scheduling 
+approach that could concurrently optimize production and delivery decisions (De & Giri, 2020; Destouet et al., 2023). Hence, a 
+significant gap exists in the integration and optimization of critical SC decisions, such as order allocation, production scheduling, and 
+distribution scheduling, in energy-efficient FJSSP while satisfying heterogeneous customer orders. For instance, although some re-
+searchers have addressed integrated production and distribution scheduling frameworks, they often overlook critical operational 
+constraints such as heterogeneous customer demands, batch deliveries, SDST, and TT constraints in combination, particularly in 
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+4 
+flexible job shop environments (Ya˘gmur & Kesen, 2024). Moreover, although several studies have incorporated energy or carbon 
+objectives, simultaneous optimization of customer satisfaction, SC costs, energy consumption, and carbon emissions remains rare (Tan 
+et al., 2023).
+Additionally, no study has yet been conducted to jointly consider transportation and setup times in SC-integrated FJSSP, limiting 
+their ability to represent realistic production systems with interrelated operations (Wu et al., 2022). Finally, from an algorithmic 
+standpoint, finding suitable metaheuristics or hybrid approaches to tackle such integrated frameworks remains an open research area 
+(Zhang et al., 2024). In response, a novel MOASMA is developed that considers problem features, intelligently integrating local and 
+global search, and effectively handling real-world constraints. Table 1 summarizes the EE-CPDS literature and highlights how this 
+work differs from and advances beyond existing research.
+3. Problem description and model formulation
+This section provides a thorough description of the proposed EE-CPDS, including the mathematical model developed and the 
+necessary assumptions.
+3.1. Problem description
+The EE-CPDS designed in this study consists of three stages, i.e., procurement, production, and delivery, all presumed to be located 
+at fixed sites. The first stage involves supplier selection and order allocation, where non-homogeneous orders i ={1, 2, 3,..., n} are 
+procured from eligible suppliers s ={1, 2, 3,..., S} to meet customer requirements, and procurement decisions are made following 
+suppliers' lead time, supply capacities, ordering, purchasing, and freight costs. In the production stage, customer orders are processed 
+at the manufacturer's site within a predefined delivery time window. The manufacturing plant consists of multiple independent 
+machines k ={1,2,3,...,m}, and each eligible machine can perform a number of operations j ={1, 2, 3,..., oi} to complete the order i in 
+the FJSS environment. A job becomes available for processing only after its required supplies arrive. Machines are activated when the 
+first assigned job is ready for processing and remain operational until all assigned jobs are completed. Each operation is fully performed 
+only once, non-preemptively, on an eligible machine, ensuring consistent processing conditions and minimizing setup times. In the 
+delivery stage, finished products are allocated into possible batches b ={1, 2, 3,..., B} and delivered from the manufacturing site to 
+customers, considering batch capacity. A revised batch delivery time rb, which is more than the individual job completion time, has 
+been considered to deliver the products in batches. Batch formation may violate due-date constraints and result in tardy job(s); 
+however, it will minimize delivery costs. If the products are delivered outside the delivery time window, they will incur earliness and 
+tardiness costs, respectively. In the procurement stage, products are delivered individually from suppliers to the manufacturer, while in 
+the delivery stage, products are distributed through heterogeneous batches. Therefore, the EE-CPDS comprises four subproblems: 
+allocating orders to suppliers, sequencing operations, assigning machines to jobs, and assigning jobs to batches. The problem is 
+formulated as a tri-objective mathematical model that simultaneously minimizes overall SC costs, energy consumption, and carbon 
+emissions.
+Fig. 1 illustrates an example of the EE-CPDS problem and the coordinated flow of three jobs across procurement, production, and 
+delivery. The scenario involves 3 suppliers, 3 jobs, 3 machines, and 2 batches, where Jobs 1, 2, and 3 contain 3, 3, and 2 operations, 
+respectively. In the figure, red, blue, and green represent Jobs 1, 2, and 3, respectively, while yellow and cyan denote setup time and 
+inter-machine transportation time within the production stage. During the procurement stage, suppliers S1, S2, and S3 are assigned to 
+provide materials for Job 1, Job 2, and Job 3, respectively, based on supply capacities, ordering and procurement costs, freight costs, 
+and their distance from the manufacturing site. In the production stage, operations O21 and O11 are assigned to machine 1, operations 
+O31, O12, and O23 to machine 2, and operations O22, O32, and O13 to machine 3. The scheduling ensures feasibility and improves 
+energy efficiency by reducing idle times, improving machine utilization, and eliminating avoidable setup and transport delays, while 
+respecting supplier lead times. Finally, in the distribution stage, two batches are formed for delivery, balancing batch capacity and 
+customer demand: Batch 1 serves Customer 3, while Batch 2 serves Customers 1 and 2, thereby optimizing delivery operations.
+3.2. Optimization model
+In coordinated scheduling, economic performance, production energy efficiency, and carbon emissions constitute three interre-
+lated yet potentially conflicting objectives. Total SC cost captures procurement expenses, production costs, and delivery-related 
+penalties, reflecting the overall economic viability of operational decisions. Production energy consumption, in contrast, evaluates 
+operational efficiency at the shop-floor level, accounting for processing, idle states, setup operations, and internal transportation. 
+Carbon emissions measure the broader environmental footprint across procurement, production, and distribution by converting en-
+ergy and fuel use into carbon equivalents using emission factors. Although these objectives are connected, they do not necessarily 
+move in the same direction. A cost-minimizing strategy may favour low-cost suppliers located far from the production site, thereby 
+increasing transportation emissions. Similarly, reducing production energy consumption by improving machine utilization may in-
+crease setup frequency or alter delivery schedules, potentially affecting logistics emissions and overall costs. Conversely, minimizing 
+total carbon emissions may require selecting closer suppliers or using more fuel-efficient batches, which could increase procurement 
+and operational costs and make the production energy consumption higher.
+Furthermore, carbon intensity depends not only on energy usage but also on supplier distance, delivery location, transport mode, 
+batch size, fuel characteristics, and emission conversion parameters. As a result, minimizing production energy consumption does not 
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+5 
+Table 1 
+An overview of relevant literature on energy-efficient coordinated production and distribution scheduling.
+Source Model Characteristic Environment Scheduling Solution 
+ApproachOrdering 
+allocation
+Supplier 
+selection
+Energy- 
+efficient
+Carbon 
+emission
+Cost 
+effective
+Customer 
+satisfaction
+Batching 
+decision
+Earliness/ 
+tardiness
+Completion 
+time
+Single 
+machine
+Parallel 
+machine
+Batch 
+machine
+Flow 
+shop
+Job 
+shop
+Flexible 
+job shop
+Production Distribution Integrated
+Ceylan et al. 
+(2021)
+​ ​ ​ ​ ✓ ​ ​ ​ ✓ ​ ​ ​ ​ ​ ✓ ​ ​ ✓ weighted sum; 
+goal 
+programming; 
+goal attainment; 
+global criterion; 
+max–min
+Anghinolfi 
+et al. 
+(2021)
+​ ​ ✓ ​ ​ ​ ​ ​ ✓ ​ ✓ ​ ​ ​ ​ ✓ ​ ​ split-greedy 
+heuristic
+Wang et al. 
+(2022)
+​ ​ ✓ ​ ​ ​ ​ ✓ ​ ​ ​ ​ ✓ ​ ​ ✓ ​ ​ cooperative 
+memetic 
+algorithm
+Zhong et al. 
+(2022)
+​ ​ ​ ​ ✓ ​ ✓ ​ ✓ ​ ✓ ​ ​ ​ ​ ​ ​ ✓ approximation 
+algorithm
+Xie et al. 
+(2022)
+​ ​ ​ ​ ​ ​ ​ ​ ✓ ​ ​ ​ ​ ✓ ​ ✓ ​ ​ neighbourhood 
+structure and TS
+Mahmud et al. 
+(2022a)
+✓ ✓ ​ ​ ✓ ​ ✓ ​ ​ ​ ​ ​ ​ ​ ✓ ✓ ​ ​ self-adaptive 
+multi-operator 
+and multi- 
+objective hyper 
+heuristic (SA 
+(MO)2H); 
+VIKORSORT
+Chen et al. 
+(2022)
+​ ​ ✓ ​ ​ ​ ​ ​ ✓ ​ ✓ ​ ​ ​ ​ ​ ​ ✓ memetic 
+algorithm
+Gong et al. 
+(2022)
+​ ​ ✓ ​ ​ ✓ ​ ​ ​ ​ ​ ​ ​ ​ ✓ ✓ ​ ​ two-stage 
+memetic 
+algorithm and 
+VNS
+Jiang et al. 
+(2022)
+​ ​ ✓ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ​ ✓ ✓ ​ ​ modified animal 
+migration 
+algorithm
+Ganji et al. 
+(2022)
+​ ​ ​ ✓ ✓ ​ ✓ ​ ​ ✓ ​ ​ ​ ​ ​ ​ ✓ ​ epsilon 
+constraint 
+technique, 
+MOACO, NSGA- 
+II
+Ya˘gmur & 
+Kesen 
+(2022)
+​ ​ ​ ✓ ​ ✓ ​ ​ ​ ​ ​ ​ ​ ✓ ​ ​ ​ ✓ augmented 
+epsilon 
+constraint, 
+NSGA-II
+Ghorbanzadeh 
+& Ranjbar 
+(2022)
+​ ​ ✓ ​ ​ ​ ​ ​ ​ ​ ​ ​ ✓ ​ ​ ✓ ​ ​ decomposition- 
+based heuristic
+Fontes et al. 
+(2023)
+​ ​ ​ ​ ​ ​ ​ ​ ✓ ​ ​ ​ ​ ✓ ​ ✓ ​ ​ hybrid PSO and 
+SA
+(continued on next page)
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+6 
+Table 1 (continued)
+Source Model Characteristic Environment Scheduling Solution 
+ApproachOrdering 
+allocation 
+Supplier 
+selection 
+Energy- 
+efficient 
+Carbon 
+emission 
+Cost 
+effective 
+Customer 
+satisfaction 
+Batching 
+decision 
+Earliness/ 
+tardiness 
+Completion 
+time 
+Single 
+machine 
+Parallel 
+machine 
+Batch 
+machine 
+Flow 
+shop 
+Job 
+shop 
+Flexible 
+job shop 
+Production Distribution Integrated
+Fallahi et al. 
+(2023)
+​ ​ ​ ✓ ​ ​ ✓ ​ ​ ​ ✓ ​ ​ ​ ​ ✓ ​ ​ NSGA-II and 
+MOGWO
+Gaggero et al. 
+(2023)
+​ ​ ✓ ​ ​ ​ ​ ​ ✓ ​ ✓ ​ ​ ​ ​ ✓ ​ ​ exact and 
+enhanced 
+heuristic 
+scheduler
+Hudaifah et al. 
+(2024)
+​ ​ ​ ✓ ​ ​ ​ ✓ ​ ✓ ​ ​ ​ ​ ​ ✓ ​ ​ GA with normal 
+boundary 
+intersection
+Zhang et al. 
+(2024)
+​ ​ ​ ​ ​ ​ ✓ ​ ✓ ​ ​ ​ ​ ​ ✓ ​ ​ ✓ cooperative 
+evolutionary 
+algorithm with 
+SA
+Pang & Zhen 
+(2025)
+​ ​ ​ ​ ​ ​ ​ ​ ✓ ​ ​ ​ ​ ​ ✓ ✓ ​ ​ column 
+generation
+Yuan et al. 
+(2025)
+​ ​ ​ ​ ​ ​ ✓ ​ ✓ ​ ​ ✓ ​ ​ ​ ​ ✓ ​ branch-and- 
+price-and-cut 
+algorithm
+This research ✓ ✓ ✓ ✓ ✓ ​ ✓ ​ ​ ​ ​ ​ ​ ​ ✓ ​ ​ ✓ Gurobi 
+optimizer and 
+MOASMA
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+7 
+automatically guarantee minimal system-wide carbon emissions. By separating total energy consumption in production from total 
+carbon emissions across the SC, the model enables decision-makers to explicitly examine trade-offs among operational costs, energy 
+efficiency, and overall environmental impact.
+To capture these interactions, this section develops a multi-objective mixed-integer nonlinear programming (MINLP) model for the 
+EE-CPDS that aims to optimize overall SC costs (min TC), total energy consumption (min TEC), and carbon emissions (CE). The 
+following indices, parameters, and decision variables are defined in the proposed model.
+Nomenclature
+Indices and Sets
+s : supplier (1,2,3,...,S)
+i, iʹ : job/customer order (1,2,3,...,n)
+j, jʹ : operation (1,2,3,...,oi)
+Oij : jth operation of order i
+k,kʹ : machine (1,2,3,...,m)
+t : position (1,2,3,...,Tk), where Tk = ∑n i=1 ∑oi j=1xijk
+b : delivery batch index (1,2,3,...,B)
+Parameters
+Di : demand of order i
+SOis : supplier-job eligibility matrix
+POijk : operation-machine feasibility matrix
+lis : procurement lead time for order i from supplier s
+ds : distance from supplier s to manufacturer (factory)
+dc : distance from the manufacturer (factory) to the customer
+uis : capacity limit of supplier s for supplying job i
+ois : fixed ordering cost of job i from supplier s
+pis : purchase cost per unit of job i from supplier s
+fis : inbound freight cost per unit of job i from supplier s
+pmk : processing cost per unit time of machine k
+pijk : processing time of the operation Oij on machine k
+[wai  wbi] : imposed delivery time window of job i
+Ce i : earliness penalty cost
+Ct i : tardiness penalty cost
+cb : batching capacity
+Cb : batching cost
+stiiʹk : sequence-dependent setup time on machine k for processing job i immediately after job iʹ
+tti(j  1)kʹ,ijk : inter-machine transport times of two successive operations Oi(j  1) and Oij for job i in between machines kʹ and k
+pek : processing energy consumption per unit on machine k
+iek : idle energy consumption per unit on machine k
+sek : setup energy consumption per unit on machine k
+ae : auxiliary energy consumption per unit
+te : transportation energy consumption per unit
+ep : carbon emitted per unit energy consumed in processing
+ei : carbon emitted per unit energy consumed in the idle state
+et : carbon emitted per unit fuel consumed in transport
+(continued on next page)
+Fig. 1. An illustration of the proposed EE-CPDS.
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+8 
+(continued)
+Nomenclature
+fe : fuel consumption per unit distance of empty batch
+ff : fuel consumption per unit distance of full load batch
+fc : fuel consumption per unit distance of batch
+cp : capacity of full load batch at procurement stages
+M : extremely large positive number
+Decision variables
+vis : 1 when job i is sourced from supplier s, 0 otherwise
+xijk : 1 when operation Oij is assigned to machine k, 0 otherwise
+zijtk : 1 when operation Oij is scheduled at position t of machine k, 0 otherwise
+wib : 1 when job i is assigned to delivery batch b, 0 otherwise
+wbb : 1 when batch b gets any job i assigned to delivery batch b, 0 otherwise
+qis : quantity of job i purchased from supplier s
+sij : start time of operation Oij
+cij : completion time of the operation Oij on machine k
+ttij : inter-machine transportation time before operation Oij
+sk : earliest start time of machine k
+ck : latest completion time of machine k
+cioi : completion time of job i
+itk : idle time of machine k
+cmax : makespan
+rb : revised delivery time of batch b
+In the tri-objective model formulation, the first objective f1 in Eq. (1) minimizes the total SC costs (TC). It considers ordering, purchase, 
+and inbound freight costs to determine SSOA decisions. Besides, the processing cost function ensures machine assignment. Conversely, 
+the inclusion of earliness and tardiness penalties helps determine the optimal delivery sequence, thereby improving customer satis-
+faction. Finally, the batching cost gives an idea of the delivery cost per batch.
+The second objective f2 in Eq. (2) minimizes total energy consumption (TEC) due to processing orders on machines (Ep), machine(s) 
+idle state (EI), order(s) transportation in between machines (ET), machine(s) setup (ES), and auxiliary equipment to support the 
+production environment (EA). The third objective function f3, Eq. (3), accounts for the minimization of carbon emissions (CE), which 
+can be measured by estimating the emitted carbon during supply distribution, order(s) processing, machine(s) idle state, and delivery 
+distribution. 
+f1 = minTC
+=
+∑n
+i=1
+∑S
+s=1
+ois× vis+
+∑n
+i=1
+∑S
+s=1
+(pis+ fis)× qis+
+∑n
+i=1
+∑oi
+j=1
+∑m
+k=1
+pmk× pijk× xijk+
+∑n
+i=1
+max
+{
+0,
+ 
+wai  cioi
+)}
+× Ce i + ∑B
+b=1
+∑n
+i=1
+max{0,(rb
+  wbi)× wib}×Ct i+ ∑B
+b=1
+Cb× max i {wbb}
+(1) 
+f2 = minTEC = min(Ep+ EI+ ET+ ES+ EA) (2) 
+f3 = minCE =
+∑n
+i=1
+∑S
+s=1
+et × ds×
+(
+fe× vis+ ff   fe
+cp
+qis
+)
++
+∑n
+i=1
+∑oi
+j=1
+∑m
+k=1
+ep× pijk× xijk× pek+ ∑m
+k=1
+ei× iek× itk+ ∑B
+b=1
+et× dc× fc b
+(3) 
+Subject to the following constraints-
+A. Supplier selection and order allocation constraints (Constraints (4)–(8)) 
+∑S
+s=1
+vis = 1; ∀i ∈ n (4) 
+vis ≤ SOis; ∀i ∈ n, s ∈ S (5) 
+∑S
+s=1
+qis = Di; ∀i ∈ n (6) 
+qis ≤ uis; ∀i ∈ n, s ∈ S (7) 
+qis ≤ M × vis; ∀i ∈ n, s ∈ S (8) 
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+9 
+Constraint (4) enforces that each customer order is sourced from exactly one supplier, while any supplier may serve multiple orders. As 
+not all suppliers may be able to supply all customer orders, Constraint (5) ensures suppliers' eligibility. Constraint (6) ensures the 
+supply and demand equilibrium between suppliers and customers. Constraint (7) restricts that purchases from each supplier remain 
+within that supplier’s delivery capacity. The contract of purchasing customer orders from potential suppliers is satisfied by constraint 
+(8).
+B. Production scheduling and operational constraints (Constraints (9)–(15)) 
+∑m
+k=1
+xijk = 1; ∀i ∈ n, j ∈ oi (9) 
+xijk ≤ POijk; ∀i ∈ n, j ∈ oi, k ∈ m (10) 
+sij ≥ lis× vis; ∀i ∈ n, j = 1, s ∈ S (11) 
+cij = sij+
+∑m
+k=1
+(pijk× xijk); ∀i ∈ n, j ∈ oi (12) 
+∑Tk
+t=1
+zijtk = xijk; ∀i ∈ n, j ∈ oi, k ∈ m (13) 
+∑n
+i=1
+∑oi
+j=1
+zijtk ≤ 1; ∀k ∈ m, t ∈ Tk (14) 
+∑n
+i=1
+∑oi
+j=1
+zij(t+1)k ≤
+∑n
+iʹ=1
+∑oiʹ
+jʹ=1
+ziʹjʹtk; ∀k ∈ m, t ∈ Tk  1 (15) 
+Constraint (9) assigns each operation to exactly one eligible machine. All the machines may not be capable of processing all operations 
+of customer orders, i.e., partial flexibility of FJSS. Thus, constraint (10) confirms the assignment feasibility of multi-purpose machines. 
+Constraint (11) prevents customer order processing on machines until all the corresponding materials become available from selected 
+suppliers. Constraint (12) computes the completion time of every operation. Constraint (13) indicates that if an operation Oij is 
+assigned to machine k, it is placed in exactly one position on that machine. Constraint (14) states that each operation can occupy at 
+most one position. Constraint (15) requires that positions on each machine be allocated in sequential order.
+C. Scheduling flow and precedence constraints (Constraints (16)–(20)) 
+sij ≥ ciʹjʹ+ stiiʹk  M ×   2   ziʹjʹtk  zij(t+1)k ) ; ∀(i, iʹ)∈ n, j ∈ oi, jʹ∈ oiʹ, k ∈ m, t ∈ Tk, Oij ∕= Oiʹjʹ (16) 
+ziʹjʹtk+ zij(t+1)k ≤ 1,∀(i, iʹ)∈ n, j ∈ oi, jʹ∈ oiʹ, k ∈ m, t ∈ Tk  1 (16a) 
+sij ≥ ci(j  1)+ ttij; ∀i ∈ n, j = 2, ⋯, oi (17) 
+ttij ≥ tti(j  1)kʹ,ijk  M(2   xi(j  1)kʹ  xijk); ∀i ∈ n, j = 2, ⋯, oi,(kʹ, k)∈ m (17a) 
+itk = ck  sk  wlk  stk; ∀k ∈ m (18) 
+ck ≥ sk; ∀k ∈ m (18a) 
+ck ≥ cij  M(1   xijk); ∀i ∈ n, j ∈ oi, k ∈ m (18b) 
+sk ≤ sij+ M(1   xijk); ∀i ∈ n, j ∈ oi, k ∈ m (18c) 
+wlk =
+∑n
+i=1
+∑oi
+j=1
+(pijk× xijk); ∀k ∈ m (18d) 
+stk =
+∑n
+i=1
+∑oi
+j=1
+∑n
+iʹ=1
+∑oiʹ
+jʹ=1
+(stiiʹk×
+∑Tk  1
+t=1
+zij(t+1)k× ziʹjʹtk); ∀k ∈ m (18e) 
+cioi = sioi +
+∑m
+k=1
+pi0ik× xioik; ∀i ∈ n (19) 
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+10 
+cmax ≥ cioi ; ∀i ∈ n (20) 
+Constraint (16) takes care of the requirement that operations on the same machine cannot be overlapped on the shop floor. These 
+constraints are only valid whileOij ∕= Oiʹjʹand assigned to the same eligible machine k(k ∈ mij∩ miʹjʹ). Constraint (16a) excludes 
+infeasible consecutive assignments by preventing two operations from occupying adjacent positions on the same machine when the 
+relevant changeover is not permitted. Constraint (17) enforces precedence between consecutive operations of the same job by ensuring 
+that operation Oij can start only after operation Oi(j  1) has been completed and the required inter-machine transportation has elapsed. 
+Constraint (17a) determines the realized transportation time between two consecutive operations based on the selected pair of ma-
+chines. Constraint (18) computes the machine's idle time. Constraints (18a), 18b, and 18c) capture the latest finishing and earliest 
+starting time of machine k. Constraint (18d) measures the total workload for each machine. Constraint (18e) calculates the total 
+sequence-dependent setup time on machine k. Constraint (19) defines the completion time for every job. Constraint (20) sets the 
+makespan equal to the completion time of the last operation among all jobs.
+D. Batching and delivery constraints (Constraints (21)–(25)) 
+∑B
+b=1
+wib = 1; ∀i ∈ n (21) 
+∑n
+i=1
+Di× wib ≤ cb; ∀b ∈ B (22) 
+rb ≥ cioi   (1   wib)× M; ∀i ∈ n, b ∈ B (23) 
+wib ≤ wbb; ∀i ∈ n, b ∈ B (24) 
+wbb ≤
+∑n
+i=1
+wib; ∀b ∈ B (25) 
+Constraint (21) assigns each customer order to a single available batch. Constraint (22) specifies that the delivery capacity of each 
+batch must not exceed its batching capacity. Constraint (23) determines the revised delivery time of the batch, i.e., the batch delivery 
+time for customer orders. Constraint (24) turns on batches that are used. Constraint (25) turns off batches that are not used.
+E. Energy and fuel usage constraints (Constraints (26)–(32)
+Ep = ∑n
+i=1
+∑oi
+j=1
+∑m
+k=1
+pijk× xijk× pek (26) 
+EI = ∑m
+k=1
+itk× iek (27) 
+ET = ∑n
+i=1
+∑oi
+j=2
+∑m
+kʹ=1
+∑m
+k=1
+tti(j  1)kʹ,ijk× xi(j  1)kʹ× xijk× te (28) 
+ES = ∑m
+k=1
+stk× sek (29) 
+EA = cmax× ae (30) 
+fc = ∑n
+i=1
+∑S
+s=1
+(fe× vis+ ff   fe
+cp
+qis) (31) 
+fc b =   2 × fe b × wbb ) + ff b   fe b cb (∑n i=1 Di× wib ) ; ∀b ∈ B (32) 
+Constraint (26) calculates processing energy consumption. Constraint (27) determines idle energy consumption. Constraint (28)
+represents transportation energy consumption. Constraint (29) defines setup energy consumption. Constraint (30) determines auxil-
+iary energy consumption. Constraint (31) computes fuel consumption per unit distance at the procurement stage. Constraint (32)
+computes fuel consumption per unit distance of the delivery batch.
+F. Variable bound and non-negativity constraints (Constraints (33)–(35)) 
+sij, cij, ttij, itk, cioi, rb ≥ 0; ∀i ∈ n, j ∈ oi, s ∈ S, b ∈ B (33) 
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+11 
+qis ≥ 0; qis ∈ integer,∀i ∈ n, s ∈ S (34) 
+(xijk, zijtk, vis, wib, wbb)∈{0, 1}; ∀i, iʹ∈ n, j ∈ oi, jʹ∈ oiʹk ∈ m, s ∈ S, b ∈ B (35) 
+Constraints (33–34) state the non-negativity constraints and integer variables. Constraint (35) represents the binary decision variables.
+3.3. Modeling difficulties
+The proposed model extends the classical FJSSP by incorporating several additional layers of operational factors, which 
+Fig. 2. The framework of the proposed MOASMA.
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+12 
+significantly complicate the model structure and its solvability. Two of the most critical enhancements, i.e., SDST and TT, introduce 
+complex temporal interdependencies that must be explicitly captured through additional decision variables and constraints.
+In the case of SDST, setup times vary with the sequencing of operations on each machine, requiring binary precedence variables for 
+every operation pair. The model must determine when setups are needed and include their durations in start-time constraints, leading 
+to a quadratic increase in the number of binary variables and a substantial rise in model complexity. Similarly, modeling TT requires 
+the inclusion of inter-machine travel times to ensure that operations begin only after transport is complete. This tightens scheduling 
+windows and adds constraints that interact with both processing and setup times. Beyond these temporal complexities in FJSSP, the 
+model incorporates upstream and downstream decisions. Upstream, SSOA determines which suppliers are assigned to fulfill each job. 
+These decisions affect procurement costs and lead times, thereby influencing the earliest feasible production start time for each job. 
+Downstream, batch-based delivery scheduling groups completed jobs into transport batches with adjusted delivery deadlines. This 
+component introduces constraints related to batch formation, delivery timing, and earliness/tardiness penalties. The combination of 
+SDST, TT, SSOA, and delivery batching transforms a standard FJSSP into a multi-layered, tightly constrained, and non-convex 
+combinatorial optimization problem, posing significant challenges for both exact solvers and metaheuristic algorithms.
+4. Proposed algorithm for solving the EE-CPDS
+To solve the tri-objective EE-CPDS, this study introduces a hybrid Multi-objective Adaptive Search Memetic Algorithm (MOASMA) 
+based on the NSGA-II framework, which is widely applied to multi-objective scheduling and combinatorial optimization problems 
+(Tavana et al., 2026). However, NSGA-II may suffer from premature convergence and become trapped in suboptimal solutions (Luan 
+et al., 2023). To address this limitation, MOASMA integrates two search mechanisms: (i) Particle Swarm-based Crossover (PSOX), and 
+(ii) Simulated Annealing-based Mutation (SA-Mutation). PSOX incorporates PSO-inspired guided learning with self-adaptive pa-
+rameters to improve exploration and convergence (Mohammadi et al., 2020; Ganji et al., 2020), while SA-Mutation applies 
+temperature-controlled local search to escape local optima and refine solutions (Fontes et al., 2023). A Hill-function-based annealing 
+mechanism is further employed to balance exploration and exploitation during the search process (Zhang et al., 2024). In addition, 
+problem-specific encoding and decoding mechanisms capture supplier selection, operation sequencing, machine assignment, and 
+batch-based delivery decisions. The overall framework of MOASMA is shown in Fig. 2.
+The main components of the developed MOASMA are summarized below.
+4.1. Chromosome encoding and decoding
+Each chromosome encodes the operation sequence and machine assignment using two vectors: the operation sequencing vector 
+(OSV) and the machine assignment vector (MAV). The OSV and MAV have the same length, determined by the total number of op-
+erations. During decoding, processing, setup, idle, and inter-machine transportation times and their associated energy consumption 
+are considered to construct a feasible EE-CPDS schedule.
+Consider an example with three jobs, three machines, three suppliers, and three batches. The encoding procedure is explained 
+below, with a chromosome representation shown in Fig. 3.
+Step 1: Construct an ordered OSV where the number represents the job ID, which is repeated for each operation of the job. Here, the 
+first row indicates jobs 1, 2, and 3 have 3, 3, and 2 operations each, respectively. Thus, the length of the chromosome is 8.
+Step 2: Shuffle the OSV in order to get a randomized sequence of jobs.
+Fig. 3. An illustration of chromosome representation.
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+13 
+Step 3: From left to right, assign the operations in ascending order.
+Step 4: For every operation in the OSV, randomly select one of the viable machines to complete an operation-machine assignment.
+Step 5: For supplier assignment*, randomly assign jobs to capable suppliers.
+Step 6: For batch assignment*, randomly assign jobs to valid batches.
+(*) The assignment of jobs to capable suppliers and batches must respect availability and capacity conditions. The random 
+assignment will be done until a feasible assignment is found.
+To decode a chromosome, the OSV is read from left to right to identify each operation together with its corresponding supplier, 
+machine, and batch assignments. Each operation is then assigned to the earliest feasible position while satisfying precedence, supplier 
+availability, machine availability, setup, and transportation-time requirements. After production scheduling, completed jobs are 
+allocated to their assigned feasible batches for delivery according to the relevant batch and delivery constraints. This procedure is 
+repeated until all operations are scheduled and the corresponding delivery batches are formed.
+4.1.1. Initialization process
+The initial population is randomly generated using the OSV and MAV encoding procedure described above, following Meng et al. 
+(2023) and Li et al. (2024). For the parameters of MOASMA, maximum generations (ng), number of population (np), crossover rate (pc), 
+and mutation rate (pm); any other parameters required for the PSO-driven crossover or SA-driven mutation strategies are also defined 
+at this stage.
+4.2. Crossover operator
+This study employs two crossover operators. The conventional Precedence Occurrence Crossover (POX) is used in all baseline 
+algorithms (Shi & Xiong, 2024), whereas the proposed MOASMA incorporates a modified Particle Swarm-inspired Crossover (PSOX) to 
+incorporate guided learning into operation sequencing and machine assignment.
+4.2.1. Precedence occurrence crossover (POX)
+POX preserves selected operations and their relative positions from one parent, while the remaining positions are completed using 
+information from the second parent. The POX procedure, detailed below with an illustrative example, is shown in Fig. 4.
+Step 1: From the current population, choose two parents, P1 and P2.
+Step 2: Randomly select a subset of jobs from the full job set to create a set A.
+Step 3: Scan the parent P1 from the first position to the final position. At every position in P1, if the job is in set A, transfer the 
+operation to the same position in offspring O1′. Here,   1 means no assignment.
+Step 4: Fill the empty positions of O1 (the ones with   1) by taking the remaining jobs from P2, in order, from left to right.
+Note: The corresponding machine assignments are transferred together with the selected operations.
+4.2.2. Pso-inspired crossover (PSOX)
+The proposed PSOX applies nondominated sorting and crowding distance to identify a guiding individual G1, together with two 
+parents P1 and P2. Two self-adaptive learning factors k1 and k2 control the information inherited from the guiding solution and 
+selected parents. The PSOX procedure for operation sequencing is outlined below, with an illustrative example shown in Fig. 5.(a).
+Step 1: Define a guiding individual G1 and two parents, P1 and P2, and convert the representation of the chromosomes from an 
+operation-based representation to a job-based representation.
+Step 2: Create a gene-position set A by randomly selecting L × k1 positions of the guiding individual G1; find the respective selected 
+jobs in the parents P1 and P2 by scanning from left to right, and replace the elements of this set by 0. Copy the selected job positions 
+from G1 into the offspring O1′.
+Step 3: Generate a gene-position set B by randomly selecting L × k2 positions of the parent P1 (non-zero); find the respective 
+selected jobs in the parent P2 by scanning from left to right, and replace the elements of this set with 0. Copy the selected job positions 
+from P1 into the offspring O1″.
+Step 4: Complete O1′’ by filling its zero entries with the remaining jobs from P2, scanning from left to right to obtain the offspring 
+Fig. 4. Schematic of POX operator.
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+14 
+O1.
+Step 5: Convert the representation of O1 from job sequence to operations sequence.
+When performing the crossover operation for the machine assignment, it’s assumed that the sequence crossover of the operations is 
+already done, leaving only to establish where each operation of the offspring will happen. The PSOX procedure for machine assignment 
+is outlined below, with an illustrative example shown in Fig. 5.(b).
+Step 1: Extract the machine assignment genes of the selected guiding individual G1 and two parents, P1 and P2.
+Step 2: Randomly select L × k1 operations from the guiding individual G1 to form set C; and randomly select L × k2 operations from 
+parent P1 to form set D (except for those already in C). Then copy the machine selections for operations in C from G to O1′ and for 
+operations in D from P1 to O1′.
+Step 3: Assign machines to the remaining operations in O1′ with the assignments from P2 to produce the final offspring O1.
+4.3. Mutation operator
+Two mutation strategies are considered. The baseline algorithms employ Swap Mutation (SM) for operation sequencing and Bit Flip 
+Mutation (BFM) for machine assignment (Gong et al., 2022). In contrast, MOASMA embeds SM and BFM within an SA-Mutation 
+framework to strengthen local search and allow controlled acceptance of inferior solutions for escaping local optima.
+4.3.1. Swap mutation (SM)
+SM randomly selects two job positions and exchanges them while preserving the corresponding operation-machine assignments. 
+The procedure is illustrated in Fig. 6.(a).
+Step 1: Choose a parent individual, P1, and change the representation from operations sequencing to job sequencing.
+Step 2: Randomly pick two job positions and swap those positions to obtain O1.
+Fig. 5. Schematic of PSOX operators.
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+15 
+Step 3: Transform the representation of O1 from a job sequence to an operations sequence.
+Note: The machine assignment part of the chromosome is updated to maintain the same operation-machine assignments.
+4.3.2. Bit Flip mutation (BFM)
+BFM randomly selects one or more operations and reallocates each selected operation to another eligible machine, as illustrated in 
+Fig. 6.(b).
+Step 1: Choose a parent individual, then randomly select a number of operation positions.
+Step 2: For the selected operations, randomly allocate a new machine assignment for the given operation.
+4.3.3. SA mutation
+SA-Mutation embeds SM and BFM within a simulated annealing framework consisting of state generation, probabilistic acceptance, 
+and an adaptive annealing mechanism. Candidate solutions are generated using SM and BFM, while the acceptance probability in 
+Equation (36) allows occasional acceptance of inferior solutions to escape local optima. 
+P(i→j)=
+⎧
+⎪⎨
+⎪⎩
+1, F(i)≥ F(j)
+e
+(
+F(i)  F(j)
+T
+)
+, F(i)≤ F(j)
+(36) 
+where, F(i) and F(j) represents the value of the new state and current state functions, respectively; T is the current temperature.
+The temperature is gradually reduced using the annealing mechanism in Equation (37). 
+T(t)= k × T(t   1) (37) 
+where, k ∈(0, 1) is an annealing rate coefficient, typically ranging from 0.75 to 0.95; T(t   1) and T(t) denote the previous and 
+current annealing temperatures, respectively; and t represents the iteration number.
+However, rapid cooling can limit the acceptance of inferior solutions in the constrained EE-CPDS search space. Therefore, a Hill- 
+function-inspired annealing rate is introduced in Equation (38) to provide a more adaptive balance between exploration and 
+exploitation. 
+T(t)= k × Tn o
+Tn o + tn (38) 
+Fig. 6. Schematic of the mutation operators.
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+16 
+where To is a temperature threshold related to the initial temperature of the SA; and n is the Hill coefficient.
+Through controlled acceptance and iterative neighbourhood search, SA-Mutation enhances local refinement while reducing pre-
+mature convergence.
+4.4. The procedure of MOASMA
+Algorithm 1 provides the pseudo-code of the proposed method based on the crossover and mutation operators described above.
+Algorithm 1 Multi-objective Adaptive Search Memetic Algorithm (MOASMA)
+​ Input 
+Initialize parameters: maximum generations (ng), population size (np), crossover rate (pc), and mutation rate (pm). Other extra parameters required for the PSO- 
+inspired crossover and SA-driven mutation strategies are also set at this stage.
+1. Randomly generate the initial population p0
+2. Sort the population based on non-domination
+3. t = 1
+4. while ng > t do
+5. Generate an offspring population Qt using selection, crossover, and mutation
+6. Define guiding individual G1, parents P1, P2 from Pt
+7. Execute crossover operator:
+8. while (Qt< np) do
+9. if (pc > rand) then
+10. Apply the PSOX for operations and machines with self-adaptive learning factors k1 and k2
+11. end if
+12. end while
+13. Execute the mutation operator:
+14. while (Ln is not met) do
+15. Create candidate neighbor solutions using the state generation function;
+16. Compute fitness improvement Δ = F(Si)  F   Sj )
+17. if min[1, exp(  Δ/T)]> rand[0, 1] then
+18. Si = Sj
+19. end if
+20. end while
+21. Combine the populations Rt = Pt∪ Qt
+22. F =fast nondominated sort(Rt)
+23. Pt+1 = ∅ and i = 1
+24. while |Pt+1|+|F i|≤ np do
+25. Calculate the crowding distance in F i
+26. Pt+1 = Pt+1∪ F i
+27. i = i + 1
+28. end while
+29. Arrange F i following crowding distance criteria in descending order
+30. Pt+1 = Pt+1∪ F i
+[
+0 :
+ 
+np  |Pt+1|
+)]
+31. t = t + 1
+32. end while
+​ OutputPareto-optimal solution set and the corresponding objective values
+4.5. Computational complexity analysis
+Assume that ng denotes maximum generations, np represents the population size, m denotes the number of objectives, d is the 
+number of resource parameters (e.g., suppliers, operations, machines, and batches), and Ln is the number of local search iterations in 
+SA‑mutation. The computational complexity of the random population initialization grows on the order of O(m ⋅ np ⋅ d). The 
+computational complexity of MOASMA is primarily driven by three key components: NSGA-II’s non-dominated sorting with 
+complexity O(m ⋅ n2 p), the PSO-enhanced crossover step with complexity O(np ⋅ pc ⋅ d), and the SA-based mutation strategy with 
+complexity O(np⋅pm ⋅ Ln ⋅ d). The crowding distance has a complexity of O(m ⋅ np ⋅ lognp). Across ng generations, the total time 
+complexity accumulates to: 
+O(m ⋅ np ⋅ d + ng ⋅ [m ⋅ n2 p + np ⋅ pc ⋅ d + np ⋅ pm ⋅ Ln ⋅ d])
+While control parameters such as the self-adaptive learning coefficients (k1, k2) and SA parameters (To, k, n) do not affect the order 
+of complexity, they significantly influence runtime dynamics (learning and cooling behaviour) by controlling convergence speed, 
+solution diversity, and search exploitation. Notably, higher values of Ln or slower cooling rates increase the mutation time.
+5. Experimental design
+This section explains how to create instances, define experimental settings, specify performance indicators, and tune parameters to 
+assess EE-CPDS.
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+17 
+5.1. EE-CPDS dataset
+No benchmark instances are available for EE-CPDS. Thus, this study has generated 9 test instances by transforming benchmark 
+instances of Fattahi et al. (2007), which are very popular test sets in FJSSP, adapted by other studies as well, for example, Meng et al. 
+(2024). Given the problem size, these instances are categorized into small-, medium-, and large-sized problems. The instance codes (e. 
+g., SA1S4J3O3M5B2) indicate the configuration of each test problem. Here, SA1 represents the instance identifier, while the remaining 
+components describe the problem parameters, including the number of suppliers (S), jobs (J), operations per job (O), machines (M), 
+and batch settings (B). To ensure the datasets are not biased, the problem instances are generated randomly, subject to various 
+constraints and uniform probability distributions that specify each parameter's lower bound (LB) and upper bound (UB). Details of the 
+generated datasets are summarized in Table 2. The rest, related to traditional production scheduling, such as the number of customer 
+orders, the number of operations with precedence relations, the number of capable machines, and processing time, are adopted from 
+benchmark problems, as mentioned before. For all instances, transportation and auxiliary energy consumption values are set to be 5 
+kW and 1 kW, respectively, motivated by energy parameters reported in Zhang et al. (2022) and Meng et al. (2024). The carbon 
+emission conversion coefficients are drawn from the sets {0.76, 0.60, 2.31} for production, idle, and transportation states, respectively, 
+motivated by the carbon-related coefficients reported in Tan et al. (2023) and Wang et al. (2024). The constructed instances can be 
+provided upon reasonable request.
+5.2. Experimental setting
+This section outlines the computing environment and tools used to assess the performance of the proposed system, along with the 
+solution approaches developed. The MINLP model is solved using the Gurobi optimizer (v10.0.1) in a Python environment. The time 
+limit is set as 1800 s. This means the runs stop after 1800 s. If an ideal solution cannot be obtained within 1800 s, the current best 
+solution found so far is reported. In addition, all metaheuristics algorithms are coded in the Python 3.9.13 environment utilizing the 
+pymoo package (v0.6.1.1) (Blank & Deb, 2020). All 9 test instances are solved on a Dell Latitude laptop equipped with an Intel Core 
+(TM) i5 processor (2.40 GHz), 16.0 GB of RAM, and Windows 11.
+5.3. Performance indicators
+Unlike single-objective problems, multi-objective problems cannot be readily judged by a single measure because they have a set of 
+Pareto solutions. Analyzing a Pareto optimal solution set is done by analyzing its convergence and diversity. The convergence metric 
+measures the distance between the computed solutions and the actual Pareto front, whereas the diversity metric quantifies the extent 
+and uniformity of variation. Over the years, a variety of metrics have been presented in the literature to assess the algorithmic per-
+formance in multi-objective optimization (MOO) problems. In this study, Hypervolume (HV), Inverted Generational Distance Plus 
+(IGD+), and Spacing (SP) are employed as complementary performance indicators to evaluate the overall quality, convergence, and 
+distribution uniformity of the approximated Pareto fronts. Additionally, the objective functions are normalized before implementing 
+all three metrics to mitigate the influence of different dimensions. Specifically, HV evaluates the overall coverage and quality of the 
+approximated Pareto front, IGD+ evaluates its proximity to the reference Pareto front, while SP explicitly evaluates the uniformity of 
+Table 2 
+Parameter settings used to generate the EE-CPDS datasets.
+Decision context Model parameter Intervals
+LB UB
+Procurement Supply capability 25% of jobs 100% of jobs
+Delivery lead time 5 30
+Supply capacity 5 20
+Distance 15 30
+Ordering cost 8 20
+Procurement cost 25 85
+Inbound freight cost 4 17
+Production Processing cost 2 4
+Setup time 1 5
+Transportation time 1 5
+Processing energy usage 10 20
+Idle energy usage 2.5 3.5
+Setup energy usage 2.5 3.5
+Batching Batch capacity 10 20
+Batch cost 10 20
+Empty-vehicle fuel consumption 0.15 0.30
+Loaded-vehicle fuel consumption 0.20 0.40
+Customers’ requirements Delivery time window lowest job processing time highest job processing time
+Early delivery penalty 5 10
+Late delivery penalty 6 12
+Order quantity 4 10
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+18 
+solution distribution along the approximated front. Thus, the inclusion of SP provides a direct assessment of distribution uniformity 
+that is not explicitly captured by HV and IGD+. The final selection of a preferred operational plan from the resulting Pareto set depends 
+on managerial priorities and decision context.
+5.3.1. Hypervolume (HV)
+HV (Fonseca et al., 2006) is one of the most frequently employed performance indicators in the field of MOO. Given a provided 
+reference (nadir) point FRef , the HV of an approximation set P can be computed using the following Equation (39): 
+HV(P)= volume(
+⋃
+pi∈P
+v(pi, FRef) (39) 
+where v(pi, FRef) denotes the dominated hyper-rectangle (volume) formed by solution pi and nadir point FRef . To calculate the HV, a 
+reference point is required in place of the actual PF. In practice, the reference point FRef is usually the worst point of space. Higher 
+values are preferable for the HV measure.
+5.3.2. Inverted Generational distance plus (IGD+)
+The upgraded form of distance-based measures, known as IGD+ (Ishibuchi et al., 2015), has gained popularity recently since it is 
+compatible with weak Pareto solutions. Using a given reference Pareto set F, the IGD+ value of an approximation set P is calculated as 
+shown in Equation (40): 
+IGD+(P)= 1 |F|
+(∑|F|
+i=1
+d2 i
+)1/2
+(40) 
+where for minimization di = max{pi  fi,0}, denotes the Euclidean distance from fi ∈ F to its closest solution pi ∈ P. In this research, we 
+computed IGD+ using the combined nondominated solutions as true PFs, obtained by the exact solver and by different algorithms. A 
+lower value of this indicator is preferable.
+5.3.3. Spacing (SP)
+The Spacing metric proposed by Schott (1995) is incorporated to explicitly assess the uniformity of distribution of nondominated 
+solutions along the approximated Pareto front. It uses the variability of nearest-neighbour distances between nondominated solutions, 
+so lower SP means a more uniform distribution, with values approaching zero indicating increasingly even spacing. For tri-objective 
+problem, calculate it using Equations (41–43): 
+di = min(j∕=i)
+∑M
+(m=1)|fi m  fj m| (41) 
+d = 1/N
+∑N
+(i=1)di (42) 
+SP = √
+(
+1/(N   1)
+∑N
+(i=1)(di  d)2
+)
+(43) 
+where di is the Manhattan distance from solution i to its nearest neighbouring solution, N is the number of nondominated solutions, and 
+M is the number of objectives. This is the standard idea behind Schott's spacing indicator. A lower value of this performance matrix is 
+preferable.
+5.4. Benchmark algorithms and parameter tuning strategy
+MOEAs differ in their search behaviour, dominance relationships, and a number of objective function-handling capabilities. Thus, 
+comparable MOEAs have been selected as baseline algorithms in this study to provide a meaningful comparison and to assess the 
+effectiveness of the proposed MOASMA algorithm. The selection of benchmark algorithms was guided by three main considerations: 
+algorithmic similarity, diversity of optimization mechanisms, and their widespread use as baseline methods in MOO studies.
+To evaluate the overall effectiveness of the proposed MOASMA, four state-of-the-art MOEAs were used for comparison: NSGA-II 
+(Deb et al., 2002), NSGA-III (Deb & Jain, 2013), RNSGA-II (Deb & Sundar, 2006), and MOEAD (Zhang & Li, 2007). The above four 
+algorithms were selected for the following reasons. First, NSGA-II, NSGA-III, and RNSGA-II share structural similarities with the 
+proposed MOASMA and rely on nondominated sorting and selection mechanisms, enabling a direct methodological comparison. 
+Second, the selected algorithms represent different solution search strategies: NSGA-II and NSGA-III use nondominated sorting ap-
+proaches, RNSGA-II incorporates reference-point-based preference articulation, and MOEAD employs a decomposition-based frame-
+work. Including these diverse mechanisms allows the evaluation to capture performance differences across distinct multi-objective 
+optimization paradigms. Third, NSGA-II and NSGA-III are widely recognized benchmark algorithms and are frequently adopted as 
+baselines in recent multi-objective studies (Fallahi et al., 2023; Tang et al., 2024), while the MOEAD is an effective state-of-the-art 
+algorithm for solving the EE-CPDS (Gharaei & Jolai, 2018; Zhang et al., 2022).
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+19 
+All algorithms were tested using the 9 benchmark instances introduced in Section 5.1. This study performed problem-specific 
+adjustments to all the analyzed algorithms while preserving the core aspects of the baseline MOEAs. The input parameters signifi-
+cantly influence the performance of MOEAs. To make a fair comparison, the widely used Taguchi approach (Tang et al., 2024; Zhang 
+et al., 2024) was employed to calibrate the parameters of all competing algorithms across three instances: small (SA1S4J3O3M5B2), 
+medium (SA5S7J5O3M7B3), and large (SA8S10J8O4M7B5). This method identifies parameter combinations that maximize the signal- 
+to-noise ratio. The considered parameters, including their corresponding levels and optimum parameter levels of the proposed 
+MOASMA, are presented in Table 3. These levels are determined through extensive preliminary experimentation. By the trial method, 
+the maximum number of generations (ng) is fixed to 80. Exploiting the L27 orthogonal array and executing each experiment 10 times, 
+recommended values for all the MOEAs are selected. Based on IGD+, the recommended parameter levels are listed in the last three 
+columns in Table 3. The same tuning procedure is adopted for all compared MOEAs. Table B1 of Appendix B reports the best parameter 
+combinations of all competing algorithms.
+6. Experimental results and discussion
+The main purpose of this section is to examine how critical decision criteria, such as cost efficiency, energy performance, carbon 
+reduction, and delivery requirements, influence coordinated procurement, production, and distribution decisions through the trade- 
+offs represented by the Pareto front. While the performance of the proposed solution approach is also assessed, the main emphasis of 
+this section is on interpreting the resulting Pareto solutions and their practical implications.
+6.1. Evaluation of optimality
+The proposed MOASMA is initially compared with the Gurobi exact approach using the weighted sum technique to assess solution 
+quality. All instances are solved for 10 different weight combinations. The details can be seen in Appendix A (Table A1 to Table A9). 
+Table 4 presents representative results for equal objective weights together with the mean HV, IGD+, and SP values obtained from 10 
+independent MOASMA runs. The best results are highlighted in bold.
+The results show that MOASMA produces solutions close to those obtained by the exact approach for small and medium instances 
+and remains effective for larger instances where the exact solver exhibits larger optimality gaps. Because the weighted-sum method 
+may not capture the complete Pareto front when it is non-convex, the combined nondominated solutions obtained from the exact 
+solver and all algorithms are used as the reference PF for performance evaluation.
+Fig. 7 shows that the MOASMA solutions closely approximate the reference PF while representing alternative trade-offs among total 
+cost, energy consumption, and carbon emissions. The resulting Pareto set therefore provides alternative schedules from which 
+decision-makers can select according to their operational and sustainability priorities. Further managerial interpretation of these 
+trade-offs is provided in Section 7.
+6.2. Comparative analysis of convergence and solution quality
+MOASMA is compared with four parameter-tuned MOEAs using 10 independent runs for each test instance. Three complementary 
+indicators are considered: HV for overall front quality and coverage, IGD + for convergence to the reference PF, and SP for distribution 
+uniformity. Higher HV and lower IGD + and SP values indicate better performance.
+As shown in Table 5, MOASMA achieves the best HV and IGD + results in seven of the nine instances and the lowest SP in five 
+instances. NSGA-II remains the strongest competing algorithm and performs best on several individual cases. Overall, MOASMA 
+obtains the best average HV (0.7131), IGD+ (0.0249), and SP (0.6158), demonstrating strong overall performance in terms of front 
+quality, convergence, and distribution uniformity.
+For the representative instance SA5S7J5O3M7B3, Fig. 8 (a) and (b) show increasing HV and decreasing IGD+ values across 
+generations. MOASMA generally maintains higher HV and lower IGD + values than that of the other MOEAs, supporting the final 
+performance results reported in Table 5. For the same instance, MOASMA also achieves the lowest SP value (0.633), indicating the 
+most uniform distribution among the compared algorithms. Thus, Table 5 and Fig. 8 jointly confirm the overall quality of the generated 
+nondominated solutions.
+Table 3 
+Parameter levels and recommended combinations for MOASMA.
+Parameter name Level Optimum level
+1 2 3 Small Medium Large
+Population size (np) 50 100 150 100 150 150
+Crossover probability (pc) 0.3 0.5 0.7 0.7 0.5 0.7
+Mutation rate (pm) 0.1 0.15 0.2 0.15 0.15 0.15
+Self-adaptive learning factors (k1,k2) (0.3,0.3) (0.4,0.3) (0.5,0.3) (0.3,0.3) (0.3,0.3) (0.3,0.3)
+Annealing rate coefficient (k) 0.75 0.80 0.85 0.85 0.75 0.75
+Temperature threshold (T0) 40 50 60 50 40 50
+Hill coefficient (n) 1 2 3 1 2 2
+Iteration number for current temperature (Ln) 10 12 15 15 15 10
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+20 
+6.3. Computational time comparison across MOEAs
+Table 6 shows that NSGA-II generally requires the lowest computational time, whereas MOEAD and MOASMA require substantially 
+longer runtimes. The additional computational cost of MOASMA is mainly associated with its iterative SA-based mutation, repre-
+senting a trade-off between computational effort and solution quality.
+6.4. Performance analysis of MOASMA variants
+To assess the contributions of the crossover and mutation mechanisms, MOASMA is compared with two variants: C-MOASMA, 
+incorporating the PSO-based crossover, and M  MOASMA, incorporating the SA-based mutation, while the remaining settings are 
+unchanged. As reported in Table 7, MOASMA provides the best HV and IGD + performance in eight of the nine instances, while 
+M  MOASMA performs best for SA8S10J8O4M7B5. C-MOASMA requires substantially less computational time, confirming that the 
+improved solution quality of MOASMA is obtained at the expense of additional computation.
+Overall, the variant analysis confirms that combining PSOX and SA-Mutation generally improves solution quality, although the SA- 
+based local search increases computational time.
+Table 4 
+Comparison of objective values obtained by the exact solver and MOASMA.
+Size Instance Exact Approach MOASMA
+Objectives Gap% Objectives HV 
+(mean)
+IGD+
+(mean)
+SP 
+(mean)f1 f2 f3 f1 f2 f3
+Small SA1S4J3O3M5B2 3577 13,313 9817 0.00 3648 13,315 9818 0.7505 0.0312 0.402
+SA2S4J3O3M4B2 3399 8090 5884 0.00 3443 8090 5882 0.6504 0.0054 0.396
+SA3S4J4O3M5B2 7508 24,325 18,039 0.00 7571 24,325 18,039 0.6427 0.0096 0.491
+Medium SA4S7J5O3M6B3 8265 22,788 16,850 0.00 8264 23,790 17,448 0.7417 0.0158 0.627
+SA5S7J5O3M7B3 6437 24,750 18,372 12.56 6647 24,905 18,353 0.7799 0.0091 0.633
+SA6S7J6O3M7B3 11,876 29,861 22,102 15.96 13,211 29,812 21,986 0.6938 0.0405 0.652
+Large SA7S10J8O3M7B5 35,126 40,929 29,761 31.15 34,430 40,570 29,326 0.7018 0.0108 0.728
+SA8S10J8O4M7B5 35,326 58,425 42,758 35.32 30,754 72,368 52,915 0.7043 0.0562 0.787
+SA9S10J9O4M8B5 46,540 68,382 50,421 31.95 46,487 67,799 49,434 0.7524 0.0459 0.826
+Fig. 7. Comparison between true PFs and MOASMA obtained PFs (SA5S7J5O3M7B3).
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+21 
+6.5. Non-parametric statistical analysis
+The Friedman and Wilcoxon signed-rank tests are used to statistically compare MOASMA with the benchmark algorithms based on 
+the mean HV and IGD + results in Table 5. HV values are multiplied by   1 to maintain a common minimization direction. As shown in 
+Table 8, MOASMA obtains the best Friedman mean rank (1.28), followed by NSGA-II (2.08).
+The Friedman test ranks the competing algorithms but does not assess pairwise statistical significance. Therefore, the Wilcoxon 
+signed-rank test is applied at the 5% significance level, with the results reported in Table 9. The symbols better (+), worse (  ), and 
+comparable (≈) indicate the relative performance of each pair, while a p-value below 0.05 indicates a statistically significant difference 
+between the two methods. The results show that MOASMA significantly outperforms NSGA-III, RNSGA-II, and MOEAD, while its 
+performance is statistically comparable to NSGA-II.
+Overall, the statistical and comparative analyses demonstrate the competitiveness of MOASMA, while also highlighting its higher 
+computational requirement.
+6.6. Sensitivity analysis of the EE-CPDS parameters
+Unlike the preceding sections, which primarily assess algorithmic performance, this section examines how changes in key oper-
+ational parameters influence the economic, energy, environmental, and delivery outcomes of the EE-CPDS. The proposed EE-CPDS 
+offers actionable insights for managers seeking to optimize procurement, production, and distribution processes in complex SC en-
+vironments. A sensitivity analysis was conducted on the first instance (SA1S4J3O3M5B2) to explore the impact of key parameters on 
+the EE-CPDS presented during the application of MOASMA, the most effective algorithm for this problem. The parameters under 
+consideration were the number of suppliers, machines, and batches, as well as the imposition of extra penalties and the batching cost, 
+to examine how increases or decreases in these factors influence the three objectives. The effect of changing these parameters is re-
+ported in Table 10.
+The instance was first solved under usual data settings (base case   Case 0), and then key parameters were varied (from Case 1 to 
+12) to examine their impact on the objective solutions. Fig. 9 shows how variations in each parameter influence the model’s per-
+formance. In Fig. 9, the black horizontal line at zero represents the base case scenario, which serves as the benchmark for all com-
+parisons in this sensitivity analysis. These findings suggest that the EE-CPDS can be adapted to support different strategic priorities, 
+whether improving operational efficiency, enhancing environmental performance, or achieving an appropriate trade-off. The model 
+supports managers in evaluating the following scenarios: 
+Table 5 
+Comparison of algorithms using performance indicators.
+Instance Performance indicator Mean
+MOASMA NSGA-II NSGA-III RNSGA-II MOEAD
+SA1S4J3O3M5B2 HV 0.7505 0.7144 0.7138 0.7295 0.7102
+IGD+ 0.0312 0.0452 0.0434 0.0374 0.0837
+SP 0.402 0.396 0.464 0.581 0.621
+SA2S4J3O3M4B2 HV 0.6504 0.6460 0.4528 0.5118 0.6393
+IGD+ 0.0054 0.0071 0.0907 0.1153 0.0167
+SP 0.396 0.399 0.428 0.537 0.619
+SA3S4J4O3M5B2 HV 0.6427 0.6417 0.5901 0.6415 0.6415
+IGD+ 0.0096 0.0114 0.0420 0.0114 0.0132
+SP 0.491 0.503 0.435 0.592 0.641
+SA4S7J5O3M6B3 HV 0.7417 0.7264 0.6623 0.7296 0.6668
+IGD+ 0.0158 0.0227 0.0446 0.0198 0.0470
+SP 0.627 0.681 0.712 0.736 0.793
+SA5S7J5O3M7B3 HV 0.7799 0.7690 0.7326 0.5449 0.5877
+IGD+ 0.0091 0.0161 0.0410 0.1951 0.0817
+SP 0.633 0.653 0.692 0.719 0.788
+SA6S7J6O3M7B3 HV 0.6938 0.7621 0.6808 0.7354 0.4267
+IGD+ 0.0405 0.0170 0.0482 0.0441 0.1891
+SP 0.652 0.648 0.684 0.741 0.773
+SA7S10J8O3M7B5 HV 0.7018 0.6997 0.5551 0.5038 0.2616
+IGD+ 0.0108 0.0125 0.0893 0.1301 0.3626
+SP 0.728 0.755 0.790 0.826 0.911
+SA8S10J8O4M7B5 HV 0.7043 0.6499 0.6187 0.5920 0.1534
+IGD+ 0.0562 0.0827 0.0881 0.1273 0.4761
+SP 0.787 0.769 0.803 0.842 0.901
+SA9S10J9O4M8B5 HV 0.7524 0.7571 0.6464 0.5928 0.2454
+IGD+ 0.0459 0.0304 0.0887 0.1293 0.4399
+SP 0.826 0.865 0.894 0.883 0.978
+Average HV 0.7131 0.7074 0.6281 0.6201 0.4814
+IGD+ 0.0249 0.0272 0.0640 0.0900 0.1900
+SP 0.6158 0.6299 0.6558 0.7174 0.7806
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+22 
+i. Supplier diversity and selection: Increasing the number of available suppliers from four to six, seven, and ten reduces total SC 
+cost from 3648 to 3533, 3511, and 3529, respectively. However, these cost savings are accompanied by higher energy con-
+sumption, carbon emissions, and makespan. For example, the seven-supplier case provides the lowest cost among these sce-
+narios (3511), but energy consumption increases to 14,491 and carbon emissions to 10699. This indicates that expanding the 
+supplier pool can improve procurement flexibility and cost competitiveness, but selecting additional suppliers solely on cost 
+may lead to less energy-efficient sourcing and transportation decisions. Managers should therefore evaluate supplier expansion 
+jointly with lead time, distance, and environmental performance rather than treating a larger supplier base as inherently 
+beneficial.
+ii. Machine assignment: Machine capacity has a particularly strong effect on system performance. Reducing the available ma-
+chines from five to three increases makespan from 422 to 582 and total SC cost from 3648 to 6552, while energy consumption 
+and carbon emissions increase to 16,529 and 12076, respectively. With four machines, these effects are less severe but remain 
+Fig. 8. (a). The evolutionary trajectory of the HV indicator (SA5S7J5O3M7B3) (b) The evolutionary trajectory of the IGD+ indicator 
+(SA5S7J5O3M7B3).
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+23 
+higher than the base case. In contrast, increasing availability to six machines does not improve the base-case performance and 
+results in (Cmax = 440), (f1 = 3773), (f2 = 15551), and (f3 = 11284). These findings suggest that insufficient machine capacity 
+creates substantial operational and environmental inefficiencies, whereas excessive capacity does not necessarily generate 
+Table 6 
+Runtime statistics for the compared algorithms.
+Instance Measure Computation time, CT
+MOASMA NSGA-II NSGA-III RNSGA-II MOEAD
+SA1S4J3O3M5B2 Mean 2185.5013 91.2517 113.1233 120.6145 4427.1926
+STD 46.0077 6.1724 1.0197 1.6523 48.9888
+SA2S4J3O3M4B2 Mean 2067.7253 75.6240 124.3820 107.7478 2525.0455
+STD 22.2747 4.9769 7.9510 1.9157 71.3559
+SA3S4J4O3M5B2 Mean 1808.5906 86.1283 126.4573 132.4713 2948.0217
+STD 19.9732 3.1918 2.9338 1.6365 56.2494
+SA4S7J5O3M6B3 Mean 2871.0271 133.6937 136.1446 129.0108 3494.0312
+STD 33.1334 1.4677 3.1353 1.3499 67.9096
+SA5S7J5O3M7B3 Mean 3145.5952 147.9529 155.9828 155.3290 5633.5085
+STD 59.9187 8.5416 1.5719 2.9382 123.8598
+SA6S7J6O3M7B3 Mean 3095.2053 173.0545 256.2555 222.1574 3756.1030
+STD 63.2146 4.7308 34.7964 7.3874 137.6551
+SA7S10J8O3M7B5 Mean 4367.4203 199.0998 216.2128 341.9172 5469.2365
+STD 69.0192 9.2016 14.5808 62.4258 149.8900
+SA8S10J8O4M7B5 Mean 4309.9420 241.9468 228.4789 232.4456 10782.7889
+STD 71.6958 2.3445 4.9146 6.2179 157.1539
+SA9S10J9O4M8B5 Mean 4956.9063 260.8996 262.7489 249.9316 6181.3677
+STD 96.1935 10.8948 15.3405 2.5704 136.5110
+Table 7 
+Comparison among MOASMA, C-MOASMA, and M  MOASMA.
+Problem Size Algorithm Performance indicator
+HV IGDþ Computation time, CT
+Mean STD Mean STD Mean STD
+SA1S4J3O3M5B2 MOASMA 0.7505 0.0164 0.0312 0.0052 2185.5013 46.0077
+C-MOASMA 0.7279 0.0000 0.0380 0.0000 83.9330 5.3722
+M  MOASMA 0.7457 0.0102 0.0317 0.0032 3497.2182 71.4525
+SA2S4J3O3M4B2 MOASMA 0.6504 0.0011 0.0054 0.0001 2067.7253 22.2747
+C-MOASMA 0.6459 0.0000 0.0081 0.0000 74.2516 4.6474
+M  MOASMA 0.6453 0.0029 0.0078 0.0012 3215.9433 29.4434
+SA3S4J4O3M5B2 MOASMA 0.6427 0.0017 0.0096 0.0028 1808.5906 19.9732
+C-MOASMA 0.6393 0.0000 0.0120 0.0000 126.5903 2.3241
+M  MOASMA 0.6415 0.0058 0.0098 0.0039 3026.9082 23.6137
+SA4S7J5O3M6B3 MOASMA 0.7417 0.0039 0.0158 0.0021 2871.0271 33.1334
+C-MOASMA 0.6951 0.0000 0.0449 0.0000 146.4535 9.7960
+M  MOASMA 0.7238 0.0067 0.0184 0.0021 4793.3891 41.0947
+SA5S7J5O3M7B3 MOASMA 0.7799 0.0143 0.0091 0.0048 3145.5952 59.9187
+C-MOASMA 0.7583 0.0000 0.0244 0.0000 145.8283 14.7684
+M  MOASMA 0.7155 0.0168 0.0375 0.0057 4244.8978 58.6089
+SA6S7J6O3M7B3 MOASMA 0.6938 0.0021 0.0405 0.0010 3095.2053 63.2146
+C-MOASMA 0.6348 0.0000 0.1017 0.0000 194.1642 15.4031
+M  MOASMA 0.6424 0.0133 0.0916 0.0045 5054.2279 71.3622
+SA7S10J8O3M7B5 MOASMA 0.7018 0.0024 0.0108 0.0014 4367.4203 69.0192
+C-MOASMA 0.5078 0.0000 0.1360 0.0000 213.8895 9.1296
+M  MOASMA 0.6455 0.0031 0.0611 0.0022 5499.5258 73.2538
+SA8S10J8O4M7B5 MOASMA 0.7043 0.0013 0.0562 0.0019 4309.9420 71.6958
+C-MOASMA 0.6566 0.0000 0.1018 0.0000 281.5456 12.3922
+M  MOASMA 0.8137 0.0011 0.0053 0.0008 5381.8312 68.0193
+SA9S10J9O4M8B5 MOASMA 0.7524 0.0022 0.0459 0.0018 4956.9063 96.1935
+C-MOASMA 0.6736 0.0000 0.1031 0.0000 314.5426 16.0168
+M  MOASMA 0.7248 0.0028 0.0562 0.0021 9384.6150 101.9821
+Table 8 
+Friedman test comparison of MOASMA with competing MOEAs.
+Algorithm MOASMA NSGA-II NSGA-III RNSGA-II MOEAD
+Mean value 1.28 2.08 3.72 3.44 4.47
+Rank 1 2 4 3 5
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+24 
+additional benefits. The managerial implication is therefore to maintain an appropriate level of capable machine availability 
+rather than simply increasing capacity.
+iii. Batching decisions: Increasing the number of delivery batches also produces mixed effects. Moving from two to three batches 
+reduces total SC cost from 3648 to 3419, but increases energy consumption and carbon emissions to 15,565 and 11293. 
+Increasing the number of batches further to five raises the total cost to 3859, although energy consumption and emissions 
+decrease relative to the three-batch case. This demonstrates that more frequent batching does not provide a uniformly better 
+solution. A smaller number of consolidated batches may reduce transportation activity, whereas additional batches can provide 
+greater delivery flexibility but may increase transportation-related cost and energy requirements. Managers should therefore 
+determine batch configuration jointly with customer time windows, vehicle utilization, and environmental objectives.
+Table 9 
+Wilcoxon signed-rank test comparison of MOASMA with competing MOEAs.
+Comparison Better Tie Worse p-value Decision
+MOASMA vs NSGA-II 14 0 4 0.145 ≈
+MOASMA vs NSGA-III 18 0 0 0.000 +
+MOASMA vs RNSGA-II 17 0 1 0.001 +
+MOASMA vs MOEAD 18 0 0 0.000 +
+Table 10 
+Impact of key parameters on EE-CPDS.
+Case No. Parameters Objective outcomes for a representative nondominated solution
+Suppliers Machines Batches Penalty cost Batching cost Cmax f1 (TC) f2 (TEC) f3 (CE)
+0 4 5 2     422 3648 13,315 9818
+1 6 5 2     439 3533 15,574 11,284
+2 7 5 2     440 3511 14,491 10,699
+3 10 5 2     439 3529 15,574 11,283
+4 4 3 2     582 6552 16,529 12,076
+5 4 4 2     490 3963 15,148 11,034
+6 4 6 2     440 3773 15,551 11,284
+7 4 5 3     440 3419 15,565 11,293
+8 4 5 5     440 3859 14,491 10,696
+9 4 5 2 ↑ 50%   440 3375 15,551 11,285
+10 4 5 2 ↑ 100%   440 3375 15,551 11,285
+11 4 5 2   ↑ 50% 440 3395 15,551 11,285
+12 4 5 2   ↑ 100% 440 3414 15,551 11,285
+Fig. 9. Impact of parameter variation on objective values.
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+25 
+Increasing batching cost by 50% and 100% increases total SC cost from 3375 under the corresponding scheduling configuration to 
+3395 and 3414, while makespan, energy consumption, and carbon emissions remain unchanged. Thus, batching cost primarily 
+affects the economic objective in these scenarios without changing the underlying energy or environmental performance. Managers 
+facing higher logistics or consolidation charges may therefore experience a direct cost increase unless the cost change becomes 
+sufficiently large to trigger an alternative batch configuration.
+iv. Penalty impositions: Increasing earliness and tardiness penalties by 50% changes the selected solution from the base case to 
+(Cmax = 440), (f1 = 3375), (f2 = 15551), and (f3 = 11285). Increasing the penalties further to 100% produces the same objective 
+values. This result indicates a threshold effect: once delivery penalties become sufficiently influential, the model shifts toward a 
+schedule that better accommodates the corresponding delivery-cost structure, but further increases do not alter the selected 
+operational configuration. This is practically relevant because excessively high penalty rates may not generate additional 
+scheduling improvements once this threshold is reached. Managers should consider the trade-offs between tight delivery 
+schedules and the associated costs, allowing for flexibility in scheduling to accommodate unforeseen delays without incurring 
+excessive penalties.
+v. Sustainability trade-offs: The interplay between energy consumption (f2) and carbon emissions (f3) poses a complex challenge 
+for SC managers. While reducing energy consumption typically aims to lower carbon emissions, this relationship is not always 
+straightforward. For instance, selecting higher-capacity batches or multiple batches and suppliers can increase fuel con-
+sumption and delivery costs, adversely affecting carbon emissions (f3) and overall SC costs (f1). Conversely, using multiple 
+batches can reduce revised delivery and idle times, allowing for quicker job deliveries and reduced energy consumption during 
+production. In such scenarios, managers must carefully evaluate these trade-offs and prioritize sustainability initiatives aligned 
+with corporate goals, even if they result in increased SC costs (f1), to effectively navigate the complexities of sustainability while 
+achieving both energy efficiency (f2) and carbon reduction (f3) objectives.
+vi. Dynamic environment adaptability: The ability of EE-CPDS to provide nondominated schedules allows for the selection of 
+optimal solutions aligned with varying corporate policies and sustainability goals. Managers can use this flexibility to adapt to 
+changes in market conditions, regulatory requirements, and consumer preferences, ultimately enhancing overall 
+responsiveness.
+The sensitivity analysis results demonstrate that the three decision layers of EE-CPDS are strongly interconnected. Supplier 
+expansion can reduce procurement-related cost but increase environmental impacts, insufficient machine availability can simulta-
+neously worsen all objectives, and changing the number of delivery batches can shift the balance between cost and environmental 
+performance. In addition, penalty and batching costs affect scheduling decisions differently, with the former showing a threshold effect 
+and the latter mainly influencing the economic objective. In summary, the proposed system is particularly useful in scenarios where 
+organizations face multiple competing objectives, including cost reduction, energy efficiency, and carbon-emission targets. By un-
+derstanding the critical factors affecting performance and their interactions, managers can make informed decisions that promote 
+sustainable operations. This strategic approach not only supports compliance with environmental regulations but also enhances the 
+organization's competitive advantage in a rapidly evolving market landscape.
+7. Managerial insights
+The proposed EE-CPDS provides a decision-support framework for coordinating procurement, production scheduling, and batch 
+delivery when cost, energy consumption, carbon emissions, and delivery performance must be considered simultaneously. Rather than 
+prescribing a single universally optimal operating plan, the model generates a portfolio of nondominated alternatives from which 
+managers can select according to organizational priorities, resource conditions, and sustainability targets.
+7.1. Selecting operational strategies from the Pareto set
+To illustrate how the EE-CPDS model can support real decision-making, the representative instance SA1S4J3O3M5B2 is examined. 
+As reported in Table 11, the nondominated solutions reveal clear differences in makespan, total cost, total energy consumption, and 
+carbon emissions. Among them, Solution-2 (Cmax = 440, f1 = 3375, f2 = 15551, f3 = 11285) can be viewed as the cost-effective 
+alternative, since it yields the minimum total cost. Solution-6 (430, 4496, 13311, 9818) represents the energy-efficient alternative 
+because it achieves the minimum total energy consumption. Solution-1 (422, 3648, 13315, 9818) provides the lowest carbon 
+Table 11 
+Trade-off solutions for the sample instance SA1S4J3O3M5B2.
+Solution No. Nondominated solutions for SA1S4J3O3M5B2
+Cmax f1 (TC) f2 (TEC) f3 (CE)
+1 422 3648 13,315 9818
+2 440 3375 15,551 11,285
+3 440 3397 14,491 10,700
+4 440 3478 14,831 10,593
+5 440 3591 13,567 10,008
+6 430 4496 13,311 9818
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+26 
+emissions, while also giving the shortest completion time and near-minimum energy consumption. For this reason, Solution-1 can also 
+be regarded as the balanced solution, as it offers a practical compromise across all objectives.
+The contrasts among these managerial choices are further clarified in Fig. 10, which compares cost, energy, and carbon emission 
+across five decision modes. The figure shows that the cost-effective mode achieves the lowest total cost, but this comes with the highest 
+total energy consumption and carbon emissions. By contrast, the energy-efficient mode delivers the lowest energy consumption and also 
+maintains very low carbon emissions, although at a noticeably higher cost. The emission-aware mode reduces carbon emissions sub-
+stantially relative to the cost-effective mode, while keeping cost and energy consumption at more moderate levels. Fig. 10 also shows 
+that the customer-centric and balanced modes coincide in this instance, both corresponding to Solution-1. This indicates that, for the 
+present problem setting, the schedule that best balances cost, energy, and carbon performance also provides the shortest completion 
+time.
+From a scenario-based perspective, these results support different operational contexts. In a cost-constrained setting, such as pe-
+riods of budget pressure or intense price competition, managers may prefer the cost-effective solution and accept higher energy use and 
+emissions in return for lower total cost. In contrast, where sustainability targets or environmental accountability are more important, 
+the energy-efficient or emission-aware alternatives become more attractive. When both service responsiveness and environmental 
+performance matter, the balanced solution becomes particularly relevant because it combines the shortest completion time with low 
+energy use and the minimum carbon-emission level. In this sense, the Pareto set functions as a practical decision portfolio, enabling 
+managers to adjust their selected schedule according to changing business priorities rather than relying on a single fixed operating 
+plan.
+7.2. Managerial implications of operational changes
+The sensitivity analysis in Section 6.6 demonstrates that changes made within one stage of the SC can propagate across pro-
+curement, production, and delivery performance. The key managerial implication is that resource and policy decisions should be 
+evaluated from a system-wide perspective rather than optimized independently. Expanding the supplier base, changing production 
+capacity, or modifying delivery batches may improve one performance dimension while worsening another. Managers should 
+therefore assess such decisions simultaneously against cost, energy, carbon-emission, and delivery objectives.
+From a procurement perspective, supplier portfolio decisions should consider not only purchasing cost but also their consequences 
+for lead time, production coordination, transportation requirements, and environmental performance. From a production perspective, 
+the results highlight the importance of maintaining sufficient capable machine capacity, since capacity shortages can propagate into 
+longer completion times, greater energy consumption, and higher system costs. However, additional capacity should be justified by its 
+system-wide benefit rather than added automatically.
+From a distribution perspective, batching decisions should reflect both consolidation efficiency and customer-service requirements. 
+More delivery flexibility may require additional batches, but this can alter transportation activity, energy consumption, emissions, and 
+cost. Similarly, the sensitivity to earliness and tardiness penalties shows that contractual service parameters can influence coordinated 
+scheduling decisions, although increasingly severe penalties do not necessarily continue to change the resulting schedule.
+These findings suggest a practical decision sequence for managers: first identify the operational change under consideration, then 
+evaluate its consequences across all three decision stages, and finally select the nondominated schedule that best satisfies the orga-
+nization's economic, environmental, and service priorities. In this way, EE-CPDS can be used not only for schedule generation but also 
+for evaluating the system-wide consequences of alternative operational policies before implementation.
+7.3. Practical application scenarios and extensions
+The findings indicate several practical settings in which the EE-CPDS framework can support managerial decision-making. In cost- 
+constrained manufacturing, managers can evaluate whether lower-cost sourcing or alternative batching arrangements justify the 
+corresponding increases in energy consumption or emissions. In capacity-constrained production environments, the framework can 
+assess the consequences of temporary machine shortages and support decisions concerning capacity adjustment, alternative machine 
+allocation, or production rescheduling. In customer-responsive supply chains, managers can evaluate whether additional delivery 
+batches and tighter scheduling are justified when service responsiveness becomes more important.
+The framework can also be extended to additional practical scenarios that are particularly relevant to sustainable operations. For 
+geographically dispersed sourcing, supplier distance and delivery lead time can be varied to assess the trade-off between procurement 
+cost and transportation-related energy and emissions. For energy-intensive manufacturing, changes in processing, idle, setup, and 
+transportation energy requirements can be incorporated to evaluate how rising energy intensity affects machine allocation and 
+scheduling decisions. Similarly, tighter customer delivery windows can be examined to determine how increased service requirements 
+influence production schedules, batching decisions, costs, energy consumption, and carbon emissions. These extensions provide useful 
+directions for applying the EE-CPDS framework under changing market, energy, and customer-service conditions.
+Overall, the managerial relevance of the EE-CPDS lies not only in identifying high-quality schedules but also in revealing the 
+operational consequences of alternative sourcing, capacity, production, and delivery policies. By explicitly quantifying the trade-offs 
+among cost, energy consumption, carbon emissions, and delivery performance, the framework can support more integrated and 
+sustainability-oriented decision-making across the supply chain.
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+27 
+8. Conclusion and future study
+This research proposes a multi-objective, multi-echelon SC integrated FJSSP to ensure energy and carbon efficiency from an 
+environmental perspective and cost efficiency from an economic perspective. The designed system closely resembles the actual pro-
+duction environment and adheres to the principles of green manufacturing and sustainable development. To enhance operational 
+performance, this study integrates various decision layers, i.e., procurement, production scheduling, and delivery batching, into a 
+unified optimization framework to meet diverse customer requirements within the delivery time window.
+This coordination introduces a new paradigm for multi-objective scheduling, in which traditional production-focused decisions are 
+extended to account for cross-echelon synergies and sustainability trade-offs. Realistic production dynamics, including SDST and TT, 
+are embedded to improve modeling fidelity. In addition to the processing stage, this study also considers the significant energy 
+consumption of the transport, setup, auxiliary, and idle stages to analyze their influence on EE-CPDS. Uniform distribution functions 
+and the following benchmark datasets generate nine new instances. The developed model is optimized using the Gurobi optimizer and 
+several MOEAs. Owing to the problem's extreme complexity and intractability, we devise a MOASMA to address it and achieve 
+satisfactory production and distribution schedules within an acceptable time. While comparative results show strong algorithmic 
+performance, particularly for the proposed MOASMA, the primary contribution lies in demonstrating how environmental objectives 
+can be structurally embedded into coordinated scheduling models. These findings broaden the theoretical landscape of sustainable SC 
+by showing how energy- and carbon-sensitive scheduling can simultaneously improve responsiveness, cost-effectiveness, and envi-
+ronmental outcomes.
+Lastly, the proposed algorithm demonstrates better performance than the exact approach on large instances, but further studies on 
+other algorithms are required to investigate hyperparameter tuning and computational efficiency. Recently, reinforcement learning 
+has gained significant attention in research and is considered a promising approach for effectively solving NP-hard problems. 
+Exploring the use of reinforcement learning to improve operators for coordinated scheduling problems and their extensions remains an 
+underexplored area, offering a promising opportunity for further investigation. Hybridization of MOEAs with machine learning ap-
+proaches, such as Q-learning, could be explored to discover superior solutions more quickly. Nonetheless, unforeseen circumstances, 
+such as machine breakdowns, rush orders, and job cancellations, that may arise in the real-world implementation of a production 
+system can be included in EE-CPDS. Future research should also explore energy reduction strategies in dynamic scheduling envi-
+ronments. Although this study integrates practical concerns to advance the EE-CPDS literature, the model was developed based on 
+several assumptions. Relaxing such assumptions necessitates further investigation in future work. Moreover, parameter tuning of 
+multi-objective algorithms can itself be viewed as an MOO problem within the framework of utility theory, and may be accompanied 
+Fig. 10. Comparison of cost, energy, and carbon emission across five decision modes.
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+28 
+by techniques such as Response Surface Methodology (RSM) to improve calibration effectiveness.
+CRediT authorship contribution statement
+Sayem Ahmed: Writing – original draft, Visualization, Validation, Software, Methodology, Investigation, Formal analysis, Data 
+curation, Conceptualization. Ripon Kumar Chakrabortty: Writing – review & editing, Supervision, Resources, Project administra-
+tion, Methodology, Conceptualization. Alireza Abbasi: Writing – review & editing, Supervision, Resources, Project administration, 
+Methodology, Conceptualization. Tsan-Ming Choi: Writing – review & editing, Visualization, Validation, Supervision.
+Declaration of competing interest
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to 
+influence the work reported in this paper.
+Supplementary Appendices
+Supplementary appendices of this article can be found online at https://doi.org/10.1016/j.tre.2026.105272.
+Data availability
+Data used in the study are included in the article.
+References
+An, S., Zhong, J., Li, C., Zhang, W., 2025. Optimization of production scheduling and energy cost considering carbon trading strategies. Int. J. Prod. Econ. 109769. 
+https://doi.org/10.1016/j.ijpe.2025.109769.
+Anghinolfi, D., Paolucci, M., Ronco, R., 2021. A bi-objective heuristic approach for green identical parallel machine scheduling. Eur. J. Oper. Res. 289 (2), 416–434. 
+https://doi.org/10.1016/j.ejor.2020.07.020.
+Australia’s Long-Term Emissions Reduction Plan, 2022. https://www.dcceew.gov.au/climate-change/publications/australias-long-term-emissions-reduction-plan#: 
+~:text=Australia’s whole-of-economy Long,to serve our traditional markets.
+Australia Legislates Emissions Reduction Targets, 2022, September 8. https://www.pm.gov.au/media/australia-legislates-emissions-reduction-targets.
+Azad, T., Rahman, H.F., Essam, D., Chakrabortty, R.K., 2026. Optimizing Sustainable Production Scheduling and Routing in Supply Chains. Comput. Ind. Eng. 212, 
+111712. https://doi.org/10.1016/j.cie.2025.111712.
+Bachtenkirch, D., Bock, S., 2022. Finding efficient make-to-order production and batch delivery schedules. Eur. J. Operational Res. 297 (1), 133–152. https://doi.org/ 
+10.1016/j.ejor.2021.04.020.
+Biuki, M., Kazemi, A., Alinezhad, A., 2020. An integrated location-routing-inventory model for sustainable design of a perishable products supply chain network. 
+J. Clean. Prod. 260, 120842. https://doi.org/10.1016/j.jclepro.2020.120842.
+Blank, J., Deb, K., 2020. Pymoo: multi-objective optimization in python. IEEE Access 8, 89497–89509.
+Bayrak, B., Choi, T.M., Guo, S., Chen, Y., 2026. A three-tier framework for regulated closed-loop supply chains: Low carbon operations and climate change mitigation. 
+Int. J. Prod. Econ. https://doi.org/10.1016/j.ijpe.2026.109987.
+Ceylan, Z., Tozan, H., Bulkan, S., 2021. A coordinated scheduling problem for the supply chain in a flexible job shop machine environment. Operational Res. 
+0123456789, 875–900. https://doi.org/10.1007/s12351-020-00615-0.
+Chen, J., Ning, T., Xu, G., Liu, Y., 2022. A memetic algorithm for energy-efficient scheduling of integrated production and shipping. Int. J. Comput. Integrated Manuf. 
+00 (00), 1–23. https://doi.org/10.1080/0951192X.2022.2025618.
+Dauz`ere-P´er`es, S., Ding, J., Shen, L., Tamssaouet, K., 2024. The flexible job shop scheduling problem: a review. Eur. J. Operational Res. 314 (2), 409–432.
+De, M., Giri, B.C., 2020. Modelling a closed-loop supply chain with a heterogeneous fleet under carbon emission reduction policy. Transp. Res. Part E: Logist. Transp. 
+Rev. 133, 101813. https://doi.org/10.1016/j.tre.2019.11.007.
+Deb, K., Jain, H., 2013. An evolutionary many-objective optimization algorithm using reference-point-based nondominated sorting approach, part I: solving problems 
+with box constraints. IEEE Trans. Evol. Comput. 18 (4), 577–601.
+Deb, K., Pratap, A., Agarwal, S., Meyarivan, T., 2002. A fast and elitist multiobjective genetic algorithm: NSGA-II. IEEE Trans. Evol. Comput. 6 (2), 182–197.
+Deb, K., Sundar, J., 2006. Reference point based multi-objective optimization using evolutionary algorithms. Proceedings of the 8th Annual Conference on Genetic 
+and Evolutionary Computation, 635–642.
+Destouet, C., Tlahig, H., Bettayeb, B., Mazari, B., 2023. Flexible job shop scheduling problem under Industry 5.0: a survey on human reintegration, environmental 
+consideration and resilience improvement. J. Manuf. Syst. 67 (January), 155–173. https://doi.org/10.1016/j.jmsy.2023.01.004.
+Fallahi, A., Shahidi-Zadeh, B., Niaki, S.T.A., 2023. Unrelated parallel batch processing machine scheduling for production systems under carbon reduction policies: 
+NSGA-II and MOGWO metaheuristics. Soft. Comput. 27 (22), 17063–17091. https://doi.org/10.1007/s00500-023-08754-0.
+Farahani, R.Z., Rezapour, S., Kardar, L. (2011). Supply Chain Sustainability and Raw Material Management: Concepts and Processes: Concepts and Processes. IGI 
+Global.
+Fathollahi-Fard, A.M., Woodward, L., Akhrif, O., 2024. A distributed permutation flow-shop considering sustainability criteria and real-time scheduling. J. Industr. 
+Inf. Integration 39 (March), 100598. https://doi.org/10.1016/j.jii.2024.100598.
+Fattahi, P., Saidi Mehrabad, M., Jolai, F., 2007. Mathematical modeling and heuristic approaches to flexible job shop scheduling problems. J. Intell. Manuf. 18, 
+331–342.
+Fonseca, C.M., Paquete, L., L´opez-Ib´anez, M., 2006. An improved dimension-sweep algorithm for the hypervolume indicator. IEEE Int. Conf. Evol. Comput. 2006, 
+1157–1163.
+Fontes, D.B.M.M., Homayouni, S.M., Gonçalves, J.F., 2023. A hybrid particle swarm optimization and simulated annealing algorithm for the job shop scheduling 
+problem with transport resources. Eur. J. Operational Res. 306 (3), 1140–1157. https://doi.org/10.1016/j.ejor.2022.09.006.
+Gaggero, M., Paolucci, M., Ronco, R., 2023. Exact and heuristic solution approaches for energy-efficient identical parallel machine scheduling with time-of-use costs. 
+Eur. J. Operational Res. 311 (3), 845–866. https://doi.org/10.1016/j.ejor.2023.05.040.
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+29 
+Ganji, M., Kazemipoor, H., Hadji Molana, S.M., Sajadi, S.M., 2020. A green multi-objective integrated scheduling of production and distribution with heterogeneous 
+fleet vehicle routing and time windows. J. Clean. Prod. 259. https://doi.org/10.1016/j.jclepro.2020.120824.
+Ganji, M., Rabet, R., Sajadi, S.M., 2022. A new coordinating model for green supply chain and batch delivery scheduling with satisfaction customers. Environ. Dev. 
+Sustain. 24 (4), 4566–4601. https://doi.org/10.1007/s10668-021-01620-9.
+Gharaei, A., Jolai, F., 2018. A multi-agent approach to the integrated production scheduling and distribution problem in multi-factory supply chain. Appl. Soft 
+Comput. 65, 577–589.
+Ghorbanzadeh, M., Ranjbar, M., 2022. Energy-aware production scheduling in the flow shop environment under sequence-dependent setup times, group scheduling 
+and renewable energy constraints. Eur. J. Operational Res. https://doi.org/10.1016/j.ejor.2022.09.034.
+Gong, G., Chiong, R., Deng, Q., Gong, X., Lin, W., Han, W., Zhang, L., 2022. A two-stage memetic algorithm for energy-efficient flexible job shop scheduling by means 
+of decreasing the total number of machine restarts. Swarm Evol. Comput. 75. https://doi.org/10.1016/j.swevo.2022.101131.
+Govindan, K., Salehian, F., Kian, H., Hosseini, S.T., Mina, H., 2023. A location-inventory-routing problem to design a circular closed-loop supply chain network with 
+carbon tax policy for achieving circular economy: an augmented epsilon-constraint approach. Int. J. Prod. Econ. 257. https://doi.org/10.1016/j. 
+ijpe.2023.108771.
+Hao, L., Zou, Z., Liang, X., 2025. Solving multi-objective energy-saving flexible job shop scheduling problem by hybrid search genetic algorithm. Comput. Industr. 
+Eng. 200 (January), 110829. https://doi.org/10.1016/j.cie.2024.110829.
+Hashemi-Amiri, O., Ghorbani, F., Ji, R., 2023. Integrated supplier selection, scheduling, and routing problem for perishable product supply chain: a distributionally 
+robust approach. Comput. Industr. Eng. 175. https://doi.org/10.1016/j.cie.2022.108845.
+Hassanzadeh, A., Rasti-Barzoki, M., 2017. Minimizing total resource consumption and total tardiness penalty in a resource allocation supply chain scheduling and 
+vehicle routing problem. Appl. Soft Comput. J. 58, 307–323. https://doi.org/10.1016/j.asoc.2017.05.010.
+Heydar, M., Mardaneh, E., Loxton, R., 2022. Approximate dynamic programming for an energy-efficient parallel machine scheduling problem. Eur. J. Operational 
+Res. 302 (1), 363–380. https://doi.org/10.1016/j.ejor.2021.12.041.
+Hudaifah, H., Andriansyah, A., Al-Shareef, K., Darghouth, M.N., Saleh, H., 2024. Genetic algorithm with normal boundary intersection for multi-objective early/tardy 
+scheduling problem with carbon-emission consideration: a Pareto-optimum solution. Neural Comput. Appl. 36 (5), 2493–2506. https://doi.org/10.1007/s00521- 
+023-09146-z.
+IEA. (2023). World Energy Outlook 2023. https://www.iea.org/reports/world-energy-outlook-2023.
+Ishibuchi, H., Masuda, H., Tanigaki, Y., & Nojima, Y. (2015). Modified Distance Calculation in Generational Distance and Inverted Generational Distance. In 
+Evolutionary Multi-Criterion Optimization : 8th International Conference, EMO 2015, Guimar˜aes, Portugal, March 29 –April 1, 2015. Proceedings, Part II / (Vol. 9019). 
+Springer International Publishing .
+Jaigirdar, S.M., Das, S., Chowdhury, A.R., Ahmed, S., Chakrabortty, R.K., 2022. Multi-objective multi-echelon distribution planning for perishable goods supply chain: 
+a case study. Int. J. Syst. Sci.: Operations Logist. https://doi.org/10.1080/23302674.2021.2020367.
+Jiang, T., Zhu, H., Liu, L., Gong, Q., 2022. Energy-conscious flexible job shop scheduling problem considering transportation time and deterioration effect 
+simultaneously. Sustain. Comput.: Informatics Syst. 35. https://doi.org/10.1016/j.suscom.2022.100680.
+Li, M., Lei, D., 2021. An imperialist competitive algorithm with feedback for energy-efficient flexible job shop scheduling with transportation and sequence-dependent 
+setup times. Eng. Appl. Artificial Intell. 103. https://doi.org/10.1016/j.engappai.2021.104307.
+Li, R., Gong, W., Wang, L., Lu, C., Dong, C., 2024. Co-evolution with deep reinforcement learning for energy-aware distributed heterogeneous flexible job shop 
+scheduling. IEEE Trans. Systems, Man, and Cybernetics: Syst. 54 (1), 201–211. https://doi.org/10.1109/TSMC.2023.3305541.
+Liu, C.L., Huang, T.H., 2023. Dynamic job-shop scheduling problems using graph neural network and deep reinforcement learning. IEEE Trans. Systems, Man, and 
+Cybernetics: Syst. 53 (11), 6836–6848. https://doi.org/10.1109/TSMC.2023.3287655.
+Luan, F., Zhao, H., Liu, S.Q., He, Y., Tang, B., 2023. Enhanced NSGA-II for multi-objective energy-saving flexible job shop scheduling. Sustain. Comput. Inform. Syst. 
+39, 100901. https://doi.org/10.1016/j.suscom.2023.100901.
+Mahmud, S., Abbasi, A., Chakrabortty, R.K., Ryan, M.J., 2022a. A self-adaptive hyper-heuristic based multi-objective optimisation approach for integrated supply 
+chain scheduling problems. Knowl.-Based Syst. 251, 109190. https://doi.org/10.1016/j.knosys.2022.109190.
+Mahmud, S., Chakrabortty, R.K., Abbasi, A., Ryan, M.J., 2022b. Swarm intelligent based metaheuristics for a bi-objective flexible job shop integrated supply chain 
+scheduling problems. Appl. Soft Comput. 121, 108794. https://doi.org/10.1016/j.asoc.2022.108794.
+Mahmud, S., Chakrabortty, R.K., Abbasi, A., Ryan, M.J., 2025. A multi-objective analytics approach for supply chain optimization in flexible manufacturing systems. 
+Supply Chain Anal. 12 (October). https://doi.org/10.1016/j.sca.2025.100170.
+Meng, L., Duan, P., Gao, K., Zhang, B., Zou, W., Han, Y., Zhang, C., 2024. MIP modeling of energy-conscious FJSP and its extended problems: From simplicity to 
+complexity. Exp. Syst. Appl. 241, 122594. https://doi.org/10.1016/j.eswa.2023.122594.
+Meng, L., Zhang, C., Shao, X., Ren, Y., 2019. MILP models for energy-aware flexible job shop scheduling problem. J. Clean. Prod. 210, 710–723. https://doi.org/ 
+10.1016/j.jclepro.2018.11.021.
+Meng, L., Zhang, C., Zhang, B., Gao, K., Ren, Y., Sang, H., 2023. MILP modeling and optimization of multi-objective flexible job shop scheduling problem with 
+controllable processing times. Swarm Evol. Comput. 82 (August), 101374. https://doi.org/10.1016/j.swevo.2023.101374.
+Mohammadi, S., Al-e-Hashem, S.M.J.M., Rekik, Y., 2020. An integrated production scheduling and delivery route planning with multi-purpose machines: A case study 
+from a furniture manufacturing company. Int. J. Prod. Econ. 219, 347–359. https://doi.org/10.1016/j.ijpe.2019.05.017.
+Mokhtari, H., Hasani, A., 2017. An energy-efficient multi-objective optimization for flexible job-shop scheduling problem. Comput. Chem. Eng. 104, 339–352. https:// 
+doi.org/10.1016/j.compchemeng.2017.05.004.
+Nasr, A.K., Tavana, M., Alavi, B., Mina, H., 2021. A novel fuzzy multi-objective circular supplier selection and order allocation model for sustainable closed-loop 
+supply chains. J. Clean. Prod. 287. https://doi.org/10.1016/j.jclepro.2020.124994.
+Pan, Z., Lei, D., Wang, L., 2022. A Bi-Population Evolutionary algorithm with feedback for energy-efficient fuzzy flexible job shop scheduling. IEEE Trans. Systems, 
+Man, and Cybernetics: Syst. 52 (8), 5295–5307. https://doi.org/10.1109/TSMC.2021.3120702.
+Pan, Z., Wang, L., Wang, J., Yu, Y., Li, R., 2025. Distributed energy-efficient flexible manufacturing with assembly and transportation: a knowledge-based bi- 
+hierarchical optimization approach. IEEE Trans. Autom. Sci. Eng. 22, 7463–7479. https://doi.org/10.1109/TASE.2024.3396474.
+Pang, H., Zhen, L., 2025. Production scheduling optimization for manufacturing cells in smart factory. Transp. Res. Pt. e: Logist. Transp. Rev. 201 (February), 104223. 
+https://doi.org/10.1016/j.tre.2025.104223.
+Park, M.J., Ham, A., 2022. Energy-aware flexible job shop scheduling under time-of-use pricing. Int. J. Prod. Econ. 248. https://doi.org/10.1016/j.ijpe.2022.108507.
+Sarvestani, H.K., Zadeh, A., Seyfi, M., Rasti-Barzoki, M., 2019. Integrated order acceptance and supply chain scheduling problem with supplier selection and due date 
+assignment. Appl. Soft Comput. J. 75, 72–83. https://doi.org/10.1016/j.asoc.2018.10.045.
+Schott, J.R., 1995. Fault tolerant design using single and multicriteria genetic algorithm optimization (Doctoral dissertation, Massachusetts Institute of Technology).
+Shi, S., Xiong, H., 2024. Solving the multi-objective job shop scheduling problems with overtime consideration by an enhanced NSGA-II. Comput. Ind. Eng. 190 
+(February), 110001. https://doi.org/10.1016/j.cie.2024.110001.
+Tan, W., Yuan, X., Wang, J., Xu, H., Wu, L., 2023. Multi-objective teaching–learning-based optimization algorithm for carbon-efficient integrated scheduling of 
+distributed production and distribution considering shared transportation resource. J. Clean. Prod. 406 (January), 137061. https://doi.org/10.1016/j. 
+jclepro.2023.137061.
+Tang, J., Gong, G., Peng, N., Zhu, K., Huang, D., Luo, Q., 2024. An effective memetic algorithm for distributed flexible job shop scheduling problem considering 
+integrated sequencing flexibility. Exp. Syst. Appl. 242, 122734. https://doi.org/10.1016/j.eswa.2023.122734.
+Tavana, M., Hajipour, V., Abdollahzadeh, V., Atashbaz, A., 2026. An integrated bi-objective multi-factory production and distribution model with direct shipments. 
+Comput. Ind. Eng. 212, 111668. https://doi.org/10.1016/j.cie.2025.111668.
+Tian, Z., Jiang, X., Liu, W., Li, Z., 2023. Dynamic energy-efficient scheduling of multi-variety and small batch flexible job-shop: a case study for the aerospace industry. 
+Comput. Ind. Eng. 178 (111), 109111. https://doi.org/10.1016/j.cie.2023.109111.
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+30 
+Wang, J. jing, Wang, L., 2022. A cooperative memetic algorithm with feedback for the energy-aware distributed flow-shops with flexible assembly scheduling. 
+Comput. Ind. Eng. 168, 108126. https://doi.org/10.1016/j.cie.2022.108126.
+Wang, Z., He, M., Wu, J., Chen, H., Cao, Y., 2024. An improved MOEA/D for low-carbon many-objective flexible job shop scheduling problem. Comput. Ind. Eng. 188 
+(August, 2023). https://doi.org/10.1016/j.cie.2024.109926.
+Wu, G.H., Cheng, C.Y., Pourhejazy, P., Fang, B.L., 2022. Variable neighborhood-based cuckoo Search for production routing with time window and setup times. Appl. 
+Soft Comput. 125, 109191. https://doi.org/10.1016/j.asoc.2022.109191.
+Xie, J., Li, X., Gao, L., Gui, L., 2022. A new neighbourhood structure for job shop scheduling problems. Int. J. Prod. Res. https://doi.org/10.1080/ 
+00207543.2022.2060772.
+Ya˘gmur, E., Kesen, S.E., 2022. Bi-objective coordinated production and transportation scheduling problem with sustainability: formulation and solution approaches. 
+Int. J. Prod. Res. https://doi.org/10.1080/00207543.2021.2017054.
+Ya˘gmur, E., Kesen, S.E., 2024. Integrated production scheduling and vehicle routing problem with energy efficient strategies: Mathematical formulation and 
+metaheuristic algorithms. Exp. Syst. Appl. 237. https://doi.org/10.1016/j.eswa.2023.121586.
+Yu, H., Gao, K., Li, Z., Duan, P., 2024. Double-learning-strategy-based evolutionary algorithm for scheduling multiobjective distributed assembly permutation 
+flowshops with setup time. IEEE Trans. Syst, Man, Cybernetics: Syst. 1–11. https://doi.org/10.1109/TSMC.2024.3490544.
+Yuan, B., Cui, W., Baldacci, R., 2025. An exact algorithm for a mobile production vehicle routing problem. Transp. Res. Part e: Logist. Transp. Rev. 201 (January). 
+https://doi.org/10.1016/j.tre.2025.104255.
+Zhang, H., Xu, G., Pan, R., Ge, H., 2022. A novel heuristic method for the energy-efficient flexible job-shop scheduling problem with sequence-dependent set-up and 
+transportation time. Eng. Optim. 54 (10), 1646–1667. https://doi.org/10.1080/0305215X.2021.1949007.
+Zhang, Q., Li, H., 2007. MOEA/D: a multiobjective evolutionary algorithm based on decomposition. IEEE Trans. Evol. Comput. 11 (6), 712–731.
+Zhang, Z., Fu, Y., Gao, K., Zhang, H., Wang, L., 2024. A cooperative evolutionary algorithm with simulated annealing for integrated scheduling of distributed flexible 
+job shops and distribution. Swarm Evol. Comput. 85, 101467. https://doi.org/10.1016/j.swevo.2023.101467.
+Zhong, X., Fan, J., Ou, J., 2022. Coordinated scheduling of the outsourcing, in-house production and distribution operations. Eur. J. Oper. Res. 302 (2), 427–437. 
+https://doi.org/10.1016/j.ejor.2022.01.003.
+S. Ahmed et al. Transportation Research Part E 217 (2027) 105272 
+31 
