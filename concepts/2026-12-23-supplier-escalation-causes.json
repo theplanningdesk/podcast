@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-23",
+  "publish_local": "12:00",
+  "topic": "Supplier risk",
+  "kicker": "Research",
+  "series": "Research",
+  "viz": "paper",
+  "source": {
+    "cite": "Gupta, Konduru, Correa & Wicaksono (2026). A causal analytics approach for interpretable supply chain risk and supplier performance evaluation. Supply Chain Analytics. Open access, CC BY.",
+    "card": "Gupta et al. (2026), Supply Chain Analytics. Open access, CC BY.",
+    "title": "A causal analytics approach for interpretable supply chain risk and supplier performance evaluation",
+    "authors": [
+      "Ishansh Gupta",
+      "Harshitha Konduru",
+      "Sergio Correa",
+      "Hendro Wicaksono"
+    ],
+    "institutions": [
+      "BMW Group (Germany)",
+      "Constructor University Bremen"
+    ],
+    "venue": "Supply Chain Analytics 16 (2026) 100248",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.sca.2026.100248",
+    "openalex": "W7222029693",
+    "licence": "cc-by",
+    "fulltext": "Published version, saved full text papers/W7222029693.txt on the sources branch (theplanningdesk/podcast)",
+    "checked": [
+      "Data: 12 months of five internal supplier KPIs (Backlog, Special_Transport, Missing_Parts, Wrong_Deliveries, Escalation) from 'a leading automotive company'; the paper does not name the company, authors' affiliations are BMW Group and Constructor University Bremen: Section 3.2.1, Table 3, author block",
+      "Escalation = assignment not completed within the allotted time: Table 3",
+      "Correlation with Escalation: Special_Transport 0.31, Wrong_Deliveries 0.29, Backlog 0.28, Missing_Parts 0.16 (all weak, 0.16 to 0.31); Backlog-Special_Transport 0.77; Wrong_Deliveries-Backlog 0.21: Table 4",
+      "Ground truth: literature links validated with 18 experts (20 invited) from logistics, quality, material planning, purchasing, analytics, combined experience over 300 years, all at the same company: Section 3.3.2, Table 8 (sum 319.5 years, our arithmetic)",
+      "Ground-truth chain Wrong_Deliveries -> Backlog -> Escalation; no Special_Transport -> Escalation link: Table 6, Section 5.1",
+      "Six algorithms benchmarked (PC, FCI, GES, DirectLiNGAM, NOTEARS, RESIT): Section 3.3.1; Table 10 reports metrics for four of them",
+      "Table 10: RESIT FDR 0.1429, SHD 1, precision 0.8571, recall 0.8571, F1 0.85; PC FDR 0.5, SHD 6, F1 0.4615; DirectLiNGAM FDR 0.5, SHD 6, F1 0.3636; NOTEARS FDR 0.7143, SHD 7, F1 0.28",
+      "FDR includes reversed edges, i.e. share of found links that are wrong or reversed: Section 3.3.3. FDR shown as %: 0.1429 -> 14.3%, 0.5 -> 50%, 0.7143 -> 71.4% (our arithmetic); F1 0.4615 -> 0.46 (our rounding)",
+      "RESIT wrongly had Missing_Parts causing Wrong_Deliveries; experts reversed it: Section 4.1.2",
+      "Counterfactual: backlog cut by 50% and 70% lowers escalation; some suppliers fully de-escalated at 70%; values shown only in Figs. 4 and 5 (not used as numbers): Section 4.1.5, Conclusion point 3",
+      "Refutation tests p = 0.96, 0.76, 0.98 (not used in clip): Section 4.1.4",
+      "Limits: single company, experts all from the same firm, some details withheld for confidentiality, results establish feasibility at the scale reported, not operational scale: Sections 3.3.2, 5.2",
+      "No live deployment reported; proof of concept in a Jupyter notebook: Section 4"
+    ]
+  },
+  "acts": [
+    {
+      "start": 0,
+      "head": "Which supplier KPI really drives escalations?",
+      "sub": "A carmaker tracked five supplier KPIs for 12 months. Each moved only weakly with escalations: correlations of 0.16 to 0.31."
+    },
+    {
+      "start": 210,
+      "head": "Correlation points at the wrong lever.",
+      "sub": "Special transport tracked escalations most closely, yet the experts' map has no link from it to escalations. A standard method got half its links wrong or reversed."
+    },
+    {
+      "start": 420,
+      "head": "One method nearly matched 18 experts' map.",
+      "sub": "Six methods mapped what drives what. RESIT was one link off the experts' map: F1 score 0.85 vs 0.46. Wrong deliveries feed backlog, backlog drives escalations."
+    },
+    {
+      "start": 630,
+      "head": "One company, one year, five KPIs.",
+      "sub": "Even the best method reversed one link that experts fixed. A what-if cutting backlog 50 to 70% lowered escalations. The authors call it a feasibility test."
+    }
+  ],
+  "endStart": 810,
+  "total": 900,
+  "endTitle": "Correlation isn't the lever",
+  "endTag": "Best method matched the experts' map at F1 0.85, vs 0.46 for a standard one. Backlog is the lever.",
+  "footnote": "Source: Gupta et al. (2026), Supply Chain Analytics, Tables 4 and 10.",
+  "cta": "New research explainer every Wednesday · Paper link in the post",
+  "goodFrom": 434,
+  "kpis": [
+    {
+      "label": "Match with experts' map, F1 score",
+      "decimals": 2,
+      "steps": [
+        [
+          40,
+          0.46
+        ],
+        [
+          434,
+          0.85
+        ]
+      ]
+    },
+    {
+      "label": "Links wrong or reversed",
+      "decimals": 1,
+      "suffix": "%",
+      "steps": [
+        [
+          40,
+          50.0
+        ],
+        [
+          434,
+          14.3
+        ]
+      ]
+    }
+  ],
+  "model": {
+    "flow": {
+      "title": "How the cause map is built",
+      "steps": [
+        "Five supplier KPIs, 12 months",
+        "Six methods map cause and effect",
+        "Scored against 18 experts' map",
+        "What-if: cut backlog 50 to 70%"
+      ],
+      "reveal": [
+        0,
+        2,
+        2,
+        3
+      ],
+      "lit": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    "compare": {
+      "title": "Match with experts' map, F1 score",
+      "rightTitle": "Links wrong or reversed",
+      "decimals": 2,
+      "rightDecimals": 1,
+      "unit": "",
+      "rightUnit": "%",
+      "rightWorse": false,
+      "best": 3,
+      "rows": [
+        {
+          "label": "NOTEARS",
+          "value": 0.28,
+          "right": 71.4,
+          "act": 1
+        },
+        {
+          "label": "DirectLiNGAM",
+          "value": 0.36,
+          "right": 50.0,
+          "act": 1
+        },
+        {
+          "label": "PC algorithm (standard)",
+          "value": 0.46,
+          "right": 50.0,
+          "act": 1
+        },
+        {
+          "label": "RESIT (handles nonlinear data)",
+          "value": 0.85,
+          "right": 14.3,
+          "act": 2
+        }
+      ]
+    }
+  },
+  "post": {
+    "linkedin": "Correlation pointed at the wrong supplier KPI. In a carmaker's data, special transport tracked supplier escalations most closely, but the causal method that best matched experts' map of cause and effect (F1 score 0.85) pointed at backlog.\n\nNew open-access research in Supply Chain Analytics, from authors at BMW Group and Constructor University Bremen, uses 12 months of five supplier KPIs from a leading carmaker.\n\nSix methods drew maps of what drives what, scored against a map from 18 in-house experts. RESIT, built for nonlinear data, was one link off, with 14% of links wrong or reversed. The common PC algorithm scored 0.46, with half its links wrong or reversed. The chain: wrong deliveries feed backlog, and backlog drives escalations.\n\nThe limits: one company, five KPIs, one year. Even RESIT reversed one link that experts fixed. A what-if that cut backlog 50 to 70% lowered escalations, but the authors call the work a feasibility test, not operational scale.\n\nDoes your supplier review act on the KPI that moves with escalations, or the one that causes them?\n\nPaper link in the first comment. A new research explainer every Wednesday.\n\nFull show: The Planning Desk, supply chain news every weekday on Apple Podcasts and Spotify.\n\n#supplierrisk #supplychain #procurement #AI",
+    "comment_paper": "Paper (open access): Gupta, Konduru, Correa & Wicaksono (2026). A causal analytics approach for interpretable supply chain risk and supplier performance evaluation. Supply Chain Analytics. https://doi.org/10.1016/j.sca.2026.100248",
+    "short_title": "F1 0.85 vs 0.46: The Real Driver of Supplier Escalations | Research",
+    "short_caption": "In a carmaker's supplier data, a causal method matched 18 experts' cause map at F1 0.85, against 0.46 for a standard method, and pointed at backlog, not special transport, as the driver of escalations. Gupta, Konduru, Correa & Wicaksono (2026), Supply Chain Analytics, open access. AI-generated explainer.",
+    "hashtags": [
+      "supplierrisk",
+      "supplychain",
+      "procurement",
+      "AI"
+    ],
+    "tags": [
+      "BMW Group",
+      "Constructor University",
+      "Supply Chain Analytics"
+    ]
+  }
+}
