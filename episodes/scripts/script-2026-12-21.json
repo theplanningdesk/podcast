@@ -1,0 +1,293 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "Supplier Risk: One Earthquake Hits CSG's Year",
+  "week": "2026-W52",
+  "run_date": "2026-12-21",
+  "brief_file": "news-brief-daily-2026-12-21.md",
+  "target_runtime_sec": 273,
+  "word_count": 789,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-12-21-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "One earthquake at one supplier in Turkey, and a defence group's revenue for the year drops by as much as eight hundred million euros."
+        },
+        {
+          "speaker": "M",
+          "text": "A full order book doesn't ship without its inputs. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-12-21-01",
+        "2026-12-21-02",
+        "2026-12-21-05"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, it's Monday the twenty-first of December, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "On the desk this morning, an earthquake in Turkey hits Czechoslovak Group's year, German castings buyers find few ways out, and why A I pilots stall before production."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2026-12-21-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Czechoslovak Group, the Amsterdam-listed defence maker, warned on Friday that its revenue for twenty twenty-six will fall short of its guidance of seven point four to seven point six billion euros."
+        },
+        {
+          "speaker": "M",
+          "text": "Its downside case is six point eight billion. It also cut its operating margin outlook to eighteen and a half to twenty percent, from about twenty-one."
+        },
+        {
+          "speaker": "F",
+          "text": "About seventy percent of the gap comes from one supplier in Turkey. An earthquake halted its plant, and C S G received the force majeure notice on the eighth of December."
+        },
+        {
+          "speaker": "M",
+          "text": "The rest comes from capacity limits across the explosives supply chain, so this is more than bad luck at one site."
+        },
+        {
+          "speaker": "F",
+          "text": "C S G says demand and the order backlog are unaffected, and it expects to complete the delayed deliveries in twenty twenty-seven."
+        },
+        {
+          "speaker": "M",
+          "text": "That's the lesson for planners. A backlog doesn't ship without its inputs, and here one supplier's plant decides the year."
+        },
+        {
+          "speaker": "F",
+          "text": "So if your plan rests on a single critical chemicals or energetics supplier, qualify a second source now. If you can't, size the buffer for months of outage, not weeks."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2026-12-21-03",
+        "2026-12-21-02",
+        "2026-12-21-05",
+        "2026-12-21-07",
+        "2026-12-21-F1",
+        "2026-12-21-F2"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "Staying with defence, Germany's munitions ramp-up keeps growing. The trade magazine Produktion reports that the Bundeswehr placed a call-off of more than one billion euros with Rheinmetall on the seventeenth of December."
+        },
+        {
+          "speaker": "F",
+          "text": "Rheinmetall's plant in Unterlüß, opened in August twenty twenty-five, is laid out for up to three hundred and fifty thousand artillery shells a year. The group's own target is up to one point one million rounds a year by twenty thirty."
+        },
+        {
+          "speaker": "M",
+          "text": "Put that next to C S G and the pattern is clear. Shell capacity grows faster than the explosives behind it, so suppliers in this chain should plan against input capacity, not headline orders."
+        },
+        {
+          "speaker": "F",
+          "text": "Same magazine, different problem. Citing a survey by I W Consult, it reports that about three quarters of German castings buyers can replace their parts only partly or not at all."
+        },
+        {
+          "speaker": "M",
+          "text": "A casting for a pump or a motor is designed around one load case. Switch the material, the process or the foundry, and you usually face a redesign and a new approval."
+        },
+        {
+          "speaker": "F",
+          "text": "The foundry Procast in Nortorf says three D printed moulds can deliver first test parts in one to two weeks. The article gives no sample size for the survey, so read the three quarters as a signal, not a census."
+        },
+        {
+          "speaker": "M",
+          "text": "For machine builders, losing a foundry is an engineering project, not a purchasing task. Put castings on your single source list, with requalification lead times next to the delivery lead times."
+        },
+        {
+          "speaker": "F",
+          "text": "On A I, Logistics Viewpoints argues that a successful demo only proves something is technically possible. Running it in production takes an operating model, reliable data, measurable economics and a funded service life cycle."
+        },
+        {
+          "speaker": "M",
+          "text": "Before your next planning A I pilot starts, name who will own and pay for the model in year two. Without that, the pilot is a demo."
+        },
+        {
+          "speaker": "F",
+          "text": "In the U S, food maker Campbell's says transport costs in its fiscal first quarter rose by more than the double-digit increase it had expected. Finance chief Todd Cunfer blamed a shortage of truck drivers."
+        },
+        {
+          "speaker": "M",
+          "text": "If a large shipper's freight budget broke in one quarter, the twenty twenty-seven freight assumptions in your landed cost and network models deserve a fresh check."
+        },
+        {
+          "speaker": "F",
+          "text": "On the freight desk, the Rhine at Kaub dropped over the weekend to a hundred and fifty-one centimetres, still far above what barges need. And strong Chinese exports point to a shipping rush before Chinese New Year on the sixth of February, with east-west rates already under pressure."
+        }
+      ]
+    },
+    {
+      "id": "quick_hits",
+      "type": "speech",
+      "items": [
+        "2026-12-21-04",
+        "2026-12-21-06"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "Logistics Viewpoints also argues that integrated business planning, I B P, has a decision problem more than a planning problem. A quick test, count the decisions logged with an owner and a date at your last executive review."
+        },
+        {
+          "speaker": "F",
+          "text": "And beauty company Mary Kay has named Deanna Fell, a research and development veteran, chief supply chain officer, over manufacturing, procurement, planning and logistics. That ties product design to supply choices, where much of a range's cost is fixed."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-12-21-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Monday, thanks for starting the week with us."
+        },
+        {
+          "speaker": "M",
+          "text": "We're back tomorrow morning with the next briefing."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "Single Source Risk: Quake at Turkish Supplier Hits CSG",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "One earthquake at one Turkish supplier just cut a defence group's revenue."
+      },
+      {
+        "speaker": "M",
+        "text": "Czechoslovak Group now expects twenty twenty-six revenue below its guidance of seven point four to seven point six billion euros, with a downside case of six point eight billion."
+      },
+      {
+        "speaker": "F",
+        "text": "About seventy percent of that shortfall traces back to one supplier in Turkey, whose plant was halted by an earthquake."
+      },
+      {
+        "speaker": "M",
+        "text": "The rest comes from capacity limits across the explosives supply chain. The company says demand and the backlog are unaffected, and the deliveries slip into twenty twenty-seven."
+      },
+      {
+        "speaker": "F",
+        "text": "For planners, a backlog doesn't ship without its inputs. If one critical supplier carries your plan, qualify a second source or size the buffer for months, not weeks."
+      },
+      {
+        "speaker": "M",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "Single-source risk: an earthquake at one Turkish supplier will push Czechoslovak Group's 2026 revenue below its EUR 7.4-7.6bn guidance, with a downside case of EUR 6.8bn. About 70% of the gap traces to that one plant, so planners should qualify second sources or buffer for months. Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "procurement",
+      "supplierrisk",
+      "defence"
+    ]
+  },
+  "linkedin": {
+    "page_post": "One earthquake at one Turkish supplier cut a defence group's 2026 revenue by up to EUR 800m.\n\nCzechoslovak Group (CSG) said on 18 December that 2026 revenue will miss its EUR 7.4-7.6bn guidance, with a downside case of EUR 6.8bn. About 70% of the shortfall comes from one supplier in Turkey whose plant an earthquake halted. CSG expects the delayed deliveries to ship in 2027.\n\nA backlog doesn't ship without its inputs. If one critical chemicals or energetics supplier carries your plan, qualify a second source or size the buffer for months, not weeks.\n\nAlso on today's desk:\nIW Consult finds about three quarters of German castings buyers can barely replace their parts.\nRheinmetall gets a call-off of over EUR 1bn as German shell capacity grows.\n\nWhich single-source part in your plan would take months, not weeks, to requalify?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #supplierrisk #procurement",
+    "tags": [
+      "CSG",
+      "IW Consult",
+      "Rheinmetall"
+    ]
+  },
+  "show_notes": {
+    "summary": "Supplier risk: an earthquake at one Turkish supplier pushes Czechoslovak Group's 2026 revenue below guidance. Also: Germany's munitions ramp-up at Rheinmetall, an IW Consult survey on hard-to-replace castings, why AI pilots stall before production, Campbell's freight costs, the decision gap in IBP, Mary Kay's new supply chain chief and the freight desk.",
+    "sources": [
+      {
+        "title": "CSG via GlobeNewswire: Update on 2026 guidance following supply chain disruption",
+        "url": "https://www.globenewswire.com/news-release/2026/12/18/3424265/0/en/update-on-2026-guidance-following-supply-chain-disruption.html"
+      },
+      {
+        "title": "produktion.de: Munitionshersteller in Deutschland, wer produziert und welche Risiken bleiben",
+        "url": "https://www.produktion.de/ruestung-aerospace/munitionshersteller-in-deutschland-wer-produziert-und-welche-risiken-bleiben/2785369"
+      },
+      {
+        "title": "produktion.de: Gussteile, warum die Versorgung schwieriger wird",
+        "url": "https://www.produktion.de/technik/gussteile-warum-die-versorgung-schwieriger-wird/2785463"
+      },
+      {
+        "title": "Logistics Viewpoints: Why supply chain AI pilots struggle to become production systems",
+        "url": "https://logisticsviewpoints.com/2026/12/19/why-supply-chain-ai-pilots-struggle-to-become-production-systems/"
+      },
+      {
+        "title": "Supply Chain Dive: Campbell's freight costs pushed higher by truck driver shortage",
+        "url": "https://www.supplychaindive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886112/"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "The Loadstar: Fears a pre-CNY shipping rush could increase port congestion",
+        "url": "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/"
+      },
+      {
+        "title": "Logistics Viewpoints: Integrated business planning has a decision-making problem, not a planning problem",
+        "url": "https://logisticsviewpoints.com/2026/12/20/integrated-business-planning-has-a-decision-making-problem-not-a-planning-problem/"
+      },
+      {
+        "title": "Supply Chain Dive: Mary Kay taps R&D vet to serve as chief supply chain officer",
+        "url": "https://www.supplychaindive.com/news/mary-kay-taps-rd-vet-to-serve-as-chief-supply-chain-officer/886192/"
+      }
+    ]
+  }
+}

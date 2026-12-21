@@ -1,0 +1,125 @@
+{
+  "stem": "2026-12-21",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Supplier risk",
+        "title": "One quake at one supplier cuts a year's revenue"
+      }
+    },
+    {
+      "line": 1,
+      "template": "headline",
+      "props": {
+        "kicker": "Czechoslovak Group",
+        "title": "2026 revenue to miss guidance"
+      }
+    },
+    {
+      "line": 1,
+      "at": "seven point four",
+      "template": "bars",
+      "props": {
+        "title": "2026 revenue, billion euros",
+        "decimals": 1,
+        "items": [
+          {
+            "label": "Guidance, low",
+            "value": 7.4
+          },
+          {
+            "label": "Guidance, high",
+            "value": 7.6
+          },
+          {
+            "label": "Downside case",
+            "value": 6.8,
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "line": 1,
+      "at": "six point eight billion",
+      "template": "stat",
+      "props": {
+        "kicker": "Downside case",
+        "value": 6.8,
+        "decimals": 1,
+        "label": "billion euros of 2026 revenue",
+        "source": "CSG"
+      }
+    },
+    {
+      "line": 2,
+      "template": "stat",
+      "props": {
+        "kicker": "One supplier in Turkey",
+        "value": 70,
+        "suffix": "%",
+        "label": "of the shortfall",
+        "source": "CSG"
+      }
+    },
+    {
+      "line": 2,
+      "at": "halted by an earthquake",
+      "template": "headline",
+      "props": {
+        "kicker": "Force majeure",
+        "title": "Notice received 8 December",
+        "detail": "An earthquake halted the supplier's plant"
+      }
+    },
+    {
+      "line": 3,
+      "template": "list",
+      "props": {
+        "title": "The rest of the picture",
+        "items": [
+          {
+            "label": "Explosives capacity",
+            "say": "capacity limits"
+          },
+          {
+            "label": "Backlog unaffected",
+            "say": "demand and the backlog are unaffected"
+          },
+          {
+            "label": "Deliveries in 2027",
+            "say": "twenty twenty-seven"
+          }
+        ]
+      }
+    },
+    {
+      "line": 4,
+      "template": "headline",
+      "props": {
+        "kicker": "For planners",
+        "title": "A backlog doesn't ship without its inputs"
+      }
+    },
+    {
+      "line": 4,
+      "at": "qualify a second source",
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Qualify a second source, or buffer for months, not weeks"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
