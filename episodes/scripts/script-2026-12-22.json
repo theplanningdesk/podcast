@@ -1,0 +1,314 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "AI Demand Forecasting: Chipotle Cooks to Need",
+  "week": "2026-W52",
+  "run_date": "2026-12-22",
+  "brief_file": "news-brief-daily-2026-12-22.md",
+  "target_runtime_sec": 270,
+  "word_count": 779,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-12-22-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Chipotle now lets an A I model tell every kitchen in its U S restaurants how much to prep, and it got there ahead of plan."
+        },
+        {
+          "speaker": "M",
+          "text": "The forecast only counts because someone cooks to it. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-12-22-01",
+        "2026-12-22-02",
+        "2026-12-22-06"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, it's Tuesday the twenty-second of December, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "On the desk this morning, Chipotle puts A I forecasts in every U S kitchen, Boliden buys a mine's copper before the mine exists, and strong orders still leave PVA TePla short of its profit target."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2026-12-22-01"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "Chipotle has rolled out an A I tool called Cook to Needs across its U S restaurants. It forecasts how much of each ingredient every kitchen should prep."
+        },
+        {
+          "speaker": "F",
+          "text": "That's early, since the full rollout was first planned for twenty twenty-seven and Chipotle pulled it into this year."
+        },
+        {
+          "speaker": "M",
+          "text": "The model works from three inputs, historical sales, catering orders and the restaurant's sales so far that day. That's demand sensing at the last metre, with the forecast feeding straight into the prep list."
+        },
+        {
+          "speaker": "F",
+          "text": "What did it deliver? Restaurants that used it heavily reported higher guest satisfaction, fewer complaints and fewer refunds than those that seldom used it."
+        },
+        {
+          "speaker": "M",
+          "text": "Chipotle gave no figures for waste or forecast accuracy, so read that as a direction, not a result."
+        },
+        {
+          "speaker": "F",
+          "text": "The company also created a new role, vice president of A I and architecture. It went to Graham Ganssle, who was head of A I at Wayfair."
+        },
+        {
+          "speaker": "M",
+          "text": "For planners, the test is simple. A forecast is only worth something when it turns straight into a decision someone acts on, here an hourly prep call in the kitchen. If your A I pilot ends in a dashboard nobody acts on, it hasn't passed that test."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2026-12-22-02",
+        "2026-12-22-06",
+        "2026-12-22-04",
+        "2026-12-22-03",
+        "2026-12-22-F1",
+        "2026-12-22-F2",
+        "2026-12-22-F3"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Over in Sweden, Dagens Industri reports that Boliden has agreed to buy all the copper from the planned Viscaria mine near Kiruna, for the mine's first eight years of production."
+        },
+        {
+          "speaker": "M",
+          "text": "The mine doesn't produce yet, and Viscaria still has to secure the financing to get there. The report gives no volumes or prices."
+        },
+        {
+          "speaker": "F",
+          "text": "That makes this sourcing design more than purchasing. Boliden locks in smelter feed years ahead, but its concentrate plan now carries a start-date risk, and that risk needs a buffer."
+        },
+        {
+          "speaker": "M",
+          "text": "In Germany, chip equipment maker PVA TePla said late on Monday that its core profit for twenty twenty-six will miss its forecast, even though orders ran well above market expectations."
+        },
+        {
+          "speaker": "F",
+          "text": "The company blames delays in recognising revenue and higher overheads. Back in August it had already steered to the lower half of its range, after first-half orders rose eighty percent."
+        },
+        {
+          "speaker": "M",
+          "text": "Orders up and profit down is what a delivery backlog looks like from the inside. For a machine builder like this, the constraint to plan around is capacity and acceptance testing, not demand."
+        },
+        {
+          "speaker": "F",
+          "text": "Back to the Nordics. Ingka Group, the largest IKEA retailer, has finished a four-month cybersecurity pilot with ten suppliers and five security partners, aimed at smaller suppliers."
+        },
+        {
+          "speaker": "M",
+          "text": "Next year it wants more suppliers in, simpler onboarding and self-service tools. No results from the pilot were published."
+        },
+        {
+          "speaker": "F",
+          "text": "A supplier locked out of its own systems is a capacity outage. So cyber readiness belongs in the risk tiering that sets your safety stock and your second sources."
+        },
+        {
+          "speaker": "M",
+          "text": "And some planning reading for the holidays. Supply Chain Management Review names six supply chain shifts for twenty twenty-seven, across sourcing, planning, working capital, automation, freight and supplier risk."
+        },
+        {
+          "speaker": "F",
+          "text": "Its argument is that A I makes insight cheap, so companies will be judged on execution and measurable financial results. That puts the weight on the step that turns a plan into a committed decision, with an owner and a cash number."
+        },
+        {
+          "speaker": "M",
+          "text": "On the freight desk, attacks in and around the Strait of Hormuz hit a record, at least thirteen vessels according to U K Maritime Trade Operations. Freightos expects ocean rates to ease next year as new ships arrive, and the Rhine is still well above what full barges need."
+        }
+      ]
+    },
+    {
+      "id": "quick_hits",
+      "type": "speech",
+      "items": [
+        "2026-12-22-05",
+        "2026-12-22-07"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "In Germany, seed company K W S says Russia's suspension of import quotas for sugar beet seed hits its business and its forecasts, and it now expects possible one-off costs from cost cuts. When one government can close a market by quota, the plan for that market needs an exit agreed in advance."
+        },
+        {
+          "speaker": "M",
+          "text": "And the U S Senate has passed a bill that would make companies verify that chips shipped abroad weren't diverted. Electronics buyers should expect longer release lead times once rules follow."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-12-22-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Tuesday, two days before Christmas."
+        },
+        {
+          "speaker": "M",
+          "text": "We're back tomorrow morning with the next briefing."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "Chipotle Rolls Out AI Prep Forecasts to Every US Kitchen",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "Chipotle now lets A I set the prep in every kitchen."
+      },
+      {
+        "speaker": "M",
+        "text": "The tool is called Cook to Needs. It forecasts how much of each ingredient every U S restaurant should prep, and the rollout, first planned for twenty twenty-seven, came early."
+      },
+      {
+        "speaker": "F",
+        "text": "It works from historical sales, catering orders and the restaurant's sales so far that same day."
+      },
+      {
+        "speaker": "M",
+        "text": "Restaurants that used it heavily reported happier guests, fewer complaints and fewer refunds. Chipotle gave no numbers on waste or accuracy."
+      },
+      {
+        "speaker": "F",
+        "text": "Chipotle also created a vice president of A I role, filled by Graham Ganssle, who led A I at Wayfair."
+      },
+      {
+        "speaker": "M",
+        "text": "For planners, the lesson is the hand-off. A forecast only pays when it turns straight into a decision someone acts on, every hour of the day."
+      },
+      {
+        "speaker": "F",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "Chipotle has rolled out Cook to Needs, an AI ingredient forecast, to all its US restaurants, ahead of a rollout first planned for 2027. Heavy users reported fewer complaints and refunds, though Chipotle gave no waste or accuracy figures. Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "demandplanning",
+      "ai",
+      "forecasting"
+    ]
+  },
+  "linkedin": {
+    "page_post": "Chipotle's AI now sets ingredient prep in every US kitchen, and it only works because cooks act on it.\n\nChipotle has rolled out Cook to Needs, a tool that forecasts how much of each ingredient every US restaurant should prep, from historical sales, catering orders and same-day sales. The rollout was first planned for 2027. According to the company, restaurants that used it heavily saw fewer complaints and refunds; it gave no waste or accuracy figures.\n\nFor planners, that's the test for any AI pilot: does the forecast turn straight into a decision someone makes, hour by hour?\n\nAlso on today's desk:\nBoliden agrees to buy all of Viscaria's copper for the mine's first eight years, before the mine is financed.\nPVA TePla will miss its 2026 profit forecast even as orders run well above expectations.\n\nWhich forecast in your plan turns directly into a decision, and who acts on it?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #demandplanning #ai",
+    "tags": [
+      "Chipotle",
+      "Boliden",
+      "PVA TePla"
+    ]
+  },
+  "show_notes": {
+    "summary": "AI demand forecasting: Chipotle rolls out its Cook to Needs prep forecast to every US kitchen and names a VP of AI. Also: Boliden's eight-year offtake for Viscaria copper, PVA TePla's profit miss despite strong orders, IKEA's supplier cyber pilot, SCMR's six shifts for 2027, KWS and Russia's seed quota, a US chip export bill and the freight desk.",
+    "sources": [
+      {
+        "title": "CIO Dive: Chipotle appoints AI executive, rolls out forecast tool",
+        "url": "https://www.ciodive.com/news/chipotle-appoints-AI-executive-forecast-tool/885916/"
+      },
+      {
+        "title": "Supply Chain Dive: Chipotle deploys AI forecast tool, creates AI exec role",
+        "url": "https://www.supplychaindive.com/news/chipotle-deploys-ai-forecast-tool-creates-ai-exec-role/877358/"
+      },
+      {
+        "title": "Dagens Industri: Boliden ska köpa koppar av Viscaria",
+        "url": "https://www.di.se/live/boliden-ska-kopa-koppar-av-viscaria/"
+      },
+      {
+        "title": "PVA TePla ad hoc via finanznachrichten: EBITDA forecast for 2026 to be missed, order intake well above expectations",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70444049-eqs-adhoc-pva-tepla-ag-pva-tepla-erwartet-unterschreitung-der-ebitda-prognose-fuer-2026-auftragseingang-deutlich-ueber-markterwartungen-022.htm"
+      },
+      {
+        "title": "goldesel.de: PVA TePla trims 2026 earnings outlook, order intake rises",
+        "url": "https://goldesel.de/aktien/news/pva-tepla-dampft-2026-ergebnis-ebitda-in-unterer-bandbreite-erwartet-auftragseingang-steigt-deutlich"
+      },
+      {
+        "title": "SCM.dk: IKEA vil styrke cybersikkerheden på tværs af forsyningskæden",
+        "url": "https://www.scm.dk/ikea-vil-styrke-cybersikkerheden-pa-tvaers-af-forsyningskaeden"
+      },
+      {
+        "title": "Retail Technology Innovation Hub: IKEA wraps pilot as retailer looks to boost global supplier cyber resilience",
+        "url": "https://retailtechinnovationhub.com/home/2026/12/17/ikea-wraps-pilot-as-retailer-looks-to-boost-global-supplier-cyber-resilience"
+      },
+      {
+        "title": "SCMR: Supply chain trends for 2027, execution",
+        "url": "https://www.scmr.com/article/supply-chain-trends-2027-execution"
+      },
+      {
+        "title": "SupplyChainBrain: Strait of Hormuz shipping attacks hit record highs",
+        "url": "https://www.supplychainbrain.com/general-scm/supply-chains-in-crisis/article/16582566/strait-of-hormuz-shipping-attacks-hit-record-highs"
+      },
+      {
+        "title": "FreightWaves: Freightos 2027 forecast, ocean rates likely to ease as overcapacity looms",
+        "url": "https://www.freightwaves.com/news/freightos-2027-forecast-ocean-rates-likely-to-ease-as-overcapacity-looms-air-cargo-holds-steady"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "KWS Saat ad hoc via finanznachrichten: effects of suspended import quotas on business and forecasts",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70437102-eqs-adhoc-kws-saat-se-co-kgaa-kws-informiert-ueber-auswirkungen-auf-die-geschaeftsentwicklung-und-prognosen-nach-aussetzung-von-importquoten-fuer-zu-022.htm"
+      },
+      {
+        "title": "SupplyChainBrain: US Senate approves bill to tighten control of chip exports",
+        "url": "https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16582558/us-senate-approves-bill-to-tighten-control-of-chip-exports"
+      }
+    ]
+  }
+}

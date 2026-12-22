@@ -1,0 +1,119 @@
+{
+  "stem": "2026-12-22",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Chipotle, US",
+        "title": "AI now sets the prep in every Chipotle kitchen"
+      }
+    },
+    {
+      "line": 1,
+      "template": "headline",
+      "props": {
+        "kicker": "Cook to Needs",
+        "title": "A prep forecast for each ingredient",
+        "detail": "Rolled out across Chipotle's US restaurants"
+      }
+    },
+    {
+      "line": 1,
+      "at": "first planned for twenty twenty-seven",
+      "template": "stat",
+      "props": {
+        "kicker": "Rollout first planned for",
+        "value": 2027,
+        "label": "now live across US restaurants",
+        "source": "CIO Dive"
+      }
+    },
+    {
+      "line": 2,
+      "template": "list",
+      "props": {
+        "title": "What the model reads",
+        "items": [
+          {
+            "label": "Historical sales",
+            "say": "historical sales"
+          },
+          {
+            "label": "Catering orders",
+            "say": "catering orders"
+          },
+          {
+            "label": "Same-day sales",
+            "say": "that same day"
+          }
+        ]
+      }
+    },
+    {
+      "line": 3,
+      "template": "list",
+      "props": {
+        "title": "Heavy users reported",
+        "items": [
+          {
+            "label": "Happier guests",
+            "say": "happier guests"
+          },
+          {
+            "label": "Fewer complaints",
+            "say": "fewer complaints"
+          },
+          {
+            "label": "Fewer refunds",
+            "say": "fewer refunds"
+          }
+        ]
+      }
+    },
+    {
+      "line": 3,
+      "at": "no numbers on waste or accuracy",
+      "template": "headline",
+      "props": {
+        "kicker": "Not published",
+        "title": "No waste or accuracy figures yet"
+      }
+    },
+    {
+      "line": 4,
+      "template": "headline",
+      "props": {
+        "kicker": "New role",
+        "title": "A VP of AI, hired from Wayfair",
+        "detail": "Graham Ganssle, VP of AI and architecture"
+      }
+    },
+    {
+      "line": 5,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "A forecast only pays when someone acts on it"
+      }
+    },
+    {
+      "line": 5,
+      "at": "every hour of the day",
+      "template": "headline",
+      "props": {
+        "kicker": "The test",
+        "title": "Forecast to decision, hour by hour"
+      }
+    },
+    {
+      "line": 6,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
