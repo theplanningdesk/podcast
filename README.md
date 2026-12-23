@@ -1,6 +1,6 @@
 # The Planning Desk: engagement scorecard
 
-Updated 2026-12-22. Numbers refresh every morning; the full data is in the CSV files on this branch.
+Updated 2026-12-23. Numbers refresh every morning; the full data is in the CSV files on this branch.
 
 OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 
@@ -9,7 +9,7 @@ OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 | Channel | Metric | Now |
 |---|---|---|
 | instagram | followers | 6 |
-| instagram | posts | 55 |
+| instagram | posts | 56 |
 | newsletter | last email | Volvo Ghent deal with Geely, auto stock cuts and US chip fabs |
 | newsletter | last email clicks | 1 |
 | newsletter | last email deliveries | 2 |
@@ -18,11 +18,11 @@ OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 | newsletter | last email recipients | 2 |
 | newsletter | last email unsubscriptions | 0 |
 | newsletter | subscribers | 2 |
-| podcast | github mp3 fetches all episodes | 2277 |
-| podcast | op3 downloads all episodes | 111 |
+| podcast | github mp3 fetches all episodes | 2315 |
+| podcast | op3 downloads all episodes | 55 |
 | youtube | subscribers | 8 |
-| youtube | total views | 1135 |
-| youtube | videos | 73 |
+| youtube | total views | 1144 |
+| youtube | videos | 74 |
 | spotify (typed in 2026-10-30) | followers | 1 |
 | spotify (typed in 2026-10-30) | plays | 8 |
 | linkedin (typed in 2026-10-30) | followers | 3 |
@@ -37,19 +37,20 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 
 | Date | Format | Episode | Podcast 7d | Raw | YouTube | Short | IG |
 |---|---|---|---|---|---|---|---|
-| 2026-12-22 | daily | AI Demand Forecasting: Chipotle Cooks to Need |  | 12 |  | 1 | 3 |
-| 2026-12-21 | daily | Supplier Risk: One Earthquake Hits CSG's Year |  | 23 |  | 3 | 18 |
-| 2026-12-20 | weekly | Supply Chain News, Week 51: Volvo Geely Deal, Auto Inventory, US Chip Fabs |  | 35 | 2 |  |  |
-| 2026-12-19 | saturday | This Is Lean by Modig and Åhlström: Book Summary |  | 36 | 1 | 14 | 20 |
-| 2026-12-18 | daily | Chip Supply: TSMC's Texas Fab Moves to Orders |  | 34 |  | 22 | 3 |
-| 2026-12-17 | daily | Volkswagen Plants: Strikes Possible From January |  | 37 |  | 0 | 69 |
-| 2026-12-16 | daily | Volvo Ghent Plant: Geely Talks Confirmed |  | 33 |  | 6 | 6 |
-| 2026-12-15 | daily | Production Ramp-Up: Volvo's EX60 Line Keeps Stopping |  | 45 |  | 54 | 155 |
+| 2026-12-23 | daily | Production Planning: Stellantis Halts Rennes |  | 10 |  | 2 | 6 |
+| 2026-12-22 | daily | AI Demand Forecasting: Chipotle Cooks to Need |  | 20 |  | 1 | 5 |
+| 2026-12-21 | daily | Supplier Risk: One Earthquake Hits CSG's Year |  | 28 |  | 3 | 18 |
+| 2026-12-20 | weekly | Supply Chain News, Week 51: Volvo Geely Deal, Auto Inventory, US Chip Fabs |  | 36 | 2 |  |  |
+| 2026-12-19 | saturday | This Is Lean by Modig and Åhlström: Book Summary |  | 37 | 1 | 15 | 20 |
+| 2026-12-18 | daily | Chip Supply: TSMC's Texas Fab Moves to Orders |  | 35 |  | 22 | 3 |
+| 2026-12-17 | daily | Volkswagen Plants: Strikes Possible From January |  | 38 |  | 0 | 69 |
+| 2026-12-16 | daily | Volvo Ghent Plant: Geely Talks Confirmed |  | 34 |  | 6 | 6 |
+| 2026-12-15 | daily | Production Ramp-Up: Volvo's EX60 Line Keeps Stopping |  | 45 |  | 56 | 155 |
 | 2026-12-14 | daily | Battery Supply Chain: Talga's Luleå Plant in Doubt |  | 47 |  | 7 |  |
-| 2026-12-13 | weekly | Supply Chain News, Week 50: Mercedes Plants, Cyberattacks, Retail Destocking | 56 | 126 | 8 |  |  |
-| 2026-12-12 | saturday | Thinking, Fast and Slow by Kahneman: Book Summary |  | 51 | 1 | 6 | 23 |
-| 2026-12-11 | daily | Distribution Networks: PepsiCo Shelves the Merger |  | 48 |  | 10 | 5 |
-| 2026-12-10 | daily | Fossil-Free Steel: SSAB Luleå Timeline Under Review |  | 40 |  | 9 | 18 |
+| 2026-12-13 | weekly | Supply Chain News, Week 50: Mercedes Plants, Cyberattacks, Retail Destocking | 56 | 132 | 8 |  |  |
+| 2026-12-12 | saturday | Thinking, Fast and Slow by Kahneman: Book Summary |  | 53 | 1 | 6 | 23 |
+| 2026-12-11 | daily | Distribution Networks: PepsiCo Shelves the Merger |  | 49 |  | 10 | 5 |
+| 2026-12-10 | daily | Fossil-Free Steel: SSAB Luleå Timeline Under Review |  | 41 |  | 9 | 18 |
 | 2026-12-09 | daily | Manufacturing Footprint: Thule Closes Connecticut Plant |  | 42 |  | 19 | 6 |
 | 2026-12-08 | daily | Manufacturing Footprint: Mercedes Keeps All German Plants |  | 42 |  | 10 | 16 |
 | 2026-12-07 | daily | Network Design: J&J Snack Foods Fights Freight Costs |  | 44 |  | 8 | 11 |
@@ -101,12 +102,12 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 
 1. Supply Chain News, Week 50: Mercedes Plants, Cyberattacks, Retail Destocking (weekly, Sun): 56
 2. BMW Q3 Results: China Deliveries Drop a Quarter (daily, Thu): 24
-3. Supplier Risk: One Earthquake Hits CSG's Year (daily, Mon): 23
+3. Tue 27 Oct: Who Signs Off on AI (daily, Tue): 22
 
 ## Source status
 
 - buttondown: ok
-- carried: ok: 111 numbers kept from the previous run where today's lookup came back empty
+- carried: ok: 115 numbers kept from the previous run where today's lookup came back empty
 - github: ok
 - instagram: ok
 - op3: ok
