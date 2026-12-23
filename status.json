@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T03:12:42.120193+00:00",
+ "fetched_at": "2026-12-23T09:03:26.554439+00:00",
  "window_days": 8,
  "sources_ok": 75,
  "sources_total": 75,
@@ -11,7 +11,7 @@
    "method": "feed https://www.supplychainbrain.com/rss/articles",
    "items": 20,
    "error": null,
-   "raw_items": 47,
+   "raw_items": 48,
    "lane": "planning"
   },
   {
@@ -81,7 +81,7 @@
    "method": "feed https://scm.dk/feeds/articles",
    "items": 20,
    "error": null,
-   "raw_items": 28,
+   "raw_items": 26,
    "lane": "planning"
   },
   {
@@ -139,7 +139,7 @@
    "url": "https://www.nyteknik.se/",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 2,
+   "items": 1,
    "error": null,
    "raw_items": 40,
    "lane": "planning"
@@ -249,9 +249,9 @@
    "url": "https://idw-online.de/de/pressreleasesrss",
    "ok": true,
    "method": "feed https://idw-online.de/de/pressreleasesrss",
-   "items": 5,
+   "items": 4,
    "error": null,
-   "raw_items": 345,
+   "raw_items": 324,
    "lane": "management"
   },
   {
@@ -299,9 +299,9 @@
    "url": "https://industriemagazin.at/rss.xml",
    "ok": true,
    "method": "feed https://industriemagazin.at/rss.xml",
-   "items": 4,
+   "items": 3,
    "error": null,
-   "raw_items": 19,
+   "raw_items": 18,
    "lane": "management"
   },
   {
@@ -309,8 +309,8 @@
    "url": "https://www.placera.se/artiklar/rss.xml",
    "ok": true,
    "method": "feed https://www.placera.se/artiklar/rss.xml",
-   "items": 1,
-   "error": null,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
    "raw_items": 30,
    "lane": "management"
   },
@@ -319,9 +319,9 @@
    "url": "https://via.tt.se/rss/releases/latest?publisherId=2732851",
    "ok": true,
    "method": "feed https://via.tt.se/rss/releases/latest?publisherId=2732851",
-   "items": 3,
+   "items": 2,
    "error": null,
-   "raw_items": 3,
+   "raw_items": 2,
    "lane": "management"
   },
   {
@@ -509,9 +509,9 @@
    "url": "https://mfn.se/all/a/sca.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/sca.rss",
-   "items": 0,
-   "error": "no releases in the window (normal off-season)",
-   "raw_items": 0,
+   "items": 1,
+   "error": null,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -539,9 +539,9 @@
    "url": "https://mfn.se/all/a/thule-group.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/thule-group.rss",
-   "items": 1,
-   "error": null,
-   "raw_items": 2,
+   "items": 0,
+   "error": "no releases in the window (normal off-season)",
+   "raw_items": 0,
    "lane": "companies"
   },
   {
@@ -611,7 +611,7 @@
    "method": "feed https://mfn.se/all/a/stora-enso.rss",
    "items": 7,
    "error": null,
-   "raw_items": 16,
+   "raw_items": 14,
    "lane": "companies"
   },
   {
@@ -621,7 +621,7 @@
    "method": "feed https://mfn.se/all/a/orkla.rss",
    "items": 1,
    "error": null,
-   "raw_items": 4,
+   "raw_items": 5,
    "lane": "companies"
   },
   {
