@@ -1,0 +1,129 @@
+{
+  "stem": "2026-12-23",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Stellantis, France",
+        "title": "A French car plant shut for all of February"
+      }
+    },
+    {
+      "line": 1,
+      "template": "route",
+      "props": {
+        "kicker": "Western France",
+        "title": "Rennes plant",
+        "points": [
+          {
+            "name": "Rennes",
+            "lat": 48.11,
+            "lon": -1.68,
+            "alert": true
+          },
+          {
+            "name": "Sochaux",
+            "lat": 47.51,
+            "lon": 6.83,
+            "muted": true
+          }
+        ],
+        "pad": 4
+      }
+    },
+    {
+      "line": 1,
+      "at": "about two thousand people",
+      "template": "stat",
+      "props": {
+        "kicker": "Rennes, Citroën C5 Aircross",
+        "value": 2000,
+        "label": "people work at the plant",
+        "source": "Ny Teknik"
+      }
+    },
+    {
+      "line": 1,
+      "at": "two weeks in January",
+      "template": "headline",
+      "props": {
+        "kicker": "Rennes",
+        "title": "Two weeks in January, then all of February"
+      }
+    },
+    {
+      "line": 2,
+      "template": "list",
+      "props": {
+        "title": "Why",
+        "items": [
+          {
+            "label": "Weak demand",
+            "say": "weak demand"
+          },
+          {
+            "label": "High inventories",
+            "say": "high inventories"
+          }
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "at": "too many built cars",
+      "template": "headline",
+      "props": {
+        "kicker": "The problem",
+        "title": "Too many built cars, not enough buyers"
+      }
+    },
+    {
+      "line": 3,
+      "template": "stat",
+      "props": {
+        "kicker": "Sochaux, France",
+        "value": 7.5,
+        "label": "more days without production",
+        "source": "Ny Teknik"
+      }
+    },
+    {
+      "line": 3,
+      "at": "nine North American plants",
+      "template": "stat",
+      "props": {
+        "kicker": "North America, early 2027",
+        "value": 9,
+        "label": "plants to be idled",
+        "source": "Ny Teknik"
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For suppliers",
+        "text": "Rebuild Q1 call-off assumptions now"
+      }
+    },
+    {
+      "line": 4,
+      "at": "warn your own sub-suppliers early",
+      "template": "headline",
+      "props": {
+        "kicker": "Tier two",
+        "title": "Warn your sub-suppliers early"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}

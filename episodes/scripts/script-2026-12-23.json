@@ -1,0 +1,331 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "Production Planning: Stellantis Halts Rennes",
+  "week": "2026-W52",
+  "run_date": "2026-12-23",
+  "brief_file": "news-brief-daily-2026-12-23.md",
+  "target_runtime_sec": 300,
+  "word_count": 886,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-12-23-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Stellantis is parking a French car plant with two thousand workers for the whole of February, because the cars it already built aren't selling."
+        },
+        {
+          "speaker": "M",
+          "text": "When the stock piles up, the production plan pays for it. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-12-23-01",
+        "2026-12-23-02",
+        "2026-12-23-04"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, it's Wednesday the twenty-third of December, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "On the desk this morning, Stellantis halts Rennes to work down its stock, SAP moves to buy the planning start-up Pigment, and a warning about A I agents that follow stale rules."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2026-12-23-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Stellantis will stop production at its Rennes plant in western France for all of February. That comes on top of two weeks of closure there in January."
+        },
+        {
+          "speaker": "M",
+          "text": "Rennes builds the Citroën C5 Aircross and employs about two thousand people, and the company points to weak demand and high inventories."
+        },
+        {
+          "speaker": "F",
+          "text": "Rennes isn't the only French site affected. The Sochaux plant loses another seven and a half days of production in February, after halts already announced at other French sites."
+        },
+        {
+          "speaker": "M",
+          "text": "And it comes a week after Stellantis said it would idle nine North American plants in early twenty twenty-seven, for the same reason."
+        },
+        {
+          "speaker": "F",
+          "text": "Ny Teknik reported the French decision. Two continents, same message, there are too many finished cars and the plants are the lever."
+        },
+        {
+          "speaker": "M",
+          "text": "The plants are the part everyone sees. The harder part sits one and two tiers down, with every supplier whose schedule was built on those volumes."
+        },
+        {
+          "speaker": "F",
+          "text": "For a tier-one supplier, the January and February call-offs on the books are already out of date."
+        },
+        {
+          "speaker": "M",
+          "text": "So rebuild the first-quarter call-off assumptions now, before the releases dry up. Check raw material orders and finished stock for those platforms, and talk to your own sub-suppliers early, because they'll be cutting too."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2026-12-23-02",
+        "2026-12-23-04",
+        "2026-12-23-05",
+        "2026-12-23-06",
+        "2026-12-23-07",
+        "2026-12-23-F1",
+        "2026-12-23-F2",
+        "2026-12-23-F3"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "In the planning software market, SAP has entered exclusive talks to buy Pigment, the Paris-based business planning company founded in twenty nineteen."
+        },
+        {
+          "speaker": "M",
+          "text": "SAP didn't disclose the terms. CNBC reported a price of about three billion dollars, citing an unnamed source, which would make it SAP's largest deal since Qualtrics in twenty eighteen."
+        },
+        {
+          "speaker": "F",
+          "text": "Closing is expected in the first half of twenty twenty-seven. SAP says it wants to join Pigment's planning engine with its own operational data, as part of what it calls the autonomous enterprise."
+        },
+        {
+          "speaker": "M",
+          "text": "For buyers, the planning layer and the E R P are moving back together. If you're choosing an integrated business planning tool next year, ask how it will sit next to an SAP that owns its own A I planner."
+        },
+        {
+          "speaker": "F",
+          "text": "Erik, the A I desk is yours, and it's a warning."
+        },
+        {
+          "speaker": "M",
+          "text": "Supply Chain Management Review argues that A I agents following outdated business rules end up confidently wrong. As companies hand agents more decision authority, stale rules can undermine even well-built governance."
+        },
+        {
+          "speaker": "F",
+          "text": "So checking those rules has to become a standing management task. The article gives no figures or company cases, so take it as a warning, not a finding."
+        },
+        {
+          "speaker": "M",
+          "text": "Before an agent releases a single order, someone has to own the parameters it obeys, the lot sizes, the safety stock rules and the sourcing priorities, and recheck them on a calendar."
+        },
+        {
+          "speaker": "F",
+          "text": "In Sweden, a new Dun & Bradstreet analysis finds one thousand seven hundred and fifty-four bankruptcies among limited companies that look fraud-related, from June twenty twenty-four to September this year."
+        },
+        {
+          "speaker": "M",
+          "text": "Construction and transport stand out, with a share of suspected fraud bankruptcies roughly forty to fifty percent above the average, according to SC Effect's summary."
+        },
+        {
+          "speaker": "F",
+          "text": "A haulier that vanishes overnight is a capacity gap. So onboarding and risk tiering for Swedish transport and construction partners needs more than a credit score."
+        },
+        {
+          "speaker": "M",
+          "text": "Also in Sweden, SKF has completed the purchase of Luberr, an Indian maker of automatic lubrication systems. SKF says it adds customers in original equipment and aftermarket segments, and it gave no price."
+        },
+        {
+          "speaker": "F",
+          "text": "That gives SKF production inside India rather than serving it from Europe. In an aftermarket business availability is the product, so shorter lead times count."
+        },
+        {
+          "speaker": "M",
+          "text": "In Washington, the House passed the chip export bill three hundred and thirty-one votes to none, a day after the Senate, and it now goes to President Trump to sign."
+        },
+        {
+          "speaker": "F",
+          "text": "China and the E U have both threatened to retaliate, SupplyChainBrain reports, and there's no effective date yet. Electronics-heavy manufacturers should put chip allocation on the twenty twenty-seven risk register now."
+        },
+        {
+          "speaker": "M",
+          "text": "On the freight desk, Maersk has set a Rhine low-water surcharge tied to the Kaub gauge, from sixty euros up to one thousand four hundred euros per forty-foot box, though Kaub still sits above the first step. The Port of Los Angeles had its busiest November on record, and U S truckload tender rejections are hitting new highs."
+        }
+      ]
+    },
+    {
+      "id": "quick_hits",
+      "type": "speech",
+      "items": [
+        "2026-12-23-03",
+        "2026-12-23-E1"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "GE Aerospace plans to spend nearly three hundred and fifty million dollars on a new military engine plant in southwest Ohio, with about two hundred and fifty jobs. Defence demand now pays for its own greenfield capacity, the same footprint question European defence suppliers face."
+        },
+        {
+          "speaker": "M",
+          "text": "And at the turn of the year, the E U tariff's commodity codes change and Indonesia loses its preferences. Update master data and landed-cost models before the first January orders go out."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-12-23-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Wednesday, the day before Christmas Eve."
+        },
+        {
+          "speaker": "M",
+          "text": "We're back tomorrow morning with the next briefing."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "Stellantis Halts French Car Plant for February Over Stock",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "Stellantis is shutting a French car plant for all of February."
+      },
+      {
+        "speaker": "M",
+        "text": "The Rennes plant builds the Citroën C5 Aircross and employs about two thousand people. It also closes for two weeks in January."
+      },
+      {
+        "speaker": "F",
+        "text": "The reason is weak demand and high inventories. There are too many built cars and not enough buyers."
+      },
+      {
+        "speaker": "M",
+        "text": "Sochaux loses another seven and a half days of production in February, and last week Stellantis said it would idle nine North American plants early next year."
+      },
+      {
+        "speaker": "F",
+        "text": "For suppliers, the plan just changed. Rebuild your first-quarter call-off assumptions now, before the releases dry up, and warn your own sub-suppliers early."
+      },
+      {
+        "speaker": "M",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "Stellantis will halt its Rennes plant in France, which employs about 2,000 people, for all of February after two weeks off in January, citing weak demand and high inventories. Sochaux loses 7.5 more days, and nine North American plants are to be idled in early 2027. Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "productionplanning",
+      "inventory",
+      "automotive"
+    ]
+  },
+  "linkedin": {
+    "page_post": "Stellantis is idling a 2,000-worker French plant for all of February, and every supplier's Q1 plan moves with it.\n\nStellantis will stop its Rennes plant for all of February, after two weeks off in January, citing weak demand and high inventories, Ny Teknik reports. Sochaux loses another 7.5 days, and nine North American plants are to be idled in early 2027.\n\nFor tier-one and tier-two planners, the January and February call-offs on the books are already stale. Rebuild Q1 call-off assumptions and raw material orders now, before the releases dry up.\n\nAlso on today's desk:\nSCMR warns that AI agents following outdated business rules end up confidently wrong.\nDun & Bradstreet counts 1,754 suspected fraud bankruptcies in Sweden, with transport and construction worst.\n\nHow many weeks before the call-offs drop do you spot a customer's production cut?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #productionplanning #inventory",
+    "tags": [
+      "Stellantis",
+      "SCMR",
+      "Dun & Bradstreet"
+    ]
+  },
+  "show_notes": {
+    "summary": "Production planning: Stellantis halts its Rennes plant in France for all of February to work down high car inventories. Also: SAP's move to buy Pigment, SCMR on AI agents and stale business rules, suspected fraud bankruptcies in Sweden, SKF buys in India, the US chip export bill, GE Aerospace in Ohio, EU customs changes at New Year and the freight desk.",
+    "sources": [
+      {
+        "title": "Ny Teknik: Stellantis stoppar produktionen i franska fabriker i två månader",
+        "url": "https://www.nyteknik.se/fordon/stellantis-stoppar-produktionen-i-franska-fabriker-i-tva-manader/4525685"
+      },
+      {
+        "title": "SiliconANGLE: SAP to acquire autonomous business planning startup Pigment",
+        "url": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/"
+      },
+      {
+        "title": "SAP News: SAP to acquire Pigment",
+        "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+      },
+      {
+        "title": "SCMR: Supply chain AI governance and outdated business rules",
+        "url": "https://www.scmr.com/article/supply-chain-ai-governance-outdated-business-rules"
+      },
+      {
+        "title": "SC Effect: Dun & Bradstreet, suspected fraud bankruptcies, construction and transport stand out",
+        "url": "https://sceffect.se/en/dun-bradstreet-1-800-misstankta-bedragerikonkurser-bygg-och-transport-sticker-ut/"
+      },
+      {
+        "title": "SKF via MFN: SKF strengthens its lubrication business through acquisition in India",
+        "url": "https://mfn.se/cis/a/skf/skf-strengthens-its-lubrication-business-through-acquisition-in-india-43a58b1f"
+      },
+      {
+        "title": "Manufacturing Dive: Congress passes bill tightening chip export controls",
+        "url": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/"
+      },
+      {
+        "title": "SupplyChainBrain: China and EU threaten retaliation over US chip export controls",
+        "url": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582703/china-and-eu-threaten-retaliation-over-us-chip-export-controls"
+      },
+      {
+        "title": "The Loadstar: Concern grows that low water on the Rhine is making barges unviable",
+        "url": "https://theloadstar.com/concern-grows-that-low-water-on-the-rhine-is-making-barges-unviable/"
+      },
+      {
+        "title": "DC Velocity: Port of Los Angeles logs busiest November in its history",
+        "url": "https://www.dcvelocity.com/transportation/maritime-ocean/ports/port-of-los-angeles-logs-busiest-november-in-its-history"
+      },
+      {
+        "title": "FreightWaves: Why tender rejections are hitting new highs right now",
+        "url": "https://www.freightwaves.com/news/why-tender-rejections-are-hitting-new-highs-right-now"
+      },
+      {
+        "title": "DC Velocity: GE Aerospace to build 350 million dollar engine factory in Ohio",
+        "url": "https://www.dcvelocity.com/logistics/manufacturing/ge-aerospace-to-build-350-million-engine-factory-in-ohio"
+      },
+      {
+        "title": "Dagens Logistik: Nya tullregler vid årsskiftet",
+        "url": "https://dagenslogistik.se/nya-tullregler-vid-arsskiftet/"
+      }
+    ]
+  }
+}
