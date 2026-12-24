@@ -1,0 +1,297 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "Production Scheduling: AI Agents Beat the Benchmarks",
+  "week": "2026-W52",
+  "run_date": "2026-12-24",
+  "brief_file": "news-brief-daily-2026-12-24.md",
+  "target_runtime_sec": 260,
+  "word_count": 786,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-12-24-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "A I agents found better schedules for seventy of a hundred and fifty long-open factory scheduling benchmarks, and a checker verified every one."
+        },
+        {
+          "speaker": "M",
+          "text": "The search gets the headline, the checking is the part to copy. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-12-24-01",
+        "2026-12-24-02",
+        "2026-12-24-06"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, it's Thursday the twenty-fourth of December, Christmas Eve, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "On a quiet Christmas Eve desk, A I agents that improve job shop schedules, a steel contract with four billion dollars of plant investment written in, and a firm end date for the U S and China trade truce."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2026-12-24-01"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "A new preprint on arXiv presents SchedAgent, a workflow where large language model agents write and run programs to hunt for better production schedules."
+        },
+        {
+          "speaker": "F",
+          "text": "A preprint hasn't been peer reviewed yet, so treat the results as the authors' claims for now."
+        },
+        {
+          "speaker": "M",
+          "text": "The test set was a hundred and fifty job shop and flexible job shop benchmarks that had stayed open. According to the abstract, the agents found seventy strictly better schedules and twenty-five stronger lower bounds, and closed ten flexible job shop instances."
+        },
+        {
+          "speaker": "F",
+          "text": "A lower bound tells you the best a schedule could possibly do, so a tighter bound shows how close you already are to the limit."
+        },
+        {
+          "speaker": "M",
+          "text": "The design is what caught our eye. People set the objective and the compute budget, the agents search, and every run is logged with its outcome and the choices it held fixed."
+        },
+        {
+          "speaker": "F",
+          "text": "Then an independent certification layer checks each schedule and each proof before anything is accepted, so nothing goes through on the agent's word."
+        },
+        {
+          "speaker": "M",
+          "text": "That's the pattern to ask for before any A I gets near a production schedule. Humans own the objective, the agent searches, and a checker verifies."
+        },
+        {
+          "speaker": "F",
+          "text": "So if someone pitches an agent for your scheduling engine, ask who sets the objective, what gets logged, and what checks the result before it reaches the shop floor."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2026-12-24-02",
+        "2026-12-24-03",
+        "2026-12-24-05",
+        "2026-12-24-06",
+        "2026-12-24-F1",
+        "2026-12-24-F2",
+        "2026-12-24-F3"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "On the planning desk, the United Steelworkers and Cleveland-Cliffs have ratified four-year labour agreements that come with plans for four billion dollars of facility investment."
+        },
+        {
+          "speaker": "M",
+          "text": "The deals also guarantee wage increases, pension improvements and healthcare through August twenty thirty. Manufacturing Dive's report doesn't yet say which plants get the money, or when."
+        },
+        {
+          "speaker": "F",
+          "text": "Writing capital spending into a labour deal turns the plant footprint into a contract term. If you buy U S flat steel, expect Cliffs' current mill network to stay in place through twenty thirty."
+        },
+        {
+          "speaker": "M",
+          "text": "Over to Denmark, where two researchers argue in SCM.dk that supply chain is really steered by people outside the supply chain function, in finance, sales, R and D and elsewhere."
+        },
+        {
+          "speaker": "F",
+          "text": "Their case is that giving those colleagues basic supply chain knowledge has large business value, and they set out four micro-foundations for doing it."
+        },
+        {
+          "speaker": "M",
+          "text": "Every sales and operations planning meeting, S and OP for short, already proves it. A sales promotion or an R and D spec change is a supply decision, so the cheapest planning upgrade may be teaching those teams what their choices do to stock and lead time."
+        },
+        {
+          "speaker": "F",
+          "text": "Back to A I, SupplyChainBrain reports that Europe is pitching its factory know-how as its edge over the U S and China in the race for A I driven robots."
+        },
+        {
+          "speaker": "M",
+          "text": "The argument rests on highly automated plants, real production data and dense supplier networks. The report names no companies and gives no figures."
+        },
+        {
+          "speaker": "F",
+          "text": "The data European plants already collect is the asset here, and it only pays off if production and planning data are clean enough to train on."
+        },
+        {
+          "speaker": "M",
+          "text": "On trade, the U S and China will extend their truce by six months to the tenth of July twenty twenty-seven, Treasury Secretary Scott Bessent said in a social media post. It had been due to run out on the tenth of January."
+        },
+        {
+          "speaker": "F",
+          "text": "Earlier this month there was only a promise from President Trump, now there's a date. Move the tariff snapback scenario in your China sourcing plan from January to early July."
+        },
+        {
+          "speaker": "M",
+          "text": "On the freight desk, Kpler counted no larger ships through the Strait of Hormuz on Sunday after new weekend attacks. Sea-Intelligence says carrier schedule reliability is ending the year at its worst since the pandemic, and the Rhine at Kaub stays well above the level barges need."
+        }
+      ]
+    },
+    {
+      "id": "quick_hits",
+      "type": "speech",
+      "items": [
+        "2026-12-24-04"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "In Germany, Jenoptik, the Jena-based photonics group, has agreed to sell its metrology business Hommel Etamic to Hypax and adjusted its forecast for continuing operations, with no figures out yet."
+        },
+        {
+          "speaker": "M",
+          "text": "If you run Hommel Etamic gauges, check that service and spare parts terms carry over to the new owner."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-12-24-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Thursday, Christmas Eve."
+        },
+        {
+          "speaker": "M",
+          "text": "We're back tomorrow morning, and merry Christmas to all of you."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "Job Shop Scheduling: AI Agents Beat 70 of 150 Benchmarks",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "A I agents just beat seventy long-open factory scheduling benchmarks."
+      },
+      {
+        "speaker": "M",
+        "text": "A new preprint presents SchedAgent, where large language model agents write and run programs to search for better job shop schedules."
+      },
+      {
+        "speaker": "F",
+        "text": "From a hundred and fifty open benchmarks, it found seventy strictly better schedules and twenty-five stronger lower bounds, according to the abstract, and it isn't peer reviewed yet."
+      },
+      {
+        "speaker": "M",
+        "text": "The design matters more than the score. People set the objective and the compute budget, every run is logged, and an independent checker verifies each schedule before it's accepted."
+      },
+      {
+        "speaker": "F",
+        "text": "For planners, that's the pattern to demand before any A I touches a production schedule. Humans set the goal, the agent searches, and a checker verifies."
+      },
+      {
+        "speaker": "M",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "AI agents found better job shop schedules for 70 of 150 long-open benchmarks in a new arXiv preprint, SchedAgent, with an independent checker verifying every schedule before it was accepted. The preprint isn't peer reviewed yet. Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "productionplanning",
+      "ai",
+      "scheduling"
+    ]
+  },
+  "linkedin": {
+    "page_post": "AI agents beat 70 of 150 long-open scheduling benchmarks, and a checker verified every result.\n\nA new arXiv preprint, not yet peer reviewed, presents SchedAgent: LLM agents write and run programs to find better job shop schedules. From 150 open benchmarks it found 70 strictly better schedules and 25 stronger lower bounds, according to the abstract.\n\nFor planners, the design is the lesson. People set the objective and compute budget, every run is logged, and an independent layer checks each schedule before it's accepted. Ask for it before any AI touches a live schedule.\n\nAlso on today's desk:\nCleveland-Cliffs and the United Steelworkers ratified contracts carrying USD 4bn of plant investment.\nResearchers in SCM.dk argue supply chain is mostly steered from outside the supply chain function.\n\nWho checks a schedule your optimiser produces before it is released to the shop floor?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #productionplanning #ai",
+    "tags": [
+      "Cleveland-Cliffs",
+      "United Steelworkers",
+      "SCM.dk"
+    ]
+  },
+  "show_notes": {
+    "summary": "Production scheduling: a new arXiv preprint says AI agents found better schedules for 70 of 150 open job shop benchmarks, each one checked. Also: Cleveland-Cliffs ties USD 4bn of plant investment to its steelworkers contract, Danish researchers on who really steers the supply chain, Europe's bet on AI robotics, the US and China truce extended to 10 July 2027, Jenoptik's Hommel Etamic sale and the freight desk.",
+    "sources": [
+      {
+        "title": "arXiv: SchedAgent, LLM agents improve open job shop scheduling benchmarks (preprint 2612.38480)",
+        "url": "https://arxiv.org/abs/2612.38480v1"
+      },
+      {
+        "title": "Manufacturing Dive: United Steelworkers, Cleveland-Cliffs ratify 4-year labor agreement",
+        "url": "https://www.manufacturingdive.com/news/united-steelworkers-cleveland-cliffs-ratify-4-year-labor-agreement/886742/"
+      },
+      {
+        "title": "SCM.dk: Der er brug for at sprede viden om SCM til alle i din virksomhed",
+        "url": "https://www.scm.dk/der-er-brug-for-at-sprede-viden-om-scm-til-alle-i-din-virksomhed"
+      },
+      {
+        "title": "SupplyChainBrain: Europe bets on factory know-how in AI robot race against US, China",
+        "url": "https://www.supplychainbrain.com/warehousing/warehouse-automation/article/16582839/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china"
+      },
+      {
+        "title": "Supply Chain Dive: US, China extend trade truce by six months as talks continue",
+        "url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/"
+      },
+      {
+        "title": "SCM.dk: Sejlads gennem Hormuzstrædet næsten gået i stå",
+        "url": "https://www.scm.dk/sejlads-gennem-hormuzstraedet-naesten-gaet-i-sta"
+      },
+      {
+        "title": "The Loadstar: Ocean carrier schedule reliability at its worst since Covid",
+        "url": "https://theloadstar.com/ocean-carrier-schedule-reliability-at-its-worst-since-covid/"
+      },
+      {
+        "title": "Pegelonline: Rhine gauge at Kaub",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "Jenoptik ad hoc release via finanznachrichten: sale of Hommel Etamic to Hypax, forecast adjusted",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70461641-eqs-adhoc-jenoptik-aktiengesellschaft-jenoptik-schliesst-vertrag-ueber-die-veraeusserung-von-hommel-etamic-an-hypax-und-passt-prognose-fuer-fortgefuehrte-022.htm"
+      }
+    ]
+  }
+}

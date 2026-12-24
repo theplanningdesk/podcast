@@ -1,0 +1,138 @@
+{
+  "stem": "2026-12-24",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Production scheduling",
+        "title": "AI agents beat 70 long-open scheduling benchmarks"
+      }
+    },
+    {
+      "line": 1,
+      "template": "headline",
+      "props": {
+        "kicker": "arXiv preprint",
+        "title": "SchedAgent",
+        "detail": "LLM agents write and run programs to search for better schedules"
+      }
+    },
+    {
+      "line": 1,
+      "at": "better job shop schedules",
+      "template": "list",
+      "props": {
+        "title": "How it works",
+        "items": [
+          {
+            "label": "Write programs",
+            "say": "write"
+          },
+          {
+            "label": "Run them",
+            "say": "run programs"
+          },
+          {
+            "label": "Search schedules",
+            "say": "search for better"
+          }
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "template": "stat",
+      "props": {
+        "kicker": "Open benchmarks tested",
+        "value": 150,
+        "label": "job shop benchmarks",
+        "source": "arXiv 2612.38480"
+      }
+    },
+    {
+      "line": 2,
+      "at": "seventy strictly better schedules",
+      "template": "bars",
+      "props": {
+        "title": "Results from 150 open benchmarks",
+        "items": [
+          {
+            "label": "Better schedules",
+            "value": 70,
+            "highlight": true
+          },
+          {
+            "label": "Stronger bounds",
+            "value": 25
+          }
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "at": "isn't peer reviewed yet",
+      "template": "headline",
+      "props": {
+        "kicker": "Caveat",
+        "title": "Preprint, not yet peer reviewed"
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "The design",
+        "title": "The design matters more than the score"
+      }
+    },
+    {
+      "line": 3,
+      "at": "People set the objective",
+      "template": "list",
+      "props": {
+        "title": "Guardrails",
+        "items": [
+          {
+            "label": "People set goals",
+            "say": "People set the objective"
+          },
+          {
+            "label": "Every run logged",
+            "say": "every run is logged"
+          },
+          {
+            "label": "Checker verifies",
+            "say": "independent checker"
+          }
+        ]
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Demand this pattern before AI touches a production schedule"
+      }
+    },
+    {
+      "line": 4,
+      "at": "Humans set the goal",
+      "template": "headline",
+      "props": {
+        "kicker": "The pattern",
+        "title": "Humans set goal, agent searches, checker verifies"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
