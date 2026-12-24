@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-23T09:03:26.554439+00:00",
+ "fetched_at": "2026-12-24T03:12:59.570069+00:00",
  "window_days": 8,
- "sources_ok": 75,
+ "sources_ok": 69,
  "sources_total": 75,
  "sources": [
   {
@@ -11,7 +11,7 @@
    "method": "feed https://www.supplychainbrain.com/rss/articles",
    "items": 20,
    "error": null,
-   "raw_items": 48,
+   "raw_items": 46,
    "lane": "planning"
   },
   {
@@ -49,7 +49,7 @@
    "url": "https://www.manufacturingdive.com/feeds/news/",
    "ok": true,
    "method": "feed https://www.manufacturingdive.com/feeds/news/",
-   "items": 10,
+   "items": 9,
    "error": null,
    "raw_items": 10,
    "lane": "planning"
@@ -57,11 +57,10 @@
   {
    "source": "demand-planning.com (IBF)",
    "url": "https://demand-planning.com/feed/",
-   "ok": true,
-   "method": "feed https://demand-planning.com/feed/",
+   "ok": false,
+   "method": null,
    "items": 0,
-   "error": null,
-   "raw_items": 0,
+   "error": "https://demand-planning.com/feed/: no feed and no article links; https://demand-planning.com/: no feed and no article links",
    "lane": "planning"
   },
   {
@@ -119,9 +118,9 @@
    "url": "https://www.bvl.de/",
    "ok": true,
    "method": "feed https://www.bvl.de/presse/rss/bvl-news",
-   "items": 4,
+   "items": 2,
    "error": null,
-   "raw_items": 4,
+   "raw_items": 2,
    "lane": "planning"
   },
   {
@@ -129,19 +128,18 @@
    "url": "https://www.produktion.de/",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 5,
+   "items": 9,
    "error": null,
    "raw_items": 31,
    "lane": "planning"
   },
   {
    "source": "Ny Teknik",
-   "url": "https://www.nyteknik.se/",
-   "ok": true,
-   "method": "page links (articles opened for dates)",
-   "items": 1,
-   "error": null,
-   "raw_items": 40,
+   "url": "https://www.nyteknik.se/rss",
+   "ok": false,
+   "method": null,
+   "items": 0,
+   "error": "https://www.nyteknik.se/rss: HTTPError: 403 Client Error: Forbidden for url: https://www.nyteknik.se/rss; https://www.nyteknik.se/: HTTPError: 403 Client Error: Forbidden for url: https://www.nyteknik.se/",
    "lane": "planning"
   },
   {
@@ -149,8 +147,8 @@
    "url": "https://www.di.se/rss",
    "ok": true,
    "method": "feed https://www.di.se/rss",
-   "items": 0,
-   "error": "no matching posts in the window (normal for this source)",
+   "items": 1,
+   "error": null,
    "raw_items": 20,
    "lane": "planning"
   },
@@ -169,9 +167,9 @@
    "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22supply%20chain%22%20OR%20ti%3Ainventory%20OR%20ti%3A%22lot%20sizing%22%20OR%20ti%3A%22production%20planning%22%20OR%20ti%3A%22production%20scheduling%22%20OR%20ti%3A%22demand%20forecasting%22%20OR%20ti%3A%22sales%20and%20operations%22%20OR%20ti%3A%22job%20shop%22%20OR%20ti%3A%22network%20design%22%20OR%20ti%3A%22facility%20location%22%20OR%20ti%3Areplenishment%20OR%20ti%3Anewsvendor%20OR%20ti%3A%22safety%20stock%22%20OR%20ti%3A%22capacity%20planning%22%20OR%20ti%3A%22multi-echelon%22%20OR%20ti%3Aprocurement%29%20AND%20%28cat%3Amath.OC%20OR%20cat%3Acs.AI%20OR%20cat%3Acs.LG%20OR%20cat%3Acs.MA%20OR%20cat%3Astat.ML%20OR%20cat%3Astat.AP%20OR%20cat%3Aecon.GN%20OR%20cat%3Aecon.EM%20OR%20cat%3Aeess.SY%20OR%20cat%3Aq-fin.RM%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
    "ok": true,
    "method": "feed https://export.arxiv.org/api/query?search_query=%28ti%3A%22supply%20chain%22%20OR%20ti%3Ainventory%20OR%20ti%3A%22lot%20sizing%22%20OR%20ti%3A%22production%20planning%22%20OR%20ti%3A%22production%20scheduling%22%20OR%20ti%3A%22demand%20forecasting%22%20OR%20ti%3A%22sales%20and%20operations%22%20OR%20ti%3A%22job%20shop%22%20OR%20ti%3A%22network%20design%22%20OR%20ti%3A%22facility%20location%22%20OR%20ti%3Areplenishment%20OR%20ti%3Anewsvendor%20OR%20ti%3A%22safety%20stock%22%20OR%20ti%3A%22capacity%20planning%22%20OR%20ti%3A%22multi-echelon%22%20OR%20ti%3Aprocurement%29%20AND%20%28cat%3Amath.OC%20OR%20cat%3Acs.AI%20OR%20cat%3Acs.LG%20OR%20cat%3Acs.MA%20OR%20cat%3Astat.ML%20OR%20cat%3Astat.AP%20OR%20cat%3Aecon.GN%20OR%20cat%3Aecon.EM%20OR%20cat%3Aeess.SY%20OR%20cat%3Aq-fin.RM%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
-   "items": 12,
+   "items": 15,
    "error": null,
-   "raw_items": 12,
+   "raw_items": 15,
    "lane": "planning"
   },
   {
@@ -181,7 +179,7 @@
    "method": "feed https://developer.nvidia.com/blog/feed/",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 11,
+   "raw_items": 9,
    "lane": "planning"
   },
   {
@@ -209,9 +207,9 @@
    "url": "https://news.sap.com/",
    "ok": true,
    "method": "feed https://news.sap.com/feed/",
-   "items": 7,
+   "items": 5,
    "error": null,
-   "raw_items": 7,
+   "raw_items": 5,
    "lane": "planning"
   },
   {
@@ -247,11 +245,10 @@
   {
    "source": "idw-online (DACH research)",
    "url": "https://idw-online.de/de/pressreleasesrss",
-   "ok": true,
-   "method": "feed https://idw-online.de/de/pressreleasesrss",
-   "items": 4,
-   "error": null,
-   "raw_items": 324,
+   "ok": false,
+   "method": null,
+   "items": 0,
+   "error": "https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP",
    "lane": "management"
   },
   {
@@ -271,7 +268,7 @@
    "method": "feed https://theconversation.com/uk/business/articles.atom",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 2,
+   "raw_items": 3,
    "lane": "management"
   },
   {
@@ -279,9 +276,9 @@
    "url": "https://www.consultancy.eu/rss/consultancy_rssfeed.xml",
    "ok": true,
    "method": "feed https://www.consultancy.eu/rss/consultancy_rssfeed.xml",
-   "items": 0,
-   "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 12,
+   "items": 1,
+   "error": null,
+   "raw_items": 11,
    "lane": "management"
   },
   {
@@ -299,9 +296,9 @@
    "url": "https://industriemagazin.at/rss.xml",
    "ok": true,
    "method": "feed https://industriemagazin.at/rss.xml",
-   "items": 3,
+   "items": 1,
    "error": null,
-   "raw_items": 18,
+   "raw_items": 15,
    "lane": "management"
   },
   {
@@ -349,7 +346,7 @@
    "url": "https://www.finanznachrichten.de/rss-aktien-adhoc/",
    "ok": true,
    "method": "feed https://www.finanznachrichten.de/rss-aktien-adhoc/",
-   "items": 5,
+   "items": 4,
    "error": null,
    "raw_items": 20,
    "lane": "management"
@@ -369,9 +366,9 @@
    "url": "https://mfn.se/all/a/skf.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/skf.rss",
-   "items": 3,
+   "items": 2,
    "error": null,
-   "raw_items": 6,
+   "raw_items": 4,
    "lane": "companies"
   },
   {
@@ -599,9 +596,9 @@
    "url": "https://mfn.se/all/a/upm-kymmene.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/upm-kymmene.rss",
-   "items": 1,
-   "error": null,
-   "raw_items": 2,
+   "items": 0,
+   "error": "no releases in the window (normal off-season)",
+   "raw_items": 0,
    "lane": "companies"
   },
   {
@@ -659,7 +656,7 @@
    "url": "https://www.freightwaves.com/news",
    "ok": true,
    "method": "feed https://www.freightwaves.com/news/feed/",
-   "items": 6,
+   "items": 7,
    "error": null,
    "raw_items": 50,
    "lane": "freight"
@@ -667,11 +664,10 @@
   {
    "source": "Splash247",
    "url": "https://splash247.com/",
-   "ok": true,
-   "method": "feed https://splash247.com/feed/",
-   "items": 5,
-   "error": null,
-   "raw_items": 10,
+   "ok": false,
+   "method": null,
+   "items": 0,
+   "error": "https://splash247.com/rss: HTTPError; https://splash247.com/: no feed and no article links",
    "lane": "freight"
   },
   {
@@ -681,7 +677,7 @@
    "method": "feed https://www.dcvelocity.com/feeds/feed.rss",
    "items": 6,
    "error": null,
-   "raw_items": 23,
+   "raw_items": 19,
    "lane": "freight"
   },
   {
@@ -689,9 +685,9 @@
    "url": "https://www.sea-intelligence.com/press-room",
    "ok": true,
    "method": "feed https://www.sea-intelligence.com/press-room?format=feed&type=rss",
-   "items": 1,
+   "items": 2,
    "error": null,
-   "raw_items": 1,
+   "raw_items": 2,
    "lane": "freight"
   },
   {
@@ -717,21 +713,19 @@
   {
    "source": "Logistik Journal",
    "url": "https://www.logistik-journal.de/",
-   "ok": true,
-   "method": "feed https://www.logistik-journal.de/feed/",
-   "items": 4,
-   "error": null,
-   "raw_items": 4,
+   "ok": false,
+   "method": null,
+   "items": 0,
+   "error": "https://www.logistik-journal.de/: ConnectTimeout: HTTPSConnectionPool(host='www.logistik-journal.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
    "lane": "freight"
   },
   {
    "source": "Dagens Logistik",
    "url": "https://dagenslogistik.se/nyheter/",
-   "ok": true,
-   "method": "feed https://dagenslogistik.se/feed/",
-   "items": 5,
-   "error": null,
-   "raw_items": 10,
+   "ok": false,
+   "method": null,
+   "items": 0,
+   "error": "https://dagenslogistik.se/nyheter/: no feed and no article links",
    "lane": "freight"
   },
   {
