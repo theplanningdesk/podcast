@@ -1,0 +1,122 @@
+{
+  "stem": "2026-12-25",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Hub network design",
+        "title": "Solver often found no answer in six hours"
+      }
+    },
+    {
+      "line": 1,
+      "template": "headline",
+      "props": {
+        "kicker": "arXiv preprint",
+        "title": "Intermodal hub network design",
+        "detail": "Rail stations become hubs, trucks and trains scheduled around them"
+      }
+    },
+    {
+      "line": 1,
+      "at": "choosing which rail stations",
+      "template": "list",
+      "props": {
+        "title": "The model decides",
+        "items": [
+          {
+            "label": "Which hubs",
+            "say": "which rail stations become hubs"
+          },
+          {
+            "label": "Truck services",
+            "say": "scheduling trucks"
+          },
+          {
+            "label": "Train services",
+            "say": "trains around them"
+          }
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "template": "stat",
+      "props": {
+        "kicker": "Test cases up to",
+        "value": 5000,
+        "label": "commodities",
+        "source": "arXiv 2612.31713"
+      }
+    },
+    {
+      "line": 2,
+      "at": "four hundred and eighty time periods",
+      "template": "stat",
+      "props": {
+        "kicker": "Test cases up to",
+        "value": 480,
+        "label": "time periods",
+        "source": "arXiv 2612.31713"
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "The result",
+        "title": "A new search method, run for minutes"
+      }
+    },
+    {
+      "line": 3,
+      "at": "thirty-eight point eight percent",
+      "template": "stat",
+      "props": {
+        "kicker": "Against the solver's best",
+        "value": 38.8,
+        "prefix": "up to ",
+        "suffix": "%",
+        "decimals": 1,
+        "label": "better solutions",
+        "source": "arXiv 2612.31713"
+      }
+    },
+    {
+      "line": 3,
+      "at": "isn't peer reviewed yet",
+      "template": "headline",
+      "props": {
+        "kicker": "Caveat",
+        "title": "Preprint, not yet peer reviewed"
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Optimal may just mean the solver ran out of time"
+      }
+    },
+    {
+      "line": 4,
+      "at": "Ask your modelling team",
+      "template": "headline",
+      "props": {
+        "kicker": "Ask your team",
+        "title": "Proven optimal, or best found before time ran out?"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}

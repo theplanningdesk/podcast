@@ -1,0 +1,282 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "Network Design: When the Solver Times Out",
+  "week": "2026-W52",
+  "run_date": "2026-12-25",
+  "brief_file": "news-brief-daily-2026-12-25.md",
+  "target_runtime_sec": 267,
+  "word_count": 800,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-12-25-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "On the biggest hub network cases, a commercial solver often found no workable answer in six hours, and a new search method found better ones in minutes."
+        },
+        {
+          "speaker": "M",
+          "text": "Your network model may be timing out without telling you. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-12-25-01",
+        "2026-12-25-02",
+        "2026-12-25-04"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, it's Friday the twenty-fifth of December, Christmas Day, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "On a quiet holiday desk, a faster way to solve big network design models, A I agents that lose to a simple rulebook in a supply crisis, and why transformations stall between the boardroom and the loading dock."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2026-12-25-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Our top story is a research paper, posted on the preprint site arXiv on the eighteenth of December and not yet peer reviewed. It looks at intermodal hub network design."
+        },
+        {
+          "speaker": "M",
+          "text": "That's the problem a rail and road carrier faces when it picks which rail stations to upgrade into hubs, and then schedules the trucks and trains around them."
+        },
+        {
+          "speaker": "F",
+          "text": "Every shipment has a ready time and a due date, and every vehicle has a capacity. The model decides where the hubs go and when everything moves, all in one go."
+        },
+        {
+          "speaker": "M",
+          "text": "The authors built a search method that bundles shipments together and keeps reworking the plan, a so-called adaptive large neighbourhood search. On small cases it matches a commercial solver within seconds."
+        },
+        {
+          "speaker": "F",
+          "text": "The big cases are the story. With up to five thousand commodities and four hundred and eighty time periods, it beat the solver's best answers by up to thirty-eight point eight percent, within minutes."
+        },
+        {
+          "speaker": "M",
+          "text": "And the solver often found no feasible answer at all after six hours, according to the abstract."
+        },
+        {
+          "speaker": "F",
+          "text": "That's the part to take back to your modelling team. Models that mix where to put the nodes with when things move outgrow off-the-shelf solvers fast."
+        },
+        {
+          "speaker": "M",
+          "text": "When a large scenario comes back labelled optimal, ask whether it really is, or whether it's just the best the solver found before it ran out of time."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2026-12-25-02",
+        "2026-12-25-05",
+        "2026-12-25-04",
+        "2026-12-25-F1",
+        "2026-12-25-F2",
+        "2026-12-25-F3"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "A second preprint from the same day puts large language model agents through a supply crisis. They play a buyer, a supplier and a carrier, each with only part of the picture, and they have to agree a production recovery after a disruption."
+        },
+        {
+          "speaker": "F",
+          "text": "The test ran a hundred and ninety-two simulated cases against a simple rule-based benchmark, and the plain A I agents ran up higher operating costs than the rules."
+        },
+        {
+          "speaker": "M",
+          "text": "Adding decision aids cut the costly recoveries but meant more missed chances to recover, and guardrails on top brought costs down further. Even then, finding the cheapest recovery package stayed hard."
+        },
+        {
+          "speaker": "F",
+          "text": "The authors say information gathering and limits on what the agents can do made the difference. The abstract gives no percentages, so we won't either."
+        },
+        {
+          "speaker": "M",
+          "text": "Before an agent negotiates a recovery with a supplier, give it the decision aids and limits a good planner works with, and a rulebook it has to beat."
+        },
+        {
+          "speaker": "F",
+          "text": "That ties in with an analysis from the advisory firm A R C on its Logistics Viewpoints site. It argues that agents which can talk to each other still need an architecture of commercial authority, trust and accountable execution behind them."
+        },
+        {
+          "speaker": "M",
+          "text": "When your purchasing agent talks to a supplier's order agent, someone has to decide in advance what each one may commit to. That's a policy call for the business, and I T can't make it alone."
+        },
+        {
+          "speaker": "F",
+          "text": "A R C has a second piece out, on why supply chain transformations fail. Its answer is the missing mechanism that turns enterprise strategy into decisions, work instructions and measured results at each facility."
+        },
+        {
+          "speaker": "M",
+          "text": "If the network plan changes but the site targets, shift patterns and reorder settings stay the same, the plan never left the boardroom."
+        },
+        {
+          "speaker": "F",
+          "text": "On the freight desk, Iran claims more tankers are ablaze in the Strait of Hormuz, claims U S Central Command has often disputed. A forecast cited by DC Velocity sees container spot rates falling about twenty-five percent next year, and the Rhine at Kaub sits at a hundred and thirty-nine centimetres, well above what barges need."
+        }
+      ]
+    },
+    {
+      "id": "quick_hits",
+      "type": "speech",
+      "items": [
+        "2026-12-25-03"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "One quick hit from the maths desk. A preprint on joint replenishment, the classic model for ordering several items together to share one fixed order cost, gives a method guaranteed to land within about one point five eight times the optimal cost."
+        },
+        {
+          "speaker": "F",
+          "text": "The old best guarantee, about one point seven nine, had stood since twenty fourteen. It's theory, but it sits under every rule that orders a group of items from one supplier, and better guarantees tend to reach solvers a few years later."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-12-25-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Friday, and a merry Christmas from both of us."
+        },
+        {
+          "speaker": "M",
+          "text": "Tomorrow it's the book of the week, and the full week in review is out on Sunday."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "Hub Network Design: Heuristic Beats Solver by 38.8%",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "In six hours, a commercial solver often found no answer at all."
+      },
+      {
+        "speaker": "M",
+        "text": "That's from a new preprint on intermodal hub network design, choosing which rail stations become hubs and scheduling trucks and trains around them."
+      },
+      {
+        "speaker": "F",
+        "text": "The test cases were big, with up to five thousand commodities and four hundred and eighty time periods."
+      },
+      {
+        "speaker": "M",
+        "text": "A new search method beat the solver's best answers by up to thirty-eight point eight percent, and it did it in minutes. The paper isn't peer reviewed yet."
+      },
+      {
+        "speaker": "F",
+        "text": "For planners, a large network scenario labelled optimal may just be the best answer the solver found before it timed out. Ask your modelling team which one you have."
+      },
+      {
+        "speaker": "M",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "Hub network design: on cases with up to 5,000 commodities, a new search heuristic beat a commercial solver's best answers by up to 38.8% within minutes, while the solver often found no feasible solution in 6 hours (arXiv preprint, not peer-reviewed). Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "networkdesign",
+      "optimization",
+      "operationsresearch"
+    ]
+  },
+  "linkedin": {
+    "page_post": "On large hub network design cases, a commercial solver often found no feasible answer in six hours.\n\nA new arXiv preprint (not peer-reviewed) models a carrier picking which rail stations become hubs and scheduling trucks and trains around them. On cases with up to 5,000 commodities, the authors' heuristic beat the solver's best solutions by up to 38.8% within minutes.\n\nIf a large network scenario comes back as optimal, ask whether it is proven optimal or just the best answer found before the time limit.\n\nAlso on today's desk:\nIn a 192-case test, LLM agents coordinating a disruption recovery ran up higher costs than a simple rulebook.\nARC Advisory argues transformations stall when nothing turns strategy into decisions at each site.\n\nWhen did your team last check whether a big network model run was optimal or had just timed out?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #networkdesign #operationsresearch",
+    "tags": [
+      "ARC Advisory"
+    ]
+  },
+  "show_notes": {
+    "summary": "Hub network design: a new heuristic beats a commercial solver by up to 38.8% on large cases where the solver often finds nothing in six hours. Also: LLM agents against a rulebook in disruption recovery, ARC Advisory on agent authority and on why transformations stall, a better joint replenishment guarantee and the freight desk.",
+    "sources": [
+      {
+        "title": "arXiv preprint 2612.31713: hub network design with a consolidation-based adaptive large neighbourhood search",
+        "url": "https://arxiv.org/abs/2612.31713v1"
+      },
+      {
+        "title": "arXiv preprint 2612.30988: LLM-based multi-agent coordination for supply chain disruption recovery",
+        "url": "https://arxiv.org/abs/2612.30988v1"
+      },
+      {
+        "title": "Logistics Viewpoints: From agent-to-agent communication to human-to-human trust",
+        "url": "https://logisticsviewpoints.com/2026/12/24/from-agent-to-agent-communication-to-human-to-human-trust/"
+      },
+      {
+        "title": "Logistics Viewpoints: Why supply chain transformation fails between the boardroom and the loading dock",
+        "url": "https://logisticsviewpoints.com/2026/12/24/why-supply-chain-transformation-fails-between-the-boardroom-and-the-loading-dock/"
+      },
+      {
+        "title": "SupplyChainBrain: Iran claims more tankers ablaze in Strait of Hormuz",
+        "url": "https://www.supplychainbrain.com/logistics/ocean-transportation/article/16582910/iran-claims-more-tankers-ablaze-in-strait-of-hormuz"
+      },
+      {
+        "title": "DC Velocity: Container rates could fall 25% in 2027",
+        "url": "https://www.dcvelocity.com/transportation/ocean/container-rates-could-fall-25-in-2027"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "arXiv preprint 2612.39243: discrete-time joint replenishment approximation",
+        "url": "https://arxiv.org/abs/2612.39243v1"
+      }
+    ]
+  }
+}
