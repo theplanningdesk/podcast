@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-25 09:28 UTC
-66 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2026-12-26 09:01 UTC
+68 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 114, freight 30, management 9, companies 13
+Items per lane: planning 115, freight 30, management 7, companies 11
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -12,8 +12,6 @@ Items per lane: planning 114, freight 30, management 9, companies 13
   An AI agent that can act on behalf of procurement executives now needs an additional acceptance test.
 - 2026-12-21 10:57 | Building a More Resilient Supply Chain by Eliminating Inventory Blind Spots | https://www.supplychainbrain.com/blogs/think-tank/blog/16582496/building-a-more-resilient-supply-chain-by-eliminating-inventory-blind-spots [planning terms]
   The future of supply chain management and resilience depends on connecting accurate inventory data across systems and locations...
-- 2026-12-18 00:43 | Chief Procurement Officer Summit to Convene Senior Procurement Leaders in Las Vegas | https://www.supplychainbrain.com/general-scm/sourcing-procurement-srm/article/16582254/chief-procurement-officer-summit-to-convene-senior-procurement-leaders-in-las-vegas [planning terms]
-  Marcus Evans announces the Chief Procurement Officer Summit, taking place 5 to 6 April 2027 at the Red Rock Casino Resort and...
 - 2026-12-25 08:49 | Gina Hinojosa Responds to Deadly Warehouse Collapse in South Texas | https://www.supplychainbrain.com/warehousing/article/16583014/gina-hinojosa-responds-to-deadly-warehouse-collapse-in-south-texas
   The cause of the collapse remains unknown, but the Governor-Elect said local authorities are investigating.
 - 2026-12-24 18:20 | Iran Claims More Tankers Ablaze in Strait of Hormuz | https://www.supplychainbrain.com/logistics/ocean-transportation/article/16582910/iran-claims-more-tankers-ablaze-in-strait-of-hormuz
@@ -46,16 +44,14 @@ Items per lane: planning 114, freight 30, management 9, companies 13
   Judge Richard Eaton in Manhattan ordered the government to update its electronic refund system and allow access to more importers...
 - 2026-12-22 14:44 | U.S., Colombia Tie up Trade Deal Easing Tariffs on Key Exports | https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582659/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports
   Colombia said 81% of the value of its exports to the United States would be exempt from the reciprocal tariff, up from 69% currently...
+- 2026-12-22 08:00 | Costco to Funnel Tariff Refund into Price Cuts for Customers | https://www.supplychainbrain.com/industries/retail/article/16582609/costco-to-funnel-tariff-refund-into-price-cuts-for-customers
+  Costco will look to slash prices on a handful of items starting in the first quarter of 2027, including ribeye steaks, bath tissue...
 
 ## SCMR
 - 2026-12-23 14:44 | First Shift: War risk and trade volatility reshape 2027 planning | https://www.scmr.com/article/first-shift-war-risk-and-trade-volatility-reshape-2027-planning [planning terms]
   Black Sea attacks and elevated tanker costs lead a briefing on trade diversification, manufacturing tariffs, cross-border rail, and supplier compliance.
 - 2026-12-21 15:05 | The execution imperative: Six supply chain shifts for 2027 | https://www.scmr.com/article/supply-chain-trends-2027-execution [planning terms]
   As AI makes supply chain intelligence more accessible, six shifts in sourcing, planning, working capital, automation, freight and supplier risk will put companies’ ability to execute and deliver measurable financial results to the test in 2027.
-- 2026-12-17 16:15 | How one energy giant brought $1 billion in procurement spend under management | https://www.scmr.com/article/siemens-energy-procurement-spend-management-inflation [planning terms]
-  Omterra, formerly known as Siemens Energy, tripled procurement spend under management without adding headcount by developing a customized inflation index that connects commodity price movements to its purchasing portfolio.
-- 2026-12-17 15:21 | The hidden supply chain planning risks of an SAP S/4HANA migration | https://www.scmr.com/article/sap-s4hana-migration-supply-chain-planning-risks [planning terms]
-  As companies migrate to SAP S/4HANA, overlapping supply chain planning initiatives can create unexpected costs, integration challenges and operational disruptions that undermine technology investments.
 - 2026-12-24 13:48 | First Shift: U.S.–China truce extended as freight risks shift | https://www.scmr.com/article/first-shift-u.s.china-truce-extended-as-freight-risks-shift
   A six-month trade extension leads a briefing on parcel recovery, Asian air and ocean capacity, port ownership, industrial restructuring and planning data.
 - 2026-12-24 13:25 | Human-aware automation: The future of vehicle intelligence depends on understanding people | https://www.scmr.com/article/human-aware-automation-the-future-of-vehicle-intelligence-depends-on-understanding-people-open
@@ -72,8 +68,6 @@ Items per lane: planning 114, freight 30, management 9, companies 13
   Traditional resilience strategies can leave supply chains exposed to interconnected risks. Regenerative supply chains offer a way to strengthen the environmental, economic and social conditions that support long-term business continuity.
 - 2026-12-18 14:36 | First Shift: Trade talks and network bets | https://www.scmr.com/article/first-shift-trade-talks-and-network-bets
   A prospective U.S.–China truce extension leads a briefing on food distribution, last-mile regulation and tariffs.
-- 2026-12-17 14:54 | First Shift: Trade, chip capacity and carrier disruptions | https://www.scmr.com/article/first-shift-trade-chip-capacity-and-carrier-disruptions
-  A U.S.–Colombia trade framework leads a briefing on semiconductor capacity, broker regulation, automotive localization, and parcel disruption.
 
 ## Supply Chain Dive
 - 2026-12-22 20:52 | Perry Ellis revamps sourcing compliance, risk management through AI | https://www.supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/ [planning terms]
@@ -98,6 +92,8 @@ Items per lane: planning 114, freight 30, management 9, companies 13
   Importers have already locked in factory time and vessel capacity ahead of Lunar New Year closures, Executive Director Gene Seroka said.
 
 ## SDCExec
+- 2026-12-25 17:30 | Building Resilient Supply Chains: Why Warehousing Matters More Than Sourcing | https://www.sdcexec.com/transportation/3pl-4pl/article/22977810/rjw-logistics-group-supplier-diversification-needs-smart-warehousing-strategy [planning terms]
+  True supply chain diversification must extend beyond procurement to encompass how inventory is positioned, managed and delivered...
 - 2026-12-22 20:00 | Industry 4.0 to 5.0: Why Factories of the Future Start with Real-Time Data | https://www.sdcexec.com/software-technology/emerging-technologies/article/22979267/rain-alliance-industry-50-realtime-data-powers-factory-success [planning terms]
   The digitalization of Industry 4.0 has unlocked a myriad of benefits for both businesses and end users alike.
 - 2026-12-24 17:30 | Building Psychological Safety: Technology's Role in Workplace Risk Management | https://www.sdcexec.com/safety-security/risk-compliance/article/22977650/origami-risk-modern-safety-technology-builds-trust-fast
@@ -112,8 +108,6 @@ Items per lane: planning 114, freight 30, management 9, companies 13
   As autonomous technology rapidly advances, organizations should be reshaping labor rather than replacing it.
 - 2026-12-18 17:30 | From PDF to Production: Modernizing Shop Floor Instructions | https://www.sdcexec.com/software-technology/emerging-technologies/article/22976100/canvas-envision-supply-risk-in-work-instructions-close-the-gap
   The work instruction is the one link in that chain that still depends on someone finding time to rewrite it by hand, which makes...
-- 2026-12-17 17:30 | Making Supplier Diversification Work at the Receiving Dock | https://www.sdcexec.com/transportation/3pl-4pl/article/22976070/prep-partners-group-supplier-diversification-strategy-for-warehouse-operations
-  Before the next sourcing review, select one vulnerable item and trace its alternate supply from purchase order to a correctly...
 
 ## Manufacturing Dive
 - 2026-12-23 17:29 | USW, Cleveland-Cliffs ratify contract with $4B facility investment plans | https://www.manufacturingdive.com/news/united-steelworkers-cleveland-cliffs-ratify-4-year-labor-agreement/886742/
@@ -139,6 +133,8 @@ Items per lane: planning 114, freight 30, management 9, companies 13
 (failed: https://demand-planning.com/feed/: no feed and no article links; https://demand-planning.com/: no feed and no article links)
 
 ## Logistics Viewpoints
+- 2026-12-25 13:00 | The Human Side of the Intelligent Supply Chain: What Technology Cannot Replace | https://logisticsviewpoints.com/2026/12/25/the-human-side-of-the-intelligent-supply-chain-what-technology-cannot-replace/
+  The next generation of supply chain intelligence will depend on preserving human expertise, defining decision authority and measuring the quality of operational judgment. The post The Human Side of the Intelligent Supply Chain: What Technology Cannot Replace appeared first on Logistics Viewpoints .
 - 2026-12-24 18:00 | Why Supply Chain Transformation Fails Between the Boardroom and the Loading Dock | https://logisticsviewpoints.com/2026/12/24/why-supply-chain-transformation-fails-between-the-boardroom-and-the-loading-dock/
   The missing component in many supply chain transformations is the operating mechanism that translates enterprise strategy into decisions, work instructions and measurable outcomes at the facility level. The post Why Supply Chain Transformation Fails Between the Boardroom and the Loading Dock appeared first on Logistics Viewpoints .
 - 2026-12-24 13:00 | From Agent-to-Agent Communication to Human-to-Human Trust | https://logisticsviewpoints.com/2026/12/24/from-agent-to-agent-communication-to-human-to-human-trust/
@@ -157,8 +153,6 @@ Items per lane: planning 114, freight 30, management 9, companies 13
   Industrial AI is redistributing operational decision-making authority. Executive leadership must evolve at least as rapidly as the technology. The post The More Autonomous Our Enterprises Become, the More Human Our Leadership Must Be appeared first on Logistics Viewpoints .
 - 2026-12-21 18:19 | When the Cloud Goes Dark: The Hidden Fragility of Digital Supply Chains | https://logisticsviewpoints.com/2026/12/21/when-the-cloud-goes-dark-the-hidden-fragility-of-digital-supply-chains/
   Three cybersecurity incidents in three months at medical imaging giant RadNet expose a fundamental weakness in enterprise digital transformation: operational efficiency without assured operational continuity. Last week, I visited a diagnostic imaging center for a medical examination. The imaging technology was sophisticated, but the digital infrastructure supporting access to the results was…
-- 2026-12-21 18:00 | Modernizing ERP Without Paralyzing the Supply Chain | https://logisticsviewpoints.com/2026/12/21/modernizing-erp-without-paralyzing-the-supply-chain/
-  ERP migration should be managed as a controlled transition of operational capabilities, with explicit ownership of data, transactions and recovery at every stage. The post Modernizing ERP Without Paralyzing the Supply Chain appeared first on Logistics Viewpoints .
 
 ## SCM.dk
 - 2026-12-21 11:00 | IKEA vil styrke cybersikkerheden på tværs af forsyningskæden | https://www.scm.dk/ikea-vil-styrke-cybersikkerheden-pa-tvaers-af-forsyningskaeden [planning terms]
@@ -185,12 +179,6 @@ Items per lane: planning 114, freight 30, management 9, companies 13
   Fjerde og sidste låge i vores adventskalender ”Jul i produktionen”.
 - 2026-12-18 11:00 | Føtex og Uber Eats tester levering fra københavnske butikker | https://www.scm.dk/fotex-og-uber-eats-tester-levering-fra-kobenhavnske-butikker
   Salling Group vil bruge føtex City-butikker som udgangspunkt for levering af dagligvarer via Uber Eats. Planen er at have fem butikker med i København midt i december.
-- 2026-12-18 07:00 | ABAX og Sensize vil spore transportemballage i retursystemer | https://www.scm.dk/abax-og-sensize-vil-spore-transportemballage-i-retursystemer
-  ABAX vil integrere sensorer fra Sensize i sin platform, så virksomheder kan følge paller og kasser i omløb og bruge dataene til rapportering. De første løsninger ventes i første kvartal 2027.
-- 2026-12-17 13:09 | PRESSEMEDDELELSE | https://www.scm.dk/pressemeddelelse-1
-  Hans Schourup får nye ejere med ambitioner om vækst og teknologisk udvikling.
-- 2026-12-17 11:00 | Nye ESG-regler sætter loft over datakrav til mindre leverandører | https://www.scm.dk/nye-esg-regler-saetter-loft-over-datakrav-til-mindre-leverandorer
-  Færre virksomheder skal rapportere efter CSRD fra 2027. Samtidig får leverandører med højst 1.000 ansatte ret til at afvise datakrav, der går ud over EU’s frivillige standard.
 
 ## SC Effect
 - 2026-12-24 09:28 | God Jul & Gott Nytt År! | https://sceffect.se/en/god-jul-gott-nytt-ar-3-2026/
@@ -228,10 +216,18 @@ Items per lane: planning 114, freight 30, management 9, companies 13
   Die Geschäftsstelle der BVL ist aufgrund der Weihnachtspause vom 24. Dezember bis einschließlich 1. Januar nicht erreichbar. Die Mitarbeiterinnen und Mitarbeiter freuen sich ab Montag, 4. Januar wieder auf Ihre Anrufe und Nachrichten. Anmeldungen zu den Veranstaltungen sind natürlich jederzeit online möglich.
 
 ## produktion.de
-(failed: https://www.produktion.de/rss: HTTPError: 404 Client Error: Not Found for url: https://www.produktion.de/rss; https://www.produktion.de/feed/: HTTPError; https://www.produktion.de/rss: HTTPError; https://www.produktion.de/: no feed and no article links)
+- no date | Facturee - Smarte Beschaffung von Zeichnungsteilen | https://www.produktion.de/smarte-beschaffung-von-zeichnungsteilen-by-facturee [planning terms]
+- no date | Konjunkturausblick für den Standort Deutschland Deutsche Wirtschaft 2027: Zwischen 1,0 Prozent Wachstum, Reformstau und KI-Chance Nach dem überraschenden Plus von 2026 steht die deutsche Wirtschaft 2027 vor der Bewährungsprobe: 1,0 Prozent Wachstum treffen auf 3,3 Prozent Inflation, Reformstau und… | https://www.produktion.de/wirtschaft/deutsche-wirtschaft-2027-zwischen-10-prozent-wachstum-reformstau-und-ki-chance/2783850 [planning terms]
+- no date | Beschaffung & Rüstungsindustrie 155-mm-Artilleriemunition: Bundeswehr ruft bei Rheinmetall für über eine Milliarde Euro ab – und welche Systeme profitieren Die Bundeswehr ruft bei Rheinmetall 155-mm-Artilleriemunition für über eine Milliarde Euro bis Ende 2029 ab – doch wie greifen… | https://www.produktion.de/ruestung-aerospace/155-mm-artilleriemunition-bundeswehr-ruft-bei-rheinmetall-fuer-ueber-eine-milliarde-euro-ab-und-welche-systeme-profitieren/2785330 [planning terms]
+- no date | Beschaffung & Harmonisierung | Lufttransportfähigkeit der Bundeswehr Sechs Bombardier Global 8000 für die Flugbereitschaft: Wie LHT die Flotte harmonisiert Die Bundeswehr harmonisiert ihre Global-Flotte: Lufthansa Technik beschafft und modifiziert sechs Bombardier Global 8000 ab 2028. Doch was… | https://www.produktion.de/ruestung-aerospace/sechs-bombardier-global-8000-fuer-die-flugbereitschaft-wie-lht-die-flotte-harmonisiert/2785228 [planning terms]
+- no date | Gussteile für den Maschinen- und Anlagenbau Gussteile: Warum die Versorgung schwieriger wird Gussteile für Pumpen und Motoren sind oft auf einen Einsatz zugeschnitten. Bei Lieferausfällen kann Ersatz eine Neukonstruktion erfordern. Das Nortorfer Gusswerk setzt auf flexible Serienfertigung und… | https://www.produktion.de/technik/gussteile-warum-die-versorgung-schwieriger-wird/2785463
+- no date | Sponsored Betriebsmittelbau Reinraum-Lösungen und Intralogistik für die Pharmaindustrie Verbinden Sie mit den modularen Betriebsmitteln von item eine flexible Gestaltung mit der Erfüllung hoher Branchenstandards. item Redaktion 8. Dezember 2026 | https://www.produktion.de/technik/reinraum-loesungen-und-intralogistik-fuer-die-pharmaindustrie/2780368
+- no date | Rüstungsindustrie baut Fertigungskapazitäten aus Munitionshersteller in Deutschland: Wer produziert – und welche Risiken bleiben Milliardenaufträge treiben den Ausbau der deutschen Munitionsproduktion voran. Doch wer fertigt hierzulande – und was braucht der Hochlauf? Stefan Weinzierl 18. Dezember… | https://www.produktion.de/ruestung-aerospace/munitionshersteller-in-deutschland-wer-produziert-und-welche-risiken-bleiben/2785369
+- no date | Podcast Industry Insights mit Sparetech Ersatzteilmanagement: Wie KI Lagerbestände reduzieren kann Wie lassen sich Ersatzteilbestände reduzieren? Sparetech-Mitgründer Lukas Biedermann spricht im Podcast Industry Inisghts über KI, Kosten und Ersatzteillager. Anja Ringel 18. November 2026 | https://www.produktion.de/mediathek/ersatzteilmanagement-wie-ki-lagerbestaende-reduzieren-kann/2769671
+- no date | Industry Insights: Podcast mit DMG Mori DMG Mori: Irene Bader über die Zukunft der Industrie Deutschland bleibt für DMG Mori ein wichtiger Produktions- und Entwicklungsstandort. Im Podcast Industry Insights spricht Vorständin Dr. Irene Bader unter anderem über Wettbewerbsfähigkeit, Automatisierung… | https://www.produktion.de/mediathek/dmg-mori-irene-bader-ueber-die-zukunft-der-industrie/2752180
 
 ## Ny Teknik
-(failed: https://www.nyteknik.se/rss: HTTPError: 404 Client Error: Not Found for url: https://www.nyteknik.se/rss; https://www.nyteknik.se/rss: HTTPError; https://www.nyteknik.se/: no feed and no article links)
+(failed: https://www.nyteknik.se/rss: HTTPError; https://www.nyteknik.se/rss: no feed and no article links; https://www.nyteknik.se/rss: HTTPError; https://www.nyteknik.se/: no feed and no article links)
 
 ## Dagens Industri
 - 2026-12-25 09:17 | Doldisbolaget säljer mattor för nära 100 miljoner: ”Lätt att bli fartblind” | https://www.di.se/nyheter/doldisbolaget-saljer-mattor-for-nara-100-miljoner-latt-att-bli-fartblind/
@@ -253,10 +249,6 @@ Items per lane: planning 114, freight 30, management 9, companies 13
   Frontier machine learning (ML) labs today increasingly rely on white-box monitoring mechanisms for runtime safety interventions. Such mechanisms introspect into the internals of a model, allowing for more accurate and cost-effective safety decisions. However, modern agentic systems are assembled via complex software supply chains, that combine components from many different providers. Deploying white-box mechanisms across multi-provider agentic systems remains a challenge, as component providers might not offer honest, untampered access to them. As a result, unlike those of frontier labs, safety mechanisms for agentic supply chains are mostly black-box, i.e., oblivious to the internal state of components sourced from other parties. We introduce certified taps (CTs), a new class of white-box monitoring mechanisms that can be securely exposed by an agent or model provider to a downstream relying user to facilitate secure composition of agentic components. CTs carry evidence for relying users that: (1) the underlying CT monitoring mechanism has undergone a third-party evaluation in a protocol that cannot be subverted by a cheating agent provider, and (2) the agent and its CT are deployed without tampering or modification during runtime. Conversely, for agent providers, CTs ensure agent confidentiality, revealing no direct information about agent or model internals. We provide a simple, general-purpose framework for CT construction from any white-box monitoring mechanism. We…
 - 2026-12-18 10:49 | Inventory-Recovery-Aware Refueling Coordination of Fuel-Cell Heavy Goods Vehicles in Capacity-Constrained Hydrogen Corridors | https://arxiv.org/abs/2612.30491v1 [planning terms]
   Hydrogen corridors for fuel-cell electric heavy goods vehicles will be deployed in stages, yet freight services cannot wait for a dense, high-capacity refueling network. This study formulates early corridor operation as an event-driven multi-agent decision problem that couples vehicle routing, driver-hours compliance, finite station inventory, time-varying hydrogen replenishment, refueling capacity, and queueing. We propose Hydrogen Inventory-Recovery Marginal-credit Heterogeneous-Agent Proximal Policy Optimization (HIRM-HAPPO), which lets trucks respond to earlier bookings and assigns each truck credit for the change its decision makes to projected station pressure. Across three hydrogen-supply conditions and five paired seeds, HIRM-HAPPO completed all 15 fleet tasks. Relative to HAPPO, the strongest standard learning baseline, it reduced mean fleet completion time by 37.8% and P95 cumulative queueing time by 69.5%, without increasing hydrogen refueling stops. Among the tested supply levels, HAPPO first matched the completion rate, fleet completion time, and queueing performance of HIRM-HAPPO at 250 kg per day per station when supplied with 1000 kg per day per station. These results establish coordinated control as an operational bridge between pilot deployment and mature hydrogen infrastructure, allowing long-haul fuel-cell freight services to begin before corridor capacity is fully expanded.
-- 2026-12-17 23:00 | Short-term multi-region electricity demand forecasting using multitasking weight-tied recursive networks with deep ensembling | https://arxiv.org/abs/2612.29763v1 [planning terms]
-  Short-term electricity load demand forecasting across multiple interconnected regions is challenging and important for effective scheduling and demand management in smart grids. Yet, it is often carried out independently for each region and ignores the shared patterns that can be useful for more accurate forecasting. Using a shared architecture raises a new problem represented by negative transfer. Existing multitask approaches address this with mixture-of-experts routing, which adds parameters and architectural complexity. This paper introduces the Recursive Multitask Network (Rec.MTR) for multi-region, multi-horizon electricity demand forecasting that is parameterised by the ensemble size N. The proposed architecture replaces expert routing with weight-tied recursive blocks (looped transformer), allowing them to capture shared patterns across regions while improving forecasting performance. Rec.MTR uses a shared two-layer LSTM encoder with a weight-tied recursion block that uses gated residual updates. Each region receives its own feature-wise linear modulation conditioning and a dedicated prediction head. At N = 1, a single model (approximately 17,500 parameters) reduces the average test error of per-region baselines by 52% on five Australian NEM regions over three months of half-hourly data. At N = 5, five independently trained copies are averaged (DE-Rec.MTR), achieving the lowest error at all four forecast horizons and in sixteen of twenty region-horizon settings. A…
-- 2026-12-17 11:48 | Conic Reformulations and Lagrangian Decomposition for the Multiproduct Newsvendor Problem with a Fixed-Cost Budget Constraint | https://arxiv.org/abs/2612.28446v1 [planning terms]
-  A multiproduct newsvendor problem is considered in which a retailer simultaneously selects the product types to carry and their order quantities, subject to a shared inventory-capacity constraint and a separate budget for the fixed costs of introducing product types. The product-type constraint leads to a mixed-integer program. We show that the problem is NP-hard for any demand distribution, and that its cardinality-constrained special case is NP-hard for bounded or discrete demand distributions. We derive a convex conic formulation for triangular demand, which otherwise has a nonconvex cubic objective, and mixed-integer second-order cone formulations, strengthened by the perspective reformulation, for uniform, triangular, and distribution-free demands. The distribution-free model is extended with a mean-normalized variance penalty that, for independent demands, upper-bounds the variance of total profit under every demand distribution with given means and variances. We further propose a Lagrangian cut method that decomposes the problem by product for any fixed product selection. The Lagrangian cut method outperforms state-of-the-art solvers applied to the conic formulations, while the perspective reformulation is effective for uniform demand. On real, publicly available retail data, the variance-penalized distribution-free model outperforms the uniform and triangular demand models and, with fixed training windows, marginally outperforms an empirical data-driven benchmark…
 - 2026-12-23 08:02 | Disruptions in Supply Chains: Definition, Origins, and Assessment Measures | https://arxiv.org/abs/2612.38529v1
   Supply chain disruptions have evolved from an occasional phenomenon to an inherent feature of international business operations; however, research on this topic is marked by a lack of conceptual clarity. This chapter develops a unified perspective of supply chain disruptions, which is organized around four perspectives. First, it defines what a disruption is and discusses why disruption deserves special attention by managers, differentiating this concept from that of supply chain uncertainty. Second, it classifies disruptions by origin, spanning natural disasters, geopolitical and regulatory shocks, technological failures, supplier-side vulnerabilities, and demand-side volatility, using the COVID-19 pandemic, the 2021 Suez Canal blockage, and recent trade tensions as recurring illustrations. Third, it analyzes disruption consequences, differentiating the vertical depth of impact at a disrupted node from the horizontal propagation of impact across the network, the ripple effect. Fourth, and as its central contribution, the chapter critically reviews the metrics used to assess supply chain resilience against disruptions, presenting formal operations research formulations of time-to-recovery, performance loss, and resilience indices, and addressing whether disruption measurement and resilience assessment constitute analytically distinct exercises. The chapter closes by identifying implications for how performance benchmarks and recovery targets should be defined in practice.
 - 2026-12-22 19:19 | The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs | https://arxiv.org/abs/2612.37840v1
@@ -268,7 +260,8 @@ Items per lane: planning 114, freight 30, management 9, companies 13
 (nothing in the window)
 
 ## Talking Logistics
-(failed: https://talkinglogistics.com/: ConnectTimeout: HTTPSConnectionPool(host='talkinglogistics.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='talkin)
+- 2026-12-18 15:41 | Above the Fold: Supply Chain Logistics News (December 18, 2026) | https://talkinglogistics.com/2026/12/18/above-the-fold-supply-chain-logistics-news-december-18-2026/
+  Welcome to the final Talking Logistics post of the year. I’ll share our top posts and research highlights from 2026 after the holidays, but suffice it to say, it was another wild and fun ride in the supply chain and logistics amusement park. Before getting to this week’s news — surprisingly eventful for late December ... Read more The post Above the Fold: Supply Chain Logistics News (December…
 
 ## Supply Chain Shaman
 (nothing in the window)
@@ -280,8 +273,6 @@ Items per lane: planning 114, freight 30, management 9, companies 13
   Bringing together trusted AI, enterprise data, and business processes shaped SAP CX innovation in 2026.
 - 2026-12-18 12:15 | The AI-Powered Future of Sales Performance Management | https://news.sap.com/2026/12/ai-powered-future-of-sales-performance-management/
   SAP is helping organizations move toward a more intelligent and adaptive model for revenue operations.
-- 2026-12-17 11:15 | From AI Adoption to Autonomous Operations: SAP Expands Its Success Plan AI Portfolio | https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/
-  Advanced Success Plan customers now have access to 17 AI services spanning the full life cycle.
 
 # Management, operations research and planning research sources
 
@@ -292,8 +283,7 @@ Items per lane: planning 114, freight 30, management 9, companies 13
 (nothing in the window)
 
 ## Phys.org (economics and business)
-- 2026-12-17 21:40 | Supply chain cybersecurity and data risk at highest level in last three years | https://phys.org/news/2026-12-chain-cybersecurity-highest-years.html
-  The results of the Lehigh Business Supply Chain Risk Management Index for the first quarter of 2027 show cybersecurity and data risk reaching the highest reading of any supply chain risk category in the past three years.
+(nothing in the window)
 
 ## idw-online (DACH research)
 (failed: https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP)
@@ -313,8 +303,7 @@ Items per lane: planning 114, freight 30, management 9, companies 13
 (nothing in the window)
 
 ## Industriemagazin
-- 2026-12-17 10:38 | Rüstungsmilliarden: Brüssel verändert die Spielregeln im Kampf um Aufträge | https://industriemagazin.at/ruestung/ruestungsindustrie-europa-ruestungsauftraege-eu/
-  Europas Rüstungsindustrie steht vor einem Umbau. Mit neuen Vergaberegeln will die EU nationale Beschaffungsgrenzen überwinden, größere gemeinsame Aufträge ermöglichen und längerfristige Industrieverträge erleichtern. Doch nicht alle Hersteller und Zulieferer müssen davon gleichermaßen profitieren. Was die Reform für Österreichs Industrie bedeutet.
+(nothing in the window)
 
 ## Placera (Swedish business news)
 (nothing in the window)
@@ -349,8 +338,7 @@ Items per lane: planning 114, freight 30, management 9, companies 13
   Gothenburg, 22 December 2026: SKF has completed the acquisition of Luberr, an India-based manufacturer of Automatic Lubrication Systems (ALS). The acquisition strengthens SKF's position in ALS in India and expands access to customers and installed base in key industrial segments. Luberr has deep customer relationships and presence in both the OEM and aftermarket segments and a portfolio of ALS…
 
 ## Sandvik
-- 2026-12-17 11:00 | Sandvik to acquire Chilean mining services company Durex Chile | https://mfn.se/cis/a/sandvik/sandvik-to-acquire-chilean-mining-services-company-durex-chile-c7dd0ca3
-  Sandvik has signed an agreement to acquire Durex Chile, a Chilean provider of screening media, wear protection solutions and mining services. The company will reported in Screening Solutions, a division within business area Rock Processing. Durex Chile's offering includes screening media, wear linings, equipment refurbishment and repair, as well as on-site maintenance services, primarily serving…
+(nothing in the window)
 
 ## Atlas Copco
 (nothing in the window)
@@ -433,8 +421,6 @@ Items per lane: planning 114, freight 30, management 9, companies 13
   STORA ENSO OYJ PÖRSSITIEDOTE 21.12.2026 klo 12.00 Stora Enso Oyj on vastaanottanut BlackRock, Inc:ltä 21.12.2026 arvopaperimarkkinalain 9. luvun 5. pykälän mukaisen ilmoituksen. BlackRock Inc:n omistus Stora Enso Oyj:n osakkeista, mukaan lukien omistus rahoitusinstrumenttien kautta, laski 18.12.2026 alle 5 %:n rajan.…
 - 2026-12-18 13:40 | Stora Enso Oyj: Arvopaperimarkkinalain 9. luvun 10. pykälän mukainen ilmoitus omistusosuuden muutoksesta (17.12.2026) | https://mfn.se/cis/a/stora-enso/stora-enso-oyj-arvopaperimarkkinalain-9-luvun-10-pykalan-mukainen-ilmoitus-omistusosuuden-muutoksesta-17-12-2026-4ca74a60
   STORA ENSO OYJ PÖRSSITIEDOTE 18.12.2026 klo 15.40 Stora Enso Oyj on vastaanottanut BlackRock, Inc:ltä 18.12.2026 arvopaperimarkkinalain 9. luvun 5. pykälän mukaisen ilmoituksen. 17.12.2026 BlackRock, Inc:n omistus, mukaan lukien omistus rahoitusinstrumenttien kautta, Stora Enso Oyj:n osakkeista nousi yli 5 %:n rajan.…
-- 2026-12-18 07:00 | Stora Enso Oyj: Stora Enso päätti kahdesta uudesta pitkän aikavälin kannustinjärjestelmästä avainhenkilöille | https://mfn.se/cis/a/stora-enso/stora-enso-oyj-stora-enso-paatti-kahdesta-uudesta-pitkan-aikavalin-kannustinjarjestelmasta-avainhenkiloille-6483caa3
-  STORA ENSO OYJ PÖRSSITIEDOTE 18.12.2026 klo 9.00 Stora Enso Oyj:n hallitus on päättänyt perustaa kaksi uutta osakepohjaista kannustinjärjestelmää yhtiön ja sen tytäryhtiöiden avainhenkilöille. Stora Enso pyrkii tarjoamaan palkitsemistason, joka motivoi, kannustaa, on houkutteleva ja auttaa pitämään osaavimmat työntekijät yhtiössä. Konserni varmistaa, että palkitsemisen eri osa-alueet edistävät…
 
 ## Orkla
 - 2026-12-22 15:55 | Orkla ASA - A–/Stable rating from Scope affirmed | https://mfn.se/a/orkla/orkla-asa-a-stable-rating-from-scope-affirmed-1
@@ -530,12 +516,12 @@ Items per lane: planning 114, freight 30, management 9, companies 13
 (failed: https://dagenslogistik.se/nyheter/: no feed and no article links)
 
 ## MT Logistikk
-(failed: https://www.mtlogistikk.no/rss: HTTPError; https://www.mtlogistikk.no/: no feed and no article links)
+(failed: https://www.mtlogistikk.no/: no feed and no article links)
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 396.0 cm, measured 2026-12-25T10:30:00+01:00
-- KAUB (Rhine km 546.23): 137.0 cm, measured 2026-12-25T10:30:00+01:00
-- KÖLN (Rhine km 688.0): 235.0 cm, measured 2026-12-25T10:30:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 339.0 cm, measured 2026-12-25T10:30:00+01:00
-- EMMERICH (Rhine km 851.9): 171.0 cm, measured 2026-12-25T10:30:00+01:00
+- MAXAU (Rhine km 362.327): 421.0 cm, measured 2026-12-26T10:00:00+01:00
+- KAUB (Rhine km 546.23): 140.0 cm, measured 2026-12-26T10:00:00+01:00
+- KÖLN (Rhine km 688.0): 241.0 cm, measured 2026-12-26T10:00:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 353.0 cm, measured 2026-12-26T10:00:00+01:00
+- EMMERICH (Rhine km 851.9): 183.0 cm, measured 2026-12-26T10:00:00+01:00
