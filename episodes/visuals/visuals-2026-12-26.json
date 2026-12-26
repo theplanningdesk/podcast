@@ -1,0 +1,627 @@
+{
+  "stem": "2026-12-26",
+  "cues": [
+    {
+      "kicker": "Book of the week",
+      "headline": "The Travels of a T-Shirt in the Global Economy, by Pietra Rivoli",
+      "sub": "Economic reporting, first published by Wiley in 2005",
+      "source": "Wiley",
+      "line": 0
+    },
+    {
+      "kicker": "Made with AI",
+      "headline": "AI agents research the book. The voices are synthetic.",
+      "line": 1
+    },
+    {
+      "kicker": "The big idea",
+      "headline": "A cheap T-shirt looks like pure free trade",
+      "sub": "Follow one, and politics decides almost every stop",
+      "line": 3
+    },
+    {
+      "kicker": "Georgetown, February 1999",
+      "headline": "It began with a question: who made your T-shirt?",
+      "sub": "A student rally on campus sent an economist on a years-long trail",
+      "source": "NPR",
+      "line": 5
+    },
+    {
+      "kicker": "Fort Lauderdale, spring 1999",
+      "headline": "One shirt from a Walgreens bargain bin",
+      "kpis": [
+        {
+          "value": 5.99,
+          "prefix": "$",
+          "decimals": 2,
+          "label": "price on the bin"
+        }
+      ],
+      "source": "Wiley sample pages",
+      "line": 7
+    },
+    {
+      "kicker": "The route",
+      "headline": "Four stops, three continents",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "kicker": "The shirt's life",
+          "title": "From field to second-hand stall",
+          "steps": [
+            {
+              "label": "Lubbock, Texas",
+              "detail": "cotton",
+              "say": "Lubbock"
+            },
+            {
+              "label": "Shanghai",
+              "detail": "spun and sewn",
+              "say": "Shanghai"
+            },
+            {
+              "label": "Florida",
+              "detail": "sold new",
+              "say": "Florida"
+            },
+            {
+              "label": "Tanzania",
+              "detail": "resold as mitumba",
+              "say": "Tanzania"
+            }
+          ]
+        }
+      },
+      "source": "NPR",
+      "line": 8
+    },
+    {
+      "keep": true,
+      "kicker": "What kind of book",
+      "headline": "Travel writing, economic history and a referee's report",
+      "sub": "On the globalisation fight of the late 1990s",
+      "line": 9
+    },
+    {
+      "kicker": "Reception",
+      "headline": "An FT pick for the year's best business books",
+      "kpis": [
+        {
+          "value": 14,
+          "label": "languages translated into"
+        }
+      ],
+      "source": "Georgetown McDonough; publisher",
+      "line": 10
+    },
+    {
+      "kicker": "Editions",
+      "headline": "Three versions in ten years",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "kicker": "Editions",
+          "title": "Publishing history",
+          "items": [
+            {
+              "label": "2005",
+              "detail": "First edition, Wiley",
+              "say": "two thousand five"
+            },
+            {
+              "label": "2009",
+              "detail": "Second edition",
+              "say": "two thousand nine"
+            },
+            {
+              "label": "2014",
+              "detail": "New printing with epilogue",
+              "say": "two thousand fourteen"
+            }
+          ]
+        }
+      },
+      "source": "Georgetown McDonough; O'Reilly",
+      "line": 11
+    },
+    {
+      "keep": true,
+      "kicker": "How demanding",
+      "headline": "Easy read, under 400 pages, more people than maths",
+      "line": 12
+    },
+    {
+      "kicker": "Idea 1 · Texas",
+      "headline": "American cotton wins on institutions as well as skill",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "What sits behind the grower",
+          "items": [
+            {
+              "label": "Farming skill",
+              "detail": "scientific, hard working",
+              "say": "hard working growers"
+            },
+            {
+              "label": "Price support",
+              "say": "Price support"
+            },
+            {
+              "label": "Public farm programmes",
+              "say": "public farm programmes"
+            },
+            {
+              "label": "Political weight",
+              "detail": "in Washington",
+              "say": "political weight"
+            }
+          ]
+        }
+      },
+      "line": 13
+    },
+    {
+      "keep": true,
+      "kicker": "Idea 1 · Texas",
+      "headline": "By textbook theory, cotton should have left long ago",
+      "sub": "Rivoli: America has led the cotton trade for some two hundred years",
+      "line": 14
+    },
+    {
+      "keep": true,
+      "kicker": "Lubbock, Texas",
+      "headline": "The Reinsch family farm",
+      "sub": "Smart, scientific growers with a web of support behind them",
+      "source": "Wiley sample pages",
+      "line": 15
+    },
+    {
+      "keep": true,
+      "kicker": "IMF book forum, 2005",
+      "headline": "Subsidies are only one narrow piece of the support",
+      "source": "IMF transcript",
+      "line": 17
+    },
+    {
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "How much of a supplier's cost edge is policy?",
+      "line": 18
+    },
+    {
+      "kicker": "Idea 2 · Shanghai",
+      "headline": "The race to the bottom is really a ladder",
+      "sub": "Hard work and long hours, but often a better life than the farm",
+      "line": 19
+    },
+    {
+      "kicker": "Idea 2 · History",
+      "headline": "Each host climbs, and the mills move on",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "kicker": "Where textile work went",
+          "title": "The moving first rung",
+          "items": [
+            {
+              "label": "Britain",
+              "say": "Britain"
+            },
+            {
+              "label": "United States",
+              "say": "to the United States"
+            },
+            {
+              "label": "Japan",
+              "say": "Japan"
+            },
+            {
+              "label": "HK, Taiwan, Korea",
+              "say": "Hong Kong"
+            },
+            {
+              "label": "Mainland China",
+              "say": "mainland China"
+            }
+          ]
+        }
+      },
+      "source": "Rivoli, as discussed by Sheng Lu",
+      "line": 22
+    },
+    {
+      "keep": true,
+      "kicker": "Idea 2 · History",
+      "headline": "The bottom keeps moving up",
+      "line": 23
+    },
+    {
+      "kicker": "China",
+      "headline": "Her sharpest criticism is the household registration system",
+      "sub": "It keeps migrant workers from taking part as full citizens",
+      "source": "IMF transcript",
+      "line": 24
+    },
+    {
+      "kicker": "For planners",
+      "headline": "Today's cheapest country won't stay the cheapest",
+      "sub": "Build a planned path to move",
+      "line": 25
+    },
+    {
+      "kicker": "Idea 3 · The border",
+      "headline": "The most managed trade in US manufacturing history",
+      "source": "Rivoli, ch. 9",
+      "line": 26
+    },
+    {
+      "kicker": "Idea 3 · Quotas",
+      "headline": "Imports rationed country by country, product by product",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "kicker": "How quotas worked",
+          "title": "From rule to factory location",
+          "steps": [
+            {
+              "label": "Quota per country",
+              "say": "country by country"
+            },
+            {
+              "label": "Quota per product",
+              "say": "product by product"
+            },
+            {
+              "label": "Unused quota",
+              "detail": "becomes an asset",
+              "say": "unused quota"
+            },
+            {
+              "label": "Production moves",
+              "detail": "to where quota is left",
+              "say": "production spread"
+            }
+          ]
+        }
+      },
+      "line": 28
+    },
+    {
+      "kicker": "Idea 3 · Timeline",
+      "headline": "Temporary rules that lasted four decades",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "kicker": "End of the quotas",
+          "title": "From quota to safeguard",
+          "items": [
+            {
+              "label": "Jan 2005",
+              "detail": "Global quotas end",
+              "say": "January two thousand five"
+            },
+            {
+              "label": "Nov 2005",
+              "detail": "US-China deal limits many imports",
+              "say": "Within the same year"
+            },
+            {
+              "label": "End 2008",
+              "detail": "US-China limits expire",
+              "say": "end of two thousand eight"
+            }
+          ]
+        }
+      },
+      "source": "USTR",
+      "line": 30
+    },
+    {
+      "keep": true,
+      "kicker": "IMF book forum, 2005",
+      "headline": "From forty or fifty supplier countries to six to ten",
+      "source": "IMF transcript",
+      "line": 32
+    },
+    {
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Rules change faster than factories move",
+      "line": 33
+    },
+    {
+      "kicker": "Idea 4 · Tanzania",
+      "headline": "The free market comes after the product dies",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "kicker": "The afterlife",
+          "title": "From charity bin to stall",
+          "steps": [
+            {
+              "label": "Charity bin",
+              "say": "charity bins"
+            },
+            {
+              "label": "Sorted and graded",
+              "say": "graded"
+            },
+            {
+              "label": "Baled and shipped",
+              "say": "bales"
+            },
+            {
+              "label": "Sold as mitumba",
+              "detail": "East Africa",
+              "say": "mitumba"
+            }
+          ]
+        }
+      },
+      "line": 34
+    },
+    {
+      "keep": true,
+      "kicker": "Dar es Salaam",
+      "headline": "Traders compete hard on price and taste",
+      "sub": "No subsidy, no quota, and anyone can set up a stall",
+      "source": "IMF transcript",
+      "line": 36
+    },
+    {
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Design the reverse flow with the same care as the forward one",
+      "line": 37
+    },
+    {
+      "kicker": "Why it matters now",
+      "headline": "Behind every sourcing map sits a policy map",
+      "line": 38
+    },
+    {
+      "kicker": "Still holds",
+      "headline": "Follow one product end to end",
+      "line": 40
+    },
+    {
+      "kicker": "Where it has dated",
+      "headline": "The epilogue stops in 2014",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Not in the book",
+          "items": [
+            {
+              "label": "Recent tariff waves",
+              "say": "tariff waves"
+            },
+            {
+              "label": "The pandemic",
+              "say": "pandemic"
+            },
+            {
+              "label": "Nearshoring",
+              "say": "nearshoring"
+            },
+            {
+              "label": "EAC used clothing phase-out",
+              "detail": "agreed 2016",
+              "say": "East African Community"
+            }
+          ]
+        }
+      },
+      "line": 41
+    },
+    {
+      "keep": true,
+      "kicker": "East Africa, 2016",
+      "headline": "Mitumba turned political",
+      "sub": "The US reviewed trade preferences for Rwanda, Tanzania and Uganda",
+      "source": "Africa Renewal",
+      "line": 42
+    },
+    {
+      "kicker": "Critics",
+      "headline": "Some chapters slip into academic prose",
+      "source": "Publishers Weekly",
+      "line": 43
+    },
+    {
+      "kicker": "Brink Lindsey, Cato Institute",
+      "headline": "Poor farmers' problems are mostly internal",
+      "sub": "Ending rich-country subsidies alone wouldn't fix them",
+      "source": "IMF transcript",
+      "line": 44
+    },
+    {
+      "kicker": "What it isn't",
+      "headline": "Why flows run where they do, not how to plan them",
+      "line": 46
+    },
+    {
+      "kicker": "Who should read it",
+      "headline": "Sourcing, trade compliance and network design",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "How to read it",
+          "items": [
+            {
+              "label": "Get the 2014 printing",
+              "detail": "second edition with epilogue",
+              "say": "newer printing"
+            },
+            {
+              "label": "Part three first",
+              "detail": "the border chapters",
+              "say": "part three"
+            },
+            {
+              "label": "Then the used clothing chapters",
+              "say": "used clothing chapters"
+            },
+            {
+              "label": "Skim part one",
+              "detail": "cotton history",
+              "say": "part one"
+            }
+          ]
+        }
+      },
+      "line": 47
+    },
+    {
+      "kicker": "Free taster",
+      "headline": "Rivoli on the Planet Money podcast from NPR, 2011",
+      "source": "NPR",
+      "line": 51
+    },
+    {
+      "kicker": "Also on the shelf",
+      "headline": "Three books that pair well",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Also on the shelf",
+          "items": [
+            {
+              "label": "The World Is Flat",
+              "detail": "Thomas L. Friedman, 2005",
+              "say": "The World Is Flat"
+            },
+            {
+              "label": "Moveable Feasts",
+              "detail": "Sarah Murray, 2007",
+              "say": "Moveable Feasts"
+            },
+            {
+              "label": "Producing Prosperity",
+              "detail": "Gary Pisano and Willy Shih, 2012",
+              "say": "Producing Prosperity"
+            }
+          ]
+        }
+      },
+      "line": 52
+    },
+    {
+      "keep": true,
+      "kicker": "Also on the shelf",
+      "headline": "Producing Prosperity and the industrial commons",
+      "line": 55
+    },
+    {
+      "kicker": "Next Saturday",
+      "headline": "Demand Forecasting Best Practices, by Nicolas Vandeput",
+      "line": 56
+    },
+    {
+      "kicker": "The Planning Desk",
+      "headline": "News Monday morning, the week in review tomorrow",
+      "line": 57
+    }
+  ],
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Book of the week",
+        "title": "A free market only after it died",
+        "detail": "The Travels of a T-Shirt, by Pietra Rivoli"
+      }
+    },
+    {
+      "line": 1,
+      "template": "stat",
+      "props": {
+        "kicker": "Florida, 1999",
+        "value": 5.99,
+        "prefix": "$",
+        "decimals": 2,
+        "label": "one cotton T-shirt",
+        "source": "Wiley sample pages"
+      }
+    },
+    {
+      "line": 1,
+      "at": "Texas cotton",
+      "template": "list",
+      "props": {
+        "title": "The shirt's route",
+        "items": [
+          "Texas cotton",
+          "Shanghai factory",
+          "Florida drugstore",
+          "Tanzania stall"
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "template": "takeaway",
+      "props": {
+        "kicker": "At almost every stop",
+        "text": "Subsidies, quotas and trade deals, more than price"
+      }
+    },
+    {
+      "line": 2,
+      "at": "decided where",
+      "template": "headline",
+      "props": {
+        "kicker": "The pattern",
+        "title": "Politics picked the route",
+        "detail": "Price came second"
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "Tanzania",
+        "title": "Used clothing markets",
+        "detail": "Traders compete freely on price and taste"
+      }
+    },
+    {
+      "line": 3,
+      "at": "on price",
+      "template": "takeaway",
+      "props": {
+        "kicker": "The twist",
+        "text": "The freest market in the shirt's life was second-hand"
+      }
+    },
+    {
+      "line": 4,
+      "template": "headline",
+      "props": {
+        "kicker": "Who should read it",
+        "title": "Sourcing and network design",
+        "detail": "Anyone who plans imports"
+      }
+    },
+    {
+      "line": 4,
+      "at": "behind every cost map",
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Behind every cost map sits a policy map"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "A book every Saturday",
+        "detail": "Apple Podcasts and Spotify"
+      }
+    }
+  ]
+}
