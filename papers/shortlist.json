@@ -2,7 +2,7 @@
  "generated": "2026-12-27",
  "since": "2026-10-13",
  "lanes": {
-  "Journals": 250,
+  "Journals": 253,
   "arXiv": 400
  },
  "papers": [
@@ -606,6 +606,49 @@
    "text_file": "papers/W7254010851.txt"
   },
   {
+   "openalex": "W7170139633",
+   "doi": "https://doi.org/10.22489/cinc.2026.240",
+   "title": "Zero-Shot Heart Rate Variability Forecasting from Consumer Wearables Using Time Series Foundation Models",
+   "date": "2026-12-14",
+   "type": "preprint",
+   "venue": "Computing in cardiology",
+   "publisher": "IEEE Computer Society",
+   "authors": [
+    "Luukas Peräkylä",
+    "Fahad Sohrab",
+    "Ville Hautamäki",
+    "Merja Heinäniemi",
+    "Sicong Huang",
+    "Pekka Abrahamsson"
+   ],
+   "institutions": [
+    "Tampere University",
+    "University of Eastern Finland"
+   ],
+   "countries": [
+    "FI"
+   ],
+   "licence": "cc-by",
+   "landing": "https://doi.org/10.22489/cinc.2026.240",
+   "pdfs": [
+    "https://doi.org/10.22489/cinc.2026.240",
+    "https://arxiv.org/pdf/2607.20027"
+   ],
+   "cited_by": 0,
+   "language": "en",
+   "abstract": "Short-term Heart Rate Variability (HRV) forecasting could provide clinicians with actionable lead time for detecting autonomic dysfunction and adverse cardiac events. Consumer wearable devices generate fragmented, artifactrich HRV signals that challenge conventional forecasting approaches. In this study, we evaluated the forecasting ability of three Time Series Foundation Models (TSFMs), TimesFM, Chronos, and MOIRAI, against traditional baselines (Mean, Exponential Smoothing, and Exponentially Weighted Moving Average) on real-world wearable data collected from 49 healthy individuals. To address data fragmentation, we introduce a variabilitypreserving imputation method that augments linear interpolation with locally adaptive stochastic noise, retaining physiological dynamics essential for accurate forecasting. The results show that TSFMs outperformed all baselines without fine-tuning, achieving average Mean Absolute Scaled Error (MASE) between 0.81 and 0.87 across TSFMs and both context lengths (32 and 64 time steps), with Chronos and TimesFM as the top models, though MOIRAI showed limited gains over baselines. With up to a 2-hour forecast horizon, the results establish a baseline for TSFMs' performance on a real-world dataset, highlighting domain-specific fine-tuning as a promising direction for clinical deployment.",
+   "lanes": [
+    "Forecasting"
+   ],
+   "score": 4.7,
+   "why": [
+    "Nordic/DACH authors (FI)",
+    "preprint, not peer-reviewed",
+    "practice signals: real-world"
+   ],
+   "text_file": "papers/W7170139633.txt"
+  },
+  {
    "openalex": "W7225386966",
    "doi": "https://doi.org/10.1016/j.sca.2026.100252",
    "title": "A robust fuzzy optimization framework for circular supply chain network design under uncertainty",
@@ -647,7 +690,7 @@
     "practice signals: case study",
     "reports a quantified result"
    ],
-   "text_file": "papers/W7225386966.txt"
+   "text_file": ""
   },
   {
    "openalex": "W7223012601",
@@ -964,43 +1007,6 @@
    "why": [
     "established journal",
     "practice signals: manufacturer, retailer"
-   ],
-   "text_file": ""
-  },
-  {
-   "openalex": "W7221630436",
-   "doi": "https://doi.org/10.1080/00207543.2026.2744927",
-   "title": "MTA model for finished goods inventory management aimed at minimising inventory costs and maximising product availability",
-   "date": "2026-10-13",
-   "type": "article",
-   "venue": "International Journal of Production Research",
-   "publisher": "Taylor & Francis",
-   "authors": [
-    "Anna Kosieradzka",
-    "Cezary Szwed",
-    "Olga V. Sinitsyna"
-   ],
-   "institutions": [
-    "Warsaw University of Technology"
-   ],
-   "countries": [
-    "PL"
-   ],
-   "licence": "cc-by-nc-nd",
-   "landing": "https://doi.org/10.1080/00207543.2026.2744927",
-   "pdfs": [
-    "https://www.tandfonline.com/doi/pdf/10.1080/00207543.2026.2744927?needAccess=true"
-   ],
-   "cited_by": 0,
-   "language": "en",
-   "abstract": "This paper presents an original Make-to-Availability (MTA) model for repetitive production, identifying conditions where it outperforms the classical Make-to-Stock (MTS) model. While the MTA concept originated from the Theory of Constraints, it lacked detailed operational definitions. The authors define these parameters and conduct a comparative study using computer simulations based on a real industrial automation enterprise to ensure high-fidelity test parameters. The primary objective is to find an optimal trade-off between conflicting metrics: minimising operational costs and maximising product availability. Unlike cyclical MTS, the dynamic MTA model continuously monitors inventory across three buffer zones. Production triggers and prioritisation depend on buffer penetration, synchronising output with demand while actively managing capacity. The study employs a multi-criteria objective function to evaluate these models under varying demand and capacity loading. Although based on a single case study – a recognised method for testing innovative models – the findings offer analytical generalisations for high-volume consumer goods manufacturing. To enhance credibility, a bootstrap analysis was incorporated for statistical verification, demonstrating result stability. Findings show MTA’s superiority under high demand volatility and capacity constraints, where it significantly improves customer service levels while avoiding excessive inventory costs and capital engagement.",
-   "lanes": [
-    "Inventory"
-   ],
-   "score": 4.4,
-   "why": [
-    "established journal",
-    "practice signals: case study, industrial"
    ],
    "text_file": ""
   }
