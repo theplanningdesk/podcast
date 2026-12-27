@@ -1,0 +1,2063 @@
+TITLE: Rural School Bus Routing and Scheduling
+AUTHORS: Prabhat Hegde, Vikrant S. Vaze
+VENUE: Transportation Science (2026-12-22)
+DOI: https://doi.org/10.1287/trsc.2025.0293
+LICENCE: cc-by
+LINK: https://arxiv.org/abs/2507.19538
+
+Rural School Bus Routing and Scheduling
+Prabhat Hegde, Vikrant Vaze
+Thayer School of Engineering at Dartmouth College,
+Prabhat.Hegde.TH@dartmouth.edu,Vikrant.S.Vaze@dartmouth.edu
+Long school bus rides adversely affect student performance and well-being. Rural school bus rides are par-
+ticularly long, incentivizing parents to drive their children to school rather than to opt for the school bus.
+This in turn exacerbates the traffic congestion around schools, further compounding the problem of long bus
+rides, creating a vicious cycle. It also results in underutilized school buses and higher bus operating costs per
+rider. To address these challenges, this paper focuses on the design of rural school bus routes and schedules,
+a particularly challenging problem due to its unique operational complexities, including mixed loading and
+irregular road networks. We formalize a rural school bus routing and scheduling model that tackles these
+complexities while minimizing the total commute time of students. We develop an original road network-
+aware cluster-then-route heuristic that leverages our problem formulation to produce high-quality solutions
+and demonstrate its superior performance through extensive ablation studies. For real-world case studies,
+our approach outperforms status quo solutions by reducing the commute times of students by 22-25%. Our
+solutions also make the school bus more attractive, helping address both the underutilization of school buses
+and the prevalence of car commutes. Our routing and scheduling approach can improve school bus use by
+14-15% and reduce car trips that induce congestion near schools by 10-13%. Many rural school districts share
+the operational characteristics modeled in this study, including long bus rides, high operational expenditures,
+mixed loading, and a high proportion of car-based school commutes, suggesting the broad applicability of
+our approach. Ultimately, by reducing student travel times, increasing school bus utilization, and alleviating
+congestion near schools, our approach enables rural school district planners to address transportation-related
+barriers to student performance and well-being.
+Key words : school bus routing and scheduling; integer programming; road traffic congestion; mode choice;
+bus routing heuristics; cluster-then-route
+1. Introduction
+Safe and reliable transportation to and from school is fundamental for educational access. The
+iconic yellow school bus serves as the backbone of this critical service in the United States, ensuring
+that distance and geography do not become barriers to learning opportunities. Almost half a million
+yellow school buses transport more than 25 million students (∼55% of the U.S. K-12 population)
+on a daily basis (Burgoyne-Allen and Schiess 2017). The U.S. school bus fleet, which is more than
+twice the combined size of all other forms of U.S. mass transit (including bus, rail, and airline
+transportation), plays a central role in both the education and transportation sectors. However,
+1
+arXiv:2507.19538v2 [math.OC] 10 Aug 2026
+2 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+despite this massive scale and importance, the operational decision-making and financing of school
+buses in the U.S. is done by individual school districts, making it challenging to develop unified
+approaches for school bus planning.
+Almost half of all U.S. school districts, representing approximately 30% of all schools and 20%
+of all schoolchildren, are classified as rural (Showalter et al. 2019). A rural service environment is
+different from an urban one due to lower population densities, longer bus routes, fewer schools per
+district, fewer riders per bus stop, more stops per route, more irregular road network structures,
+more homogeneous fleets, fewer or no one-way streets, fewer or no public transportation options
+to commute to school, structurally different road congestion patterns, and lower availability of
+alternative roads (Thangiah et al. 2008). Urban school bus routing methods often focus on opti-
+mizing routes by minimizing the number of buses used within a dense, well-connected grid but do
+not adequately address the unique challenges posed by rural service environments. Rural districts
+require routing and scheduling strategies that account for longer distances, varied road conditions,
+and the need to balance operational efficiency with the well-being of students who face extended
+travel times. This paper aims to address these issues and makes the following contributions.
+1. We develop a new mixed-integer linear optimization (MILO) model that, for a given number
+of school buses, minimizes the total commute time of students in a mixed-loading setting. A
+mixed-loading setting is one in which students from different schools can ride the same bus on
+the same trip. Our model is informed by analyses of data from an extensive survey of parents in
+our partner school district and broader evidence showing that many rural school districts share
+similar characteristics. Our integrated model of the Rural School Bus Routing and Scheduling
+Problem simultaneously assigns students to stops, students to buses, and therefore stops to
+buses, while also determining the sequence of stops in each bus route. Bus schedules are inferred
+from the times when stops are served on a route, and student schedules are determined by their
+assigned stop, their assigned bus, and the corresponding bus schedule.
+2. We design an original cluster-then-route heuristic that solves the MILO model in a reasonable
+runtime. In the clustering step, we develop a constrained k-means based clustering approach
+that assigns buses to service regions that contain candidate bus stops and students. In the
+routing step, for each service region, we propose an original Student Assignment, Stop Selection,
+Sequencing and Scheduling (SAS4) approach to determine the student-to-stop assignment, bus
+routes, bus schedules, and student schedules.
+3. In addition to improving bus routes, we address the problems of underutilized buses and localized
+congestion caused by car commutes in the vicinity of schools by proposing an overall modeling
+framework that includes two interconnected procedures. The aforementioned cluster-then-route
+approach solves our MILO model to generate bus routes and schedules for a given set of school
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 3
+bus-using students and reduces the total commute time of those students. Shorter bus commutes
+can incentivize additional students to use the school buses, thus relieving congestion in the
+vicinity of schools by reducing car commutes, but also require re-optimization of school bus
+routes. Our iterative modeling and computational framework solves the resulting fixed-point
+problem that captures these interdependencies and generates bus routes, schedules, travel times,
+and travel mode choices that are in equilibrium with each other.
+4. We perform extensive computational experiments for two school districts in rural New England
+to evaluate the tractability and performance of our modeling and computational framework.
+Our cluster-then-route approach solves the MILO model in reasonable runtimes. From a prac-
+tical standpoint, our solutions lead to 22-25% savings in total commute times compared to the
+status quo in the two school districts. Moreover, we demonstrate the additional benefits due to
+the travel mode shift, driven by better routing and scheduling that reduce student commute
+times. Our approach can transport 14-15% more students while maintaining the same average
+commute time reduction per student. Furthermore, we show that reducing car commutes to
+school results in a 10-13% reduction in congestion in the schools’ vicinity.
+Rural school districts have varied socioeconomic and demographic compositions, which influence
+their operational planning (Greenough and Nelson 2015). However, in terms of school bus travel,
+research has identified the following common operational challenges and policy concerns related to
+student well-being.
+• Longer school bus commutes: Rural school bus commutes are longer than their urban coun-
+terparts and often exceed 30 minutes. Students with longer school bus travel times tend to skip
+breakfast and report lower grades, poorer levels of fitness, fewer social activities, and worse
+study habits (Lutz, Rakowska, and Adams 2024, Gottfried, Ozuna, and Kirksey 2021). Longer
+commutes disproportionately burden students in lower income households and aggravate absen-
+teeism (Gottfried, Ozuna, and Kirksey 2021). In addition, rural school districts are likely to
+have more unpaved and hilly roads, are less likely to employ full-time bus superintendents, and
+experience more frequent inclement weather disruptions (Howley 2001, Zars 1998, Spence 2000).
+Exposure to these characteristics, in addition to longer commutes, compounds the various risks
+for students riding rural school buses (Howley 2001, Zars 1998, Spence 2000).
+• Higher operating expenses: Bus operating costs per student are about 40% higher in rural
+school districts than in urban ones. The marginal cost of accommodating an additional student in
+a rural school district is also about 2.5 times higher than in an urban school district. An additional
+mile traveled by bus in a rural school district costs about 10 times more than that in an urban
+one (Ellegood, Riley, and Berg 2024). Despite these high costs, buses in rural school districts
+are often underutilized (Stanley and Stanley 2021). This empirical evidence shows that the most
+4 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+cost-effective strategy for rural school districts is to plan better routes without increasing the
+number of school buses (Ellegood, Riley, and Berg 2024).
+• Mixed loading: Rural school buses are more likely to have mixed loading (Ellegood, Campbell,
+and North 2015). Rural school districts in the U.S. have undergone considerable consolidation in
+the past century, creating larger districts with fewer schools and more students per school (Bard,
+Gardener, and Wieland 2006). Mixed loading is more beneficial for geographically larger school
+districts, where more bus stops are shared by students from different schools and where school
+locations are close together (Ellegood, Campbell, and North 2015), making it widely applicable
+in rural districts. Mixing elementary-school children with older ones can have adverse effects,
+including exposure to age-inappropriate content, bullying, and insufficient supervision of younger
+children in a combined age-group bus journey.
+• Higher proportion of car commutes: Half of U.S. school-age children commute to school
+by car, and it is likely even higher in rural school districts due to greater car ownership (Lidbe
+et al. 2020). When schools are close together, have similar start times, and a sparse road network
+around them, car drop-offs cause congestion near schools, creating major concerns, including
+(i) disproportionate increases in the commute time of school buses that visit multiple schools;
+reducing the sleep time of children; (ii) safety concerns while loading and unloading cars during
+rush hour; and (iii) exposure of students to emissions.
+Thus, rural school bus routing and scheduling involves mixed loading with a fixed number of
+school buses and an emphasis on minimizing the total commute times of students, improving school
+bus utilization, and reducing congestion near schools. We propose a modeling framework to address
+these priorities.
+Section 2 summarizes the literature relevant to our rural school bus routing and scheduling
+problem. Section 3 details the collaboration with our partner school districts. Section 4 presents
+the notation used in this study and the mathematical model that minimizes the total commute
+time of students. Section 5 describes a general solution approach for the routing and scheduling of
+mixed-loading school buses in rural school districts. Section 6 reports the results of our solution
+approach for two real-world school districts. Section 7 proposes a modeling extension to capture
+the impact of altered routes on students’ travel mode choices and localized road congestion in the
+vicinity of school locations. Section 8 concludes the paper.
+2. Relevant Literature
+School bus routing and scheduling research has gained traction in the last few decades. Some
+recent studies focus on developing models and solution methods that are applicable to real-world
+instances (Park and Kim 2010, Ellegood et al. 2020). These studies design bus routes and schedules
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 5
+that transport students from designated stops to schools and back, complying with regulatory
+requirements and operational constraints that are unique to each school district and its planning
+priorities. The problem can be decomposed into three subproblems: i) stop assignment (assignment
+of students to stops), ii) bus route generation (selecting stops and connecting them into routes),
+and iii) bus scheduling (assigning routes to buses and scheduling bus arrival/departure times at
+stops and schools). The design of effective school bus routes and schedules involves addressing one
+or more of these subproblems. Our operational context is that of a typical rural school district
+with mixed loading, where students experience long bus rides and buses are underutilized. These
+districts have irregular road networks and localized congestion due to car commutes. We review
+the literature in four areas. We begin with multi-school mixed-loading school bus routing models,
+followed by solution approaches that are closely aligned with our instance of the rural school bus
+routing and scheduling problem; these represent the primary domains of our direct contribution.
+We then examine the literature on congestion in the context of school bus transportation and
+the relationship between student travel time and academic performance; this provides a broader
+context and suggests additional implications of our work.
+2.1. Multi-School Mixed-Loading School Bus Routing and Scheduling
+Although early work on mixed loading (Bodin and Berman 1979, Chen et al. 1990) was inspired
+by its frequent occurrence in rural areas (Figure 2, as well as Ellegood, Campbell, and North
+(2015)), relatively little attention has been paid since then to school bus routing with mixed loading
+(∼15% of papers in Ellegood et al. (2020)). Most studies focus on minimizing the number of buses
+(Braca et al. 1997, Park, Tae, and Kim 2012, Aparicio Ruiz, Mu˜nuzuri Sanz, and Guadix Mart´ın
+2015) or a composite cost function of the number of buses and the total distance traveled by the
+buses (Caceres, Batta, and He 2017, Lima et al. 2016, Miranda et al. 2018), or a multi-objective
+framework with the number of buses as one objective (Kang et al. 2015, Mokhtari and Ghezavati
+2018). However, in rural school districts, which typically have fewer schools and require a limited
+bus fleet, reducing the fleet by a single bus could considerably increase student commute time
+while challenging the maximum bus travel time and capacity constraints (Appendix E). Some
+mixed-loading models minimize the total bus travel distance (Campbell, North, and Ellegood 2015,
+Ellegood, Campbell, and North 2015, Yao et al. 2016). Although reducing bus mileage with a
+fixed fleet helps lower operating costs in rural school districts (Ellegood, Riley, and Berg 2024), it
+may not align with optimizing bus commute for students (as confirmed by the results in Section
+6.2), nor does it address the problem of underutilization of buses. Furthermore, although a time
+loss function defined as the difference between bus and car travel times has been considered an
+objective (Spada, Bierlaire, and Liebling 2005), it does not capture the actual burden on students,
+particularly those whose car travel times are already long.
+6 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+We contribute a practically relevant objective applicable to rural school districts and a solution
+approach to optimize it, jointly determining student-stop-bus assignments, route sequences, and
+implied schedules.
+2.2. Solution Approaches to the Rural School Bus Routing and Scheduling Problem
+Solution approaches to the school bus routing and scheduling problem (SBRSP) are typically
+informed by the characteristics of the model, which, in turn, are shaped by the specific problem
+statements that vary from district to district. Our problem statement, inspired by our practical
+context (Section 3), applies to many rural school districts. It focuses on minimizing the total
+commute time of students, which requires explicit tracking of individual students. Furthermore,
+pre-assigning students to stops introduces suboptimality (see Section 6.1), which motivates joint
+optimization of the student-to-stop assignment within the SBRSP. Even when students are already
+assigned to stops, obtaining exact solutions to multi-school mixed-loading SBRSP formulations is
+computationally intractable for real-world instances (Caceres, Batta, and He 2019, Spada, Bier-
+laire, and Liebling 2005). Thus, our integrated student-centric model, directly justified by practical
+problem needs, leads to a substantially more challenging optimization problem.
+To address the inherent complexity of SBRSP, researchers commonly employ two-phase methods
+instead of insertion heuristics or savings-based heuristics (Ellegood et al. 2020). The constrained
+vehicle routing literature suggests that, among the two-phase methods, cluster-first route-second
+methods outperform route-first cluster-second methods (Cordeau et al. 2007). The routing phase
+addresses three components: stop selection, student-to-stop assignment, and connecting stops into
+routes. Sequential approaches handle them in different orders: Location-Allocation-Routing (LAR)
+(Riera-Ledesma and Salazar-Gonzalez 2012, Riera-Ledesma and Salazar-Gonz´alez 2013) first selects
+bus stops, followed by student assignment, and then routing; Allocation-Location-Routing (ALR)
+(Chapleau, Ferland, and Rousseau 1985, Bowerman, Hall, and Calamai 1995) assigns students
+to potential stops to inform stop selection, followed by route generation; and Location-Routing-
+Allocation (LRA) (Schittekat et al. 2013) selects bus stops first, then plans routes, and finally
+assigns students. These sequential heuristics can compound suboptimality by fixing decisions early
+without considering their downstream effects on subsequent components. The complexity of multi-
+school mixed-loading SBRSP has led researchers to adopt evolutionary or trajectory-based meta-
+heuristics, such as genetic algorithms (Oluwadare, Oguntuyi, and Nwaiwu 2018, Thangiah et al.
+2008, Kang et al. 2015), variable neighborhood search (B¨ogl, Doerner, and Parragh 2015, Lima
+et al. 2016), greedy random search (Silva et al. 2015, Lima et al. 2016), ant colony optimization
+(Yao et al. 2016, Mokhtari and Ghezavati 2018), iterated local search (Lima et al. 2016, Miranda
+et al. 2018), tabu search, and simulated annealing (Spada, Bierlaire, and Liebling 2005). These
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 7
+approaches typically incorporate established heuristic components and operate independently of
+the underlying mathematical structure of the problem formulation.
+Schools are incorporated into routes through three approaches: Insertion approach adds schools
+anywhere along routes to minimize degradation of the objective (Park, Tae, and Kim 2012, Apari-
+cio Ruiz, Mu˜nuzuri Sanz, and Guadix Mart´ın 2015, Lima et al. 2016); Sequential approach visits
+all stops first and then schools in an optimized sequence (Campbell, North, and Ellegood 2015,
+Ellegood, Campbell, and North 2015); Closed approach begins and ends routes at the same school
+while visiting other schools just before returning to the starting school (Silva et al. 2015, Yao et al.
+2016). These approaches require separate consideration of school nodes in solution design and do
+not optimize student pickups between school visits.
+We contribute to the literature on solution methodology for SBRSP a new cluster-then-route
+matheuristic that addresses critical gaps in existing approaches for integrated student-centric mod-
+els in rural, mixed-loading contexts. Our approach differentiates itself from the existing literature
+in four key ways. (1) It uses road network-aware clustering designed specifically for sparse, irreg-
+ular rural topologies rather than relying on Euclidean distance-based partitioning. (2) It jointly
+optimizes stop selection, student assignment, and routing using an integrated mathematical for-
+mulation rather than sequential heuristics that compound suboptimality. (3) It directly leverages
+problem structure in a matheuristic rather than employing metaheuristics that operate indepen-
+dently of the underlying model. (4) Finally, it enables inter-school en route student pickups with
+optimized school sequencing decisions embedded within the solution approach itself, eliminating
+the need for separate consideration of school nodes during solution design.
+2.3. Congestion Considerations in School Bus Transportation
+Traffic flows and congestion have been well studied (May 1990, Daganzo 1997, Hoogendoorn and
+Bovy 2001). Researchers have also studied congestion near places of interest and special events in
+order to mitigate localized traffic build-up (Beaudry et al. 2010, Kwoczek, Di Martino, and Nejdl
+2014). Research on public transit scheduling has shown that modeling the equilibrium between
+passenger flows and user demand improves overall system performance (Pi, Ma, and Qian 2019,
+Wei, Vaze, and Jacquillat 2022). There is widespread recognition that congestion negatively influ-
+ences students and increases various costs of school bus transportation (La Vigne 2007, Lu, Sun,
+and Zheng 2017). However, the proposed solutions to this problem have been limited to school
+choice (Wilson, Wilson, and Krizek 2007) or school location decisions (Lu, Sun, and Zheng 2017,
+Vitale, Millward, and Spinney 2019). Although the school bus routing literature does not directly
+address traffic flow and congestion, there is research on stochastic link travel times (Yan, Hsiao,
+and Chen 2015, Sun, Duan, and Xu 2018, Babaei and Rajabi-Bahaabadi 2019) and uncertainty
+8 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+in journey times and ridership (Levin and Boyles 2016, Caceres, Batta, and He 2017). None of
+these models capture how congestion-induced increases in bus travel times affect the decision to
+opt for the school bus. This feature is especially important under mixed loading with identical
+school start times because school buses travel longer distances on congested links than cars. We
+address localized, time-specific real-world congestion challenges near schools by introducing a new,
+unexplored dimension to the SBRSP: the impact of congestion-dependent travel times on students’
+mode choices and bus ridership patterns.
+2.4. Student Travel Time, Sleep, and Academic Performance
+The American Academy of Pediatrics recommends a school start time of 8:30 AM or later for middle
+and high schoolers to achieve an optimal level of sleep (Au et al. 2014), aligning with the circadian
+rhythm of adolescents (Crowley, Acebo, and Carskadon 2007). Even a modest postponement of
+school start time can have a positive influence on students’ sleep, mood, performance, and behavior
+(Heissel and Norris 2018, Owens, Belon, and Moss 2010). While staggering school start times
+can help districts move toward these recommendations, there are social costs and non-monetary
+challenges associated with changing school start times (Kirby, Maggi, and D’Angiulli 2011, Owens
+et al. 2014) that make adhering to the guideline impractical for many school districts. From a
+routing perspective, in geographically large school districts, picking up distant students on separate
+trips of the same bus incurs high costs of deadheading operations.
+Shortening commute times is a possible improvement to the status quo in such districts. In
+addition to better alignment with the adolescent circadian rhythm, the reduction of sleep loss can
+result in improved academic performance (Fredriksen et al. 2004, Curcio, Ferrara, and De Gennaro
+2006) and reduce morning stress. Shorter commutes can improve well-being by allowing pre-school
+socialization, a few additional minutes to ensure that students eat breakfast (Taras 2005, Ram-
+persaud et al. 2005), and flexibility for unexpected emergencies or delays (Short and Louca 2015,
+Wahistrom 2002). We propose a routing and scheduling solution that aims to capitalize on these
+benefits by minimizing the total commute time for students.
+3. Collaboration with School Districts
+This work originated from outreach by a member of the school board of a rural New England school
+district seeking to improve their transportation operations. In an email, they summarized their
+situation as follows: “I’m on the school board and we have, as you may know, a widely distributed
+district and a traffic pattern that goes from free flowing in the outskirts to standstill in town at the
+times we need transportation. We also have constraints, for example, no kid should be on a bus for
+more than a certain number of minutes, and anyone within a certain distance of their home needs
+bus access.” Following preliminary discussions, we forged a partnership with the school district and
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 9
+worked closely with their business administrators, who enumerated the operational constraints and
+challenges to help us understand the full scope of the problem.
+Our partnership with the district involved a series of meetings that motivated a detailed exam-
+ination of their existing operations. Understanding operational specifics, such as the geographical
+spread of the district, traffic patterns, and the possibility (or lack thereof) of changing school start
+times, enabled us to identify the key factors affecting routing decisions. We learned that the district
+conducts an annual transportation survey, and based on comments received in previous surveys,
+the district administrators knew that student travel time was the main concern among parents.
+As part of our collaboration, they sought our input on the survey design before administering
+it again, ensuring that the questions captured information that would inform our routing model.
+Determining which features to incorporate into our model was an iterative process: we met reg-
+ularly with the school district administrators to refine our understanding of what was essential
+and subsequently presented our solution approach and results for their feedback. Furthermore, our
+partner district brought to our attention the fact that several neighboring districts shared similar
+features, highlighting the potential for a broader impact of our work. Subsequently, we succeeded
+in acquiring data from a second partner school district, also in rural New England, to demonstrate
+the generalizability of our modeling and computational approach and our practical insights.
+The remainder of this section reflects the insights gained through this collaboration. Section 3.1
+draws on our discussions with district administrators to provide an overview of the operational
+context, the regulations that govern school transportation, and the resulting constraints on routing
+decisions. Section 3.2 presents the findings of the parent survey, which we helped design, along
+with vehicle counts in front of schools that informed our choice of objective function and motivated
+efforts to address congestion. Section 3.3 discusses the modeling considerations that arose from
+our partner district’s setting but are not addressed in the existing literature, and their broader
+applicability in school districts with similar characteristics.
+3.1. Operational Context, Regulations, and Constraints
+The district operates three schools (elementary, middle, and high) and manages a fleet with a fixed
+number of school buses. All schools in the district start at 8:00 AM and, for local logistical reasons,
+changing these start times is not an option the district would like to consider. To make the best
+use of resources given this constraint, the school district uses mixed loading, where buses serve
+students attending different schools on the same trip. The district knows which students require
+transportation and which schools they attend. For safety reasons, students cannot be transferred
+between buses. The district faces the challenge of designing bus routes that determine: (1) the
+assignment of students to stops and buses, (2) the sequence in which each bus visits stops and
+10 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+schools, and (3) the timing of all pick-ups and drop-offs. Existing routes were planned manually,
+leading to potentially significant suboptimalities that our optimization approach seeks to address.
+The morning commute is particularly critical for the school district. Several students are driven
+to school by parents, creating congestion near schools. In a mixed-loading setting where all schools
+start at the same time, this congestion disproportionately impacts school bus travel. In addition,
+morning routes operate under strict time constraints, as schools require students to arrive before
+instruction begins. Therefore, the district prioritizes the problem of morning commutes. State
+regulations establish guidelines for maximum bus ride times. The district also faces practical lim-
+itations on the available driver shifts, requiring buses to complete their routes within a specified
+time window. Some buses are underutilized due to long commute times.
+Candidate bus stops are located at fixed, known locations that must be regularly monitored
+to ensure compliance with 22 evaluation criteria to adhere to state regulations. It is critically
+important that stops are at locations where there is sufficient time to embark and disembark.
+Identifying new candidates for bus stop locations would require the district to invest resources to
+ensure that new stops meet these criteria; hence, it is beyond the scope of this work. The school
+district recognizes that having many stops slows buses down and desires bus-stop consolidation to
+reduce the total number of stops. This consolidation was already underway in the district—two
+routes with an excessive number of stops were recently manually shortened.
+From a legal standpoint, school districts are not required to provide transportation to students
+living within walking distance of school, defined as 2 miles in most states. However, the district
+currently operates two buses with predominantly “in-town” service that cater to these “walkers,”
+and there have been complaints from some parents about students living close to school yet expe-
+riencing very long bus rides. Although state law requires the district to provide a stop within 1.2
+miles of the residence of any student living outside the 2 mile radius, this threshold is too per-
+missive for our partner district. They prefer to restrict walking to approximately 5–6 minutes per
+student, corresponding to a walking distance limit of 0.3 miles.
+These operational realities, regulations, and constraints form the foundation for our routing
+model.
+3.2. Insights from Parent Survey and Vehicle Counts
+The school district surveyed parents to assess what drives decisions about school bus use. In
+a sample of 790 parents, 41% regularly used the school bus, 23% occasionally used it, and the
+remainder did not use it. Both parents of school bus commuters (children who regularly take the
+bus) and private commuters (those who sometimes or never use the bus) overwhelmingly agree that
+the duration of the journey is the most important factor affecting whether the child takes the bus
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 11
+0
+20
+40Percentage (%)
+3.6% 6.5%
+13.4%
+29.6%
+46.9%
+14.5%
+6.7%
+18.4% 20.6%
+39.7%
+Duration of school bus journey
+0
+20
+40Percentage (%)
+4.5% 8.5%
+21.1%
+40.2%
+25.6%
+18.8% 18.1%
+35.1%
+14.5% 13.5%
+Punctuality of school bus
+0
+20
+40Percentage (%)
+3.7% 6.7%
+22.7%
+39.1%
+27.8%
+19.9% 15.2%
+34.0%
+16.7% 14.2%
+Behavior of other students on school bus
+0
+20
+40Percentage (%)
+5.9% 7.9%
+27.6% 30.6% 28.0%23.0% 21.3% 31.6%
+13.1% 11.0%
+Concerns about safety
+Strongly
+Disagree
+Disagree Neutral Agree Strongly
+Agree
+0
+20
+40Percentage (%)
+6.3%
+15.2%
+44.0%
+25.8%
+8.7%
+23.0% 19.1%
+40.4%
+12.4%
+5.0%
+Comfort of the school bus ride
+The decision of whether my child takes the
+school bus or not is impacted by...
+Respondents
+School bus commuters Private commuters
+(a) The importance of five factors in school commute
+decisions: duration, punctuality, student behavior, safety,
+and comfort, to the school bus commuters and private
+commuters.
+(b) Number of vehicles on the streets that led to the
+Elementary School, Middle School, and High School on
+days when schools were open (solid lines) versus closed
+(dashed lines).
+Figure 1 Insights from real-world survey of parents in a school district and vehicle counts data near schools
+(Figure 1(a)). For parents of private commuters, other criteria were considerably less important,
+suggesting that shorter bus journeys encourage bus use. To assess congestion near schools, a concern
+raised by many parents, we manually collected vehicle counts (Figure 1(b)) on nearby roads on two
+consecutive Mondays: one with school in session versus another when it was closed. In the 25-min
+window around school start time, we observed a large peak in vehicles near all three schools on
+the day school was open, while this peak was completely absent when school was closed. Neither
+day was a federal or state holiday, and all businesses remained open; the only difference was the
+operation of schools. These data suggest that reducing car commutes can alleviate congestion near
+rural schools and decrease travel times, an insight confirmed by computational results in Section
+7.
+3.3. Broader Applicability and Contribution of Our Modeling Efforts
+Mixed loading is particularly beneficial in rural service environments with a small number of
+schools, especially when those schools are located in close proximity to one another (Ellegood,
+Campbell, and North 2015). In addition, a smaller school count supports a smaller fixed school
+12 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+bus fleet. Figure 2 shows that most school districts in New Hampshire and Vermont are rural,
+usually with fewer than five schools, and that the schools are typically in close proximity to each
+other, which can contribute to localized congestion. These characteristics make most of these school
+districts well positioned to benefit from our SBRSP model, our solution approach, and our iterative
+framework to reduce localized congestion.
+Some school districts have considered stagger-
+ing school start times in combination with
+designing bus routes and schedules (Bertsimas,
+Delarue, and Martin 2019), motivated by both
+operational considerations and health benefits.
+However, in practice, only 18% of U.S. public
+schools start at or after 8:30 AM (Wheaton,
+Ferro, and Croft 2015). Many school districts
+(including our partners) face insurmountable
+logistical challenges that prevent the implemen-
+tation of later or staggered start times (Kirby,
+Maggi, and D’Angiulli 2011, Owens et al. 2014).
+Our model is informed by the situation in our
+partner school districts but is widely applicable
+to many other rural school districts (Figure 2).
+City
+Suburb Town Rural
+Type of District
+7
+7-14
+14-21
+21-28
+>28
+Average Travel Time 
+ Between Schools (Minutes)
+Figure 2: New Hampshire and Vermont school
+districts, color-coded as city, suburb, town and
+rural as per the National Center for Educa-
+tional Statistics classification (Showalter et al.
+2019). Shades show the average inter-school
+travel time. Districts outlined in green have
+more than five schools.
+Our original SBRSP formulation addresses several gaps in the existing scientific literature.
+In the existing school bus routing and scheduling models, the assignment of students to stops is
+often overlooked because students are pre-assigned to stops, and in some cases, stops are assigned
+exclusively to students attending the same school (Spada, Bierlaire, and Liebling 2005, Park, Tae,
+and Kim 2012). However, each additional stop could add a considerable amount of travel time for
+students already on the bus. We provide flexibility to the model for assigning students to stops
+and buses, which enables better solutions. Previous research also identifies assumptions for multi-
+school mixed-loading models: (i) students from different schools can ride the same bus on the same
+trip; (ii) all students are picked up by a bus before any drop-off from that bus; (iii) each bus
+stop is served by only one bus; (iv) each school can be served by multiple buses, although a bus
+can only visit a school once; (v) a bus is not required to visit all schools (Park, Tae, and Kim
+2012, Lima et al. 2016). Our conversations with rural school bus planners showed that assumptions
+(i), (iv), and (v) are reasonable from an operational perspective, but (ii) and (iii) could lead to
+suboptimal solutions, particularly for stops geographically located between schools. Therefore, we
+relax assumptions (ii) and (iii), which is of practical interest to many school districts where schools
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 13
+are in close proximity to each other and students can be picked up en route from one school to
+another.
+4. Model
+Our mixed-integer linear optimization model for rural SBRSP with a fixed number of buses and
+mixed loading is based on a network with nodes at the candidate bus stops (N ) and schools (M),
+as well as the origin (O) and destination (D) depots. Directed arcs connect the origin to each stop
+(A1), each stop to every other stop (A2), each stop to each school (A3), each school to every other
+school (A4), each school to each stop (A5), and each school to the destination (A6). We denote
+by ∆ij the bus travel time along arc (i, j). The network is served by a fixed fleet of buses (K).
+Appendix E evaluates the impact of modifying the size of this fleet. Each bus k has a capacity Ck,
+and must satisfy the route duration limit T B, while each student’s bus ride time is bounded by
+T S. S denotes the set of students taking the bus. Si and Sm are the subsets of students who live
+within a short walking distance of stop i and attend school m, respectively. Fis denotes the time
+for student s to walk to stop i. Gms is a binary parameter equal to 1 if student s attends school
+m; 0 otherwise. A1, B1 and A2, B2 are coefficients of affine functions used to model pick-up and
+drop-off times (Braca et al. 1997). Lm is the number of students attending school m, and Λ is the
+school bell time.
+The binary decision variables eisk assign students to stops and buses, xijk determine whether
+a bus travels an arc, and rik indicate whether a bus visits a node. The integer decision variables
+vmk and wijk represent the number of students dropped off at a given school by a given bus, and
+the number of students traveling on each bus on each arc, respectively. The continuous decision
+variables tik denote the time at which each bus serves each node. The continuous variables ps and
+ds track the pick-up and drop-off times of each student, while τisk and κmsk are their stop- and
+school-specific versions. Table 1 summarizes the notation.
+Objective Function
+Minimize
+∑
+s∈S
+(
+ds − ps
+)
++
+∑
+s∈S
+(Λ− ds) +
+∑
+i∈N
+∑
+s∈Si
+∑
+k∈K
+Fis · eisk (1)
+The objective function (1) minimizes the total commute time of students, which is the sum of three
+components. The first term represents the total travel time of the students on the bus, measured
+as the difference between their drop-off and pick-up times. The second term captures the total idle
+time of the students waiting at school between their drop-off time and the start of school at time
+Λ, while the third term accounts for the total walking time of the students from their residences to
+their assigned bus stops. This student-centered aggregate objective follows the classical utilitarian
+14 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+Table 1 Notation
+Component Type Description
+N Set Nodes representing bus stops
+M Set Nodes representing schools
+S Set Students
+K Set School buses
+A1 Set Zero-cost directed arcs connecting origin O to bus stops. A1 = {(O,i) : ∀i ∈ N}
+A2 Set Directed arcs connecting bus stops to other bus stops. A2 = {(i,j),∀i,j ∈ N ,i ̸= j}
+A3 Set Directed arcs connecting bus stops to schools. A3 = {(i,j),∀i ∈ N ,∀j ∈ M}
+A4 Set Directed arcs connecting schools to other schools. A4 = {(i,j),∀i,j ∈ M,i ̸= j}
+A5 Set Directed arcs connecting schools to bus stops. A5 = {(i,j),∀i ∈ M,∀j ∈ N}
+A6 Set Zero-cost directed arcs connecting schools to destination D. A6 = {(i,D),∀i ∈ M}
+A Set Arcs. A = A1 ∪A2 ∪A3 ∪A4 ∪A5 ∪A6
+N ′ Set Nodes. N ′ = {O}∪N ∪M∪{D}
+Si ⊆ S Set Students that live within a maximum allowed walking distance to stop i ∈ N
+Sm ⊆ S Set Students that attend school m ∈ M
+O,D ∈ N ′ Par. Origin and destination depot nodes
+A1,A2 Par. Intercept of the linear expression for the time required to board and deboard students respec-
+tively
+B1,B2 Par. Slope of the linear expression for the time required to board and deboard students respectively
+Ck Par. Student carrying capacity of bus k ∈ K
+Gms ∈ {0, 1} Par. 1 if student s ∈ S attends school m ∈ M, 0 otherwise
+Qi ∈ {−1, 0, 1} Par. -1 if i = D, 1 if i = O, 0 otherwise, ∀i ∈ N ′
+∆ij ∈ R+ Par. Bus travel time for arc (i,j) ∈ A
+Lm ∈ Z+ Par. Number of students attending school m ∈ M
+T B Par. Maximum time allowed for each bus route
+T S Par. Maximum permissible student time on the bus
+Fis Par. Walking time for student s ∈ Si to stop i ∈ N
+Λ Par. Exogenous bell time of the schools
+eisk ∈ {0, 1} Var. 1 if student s ∈ Si is picked up by bus k ∈ K at bus stop i ∈ N , 0 otherwise
+τisk ∈ R+ Var. Time at which student s ∈ Si is picked up by bus k ∈ K at bus stop i ∈ N if it picks up that
+student at that bus stop, 0 otherwise
+rik ∈ {0, 1} Var. 1 if bus k ∈ K visits node i ∈ N ′, 0 otherwise
+tik ∈ R+ Var. Time when bus k ∈ K reaches node i ∈ N ′
+xijk ∈ {0, 1} Var. 1 if bus k ∈ K travels on arc (i,j) ∈ A, 0 otherwise
+wijk ∈ Z+ Var. Number of students on bus k ∈ K when traveling on arc (i,j) ∈ A if it travels on arc (i,j), 0
+otherwise
+κmsk ∈ R+ Var. Time at which student s ∈ Sm is dropped off by bus k ∈ K at school m ∈ M if it drops off that
+student at that school, 0 otherwise
+vmk ∈ Z+ Var. Number of students dropped off by bus k ∈ K at school m ∈ M
+ps ∈ R+ Var. Time when student s ∈ S is picked up by a bus
+ds ∈ R+ Var. Time when student s ∈ S is dropped off
+principle (Bertsimas, Farias, and Trichakis 2011). Since Λ is a constant, the objective function (1)
+can be simplified to the following equivalent form.
+Maximize
+∑
+s∈S
+ps −
+∑
+i∈N
+∑
+s∈Si
+∑
+k∈K
+Fis · eisk (2.1)
+Origin and destination constraints
+rOk = 1, rDk = 1, tDk = T B ∀k ∈ K (2.2)
+Constraints (2.2) require that all buses visit the origin and destination nodes and reach the desti-
+nation node by time T B. This effectively means that, in our model, we measure time starting from
+Λ− T B as time 0.
+Student pick-up and drop-off constraints
+∑
+i∈N
+∑
+s∈Si∩Sm
+eisk = vmk ∀m ∈ M, k ∈ K (2.3)
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 15
+∑
+k∈K
+vmk = Lm ∀m ∈ M (2.4)
+Constraints (2.3) ensure that each bus drops off a number of students at each school equal to
+the total number of students who attend that school and are picked up by that bus. Constraints
+(2.4) ensure that the correct number of students are dropped off at each school.
+Bus ride constraints
+∑
+j∈N∪M∪{D}:(i,j)∈A
+xijk −
+∑
+j∈N∪M∪{O}:(j,i)∈A
+xjik = Qi ∀i ∈ N ′, k ∈ K (2.5)
+rik + rjk ≥ 2· xijk ∀(i, j) ∈ A, k ∈ K (2.6)
+∑
+j∈N′:(i,j)∈A
+xijk = rik ∀i ∈ N ∪M, k ∈ K (2.7)
+rik ≤
+∑
+s∈Si
+eisk ∀i ∈ N , k ∈ K (2.8)
+eisk ≤ rik ∀i ∈ N ,∀s ∈ Si,∀k ∈ K (2.9)
+∑
+l∈N′:(l,i)∈A1∪A2∪A5
+wlik +
+∑
+s∈Si
+eisk − wijk ≤ Ck · (1− xijk) ∀(i, j) ∈ A2 ∪A3, k ∈ K (2.10)
+−
+
+ ∑
+l∈N′:(l,i)∈A1∪A2∪A5
+wlik +
+∑
+s∈Si
+eisk − wijk
+
+ ≤ Ck · (1− xijk) ∀(i, j) ∈ A2 ∪A3, k ∈ K (2.11)
+∑
+l∈N′:(l,i)∈A3∪A4
+wlik − vik − wijk ≤ Ck · (1− xijk) ∀(i, j) ∈ A4 ∪A5 ∪A6, k ∈ K (2.12)
+−
+
+ ∑
+l∈N′:(l,i)∈A3∪A4
+wlik − vik − wijk
+
+ ≤ Ck · (1− xijk) ∀(i, j) ∈ A4 ∪A5 ∪A6, k ∈ K (2.13)
+Gms +
+∑
+i∈N :s∈Si
+eisk ≤ rmk + 1 ∀m ∈ M, s ∈ S, k ∈ K (2.14)
+∑
+i∈N :s∈Si
+∑
+k∈K
+eisk = 1 ∀s ∈ S (2.15)
+tik + A1 + B1 ·
+∑
+s∈Si
+eisk + ∆ij − tjk ≤ T B · (1− xijk) ∀(i, j) ∈ A2 ∪A3, k ∈ K (2.16)
+tik + A2 + B2 · vik + ∆ij − tjk ≤ T B · (1− xijk) ∀(i, j) ∈ A4 ∪A5 ∪A6, k ∈ K (2.17)
+ds − ps ≤ T S ∀s ∈ S (2.18)
+wijk ≤ Ck · xijk ∀(i, j) ∈ A, k ∈ K (2.19)
+Constraints (2.5) balance the flow at each bus stop and school and ensure that each bus route
+starts at the origin and ends at the destination. Constraints (2.6) ensure that a bus traveling on
+an arc visits both its end nodes. Constraints (2.7) ensure that a bus visits a stop or a school if
+and only if it travels on exactly one outgoing arc from that stop or school. Constraints (2.8) and
+(2.9) require that at least one student is picked up by a bus at a stop if and only if that bus visits
+16 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+that stop. Constraints (2.10) and (2.11) (respectively, (2.12) and (2.13)) ensure that the number
+of students on the bus after visiting a stop (resp., school) is equal to the number of students on
+the bus before the stop (resp., school) was visited by that bus plus (resp., minus) the number of
+students picked up (resp., dropped off) at that stop (resp., school). Constraints (2.14) ensure that
+if a bus picks up a student who attends a particular school, then the bus must visit that school.
+Constraints (2.15) require that each student is picked up by exactly one bus at exactly one stop.
+Constraints (2.16) and (2.17) calculate the time at which a bus visits each stop and each school
+while accounting for the bus travel time and the time taken to pick up and drop off students.
+Constraints (2.18) limit the bus ride time for each student to the maximum allowed value, ensuring
+a baseline level of horizontal equity (Litman 2017) across all students. Constraints (2.19) ensure
+that the number of students on a bus does not exceed the bus capacity and that students do not
+travel on an arc that is not traveled by that bus.
+Student schedule constraints
+τisk + T B · (1− eisk) ≥ ps ∀i ∈ N , s ∈ Si, k ∈ K (2.20)
+κmsk ≤ ds ∀m ∈ M, s ∈ Sm, k ∈ K (2.21)
+τisk ≤ T B · eisk ∀i ∈ N , s ∈ Si, k ∈ K (2.22)
+τisk ≤ tik ∀i ∈ N , s ∈ Si, k ∈ K (2.23)
+τisk ≥ tik − T B · (1− eisk) ∀i ∈ N , s ∈ Si, k ∈ K (2.24)
+κmsk ≤ T B · ∑
+i∈N :s∈Si
+eisk ∀m ∈ M, s ∈ Sm, k ∈ K (2.25)
+κmsk ≤ tmk ∀m ∈ M, s ∈ Sm, k ∈ K (2.26)
+κmsk ≥ tmk − T B · (1− ∑
+i∈N :s∈Si
+eisk) ∀m ∈ M, s ∈ Sm, k ∈ K (2.27)
+T B · (Gms + eisk − 2) ≤ (tmk − tik) ∀m ∈ M, i ∈ N , k ∈ K, s ∈ Si (2.28)
+Constraints (2.20)-(2.21) link the pick-up (respectively, drop-off) time of a student to the time
+when the corresponding bus visits the corresponding stop (resp. school). Constraints (2.22)-(2.24)
+(resp., (2.25)-(2.27)) set the pick-up (resp., drop-off) time variables for each student to the corre-
+sponding bus stopping times, if the bus picks up (resp., drops off) that student at that stop (resp.,
+school) and 0 otherwise. Because constraints (2.21) need not be binding at optimality, the actual
+drop-off time of student s, ds, is calculated in post-processing as ∑ m∈M ∑ k∈K κmsk using the κmsk
+values obtained at the optimal solution. Constraints (2.28) prevent a bus from picking up a stu-
+dent after that bus has already visited the school of that student. Finally, constraints (2.29)-(2.32)
+define the allowable ranges of the values of the decision variables.
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 17
+eisk ∈ {0, 1}, τisk ∈ R+ ∀s ∈ Si, i ∈ N , k ∈ K (2.29)
+rik ∈ {0, 1}, tik ∈ R+ ∀i ∈ N ′, k ∈ K (2.30)
+xijk ∈ {0, 1}, wijk ∈ Z+ ∀(i, j) ∈ A, k ∈ K (2.31)
+κmsk, ps, ds ∈ R+, vmk ∈ Z+ ∀m ∈ M, s ∈ Sm, k ∈ K (2.32)
+5. Solution Approach
+In this section, we present our solution approach (shown in Figure 3) to the formulation (2.1)-(2.32)
+presented in Section 4. Section 5.1 details the clustering step, which introduces our Constrained
+k-Means Clustering (CkC ) approach, which assigns buses to service regions that contain stops
+and students. Section 5.2 details the routing step, where we explain our Student Assignment, Stop
+Selection, Sequencing and Scheduling (SAS4) approach for designing routes of individual buses in
+their assigned service regions.
+5.1 Constrained k-Means Clustering 
+(CkC)
+5.2 Student Assignment, Stop Selection, 
+Sequencing and Scheduling 
+(SAS4)
+5.1.1 Euclidean 
+Constrained k-Means 
+Student Clustering
+5.1.2 Bus Stop 
+Clustering
+5.2.1 Reduced Routing 
+Optimization 
+(For each bus)
+5.2.2 Full Routing with 
+Warm Start 
+(For each bus)
+Return Students 
+and Stops 
+Assigned to 
+Each Bus
+Return Student Assignment, 
+Stop Selection, Bus Routes 
+and Schedules
+Figure 3 Our overall solution approach: A new two-phase cluster-then-route heuristic.
+5.1. Constrained k-Means Clustering
+In this section, we present a Euclidean constrained k-means clustering approach to assign students
+and stops to buses. This clustering approach relies on student locations and does not explicitly
+incorporate school locations. It is appropriate for school districts with the proximity characteris-
+tics discussed in Section 3, including our partner districts and many similar rural school districts,
+where schools are generally located in close proximity, making them amenable to mixed loading.
+18 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+This approach is computationally tractable and avoids unbalanced clusters by using upper limits
+on cluster sizes set to bus capacities. Appendix A describes an extended version of this clustering
+approach that incorporates road network information to further improve solution quality. Sec-
+tion 5.1.1 describes the formulation for the Euclidean constrained k-means clustering of student
+locations. Section 5.1.2 describes our approach to assign stops to student clusters.
+5.1.1. Euclidean Constrained k-Means Student Clustering Consider a set S of students
+and a set K of buses. Let Ck be the student carrying capacity of bus k ∈ K. Let (xs, ys) be the
+geographic location of student s ∈ S. Let zsk be a binary variable equal to 1 if and only if student
+s is assigned to bus k. Let (¯xk, ¯yk) be the centroid of the locations of all the students assigned to
+bus k. The Euclidean constrained k-means clustering formulation is as follows (Bradley, Bennett,
+and Demiriz 2000).
+Minimize
+∑
+s∈S
+∑
+k∈K
+zsk · ((xs − ¯xk)2 + (ys − ¯yk)2) (3.1)
+s.t.
+∑
+k∈K
+zsk = 1 ∀s ∈ S (3.2)
+∑
+s∈S
+zsk ≤ Ck ∀k ∈ K (3.3)
+¯xk =
+∑
+s∈S zskxs ∑
+s∈S zsk
+∀k ∈ K (3.4)
+¯yk =
+∑
+s∈S zskys ∑
+s∈S zsk
+∀k ∈ K (3.5)
+zsk ∈ {0, 1} ∀s ∈ S,∀k ∈ K (3.6)
+¯xk, ¯yk ∈ R+ ∀k ∈ K (3.7)
+The objective function (3.1) minimizes the sum of squares of the distances between the location
+of each student and the centroid of the locations of all students assigned to the same bus as that
+student. The assignment constraints (3.2) assign each student to exactly one bus. The constraints
+(3.3) require that each bus k be assigned to at most Ck students to respect the bus capacity. The
+constraints (3.4)-(3.5) calculate the centroid of the locations of all the students assigned to a bus.
+Finally, the constraints (3.6)-(3.7) define the domains of the decision variables. The initial centroid
+coordinates {¯x0 k, ¯y0 k}k∈K are selected using k-means++ initialization, which sequentially selects a
+subset of size |K| of student locations as initial centroids, where each randomized selection is based
+on probabilities favoring locations far from those already selected (see Arthur and Vassilvitskii
+(2006) for details). This formulation is then solved iteratively as follows.
+1. Assignment step: At the start of each iteration n, fix the centroid coordinates {¯xn k, ¯yn k}k∈K
+to their values from the previous iteration. Solve for the student-to-bus assignments zn sk that
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 19
+minimize the objective (3.1) subject to constraints (3.2), (3.3), and (3.6), keeping the centroids
+fixed.
+2. Centroid update step: Update the centroids using the assignments zn sk from the assignment
+step.
+¯xn+1 k =
+∑
+s∈S zn skxs ∑
+s∈S zn sk ∀k ∈ K (4.1)
+¯yn+1 k =
+∑
+s∈S zn skys ∑
+s∈S zn sk ∀k ∈ K (4.2)
+3. Convergence check: Iterate between the assignment and the centroid update steps until
+the centroid change satisfies the following convergence criterion (where ε is a small predefined
+tolerance value).
+(¯xn+1 k − ¯xn k)2 + (¯yn+1 k − ¯yn k )2 ≤ ε ∀k ∈ K (5)
+At each iteration, the assignment step (Step 1) optimizes the objective for fixed centroids, and
+the centroid update step (Step 2) optimizes the objective for fixed assignments. Consequently, the
+objective value is nonincreasing across iterations, and the procedure is guaranteed to terminate in
+a finite number of iterations at a solution that is locally optimal with respect to these two steps
+(Bradley, Bennett, and Demiriz 2000).
+Let qs = (xs, ys) represent the geographic location of each student s ∈ Sk, where Sk is the set of
+students assigned to bus k. Let αs be nonnegative coefficients summing to 1. Then, for each bus k,
+we define a service region Hk as the convex hull of the locations of students assigned to that bus,
+as follows.
+Hk =
+{
+q ∈ R2 : q = ∑
+s∈Sk
+αs · qs,
+∑
+s∈Sk
+αs = 1, αs ≥ 0 ∀s ∈ Sk
+}
+∀k ∈ K. (6)
+5.1.2. Bus Stop Clustering According to our problem statement, each student must have
+access to a bus stop within the maximum allowed walking distance. Students who reside near the
+edges of the convex region Hk may not satisfy this requirement; for some of these students, all bus
+stops within the maximum allowed walking distance may be outside Hk. To meet this requirement,
+the bus stop clustering step expands the service region Hk. Specifically, we shift all edges of the
+region Hk outward from its center by a fixed distance equal to the maximum allowed walking
+distance to a bus stop, creating a new service region H ′ k.
+Note that the overlapping parts of these expanded service regions may now contain some bus
+stops, overcoming a key restriction of previous studies that required each stop to be served by a
+single bus (assumption (iii) of common multi-school mixed-loading models in Section 3.3). In addi-
+tion, this approach is particularly beneficial for stops located between schools (relaxing assumption
+20 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+(ii) of common multi-school mixed-loading models mentioned in Section 3.3, which requires all
+pick-ups to be done before any drop-offs by a bus begin), where students headed to schools in
+different directions can be picked up by different buses at the same stop – a routing efficiency
+enabled by our overall modeling and solution approach.
+5.2. Student Assignment, Stop Selection, Sequencing and Scheduling (SAS4)
+Our SAS4 approach addresses the inherent computational challenge in our routing problem. As
+shown in Section 6.1, the formulation (2.1)-(2.32) is intractable; it cannot directly produce feasible
+solutions, even for a single bus problem. This complexity stems from the need for explicit modeling
+of student-to-stop assignments rather than using pre-assignments. We overcome this challenge by
+developing an original two-step routing approach guided by our formulation. We first reduce the
+complexity of our formulation by implementing three reductions and solve the resulting reduced
+routing formulation to optimality for a single bus, as described in Section 5.2.1. The three reductions
+involve elimination of arcs ˜A5 (which denote arcs A5 for a single bus formulation), modification
+of the objective function to consider only the travel time of students between stops and schools—
+excluding any boarding/deboarding times at stops or schools, walking time to stops, or idle time at
+schools—and pre-assignment of students to stops such that the number of stops is minimized. Then,
+in the second step, as described in Section 5.2.2, we solve a single bus version of our full routing
+formulation by warm-starting it with the optimal solution of the reduced routing formulation.
+5.2.1. Reduced Routing Optimization We implement three reductions to the single bus
+version of our model (shown in Appendix F) to formulate a reduced problem and solve it optimally.
+The single bus version maintains a one-to-one equivalence with the formulation (2.1)-(2.32), ensur-
+ing that our reduced routing formulation captures the same practical considerations. The three
+reductions are as follows.
+1. Reduction 1 - Remove network arcs: We restrict the solution space to require the completion
+of all pick-ups before any drop-offs by that bus. This is accomplished by removing the arcs
+(denoted by ˜A5 in Appendix F and A5 in formulation (2.1)-(2.32)) that connect schools to
+stops and by eliminating the now redundant constraints (22.28) of the single bus formulation
+in Appendix F.
+2. Reduction 2 - Ignore non-travel times: We modify the objective function (2.1) of our original
+formulation to include only the travel time of the students between stops and schools, exclud-
+ing any walking time, time spent waiting for boarding/deboarding, and idle time. The new
+objective is as follows.
+∑
+(i,j)∈ ˜A\ ˜A5
+∆ij · wij (7)
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 21
+3. Reduction 3 - Fix student assignments via stop minimization: As part of this reduction, we
+first obtain student assignments (eis) and stop selections (ri) by solving a stop-minimizing
+student pre-assignment problem. Let ˜N be the set of stops within the service region of a bus,
+˜S be the set of students assigned to that bus, and ˜Si ⊆ ˜S be the subset of students within a
+maximum allowed walking distance to stop i ∈ ˜N . Let eis be binary decision variables that
+indicate whether student s ∈ Si is assigned to stop i ∈ ˜N . ri is a binary variable that indicates
+whether stop i ∈ ˜N is selected. The stop minimizing student pre-assignment is formulated as
+follows.
+Minimize
+∑
+i∈ ˜N
+ri (8.1)
+s.t.
+∑
+i∈ ˜N :s∈ ˜Si
+eis = 1 ∀s ∈ ˜S (8.2)
+eis ≤ ri ∀i ∈ ˜N , s ∈ ˜Si (8.3)
+eis, ri ∈ {0, 1} ∀i ∈ ˜N , s ∈ ˜Si (8.4)
+We then fix student assignments (eis∀i ∈ ˜N , s ∈ ˜Si) and stop selections (ri∀i ∈ ˜N ) in the single
+bus reduced routing optimization formulation to those in the optimal solution to formulation
+(8.1)-(8.4).
+5.2.2. Full Routing with Warm Start A feasible solution to the reduced routing problem
+obtained by applying the three reductions described in Section 5.2.1 is clearly feasible for the single
+bus version of our original problem in Appendix F. We use the optimal solution to the reduced
+routing problem as an initial solution for each cluster to warm-start and solve a single bus MILO
+formulation in Appendix F.
+6. Computational Results
+We apply our solution approach to our partner school districts in rural New England. Appendix
+B provides the case study details. This section assesses the performance of our solution approach
+and shows the value it provides to our partner school districts. The rest of this section is organized
+as follows. Section 6.1 presents a systematic ablation study by selectively removing algorithmic
+features, allowing us to identify which algorithmic components are critical for obtaining high-
+quality solutions. Section 6.2 shows the improvements that our solutions generate compared to
+the existing routes and schedules currently used by these school districts. Section 6.3 analyzes
+the structures and commute time distributions of existing and proposed solutions to identify key
+differences. Building on insights from Sections 6.2 and 6.3, Section 6.4 systematically explores the
+main operational factors that drive the superior performance of our solutions. All experiments
+are performed on a server with 256 GB RAM and a Linux Operating System, implemented using
+Python 3.12.4 along with Gurobi Solver 11.0.3.
+22 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+6.1. Benefits of Algorithm Design
+Table 2 shows the results of an ablation study comprising six algorithmic configurations. In the
+“Base” configuration, all elements of our solution method shown in Figure 3 are active. In the
+other configurations, we disable key features of our methodology to evaluate their impacts on
+the quality of the solution and runtime. The tested algorithmic configurations (Config) are as
+follows. Furthermore, Appendix A shows the additional benefits of incorporating road network-
+aware clustering as an extension of our solution approach.
+1. No removal of arcs A5 (No Reduction 1) in 5.2.1. Using the complete solution approach,
+except for the elimination of arcs connecting schools to bus stops.
+2. No modification to the routing objective (No Reduction 2) in 5.2.1. Using the com-
+plete solution approach, except for the alteration of the objective function shown in Equation
+(7).
+3. No student-to-stop pre-assignment (No Reduction 3) in 5.2.1. Using the complete
+solution approach, with the exception of the stop-minimizing student pre-assignment.
+4. No reduced routing, but with pre-assignment (No 5.2.1 but with formulation (8.1)-
+(8.4)). Using the complete solution approach, except Step 5.2.1, and directly solving a single
+bus problem in Appendix F while fixing the pre-assignments based on the optimal solution to
+formulation (8.1)-(8.4).
+5. No reduced routing (No 5.2.1). Using the complete solution approach, except Step 5.2.1
+and directly solving a single bus problem in Appendix F without any warm-start.
+Table 2 Ablation study results. “No sol.” indicates configurations where no solution was found for any of the
+clusters. “No sol.∗” indicates configurations where no solution was found for at least one of the clusters.
+Feature(s)
+disabled
+District I District II
+Ablation Gap % Time (h) Gap % Time (h)
+Base - 0 25.5 0 19.8
+1. No removal of arcs A5 rdn.1 in 5.2.1 0.58 26.9 0.62 20.9
+2. No modification to the routing objective rdn.2 in 5.2.1 No sol.∗ 29.1 No sol.∗ 22.4
+3. No student-to-stop pre-assignment rdn.3 in 5.2.1 No sol.∗ 36.7 No sol.∗ 28.6
+4. No reduced routing but with pre-assignment 5.2.1 with Eqs
+(8.1)-(8.4) 27.38 25.3 19.55 19.7
+5. No reduced routing 5.2.1 No sol. 25.2 No sol. 19.5
+Gap % equals O−O∗ O∗ , where O and O∗ are the objective values obtained by a Config and the
+“Base” Config, respectively. The gaps quantify how much worse the solution quality of a Config
+is compared to that of the “Base” Config. Table 2 reports results with a 5,000 s runtime limit for
+the reduced routing step (5.2.1) and a 10,000 s limit for the full routing step (5.2.2). The “Base”
+Config has runtimes of 19.8-25.5 hours.
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 23
+The removal of arcs A5 (Config 1) has a small (0.58%-0.62%) adverse impact on the quality of the
+solution. Moreover, the longer time taken to obtain solutions in Step 5.2.1 leads to 5.5%-5.6% higher
+total runtime for this configuration. Config 4 substantially degrades the solution quality, resulting
+in a gap of 19.55%-27.38%. In Configs 2 and 3, at least one cluster yields no solution in the routing
+phase of the algorithm, while trying to run the model without any reductions (Config 5) yields no
+feasible solution for any of the clusters. Thus, each algorithmic component provides considerable
+value, together enabling us to tractably use our MILO formulation to obtain high-quality solutions.
+Moreover, as shown in Appendix A, incorporating the road network-aware clustering extension
+consistently yields a further improvement in terms of additional cost reductions of approximately
+1.3%–2.7% compared to this “Base” configuration.
+6.2. Value of Optimization
+Table 3 lists aggregate performance metrics for our solutions and the status quo. Our solutions
+provide substantial commute time savings in both districts. Average commute time is reduced by
+21.87% (from 33.55 to 26.21 min) in District I and 24.53% (from 41.75 to 31.50 min) in District II.
+Furthermore, our solution reduces both the average ride times (from 23.87 to 16.82 min in District
+I and from 30.09 to 20.41 min in District II) and the average idle times prior to the start of the
+school (from 7.43 to 6.35 min in District I and from 9.41 to 7.88 min in District II). Our solutions
+have a slight increase in walking time (0.8 min in District I and 0.96 min in District II) due to
+fewer bus stops (20.11% in District I and 25.96% in District II).
+6.3. Structure of the Resulting Routes and Commute Time Distributions
+Section 6.2 demonstrated that our solutions achieve significant improvements in total commute
+times. We now examine how these gains are distributed across students in Figure 4 in this section
+and in Table 8 in Appendix C. Appendix C also presents the status quo and optimized routes
+for both districts in Figure 11, along with route-level operational metrics in Figure 12, including
+student bus ride time, student idle time, bus travel time, bus travel distance, student travel dis-
+tance, and bus stopping time. In both districts, the optimized routes appear more consolidated and
+spatially coherent, with fewer fragmented segments and less overlap in service areas. The routes
+are more direct, with longer continuous segments and fewer detours, as evident in Figure 11. Fig-
+ure 12 indicates that the total bus travel distances remain comparable, even as the bus route times
+decrease. It also shows a reduction in bus stopping times. Section 6.4 leverages these observations
+to explain the key mechanisms driving improvements in our solution relative to the status quo.
+Across the six schools in the two districts, Figure 4 shows substantial reductions in student
+commute times under our optimized routing solution, consistently ranging from 24% to 34%. Our
+solution reduces the median commute time for elementary school students by 24% in District I
+24 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+Table 3 Aggregate Metrics Demonstrating the Value of Optimization.
+District I District II
+Metric Status
+Quo
+Our
+Solution
+Change %
+Change
+Status
+Quo
+Our
+Solution
+Change %
+Change
+Total commute time (min) 18,854.67 14,730.76 -4,123.91 -21.87 18,120.29 13,674.62 -4,445.67 -24.53
+Avg commute time
+(min/student)
+33.55 26.21 -7.34 41.75 31.50 -10.25
+Total ride time (min) 13,413.89 9,450.33 -3,963.56 -29.55 13,057.28 8,859.08 -4,198.20 -32.15
+Avg ride time (min/student) 23.87 16.82 -7.05 30.09 20.41 -9.68
+Total idle time (min) 4,175.89 3,568.66 -607.23 -14.54 4,082.37 3,419.22 -663.15 -16.24
+Avg idle time (min/student) 7.43 6.35 -1.08 9.41 7.88 -1.53
+Total walking time (min) 1,264.91 1,711.77 446.86 35.33 980.64 1,396.32 415.68 42.39
+Avg walking time
+(min/student)
+2.25 3.05 0.80 2.26 3.22 0.96
+No. of stops 179 143 -36 -20.11 208 154 -54 -25.96
+No. students per stop 3.14 3.93 0.79 2.09 2.82 0.73
+Total bus travel time (min) 403.4 367.92 -35.48 -8.8 422.50 367.99 -54.51 -12.9
+Avg bus travel time (min) 44.82 40.88 -3.94 -8.8 60.36 52.57 -7.79 -12.9
+(from 33.3 to 25.2 min) and by 28% in District II (from 41.1 to 29.8 min). Middle school students
+experience median commute-time reductions of 32% in District I (from 36.9 to 25.0 min) and
+27% in District II (from 37.0 to 27.0 min). High school students similarly benefit, with median
+decreases of 24% in District I (from 33.9 to 25.8 min) and 34% in District II (from 40.5 to 26.8
+min). Importantly, the largest gains occur for students with the longest commutes. Elementary
+school commute times at the 95th percentile drop by almost 10 min in District I (from 50.4 to 40.8
+min) compared to an 8 min decrease in the corresponding median values, and by 16 min in District
+II (from 78.8 to 62.9 min) compared to an 11 min decrease in the median. Middle school commute
+times at the 95th percentile drop by almost 13 min in District I (from 50.9 to 38.1 min) compared
+to a 12 min decrease in the median values, and by over 30 min in District II (from 76.3 to 45.9
+min) compared to a 10 min decrease in the median; similarly, high school commute times at the
+95th percentile drop by over 11 min in District I (from 51.8 to 40.6 min) compared to an 8 min
+decrease in the median, and by over 19 min in District II (from 71.7 to 52.4 min) compared to a
+less than 14 min decrease in the median.
+Overall, the optimized solution delivers consistent commute-time improvements across districts
+and school levels, with particularly strong benefits for students facing the longest commute times.
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 25
+Figure 4 Total commute time and bus ride time comparison across schools and districts
+6.4. Key Dimensions and Mechanisms of Improvement Compared to the Status
+Quo
+The status quo routes represent manually constructed plans developed by the school districts
+under the current operational practice (Section 3). In this section, we dive deep into three key
+complementary dimensions of improvement achieved by our optimized routes and identify two pri-
+mary mechanisms that enable the improvements. Figure 5 summarizes these three complementary
+dimensions: students’ initial commute burden, the competitiveness of bus travel relative to direct
+commutes, and the existing pick-up positions.
+The first major dimension is the substantial reduction in commute time for students with the
+longest commutes. Panel A of Figure 5 compares each student’s final commute time under our opti-
+mized solution against their initial commute time under the status quo; points below the diagonal
+indicate reductions in commute time, while those above it indicate increases. The results show a
+clear pattern: students with longer initial commutes experience substantially greater reductions.
+In particular, students with status quo commute times above the 75th percentile see average reduc-
+tions of 22 min in District I and 37 min in District II, compared to only about 7 and 12 min,
+respectively, for the remaining students—indicating that the improvements are highly concentrated
+26 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+among those with the longest commutes. Overall, the majority of students (68%-74%) experience
+reductions in commute time, while only 26%-32% face modest increases.
+A second dimension of improvement is the reduction in the excessive travel-time burden for
+students whose bus commutes are disproportionately long relative to a direct commute by car
+(measured as detour ratio, which is the ratio of a student’s total commute time using the bus to
+the time needed to drive to school). Whether a student chooses to ride the bus highly depends on
+the total commute time, as discussed in Section 3 and modeled in Section 7. Panel B of Figure 5
+relates commute time improvements to the status quo detour ratio. The figure shows that students
+with the highest status quo detour ratios experience the largest reductions in commute time under
+our optimized solutions. In this way, the optimization primarily benefits the students for whom bus
+travel is the least competitive with a direct commute. Median improvements increase from 8–18%
+(3–6 min on average) for detour ratios below 5, to 31–50% (14–27 min) for detour ratios between
+5 and 10, and to 38–64% (19–35 min) for detour ratios above 10.
+A third dimension of improvement is the especially large reduction in the cumulative delay
+experienced by students who board early and remain on the bus through many subsequent stops.
+As discussed in Section 3, even before we forged our partnership with the school districts, they
+had already identified reducing the number of stops as a practical goal to streamline operations
+and alleviate long ride times. Panel C of Figure 5 compares commute time improvements against
+a third dimension of improvements, namely students’ status quo pick-up order. The results reveal
+that students who were previously picked up earliest, those in the first 25% of stops along their
+assigned routes and therefore experiencing the greatest number of downstream stops, see the largest
+reductions in commute time under our solutions, with median improvements of 38–54% (14–30
+min). In contrast, students picked up near the end of routes, those in the final 25%, may experience
+mild increases, typically less than 5 min, in commute time. Together, these three panels demonstrate
+that the improvements achieved by our optimization are not uniform but are driven by targeted
+reductions in the most burdensome components of the status quo system: long commutes, extreme
+detours relative to direct commutes, and cumulative delays borne disproportionately by early
+boarders.
+More broadly, these results point to the potential for additional improvements through further
+reductions in stop frequency. Allowing longer maximum walking distances would increase flexibility
+in stop placement and could further reduce bus commute times. However, our primary results are
+not driven by such trade-offs. As shown in Table 3, while our approach modestly reduces the number
+of bus stops, the resulting increase in average walking time is less than one minute. Moreover,
+consistent with the preferences expressed by the partner school district (Section 3), the walking
+times remain well below state guidelines and the district’s stated desires. To ensure that we are
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 27
+not systematically shifting the burden onto students, we constrain the average walking time for
+each bus to remain within a small tolerance of χ = 20 seconds, as explored in Appendix D. In both
+districts, even with keeping average walking times nearly the same, the commute time consistently
+reduces by around 18% (somewhat less than the original reductions of 22-25% but still substantial)
+while the average walking time increase by a negligible 12-13 seconds across the two districts.
+Increasing the walking limit from 0.30 to 0.45 miles yields an additional reduction of approximately
+3-4 minutes in average student commute time across both districts, while average walking time
+increases from about 3 min to roughly 4.5–4.7 min. The largest gains occur between 0.30 and 0.35
+miles, where commute times decrease by about 1.5–2 min, whereas further increases from 0.40 to
+0.45 miles yield only marginal improvements of less than one minute. Together, these findings show
+that our approach delivers substantial improvements even under conservative walking assumptions,
+while also identifying a clear pathway for further gains if these constraints are moderately relaxed.
+We now describe the two key mechanisms of the improvements achieved by our solutions: reduced
+stopping time and higher effective driving speeds. We begin the discussion by observing an 8.8-
+12.9% reduction in the travel time of the buses (as shown in Table 3) without a commensurate
+reduction in miles traveled. In District I, the average distance traveled per bus decreases by only
+1.6% (12.58 to 12.38 miles), while in District II it decreases by 4.5% (17.60 to 16.81 miles), con-
+firming that the substantial improvements do not arise from shorter distance routes. Instead, they
+are driven by more efficient operations. First, average stopping time per bus decreases by 20.8% in
+District I (739 s to 585 s) and by 32% in District II (923 s to 628 s), reflecting substantial reductions
+in start–stop delays due to stop consolidation. Second, average driving speeds increase by 7.5%
+in District I (20.95 to 22.53 mph), indicating that buses are able to utilize faster roads, partly
+due to the reduction of “in-town” routes. In contrast, speeds increase only modestly in District
+II (by 2.0%, from 23.48 to 23.95 mph), indicating that reduced start-stop delays is the dominant
+contributor of improvements. Together, these results show that our solutions achieve meaningful
+commute time reductions primarily through operational efficiencies rather than reductions in travel
+distance.
+Finally, Appendix E shows that although increasing fleet size could further reduce total commute
+time, the marginal gains may not justify the additional operational costs.
+28 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+Figure 5 Final versus initial student commute times (Panel A) and commute-time improvement versus status
+quo detour ratio and status quo pick-up order (Panels B and C).
+7. Impacts of Mode Shift and Congestion Level
+So far, our model (Section 4), solution approach (Section 5), and computational results (Section
+6) have focused on minimizing the total commute times of students under the assumption that the
+students’ decision to use a particular mode (bus or car) is not affected by improvements in bus
+commute times. However, in practice, shorter bus commutes are likely to make bus travel more
+attractive to students, especially in light of the empirical evidence in Section 3.2 (Figure 1(a)).
+As a result, some students may switch from car commutes to school buses, leading to secondary
+benefits from fewer vehicles on the road, reduced localized congestion near schools, and increased
+bus utilization. As more students adopt the bus, the roads in the vicinity of the schools become
+less congested, further reducing bus commute times. Car commutes also become faster. However,
+congestion near schools disproportionately affects school buses because they visit multiple schools.
+Thus, reduced congestion near schools provides a greater reduction in the disutility and travel
+times of school buses than car commutes and incentivizes a mode shift from car commutes to
+school buses. Quantifying the extent of these potential mode shifts is challenging due to the limited
+behavioral data. In practice, school districts typically revise bus routes on a seasonal basis, making
+an iterative approach that accounts for congestion and mode choice both feasible and beneficial.
+In order to capture these relationships and quantify the aforementioned secondary benefits, in this
+section, we present an iterative approach and a more comprehensive view of how optimized bus
+routes may influence the overall travel behavior of students.
+7.1. Algorithm
+We now describe our iterative algorithm to quantify the additional benefits of school bus routing
+and scheduling optimization. The algorithm captures three key relationships. First is the effect of
+changes in travel times on mode choice and demand for bus travel. Section 7.1.1 describes the mode
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 29
+choice model and its calibration, while Section 7.1.3 explains how mode choices are updated within
+the iterative algorithm. Second, it approximates the effects of changes in car commute patterns
+on road congestion and travel times (Section 7.1.2). Finally, it optimizes bus routes and schedules
+(Section 5) in response to changes in student demand and road travel times. Section 7.1.4 describes
+the overall structure of this iterative algorithm. Note that students who regularly bike or walk to
+school are not considered in this analysis, as these transportation modes do not impact congestion
+or ridership and are typically used by students living closer to schools.
+7.1.1. Mode Choice Model Consistent with the survey findings in Section 3.2, we divide
+the student population into three sets: SA (students who “always” ride the bus), SS (those who
+“sometimes” ride the bus), and SN (those who “never” ride the bus). Our mode choice model,
+described by Equation (9), assumes that the students in the set SS are the only ones who can
+consider changing their travel mode. The survey additionally suggests that some students in SN
+could also switch to the bus if bus commute times decrease. In that sense, our results represent a
+lower bound on the benefits of our approach, and the actual benefits could be even larger. Let Tcs
+and Tbs be the anticipated commute times by car and bus, respectively, for student s ∈ SS. As per
+the multinomial logit model, the probability of s choosing the bus is as follows.
+Pbs = 1
+1 + exp
+(
+−A
+(
+Tcs − Tbs
+)) ∀s ∈ SS (9)
+where A ≥ 0 is the utility coefficient of commute time, indicating sensitivity to differences in
+commute time. The value of A is not readily available, but it is key to approximating the impact
+of commute time on mode choice and, thus, to estimating the additional benefits of our approach.
+Hence, A must be calibrated.
+Calibration of the utility coefficient of commute time (A): Let Y SQ b be the status quo
+number of bus riders, and let T SQ cs and T SQ bs be the status quo car and bus commute times, respec-
+tively, for student s. Let P SQ bs denote the bus-choice probability obtained from Equation (9) using
+these status quo commute times. We calibrate A so that the size of the always-bus group plus the
+expected number of bus riders in the SS group matches the status quo number of bus riders Y SQ b
+under the status quo times, as follows.
+|SA| +
+∑
+s∈SS
+P SQ bs = Y SQ b (10)
+Substituting Equation (9) into Equation (10) and rearranging the terms, we obtain the following.
+∑
+s∈SS
+1
+1 + exp
+(
+−A
+(
+T SQ cs − T SQ bs )) = Y SQ b −|SA| (11)
+30 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+This is a single equation in one variable, A, and it is solved using binary search to calibrate A for
+each district. Using the calibrated value of A, we calculate P SQ bs for each student in SS and sort the
+students in descending order of P SQ bs . We define the cutoff probability P C = P SQ bs′ , where s′ is the
+student in the (Y SQ b −|SA|)th position in this order. Under the status quo commute times, students
+with P SQ bs ≥ P C are classified as bus riders, and those below the cutoff as car commuters. This
+construction translates the observed aggregate ridership into a deterministic individual student-
+level mode assignment.
+7.1.2. Road Congestion and Travel Time Update Once we determine which students
+do not ride the bus, we calculate their shortest car paths from home to school. Similar to Wei,
+Vaze, and Jacquillat (2022), we draw on the speed-flow relationships from Schrank et al. (2015) to
+estimate congestion and update road segment travel times. Table 4, adapted from Schrank et al.
+(2015), presents the speed equations as a function of traffic volume per lane for freeways and
+arterial streets across different congestion levels.
+Table 4 Segment travel speed as function of traffic volume per lane (Schrank et al. 2015)
+Road Type Congestion Level Traffic Volume per Lane Speed Equation
+Freeway Uncongested Under 15,000 60
+Medium 15,001-17,500 70-(0.9× ADT/Lane)
+Heavy 17,501-20,000 78-(1.4× ADT/Lane)
+Severe 20,001-25,000 96-(2.3× ADT/ Lane)
+Extreme Over 25,000 76-(1.46× ADT/Lane)
+Arterial Street Uncongested Under 5,500 35
+Medium 5,501-7,000 33.58-(0.74× ADT/Lane)
+Heavy 7,001-8,500 33.80-(0.77× ADT/Lane)
+Severe 8,501-10,000 31.65-(0.51× ADT/Lane)
+Extreme Over 10,000 32.57-(0.62× ADT/Lane)
+Note. ADT/Lane stands for the average daily traffic per lane, in thousands.
+For roads with speed limits between 35 and 60 mph, we derive speed equations by linear interpo-
+lation of the coefficients in Table 4. We define an interpolation weight w based on the speed limit
+S as follows.
+w = S − 35 60− 35 = S − 35 25 , (12)
+where the denominator represents the difference between the freeway speed (60 mph) and the
+arterial street speed (35 mph) assumed by Schrank et al. (2015). Thus, w = 0 corresponds to
+arterial street conditions, and w = 1 corresponds to freeway conditions. For a speed equation given
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 31
+by Speed = α−(β ×ADT/Lane) (where ADT stands for the average daily traffic), the interpolated
+coefficients are calculated as follows.
+αinterpolated = αarterial + w × (αfreeway − αarterial), (13.1)
+βinterpolated = βarterial + w × (βfreeway − βarterial). (13.2)
+For all roads in the network, we first calculate the status quo ADT values based on the average
+speeds from OpenStreetMap (Haklay and Weber 2008). The roads in the immediate vicinity of
+schools bear the brunt of the school drop-off traffic, creating a peak traffic pattern near the morning
+drop-off times. Therefore, for these road segments near the schools, we further adjust the status
+quo ADT values to account for this peak traffic pattern using the traffic count data obtained in
+Section 3. In contrast, the remaining rural roads in the network have a relatively flat time-of-day
+profile and hence do not need such a peak traffic adjustment.
+Within each travel time update in our overall iterative algorithm, we first update the path of each
+student commuting by car using the shortest path from the student’s home to the student’s school,
+leveraging Dijkstra’s algorithm. We then update the road segment flows based on these updated
+car travel paths by summing all vehicles that use a segment. Next, we substitute the road segment
+flows into the speed equations with the aforementioned interpolated coefficients to calculate the
+speeds and travel times on each segment. Finally, these segment travel times are aggregated along
+each car’s path to calculate the total car commute times for each student. In the next subsection,
+we explain our overall algorithm that iterates between the mode choice model, road congestion and
+travel time updates, and school bus routing and scheduling optimization.
+7.1.3. Mode Choice Update At each mode choice update, we recompute Pbs for every
+student s ∈ SS using Equation (9) and the updated car and bus commute times, while holding A
+and P C fixed at their calibrated values. We then assign students with Pbs ≥ P C to the bus and
+those with Pbs < P C to the car, while students in SA and SN retain their original modes. Under
+this deterministic rule, changes in Pbs affect ridership only when the bus-choice probability Pbs of
+a student s crosses the threshold P C.
+7.1.4. Overall Algorithm Figure 6 illustrates our overall iterative algorithm, which cycles
+through mode choice updates, car path updates, road travel time updates, and school bus routing
+and scheduling optimization. The algorithm begins with an initial set of inputs, including status quo
+travel times, which are calculated using the status quo ADT values and the speed-flow relationships
+for each road segment (as described in Section 7.1.2). First, the algorithm generates a baseline
+routing and scheduling plan by solving the SBRSP formulation (2.1)-(2.32) presented in Section 4
+using the solution approach described in Section 5. Next, we apply the mode choice update process
+32 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+described at the end of Section 7.1.1 to determine which students opt for the bus. Those who do
+not ride the bus commute by car and contribute to road congestion. We then calculate the paths
+of these car commutes based on the shortest travel time from home to the school that the student
+attends, update travel times to reflect this change in traffic flow as described in the last paragraph
+of Section 7.1.2, and re-run the bus route and schedule optimization, adjusting the bus routes and
+schedules. We repeat this cycle, updating mode choice, car travel paths, segment travel times, and
+bus routes and schedules until the number of students choosing the bus remains unchanged in
+successive iterations.
+School bus 
+routing and 
+scheduling 
+Mode 
+choice 
+update
+Road 
+travel time 
+update
+Input 
+data
+Termination 
+criteria 
+Return ﬁnal 
+bus routes 
+and 
+schedules
+Updated 
+travel 
+times
+Bus travel 
+times 
+Mode 
+choice of 
+students 
+No Yes
+Car path 
+update
+Updated 
+car routes
+Figure 6 Iterative school bus routing and scheduling optimization with mode choice and travel time updating
+7.2. Results and Discussion
+Figure 7 Decreasing total commute times versus increasing bus ridership
+Table 5 displays the results of the overall iterative optimization algorithm, including total com-
+mute time, total bus ride time, total idle time, total walking time, the number of bus and car
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 33
+Table 5 Iterative Rural SBRSP with Mode Choice and Congestion Updating - Results
+District I District II
+Metric Status
+Quo
+Routing Routing
++
+Mode
+∆R
+(%)
+∆RM
+(%)
+Status
+Quo
+Routing Routing
++
+Mode
+∆R
+(%)
+∆RM
+(%)
+Total commute
+time (min) 18,854.67 14,730.76 17,138.38 -21.87 -9.10 18,120.29 13,674.62 15,773.42 -24.53 -12.95
+Avg per student
+(min)
+33.55 26.21 26.53 -21.87 -20.92 41.75 31.50 31.87 -24.53 -23.66
+Total ride
+time (min) 13,413.89 9,450.33 11,032.21 -29.55 -17.76 13,057.28 8,859.08 10,459.34 -32.14 -19.90
+Avg per student
+(min)
+23.87 16.82 17.07 -29.55 -28.49 30.09 20.41 21.13 -32.14 -29.78
+Total idle
+time (min) 4,175.89 3,568.66 4,098.88 -14.54 -1.84 4,082.37 3,419.22 3,815.45 -16.24 -6.54
+Avg per student
+(min)
+7.43 6.35 6.35 -14.54 -14.67 9.41 7.88 7.71 -16.24 -18.07
+Total walking
+time (min) 1,264.91 1,711.77 2007.29 35.33 58.69 980.64 1,396.32 1,498.63 42.39 52.82
+Avg per student
+(min)
+2.25 3.05 3.11 35.56 37.78 2.26 3.22 3.03 42.48 34.07
+No. of bus
+commuters 562 562 646 0 14.95 434 434 495 0 14.06
+No. of car
+commuters 639 639 555 0 -13.15 597 597 536 0 -10.22
+Utilization ratio 0.81 0.81 0.93 0 14.95 0.80 0.80 0.92 0 14.06
+No. of stops 179 143 146 -20.11 -18.44 208 154 160 -25.96 -23.08
+Students per stop 3.14 3.93 4.42 25.17 40.93 2.09 2.82 3.09 35.06 48.27
+Total CCTS (min) 6,668.8 6,668.8 6,071.7 0.00 -8.95 8,365.9 8,365.9 7,059.46 0.00 -15.62
+Avg per student
+(min)
+10.44 10.44 10.94 0.00 4.79 14.01 14.01 13.17 0.00 -6.01
+commuters, utilization ratio, number of stops, number of students per stop, and total car commute
+time of students (CCTS). Status Quo corresponds to the existing school bus routes and schedules.
+Routing shows the results of a single run of the cluster-then-route algorithm, focusing solely on
+route and schedule optimization without considering the mode shift. Routing + Mode presents the
+results of our iterative framework. The ∆R (%) and ∆RM (%) columns quantify the percentage
+improvement achieved by the Routing and Routing + Mode solutions, respectively, compared to
+the Status Quo.
+Our solutions have substantially more students choosing the bus, raising the number of bus
+commuters from 562 to 646 in District I and from 434 to 495 in District II. This expanded bus
+ridership alleviates the underutilization of rural school buses and reduces operational expenses per
+student. In addition, between 61 and 84 cars are removed from the roads per day during peak
+hours, reducing localized congestion. Importantly, these gains are achieved with only marginal
+34 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+changes in average total commute time per student. In District I, the average bus ride time per
+student slightly increases from 16.82 to 17.07 min, and idle time remains nearly unchanged (at
+6.35 min), while walking time also remains nearly unchanged (changing from 3.05 to 3.11 min).
+Similarly, in District II, average ride time, idle time, and walking time remain comparable. Overall,
+the incorporation of mode choice is found to substantially improve bus utilization and reduce car
+traffic while maintaining essentially the same level of commute quality.
+Figure 7 pinpoints where mode choice changes ridership and how those changes align with
+commute-time impacts. In both districts, the dominant pattern is synergy: zones shaded in blue
+(commute-time reductions) tend to be the same zones where we see increased ridership—students
+are more willing to adopt the bus when their total commute time improves. Conversely, the few
+zones associated with reduced ridership align with red shading, indicating that the additional
+access and operational burden in those locations translates into a small commute-time penalty
+that discourages bus use. The spatial structure of this “win–lose” pattern differs by district. In
+District I, ridership declines are concentrated near the schools. In District II, the losing regions
+include a couple of distant pockets at the edge of the service area where commute times increase
+and ridership falls, which is plausible given District II’s overall longer baseline commutes (higher
+average commute times in Table 5), a more heterogeneous geography, and slightly longer inter-
+school distances.
+8. Conclusion
+Rural school districts face unique challenges in designing bus routes and schedules, including long
+commutes, underutilized buses, localized congestion, irregular road networks, and mixed loading.
+This paper introduces a student-centric approach for designing rural school bus routes and sched-
+ules within multi-school districts with a fixed fleet. We formulate an integrated mixed-integer
+linear optimization (MILO) model that incorporates student-level variables to minimize the total
+commute time. We develop an original two-phase cluster-then-route heuristic that leverages the
+road network structure and our MILO formulation to generate high-quality solutions for real-world
+instances. Furthermore, we combine our routing and scheduling approach with a mode choice model
+within an iterative framework to capture students’ responses to the new bus routes and sched-
+ules. Improved routes and schedules attract more students to bus transportation, amplifying the
+systemwide benefits through a positive feedback loop. The results of two real-world rural school
+districts suggest that our approach reduces the total commute time by ∼ 22–25%. Additionally,
+accounting for student mode choice unlocks the potential to transport ∼ 14–15% more students.
+In future research, our solution approach could be extended through time-dependent clustering
+to explore staggered school start times in rural settings as an additional lever to address congestion
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 35
+in the vicinity of schools. For districts with greater inter-school travel distances, the clustering
+procedure could also account explicitly for students’ destination schools, thereby improving the
+generalizability of our approach. In addition, future work can collect and use disaggregate mode
+choice data to train more accurate mode choice models. Finally, even though our solution approach
+considerably outperforms the status quo, an optimality gap may still exist. This motivates further
+research into other heuristics or exact techniques to handle the complexity of multi-school mixed-
+loading rural school bus routing and scheduling.
+Acknowledgment
+We acknowledge the support and collaboration of our partner school districts, whose practical
+problem statements and datasets served as the foundation for this research.
+References
+Aparicio Ruiz P, Mu˜nuzuri Sanz J, Guadix Mart´ın J, 2015 Mixed trips in the school bus routing problem
+with public subsidy. Enhancing Synergies in a Collaborative Environment 105–113.
+Arthur D, Vassilvitskii S, 2006 k-means++: The advantages of careful seeding. Technical report, Stanford.
+Au R, Carskadon M, Millman R, Wolfson A, Braverman PK, Adelman WP, Breuner CC, et al., 2014 School
+start times for adolescents. Pediatrics 134(3):642–649.
+Babaei M, Rajabi-Bahaabadi M, 2019 School bus routing and scheduling with stochastic time-dependent travel
+times considering on-time arrival reliability. Computers & Industrial Engineering 138:106125.
+Bard J, Gardener C, Wieland R, 2006 Rural school consolidation: History, research summary, conclusions,
+and recommendations. Rural Educator 27(2):40–48.
+Beaudry A, Laporte G, Melo T, Nickel S, 2010 Dynamic transportation of patients in hospitals. OR spectrum
+32:77–107.
+Bertsimas D, Delarue A, Martin S, 2019 Optimizing schools’ start time and bus routes. Proceedings of the
+National Academy of Sciences 116(13):5943–5948.
+Bertsimas D, Farias VF, Trichakis N, 2011 The price of fairness. Operations research 59(1):17–31.
+Bodin LD, Berman L, 1979 Routing and scheduling of school buses by computer. Transp Science 13(2):113–
+129.
+B¨ogl M, Doerner KF, Parragh SN, 2015 The school bus routing and scheduling problem with transfers.
+Networks 65(2):180–203.
+Bowerman R, Hall B, Calamai P, 1995 A multi-objective optimization approach to urban school bus routing:
+Formulation and solution method. Transportation Research Part A: Policy and Practice 29(2):107–123.
+Braca J, Bramel J, Posner B, Simchi-Levi D, 1997 A computerized approach to the new york cityschool bus
+routing problem. IIE transactions 29(8):693–702.
+36 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+Bradley PS, Bennett KP, Demiriz A, 2000 Constrained k-means clustering. Microsoft Research, Redmond
+20(0):0.
+Burgoyne-Allen P, Schiess JO, 2017 Miles to go: Bringing school transportation into the 21st century. Tech-
+nical report, Bellwether Education Partners.
+Caceres H, Batta R, He Q, 2017 School bus routing with stochastic demand and duration constraints. Trans-
+portation science 51(4):1349–1364.
+Caceres H, Batta R, He Q, 2019 Special need students school bus routing: Consideration for mixed load and
+heterogeneous fleet. Socio-Economic Planning Sciences 65:10–19.
+Campbell JF, North JW, Ellegood WA, 2015 Modeling mixed load school bus routing. Quantitative
+Approaches in Logistics and Supply Chain Management: Proceedings of the 8th Workshop on Logistics
+and Supply Chain Management, Berkeley, California, October 3rd and 4th, 2013, 3–30 (Springer).
+Chapleau L, Ferland JA, Rousseau JM, 1985 Clustering for routing in densely populated areas. European
+Journal of Operational Research 20(1):48–57.
+Chen DS, Kallsen HA, Chen HC, Tseng VC, 1990 A bus routing system for rural school districts. Computers
+& Industrial Engineering 19(1-4):322–325.
+Cordeau JF, Laporte G, Savelsbergh MW, Vigo D, 2007 Vehicle routing. Handbooks in operations research
+and management science 14:367–428.
+Crowley SJ, Acebo C, Carskadon MA, 2007 Sleep, circadian rhythms, and delayed phase in adolescence. Sleep
+Medicine 8(6):602–612.
+Curcio G, Ferrara M, De Gennaro L, 2006 Sleep loss, learning capacity and academic performance. Sleep
+Medicine Reviews 10(5):323–337.
+Daganzo CF, 1997 Fundamentals of transportation and traffic operations (Emerald Group Publishing Lim-
+ited).
+Ellegood WA, Campbell JF, North J, 2015 Continuous approximation models for mixed load school bus
+routing. Transportation Research Part B: Methodological 77:182–198.
+Ellegood WA, Riley JM, Berg MD, 2024 The many costs of operating school buses in america. Research in
+Transportation Economics 103:101401.
+Ellegood WA, Solomon S, North J, Campbell JF, 2020 School bus routing problem: Contemporary trends and
+research directions. Omega 95:102056.
+Fredriksen K, Rhodes J, Reddy R, Way N, 2004 Sleepless in Chicago: tracking the effects of adolescent sleep
+loss during the middle school years. Child development 75(1):84–95.
+Gottfried MA, Ozuna CS, Kirksey JJ, 2021 Exploring school bus ridership and absenteeism in rural commu-
+nities. Early Childhood Research Quarterly 56:236–247.
+Greenough R, Nelson SR, 2015 Recognizing the variety of rural schools. Peabody Jour of Edu 90(2):322–332.
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 37
+Haklay M, Weber P, 2008 Openstreetmap: User-generated street maps. IEEE Pervasive computing 7(4):12–18.
+Heissel JA, Norris S, 2018 Rise and shine the effect of school start times on academic performance from
+childhood through puberty. Journal of Human Resources 53(4):957–992.
+Hoogendoorn SP, Bovy PH, 2001 State-of-the-art of vehicular traffic flow modelling. Proceedings of the
+Institution of Mechanical Engineers, Part I: Journal of Systems and Control Engineering 215(4):283–
+303.
+Howley C, 2001 The rural school bus ride in five states: A report to the rural school and community trust.
+Technical report, Rural School and Community Trust, Washington, DC.
+Kang M, Kim SK, Felan JT, Choi HR, Cho M, 2015 Development of a genetic algorithm for the school bus
+routing problem. International Journal of Software Engineering and Its Applications 9(5):107–126.
+Kirby M, Maggi S, D’Angiulli A, 2011 School start times and the sleep–wake cycle of adolescents: a review
+and critical evaluation of available evidence. Educational Researcher 40(2):56–61.
+Kwoczek S, Di Martino S, Nejdl W, 2014 Predicting and visualizing traffic congestion in the presence of
+planned special events. Journal of Visual Languages & Computing 25(6):973–980.
+La Vigne NG, 2007 Traffic congestion around schools (US Department of Justice, Office of Community
+Oriented Policing Services).
+Levin MW, Boyles SD, 2016 Practice summary: Improving bus routing for kipp charter schools. Interfaces
+46(2):196–199.
+Lidbe A, Li X, Adanu EK, Nambisan S, Jones S, 2020 Exploratory analysis of recent trends in school travel
+mode choices in the us. Transportation research interdisciplinary perspectives 6:100146.
+Lima FMS, Pereira DS, Concei¸c˜ao SV, Nunes NTR, 2016 A mixed load capacitated rural school bus routing
+problem with heterogeneous fleet: Algorithms for the brazilian context. Expert Systems with Applications
+56:320–334.
+Litman T, 2017 Evaluating transportation equity (Victoria Transport Policy Institute Victoria, BC, Canada).
+Lu M, Sun C, Zheng S, 2017 Congestion and pollution consequences of driving-to-school trips: A case study
+in beijing. Transportation Research Part D: Transport and Environment 50:280–291.
+Lutz KL, Rakowska SB, Adams MD, 2024 Examining the impacts of school bus travel on students’ academic
+performance in two major cities. The Canadian Geographer/Le G´eographe canadien 68(4):603–614.
+May AD, 1990 Traffic flow fundamentals (Prentice Hall).
+Miranda DM, de Camargo RS, Concei¸c˜ao SV, Porto MF, Nunes NT, 2018 A multi-loading school bus routing
+problem. Expert Systems with Applications 101:228–242.
+Mokhtari Na, Ghezavati V, 2018 Integration of efficient multi-objective ant-colony and a heuristic method to
+solve a novel multi-objective mixed load school bus routing model. Applied Soft Computing 68:92–109.
+38 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+Oluwadare SA, Oguntuyi IP, Nwaiwu JC, 2018 Solving school bus routing problem using genetic algorithm-
+based model. International Journal of Intelligent Systems and Applications 12(3):50.
+Owens J, Drobnich D, Baylor A, Lewin D, 2014 School start time change: an in-depth examination of school
+districts in the united states. Mind, Brain, and Education 8(4):182–213.
+Owens JA, Belon K, Moss P, 2010 Impact of delaying school start time on adolescent sleep, mood, and
+behavior. Archives of Pediatrics & Adolescent Medicine 164(7):608–614.
+Park J, Kim BI, 2010 The school bus routing problem: A review. European Journal of Oper Research
+202(2):311–319.
+Park J, Tae H, Kim BI, 2012 A post-improvement procedure for the mixed load school bus routing problem.
+European Journal of Operational Research 217(1):204–213.
+Pi X, Ma W, Qian ZS, 2019 A general formulation for multi-modal dynamic traffic assignment considering
+multi-class vehicles, public transit and parking. Transportation Research Part C: Emerging Technologies
+104:369–389.
+Rampersaud GC, Pereira MA, Girard BL, Adams J, Metzl JD, 2005 Breakfast habits, nutritional status,
+body weight, and academic performance in children and adolescents. Journal of the american dietetic
+association 105(5):743–760.
+Riera-Ledesma J, Salazar-Gonzalez JJ, 2012 Solving school bus routing using the multiple vehicle traveling
+purchaser problem: A branch-and-cut approach. Computers & Operations Research 39(2):391–404.
+Riera-Ledesma J, Salazar-Gonz´alez JJ, 2013 A column generation approach for a school bus routing problem
+with resource constraints. Computers & Operations Research 40(2):566–583.
+Schittekat P, Kinable J, S¨orensen K, Sevaux M, Spieksma F, Springael J, 2013 A metaheuristic for the school
+bus routing problem with bus stop selection. European Journal of Operational Research 229(2):518–528.
+Schrank D, Eisele B, Lomax T, Bak J, et al., 2015 2015 urban mobility scorecard. Technical report, Texas
+A&M Transportation Institute, College Station.
+Short MA, Louca M, 2015 Sleep deprivation leads to mood deficits in healthy adolescents. Sleep Medicine
+16(8):987–993.
+Showalter D, Hartman SL, Johnson J, Klein B, 2019 Why rural matters 2018-2019: The time is now. Tech-
+nical report, Rural School and Community Trust.
+Silva CM, Sarubbi JF, Silva DF, Porto MF, Nunes NT, 2015 A mixed load solution for the rural school
+bus routing problem. 2015 IEEE 18th International Conference on Intelligent Transportation Systems,
+1940–1945 (IEEE).
+Spada M, Bierlaire M, Liebling TM, 2005 Decision-aiding methodology for the school bus routing and schedul-
+ing problem. Transportation Science 39(4):477–490.
+Spence B, 2000 Long school bus rides: Stealing the joy of childhood. Technical report, Covenant House,
+Charleston, West Virginia.
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 39
+Stanley J, Stanley J, 2021 The school bus: An opportunity for improving rural mobility. Journal of rural
+studies 88:337–345.
+Sun S, Duan Z, Xu Q, 2018 School bus routing problem in the stochastic and time-dependent transportation
+network. PloS one 13(8):e0202618.
+Taras H, 2005 Nutrition and student performance at school. Journal of school health 75(6):199–213.
+Thangiah SR, Fergany A, Wilson B, Pitluga A, Mennell W, 2008 School bus routing in rural school districts.
+Computer-aided systems in public Transport, 209–232 (Springer).
+Vitale M, Millward H, Spinney J, 2019 School siting and mode choices for school travel: Rural–urban contrasts
+in halifax, nova scotia, canada. Case studies on transport policy 7(1):64–72.
+Wahistrom K, 2002 Changing times: Findings from the first longitudinal study of later high school start
+times. NASSP Bulletin 86(633):3–21.
+Wei K, Vaze V, Jacquillat A, 2022 Transit planning optimization under ride-hailing competition and traffic
+congestion. Transportation Science 56(3):725–749.
+Wheaton AG, Ferro GA, Croft JB, 2015 School start times for middle school and high school students—united
+states, 2011–12 school year. MMWR. Morbidity and mortality weekly report 64(30):809.
+Wilson EJ, Wilson R, Krizek KJ, 2007 The implications of school choice on travel behavior and environmental
+emissions. Transportation Research Part D: Transport and Environment 12(7):506–518.
+Yan S, Hsiao FY, Chen YC, 2015 Inter-school bus scheduling under stochastic travel times. Networks and
+Spatial Economics 15(4):1049–1074.
+Yao B, Cao Q, Wang Z, Hu P, Zhang M, Yu B, 2016 A two-stage heuristic algorithm for the school bus
+routing problem with mixed load plan. Transportation Letters 8(4):205–219.
+Zars B, 1998 Long rides, tough hides: Enduring long school bus rides. Technical report, Rural Challenge
+Policy Program, Randolph, Vermont.
+40 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+Appendix A: Extended Solution Approach - Road Network-Aware Clustering
+This appendix presents an extended approach to improve upon the Euclidean constrained k-means clustering
+solution introduced in Section 5.1.1 by incorporating road network information. In rural school districts, the
+sparsity and structure of the road network can lead to situations where students who are geographically close
+are separated by substantial travel distances along the network.
+Ideally, clustering would be performed directly using road network distances. However, as we demonstrate
+later in Section A.3, solving a fully road-network-aware constrained k-means clustering problem directly is
+computationally intractable for the instance sizes considered in our case studies. To address this challenge,
+we develop a extended approach that builds on the initial Euclidean k-means clustering solution and refines
+it using road network information.
+Specifically, in Section A.1, we first present a road-network-aware constrained k-means clustering formu-
+lation. Then, in Section A.2, we present a reduced road-network-aware constrained k-means formulation,
+obtained by fixing the assignments of a subset of students to make it computationally tractable. Finally,
+Section A.3 presents the overall approach and an extended ablation study to evaluate the impact of these
+additional components on solution quality.
+A.1. Road Network-Aware Constrained k-means Clustering
+Consider a set S of students and a fleet K of buses. Let Ck be the student carrying capacity of bus k ∈ K. Let
+δss′ be the road network-based travel time between students s and s′, where s, s′ ∈ S. Let xss′ be a binary
+variable that is 1 if and only if students s ∈ S and s′ ∈ S are in the same cluster. Let ysk be a binary variable
+that is 1 if and only if student s ∈ S is assigned to bus k ∈ K. The full road network-aware constrained
+k-means clustering formulation is as follows.
+Minimize
+∑
+s∈S
+∑
+s′∈S
+δss′ · xss′ (14.1)
+s.t. xss′ ≥ ysk + ys′k − 1 ∀s ∈ S, s′ ∈ S, k ∈ K (14.2)
+∑
+s∈S
+ysk ≤ Ck ∀k ∈ K (14.3)
+∑
+k∈K
+ysk = 1 ∀s ∈ S (14.4)
+xss′ ∈ {0, 1} ∀s, s′ ∈ S, s ̸= s′ (14.5)
+ysk ∈ {0, 1} ∀s ∈ S, k ∈ K (14.6)
+The objective function (14.1) minimizes the sum of the distances between all pairs of students assigned to
+the same bus. Constraints (14.2) ensure that two students assigned to the same bus are in the same cluster.
+Constraints (14.3) enforce the bus capacity limits. Constraints (14.4) ensure that each student is assigned to
+exactly one bus. Constraints (14.5)-(14.6) define the domains of the decision variables.
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 41
+A.2. Reduced Road Network-Aware Constrained k-means and Bus Stop Clustering
+Solving the full road network-aware constrained k-means formulation is computationally challenging for the
+problem sizes considered in our case studies. To address this, we fix the assignments of a subset of students
+whose cluster membership is unlikely to change under road network distances and allow reassignment only
+for the remaining students.
+Let Sk denote the set of students initially assigned to bus k ∈ K. For each bus k, let SGk ⊆ Sk denote the
+subset of students whose assignments are fixed in the reduced problem.
+Accordingly, the reduced formulation is obtained by imposing the following constraints:
+xss′ = 1 ∀s, s′ ∈ SGk, k ∈ K (15a)
+ysk = 1 ∀s ∈ SGk, k ∈ K (15b)
+We now describe how the set SGk is constructed. Let qs = (xs, ys) denote the geographic location of student
+s ∈ S. For each bus k, let Hk denote the service region (convex hull of assigned students) defined by Equation
+(6) in Section 5.1.1.
+Inter-service region students. We define SHk as the set of students assigned to bus k who are located
+within the intersection of the service region Hk with the service region of at least one other bus, and S ˜Hk as
+the set of students assigned to bus k who are not located in the service region of any other bus.
+SHk =
+⋃
+j̸=k
+{s ∈ Sk : qs ∈ Hk ∩ Hj}, (16)
+S ˜Hk = Sk \SHk. (17)
+Intra-service region students. Let GHk = (NHk,AHk) denote the road network restricted to the service
+region Hk, and let G max Hk denote its largest connected component. We define SGk as the set of students within
+S ˜Hk whose residential locations are at the nodes or on the arcs of subgraph GHk.
+SGk = {s ∈ S ˜Hk : qs ∈G max Hk }. (18)
+Students in SHk (inter-service region students) and those in S ˜Hk \ SGk (intra-service region students not
+connected to the main component) are allowed to change cluster membership, while students in SGk are
+fixed.
+The optimal solution to the reduced road network-aware constrained k-means clustering formulation, given
+by Equations (14.1)-(14.6), (15a)-(15b), yields an updated assignment of students to buses, which induces a
+new set of service regions ˙Hk for each bus k ∈ K. Let ˙Sk denote the set of students assigned to bus k in the
+optimal solution to the reduced road network-aware constrained k-means clustering formulation. Then ˙Hk
+is defined as follows.
+˙Hk =
+
+
+q ∈ R2 : q = ∑
+s∈ ˙Sk
+αsqs,
+∑
+s∈ ˙Sk
+αs = 1, αs ≥ 0 ∀s ∈ ˙Sk
+
+
+∀k ∈ K. (19)
+To account for allowable walking distances, similar to what we did in Section 5.1.2, we expand each service
+region ˙Hk by the maximum allowable walking distance dmax, resulting in the updated service regions ˙H′ k,
+defined as follows.
+˙H′ k = { q ∈ R2 : ∃ q′ ∈ ˙Hk such that ∥q − q′∥2 ≤ dmax } . (20)
+42 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+These expanded service regions define the feasible pickup areas for each bus, ensuring that every student is
+within a distance of dmax from at least one candidate stop within the same service region. In the subsequent
+routing stage, these regions are used to restrict the set of candidate stops and feasible assignments in each
+single-bus routing problem, which is solved using our SAS4 procedure to generate a high-quality route for
+each bus.
+A.3. Extended Solution Approach and Resulting Improvements
+Our extended solution approach, which incorporates road network-aware clustering, is shown in Figure 8.
+We also present an additional ablation study reported in Table 6 to show the value of each component of
+this extended approach. In this updated table, Ablation 2 corresponds to the “Base” configuration reported
+in Section 6.1. Finally, we provide visual illustrations showing the sequence of steps used to construct service
+regions under both the Euclidean Constrained k-means Clustering approach in Section 5.1 and the Extended
+Road Network-Aware Constrained k-Means Clustering approach in this appendix.
+Extended Road Network-Aware 
+Constrained k-Means Clustering
+Student Assignment, Stop Selection, 
+Sequencing and Scheduling 
+(SAS4)
+Euclidean Constrained k-Means 
+Student Clustering
+Clustering Problem 
+Size Reduction
+Reduced Road Network-Aware 
+Constrained k-Means
+Bus Stop Clustering
+Return Students and 
+Stops Assigned to Each 
+Bus
+Return Student 
+Assignment, Stop 
+Selection, Bus Routes 
+and Schedules
+Reduced Routing 
+Optimization 
+(For each bus)
+Full Routing with 
+Warm Start 
+(For each bus)
+Figure 8 Extended solution approach: A road network-aware extension of our overall solution approach.
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 43
+Table 6 Extended ablation study results. “Infeasible” indicates configurations where the routing phase was
+infeasible for at least one cluster.“No sol.” indicates configurations where no solution was found for any of the
+clusters. “No sol. ∗” indicates configurations where no solution was found for at least one of the clusters.
+Feature(s)
+disabled
+District I District II
+Ablation Gap % Time (h) Gap % Time (h)
+Extended base - 0 25.3 0 19.7
+1. No Euclidean constrained
+k-means
+& No clustering problem size
+reduction
+5.1.1, A.2 Infeasible 61.3 Infeasible 52.6
+2. No road network-awareness A.2, A.1 1.3 25.2 2.7 19.5
+3. No clustering problem size
+reduction
+A.2 with
+warm-starting
+A.1
+No sol.∗ 52.1 No sol.∗ 44.4
+4. No removal of arcs A5 rdn.1 in 5.2.1 0 26.9 0 20.6
+5. No modification to the routing
+objective
+rdn.2 in 5.2.1 No sol.∗ 28.4 No sol.∗ 22.1
+6. No student-to-stop
+pre-assignment
+rdn.3 in 5.2.1 No sol.∗ 36.3 No sol.∗ 28.3
+7. No reduced routing but with
+pre-assignment
+5.2.1 with Eqs
+(8.1)-(8.4)
+29.23 25.3 21.74 19.6
+8. No reduced routing 5.2.1 No sol. 25.2 No sol. 19.6
+44 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+(a) Hk: Euclidean constrained-k means
+clusters of student locations
+(b) H′ k: Service regions of buses
+in our solution approach
+(c) Identification of SHk (inter-service region
+students) and S ˜Hk \SGk (intra-service region students not connected to the main
+component)
+(d) ˙Hk: Updated clusters after extended road
+network-aware constrained-k means clustering
+(e) ˙H′ k: Service regions of buses in our
+extended solution approach
+Figure 9 Toy example illustrating the construction of service regions under the Euclidean Constrained k-Means
+Clustering approach (Subfigures (a) and (b)) and Extended Road Network-Aware Constrained k-Means
+Clustering approach (Subfigures (a), (c), (d), and (e)).
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 45
+Appendix B: Case Study Details
+The road network topologies of the entire service areas where students are picked up in both school districts
+are shown in Figure 10. Table 7 lists the key input parameters of our case studies, as provided by our partner
+districts.
+We obtain information on existing bus routes and stop locations from publicly available data on school
+district websites. Information on the proportion of students who always, sometimes, or never use bus trans-
+portation is derived from the parent survey described in Section 3.2, assuming that these patterns apply
+to both school districts in our case studies. Information on the daily median ridership and the school-by-
+school split is obtained from the school districts. Information about the structure of the road network, travel
+speeds, and distances between student locations, candidate stop locations, and schools is obtained using
+OpenStreetMap (Haklay and Weber 2008), accessed through the OSMNX package in Python.
+Figure 10 Road network structures of our case study school districts
+46 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+Table 7 Input Parameters
+Parameter District I District II
+Number of schools 3 3
+Total number of students (excluding walkers/bikers) 1,201 1,031
+Median daily bus ridership 562 434
+Elementary school bus commuters 289 219
+Middle school bus commuters 124 116
+High school bus commuters 149 99
+Number of candidate bus stops 179 208
+Number of buses 9 7
+Bus capacity 77 77
+Maximum time allowed for each bus route (T B) (seconds) 4,020 4,020
+Maximum allowable student time on the bus (T S) (seconds) 3,600 3,600
+Maximum allowed walking distance (miles) 0.3 0.3
+Number of intersections 409 382
+Total length of roads (miles) 113.38 191.00
+Number of road segments 1,206 1,117
+Average degree for nodes in road network 2.04 2.03
+The value of tolerance ϵ for clustering (square-km) 10−4 10−4
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 47
+Appendix C: Structure of the Resulting Routes
+Table 8 Distributional Statistics of Student Commute Times by School and School District (Min)
+District School Commute Time Mean 25% 50% 75% 80% 85% 90% 95%
+District I Elementary School Status Quo 32.7 23.9 33.3 40.3 41.6 43.4 46.7 50.4
+Our Solution 26.2 21.5 25.2 30.4 31.3 33.2 36.3 40.8
+∆ 6.5 2.4 8.1 9.9 10.3 10.2 10.4 9.6
+Middle School Status Quo 34.6 26.6 36.9 43.3 44.7 46.0 48.1 50.9
+Our Solution 25.8 20.1 25.0 30.9 32.2 34.6 37.1 38.1
+∆ 8.8 6.5 11.9 12.4 12.5 11.4 11.0 12.8
+High School Status Quo 34.4 26.3 33.9 42.3 43.6 45.1 46.5 51.8
+Our Solution 26.6 21.5 25.8 31.4 32.9 35.9 37.8 40.6
+∆ 7.8 4.8 8.1 10.9 10.7 9.2 8.7 11.2
+District II Elementary School Status Quo 42.7 27.2 41.1 54.5 56.6 61.3 69.1 78.8
+Our Solution 32.2 23.3 29.8 38.6 40.2 45.3 55.7 62.9
+∆ 10.5 3.9 11.3 15.9 16.4 16.0 13.4 15.9
+Middle School Status Quo 39.2 22.6 37.0 52.1 54.3 62.3 72.2 76.3
+Our Solution 28.1 19.9 27.0 34.5 37.2 39.5 41.5 45.9
+∆ 11.1 2.7 10.0 17.6 17.1 22.8 30.7 30.4
+High School Status Quo 42.7 27.2 40.5 54.6 58.6 61.7 65.5 71.7
+Our Solution 28.8 22.0 26.8 35.5 38.0 40.7 44.1 52.4
+∆ 13.9 5.2 13.7 19.1 20.6 21.0 21.4 19.3
+48 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+Status quo routes – District I
+ Our solution – District I
+Status quo routes – District II
+ Our solution – District II
+Figure 11 Comparison of status quo routes and routes proposed in our solutions
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 49
+District I
+ District II
+Figure 12 Structure of the resulting routes in the two districts. We show the student bus ride time (min), student
+idle time (min), bus travel time (min), bus travel distance (miles), student travel distance by bus
+(miles), and stopping time of buses (min) for each bus under the status quo and our solution.
+50 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+Appendix D: Tradeoff Quantification Between Average Commute Time and
+Walking Time
+Table 3 shows that our solution approach yields substantial reductions in the average bus ride times as well as
+the average commute times for students. These gains are accompanied by only a modest increase in walking
+time (0.8 min in District I and 0.96 min in District II). This increase is reasonable for the partner school
+districts, as discussed in Section 3, where current operations already impose a maximum walking distance
+of 0.3 miles—well below the state guideline of 1.2 miles. In this appendix, we treat walking time as a policy
+lever and examine how tightening or relaxing it impacts system performance. Specifically, we evaluate (i)
+whether the observed reductions in student commute time persist when walking times are tightly constrained
+to remain near status quo levels, and (ii) the extent to which additional improvements can be achieved when
+the maximum allowable walking distance constraint is relaxed.
+D.1. Constraining Walking Time to be Similar to Status Quo Solutions
+To assess whether improvements persist under tighter walking-time control, we impose an explicit constraint
+on average walking time. Let eSQ isk be the assignments according to the status quo routing solution. Then, the
+average walking time under the status quo, ¯F SQ, is defined as follows.
+¯F SQ = 1 |S| ∑ i∈N ∑ s∈Si ∑ k∈K Fis · eSQ isk (21.1)
+Under our solution approach in Section 5, students are first assigned to buses (and in effect, service areas) in
+the clustering step. Then, for each bus, the routing problem is solved. To examine performance under stricter
+control of walking time, we augment the formulation in Appendix F (Equations (22.1)–(22.32)) with an
+additional constraint that limits the average walking time of students assigned to a bus. Specifically, for each
+bus, we now force the average walking time of students in its service area to remain within a small tolerance
+χ of the district-wide average walking time under the status quo. For our computational experiments, we set
+χ = 20 seconds. Note that we do not require this average to match the overall district-wide average status
+quo value exactly, because doing so would over-constrain the problem at the individual bus level. Moreover,
+reducing the maximum allowable walking distance below 0.3 miles would render some students ineligible for
+service by leaving them without any candidate stop within the allowable walking range. Accordingly, for
+each bus, we impose the following constraint.
+1
+| ˜S|
+∑
+i∈ ˜N
+∑
+s∈ ˜Si
+Fis eis ≤ ¯F SQ + χ (21.2)
+As shown in Figure 13, even under this stricter walking-time constraint, our approach continues to achieve
+substantial reductions in average student commute time, yielding improvements in the total commute times of
+approximately 18% (corresponding to an average of about 4–6 min per student) without materially changing
+average walking times.
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 51
+Figure 13 Impact of walking time (Y axis) on the average commute time and number of stops (X axis)
+D.2. Effect of Increasing Maximum Allowable Walking Distance
+We next examine how relaxing the maximum allowable walking distance affects average student commute
+time. Increasing this limit from 0.30 to 0.45 miles provides additional flexibility in stop placement, reducing
+the number of stops (from 143 to 118 in District I and from 154 to 124 in District II) and enabling more
+direct routing.
+As shown in Figure 13, increasing the walking limit from 0.30 to 0.45 miles yields an additional reduction
+of approximately 3–4 min in average student commute time across both districts, while average walking time
+increases from about 3.0 to 4.5–4.7 min. The largest gains in terms of total commute time reductions occur
+between 0.30 and 0.35 miles, with diminishing improvements beyond 0.40 miles.
+These findings, combined with the results in Section D.1, highlight walking time as a controllable lever:
+substantial reductions in average commute time are achievable even under tight constraints on walking times,
+with further (though diminishing) gains available as these constraints are relaxed.
+52 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+Appendix E: Impact of Fleet Size on the Total Commute Time
+Figure 14 Impact of fleet size on the average values of students’ total commute times
+As discussed in Section 1 and noted in Section 3, rural school districts typically operate with a small
+fleet of school buses. As a result, removing even a single bus can substantially increase student commute
+times and may render operations infeasible under the maximum student bus ride time constraint and the
+maximum bus travel time constraint. Conversely, adding a bus may reduce commute times, but districts
+must weigh these gains against the significant additional operating costs associated with fleet expansion.
+Motivated by this tradeoff, this appendix examines the impact of fleet size on average student commute time
+in both districts, with and without the maximum ride time and bus travel time constraints, as shown in
+Figure 14. In Figure 14, circular markers denote the results obtained with these two constraints enforced,
+while triangular markers denote the results obtained after relaxing them.
+The results again show a clear asymmetry in how fleet size affects performance. In both districts, reducing
+the fleet by one bus leads to a sharp increase in average commute time when the maximum ride time and
+bus travel time constraints are relaxed. Under the constrained formulation, reducing the fleet by one bus is
+infeasible in both districts, indicating that the existing fleet sizes are already close to the minimum required
+to satisfy current operational requirements. This reinforces the practical difficulty of further fleet reductions
+in rural systems with limited slack.
+In contrast, increasing the fleet by one bus yields only modest improvements. In District I, increasing the
+fleet from 9 to 10 buses reduces average commute time only slightly under both the constrained and relaxed
+cases. Similarly, in District II, increasing the fleet from 7 to 8 buses produces only a small reduction in
+average commute time, with almost no difference between the constrained and relaxed cases. This lack of
+meaningful difference between the constrained and relaxed cases is intuitive: once an additional bus is added,
+each bus serves fewer students, so the maximum ride time and bus travel time constraints are much less
+likely to be binding. As a result, relaxing these constraints provides little additional benefit in that setting.
+Overall, the figure suggests that fleet reduction can impose disproportionate penalties and may even be
+infeasible, whereas fleet expansion offers only limited marginal gains. Taken together, these results indicate
+that the current fleet sizes in both districts are close to operationally efficient: reducing the fleet is either
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 53
+infeasible or leads to substantial increases in commute time, while adding a bus yields only modest improve-
+ments. Thus, for these districts, our results provide evidence against both fleet reduction and expansion
+under current operating conditions, suggesting that maintaining the existing fleet size is a well-balanced
+choice.
+54 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+Appendix F: MILO Formulation For a Single Bus
+In this section, we present the optimization formulation for the single school bus routing and scheduling
+problem. Section 5.2.1 employs a reduced version of this formulation (with the three reductions listed in
+Section 5.2.1), while the full formulation is used in Section 5.2.2 in order to obtain the routing and scheduling
+solution for a single bus. Table 9 provides the notation used to define this MILO formulation for a single
+bus. This notation is a simplified version of the original notation used in Section 4 for the full formulation,
+but now adapted to the single bus setting.
+Table 9 Notation for Single School Bus Routing and Scheduling Formulation
+Component Type Description
+˜N Set Nodes representing bus stops within the service region of the bus
+M Set Nodes representing schools
+˜S Set Students located within the service region of the bus
+˜A1 Set Zero-cost directed arcs connecting origin O to bus stops located within the service region of
+the bus. ˜A1 = {(O,i) : ∀i ∈ ˜N}
+˜A2 Set Directed arcs connecting bus stops to other bus stops located within the service region of the
+bus. ˜A2 = {(i,j),∀i,j ∈ ˜N ,i ̸= j}
+˜A3 Set Directed arcs connecting bus stops within the service region of the bus to schools. ˜A3 =
+{(i,j),∀i ∈ ˜N ,∀j ∈ M}
+˜A4 Set Directed arcs connecting schools to other schools. ˜A4 = {(i,j),∀i,j ∈ M,i ̸= j}
+˜A5 Set Directed arcs connecting schools to bus stops within the service region of the bus. ˜A5 =
+{(i,j),∀i ∈ M,∀j ∈ ˜N}
+˜A6 Set Zero-cost directed arcs connecting schools to destination D. ˜A6 = {(i,D),∀i ∈ M}
+˜A Set Arcs. ˜A = ˜A1 ∪ ˜A2 ∪ ˜A3 ∪ ˜A4 ∪ ˜A5 ∪ ˜A6
+˜N ′ Set Nodes. ˜N ′ = {O}∪ ˜N ∪M∪{D}
+˜Si ⊆ ˜S Set Students located within the service region of the bus and within a short walking distance to
+stop i ∈ ˜N
+˜Sm ⊆ ˜S Set Students located within service region of the bus that attend school m ∈ M
+O,D ∈ ˜N ′ Par. Origin and destination depot nodes
+A1,A2 Par. Intercept of the linear expression for the time required to pick up and drop off students respec-
+tively
+B1,B2 Par. Slope of the linear expression for the time required to pick up or drop off students respectively
+C Par. Capacity of the bus
+Gms ∈ {0, 1} Par. 1 if student s ∈ ˜S attends school m ∈ M, 0 otherwise
+Qi ∈ {−1, 0, 1} Par. -1 if i = D, 1 if i = O, 0 otherwise, ∀i ∈ ˜N ′
+∆ij ∈ R+ Par. Bus travel time for arc (i,j) ∈ ˜A
+Lm ∈ Z+ Par. Number of students attending school m ∈ M
+T B Par. Maximum time allowed for the bus route
+T S Par. Maximum allowable student time on the bus
+Fis Par. Walking time for student s ∈ ˜Si to stop i ∈ ˜N
+xij ∈ {0, 1} Var. 1 if the bus travels on arc (i,j) ∈ ˜A, 0 otherwise
+vm ∈ Z+ Var. Number of students dropped off by the bus at school m ∈ M
+ti ∈ R+ Var. Time since departing from the first bus stop visited by the bus until when it reaches node
+i ∈ ˜N ′
+ri ∈ {0, 1} Var. 1 if the bus visits node i ∈ ˜N ′, 0 otherwise
+wij ∈ Z+ Var. Number of students on the bus when traveling on arc (i,j) ∈ ˜A if it travels on arc (i,j), 0
+otherwise
+ps ∈ R+ Var. Time when student s ∈ ˜S is picked up by the bus
+ds ∈ R+ Var. Time when student s ∈ ˜S is dropped off by the bus
+eis ∈ {0, 1} Var. 1 if student s ∈ ˜Si is picked up by the bus at bus stop i ∈ ˜N , 0 otherwise
+τis ∈ R+ Var. Time at which student s ∈ ˜Si is picked up by the bus at bus stop i ∈ ˜N if it picks up that
+student at that bus stop, 0 otherwise
+κms ∈ R+ Var. Time at which student s ∈ ˜Sm is dropped off by the bus at school m ∈ M if it drops off that
+student at that school, 0 otherwise
+Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling 55
+Maximize
+∑
+s∈ ˜S
+ps −
+∑
+i∈ ˜N
+∑
+s∈ ˜Si
+Fis · eis (22.1)
+rO = 1, rD = 1, tD = T B (22.2)
+∑
+i∈ ˜N
+∑
+s∈ ˜Si∩ ˜Sm
+eis = vm ∀m ∈ M (22.3)
+vm = Lm ∀m ∈ M (22.4)
+∑
+j∈ ˜N∪M∪{D}:(i,j)∈ ˜A
+xij −
+∑
+j∈ ˜N∪M∪{O}:(j,i)∈ ˜A
+xji = Qi ∀i ∈ ˜N ′ (22.5)
+ri + rj ≥ 2· xij ∀(i, j) ∈ ˜A (22.6)
+∑
+j∈ ˜N ′:(i,j)∈ ˜A
+xij = ri ∀i ∈ ˜N ∪M (22.7)
+ri ≤
+∑
+s∈ ˜Si
+eis ∀i ∈ ˜N (22.8)
+eis ≤ ri ∀i ∈ ˜N ,∀s ∈ ˜Si, (22.9)
+∑
+l∈ ˜N ′:(l,i)∈ ˜A1∪ ˜A2∪ ˜A5
+wli +
+∑
+s∈ ˜Si
+eis − wij ≤ C · (1− xij) ∀(i, j) ∈ ˜A2 ∪ ˜A3 (22.10)
+−
+
+ ∑
+l∈ ˜N ′:(l,i)∈ ˜A1∪ ˜A2∪ ˜A5
+wli +
+∑
+s∈ ˜Si
+eis − wij
+
+ ≤ C · (1− xij) ∀(i, j) ∈ ˜A2 ∪ ˜A3 (22.11)
+∑
+l∈ ˜N ′:(l,i)∈ ˜A3∪ ˜A4
+wli − vi − wij ≤ C · (1− xij) ∀(i, j) ∈ ˜A4 ∪ ˜A5 ∪ ˜A6 (22.12)
+−
+
+ ∑
+l∈ ˜N ′:(l,i)∈ ˜A3∪ ˜A4
+wli − vi − wij
+
+ ≤ C · (1− xij) ∀(i, j) ∈ ˜A4 ∪ ˜A5 ∪ ˜A6 (22.13)
+Gms +
+∑
+i∈ ˜N:s∈ ˜Si
+eis ≤ rm + 1 ∀m ∈ M, s ∈ ˜S (22.14)
+∑
+i∈ ˜N:s∈ ˜Si
+eis = 1 ∀s ∈ ˜S (22.15)
+ti + ∆ij + A1 + B1 ·
+∑
+s∈ ˜Si
+eis − tj ≤ T B · (1− xij) ∀(i, j) ∈ ˜A2 ∪ ˜A3 (22.16)
+ti + ∆ij + A2 + B2 · vi − tj ≤ T B · (1− xij) ∀(i, j) ∈ ˜A4 ∪ ˜A5 ∪ ˜A6 (22.17)
+ds − ps ≤ T S ∀s ∈ ˜S (22.18)
+wij ≤ C · xij ∀(i, j) ∈ ˜A (22.19)
+τis + T B · (1− eis) ≥ ps ∀i ∈ ˜N , s ∈ ˜Si (22.20)
+κms ≤ ds ∀m ∈ M, s ∈ ˜Sm (22.21)
+τis ≤ T B · eis ∀i ∈ ˜N , s ∈ ˜Si (22.22)
+τis ≤ ti ∀i ∈ ˜N , s ∈ ˜Si (22.23)
+τis ≥ ti − T B · (1− eis) ∀i ∈ ˜N , s ∈ ˜Si (22.24)
+56 Prabhat Hegde and Vikrant Vaze: Rural School Bus Routing and Scheduling
+κms ≤ T B · ∑
+i∈ ˜N:s∈ ˜Si
+eis ∀m ∈ M, s ∈ ˜Sm (22.25)
+κms ≤ tm ∀m ∈ M, s ∈ ˜Sm (22.26)
+κms ≥ tm − T B · (1− ∑
+i∈ ˜N:s∈ ˜Si
+eis) ∀m ∈ M, s ∈ ˜Sm (22.27)
+T B · (Gms + eis–2) ≤ (tm–ti) ∀m ∈ M, i ∈ ˜N , s ∈ ˜Si (22.28)
+eis ∈ {0, 1}, τis ∈ R+ ∀s ∈ ˜Si, i ∈ ˜N (22.29)
+ri ∈ {0, 1}, ti ∈ R+ ∀i ∈ ˜N ′ (22.30)
+xij ∈ {0, 1}, wij ∈ Z+ ∀(i, j) ∈ ˜A (22.31)
+κms, ps, ds ∈ R+, vm ∈ Z+ ∀m ∈ M, s ∈ ˜Sm (22.32)

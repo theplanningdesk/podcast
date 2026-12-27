@@ -1,0 +1,1223 @@
+TITLE: Network System Forecasting Despite Topology Perturbation
+AUTHORS: Ramzi Dakhmouche, Ivan Lunati, Hossein Gorji
+VENUE: arXiv (2026-12-22)
+DOI: https://doi.org/10.48550/arxiv.2612.36648
+LICENCE: cc-by
+LINK: https://arxiv.org/abs/2612.36648
+
+Network System Forecasting Despite Topology
+Perturbation
+Ramzi Dakhmouche1,2,*, Ivan Lunati2, and Hossein Gorji2
+1Institute of Mathematics, École Polytechnique Fédérale de Lausanne, Lausanne, Switzerland
+2Computational Engineering Lab, EMPA, Dübendorf, Switzerland
+*Corresponding author: ramzi.dakhmouche@epfl.ch
+Abstract
+Many real-world complex systems, such as epidemic, traffic, and logistics
+systems, are dynamical systems on networks: each node evolves under its
+own dynamics and interacts with its neighbours through a sparse topology.
+Forecasting the node states of large networks is computationally demanding,
+and it is further complicated by the fact that the topology is rarely known
+exactly, owing to partial observation, measurement noise, or structural disrup-
+tions. We study the predictability of dynamics on networks whose topology
+is subject to random perturbations, a problem of practical importance that
+has received limited attention. For dynamics supported on a low-dimensional
+subspace, as observed in many network models, we identify three regimes in
+the large-network limit, for both Bernoulli and Gaussian edge perturbations.
+When the perturbation level decays faster than 1/n, where n is the number of
+nodes, the perturbed trajectories converge in expectation to the unperturbed
+ones; at the critical scale of order 1/n, with a constant set by the principal
+modes of the dynamics, the deviation remains bounded; above this scale,
+the deviation is bounded away from zero. Motivated by this analysis, we
+propose a forecasting scheme that selects a small set of representative nodes
+through a Bayesian coreset reduction of the network trajectories, evolves this
+reduced state in time, and maps it back to the full network. We show that
+the mean squared error of the node selection scales at most linearly with
+the variance of the topology noise. Numerical experiments on real traffic
+networks, and on Barabási–Albert and social web networks, demonstrate that
+the scheme achieves competitive predictive accuracy while remaining robust
+under topology uncertainty, with substantial reductions in computational cost.
+Keywords: network dynamics; time-series forecasting; topology perturbation;
+robustness; Bayesian coresets; model reduction
+1 Introduction
+Network structure is ubiquitous in real-world interconnected systems, making the
+robustness of network forecasting a topic of major importance. It spans applications
+1
+arXiv:2612.36648v1 [cs.SI] 22 Dec 2026
+ranging from epidemic spread prediction to logistics and traffic network forecasting,
+among many others. In each of these settings, accurate prediction of system evolution
+is critical, yet practical deployments inevitably operate under imperfect knowledge—
+whether due to incomplete observations, measurement noise, or unforeseen structural
+disruptions.
+Yet, robustness studies have so far been restricted to static network tasks [1–5],
+such as node classification, edge classification, or graph regression. Data-driven
+modelling of nonlinear network dynamical systems, in turn, has mostly focused
+on proposing time-varying graph neural network (GNN) architectures [6–9] for
+settings with given, noiseless topologies, besides signal recovery schemes [10, 11].
+Robustness to topology uncertainty in the dynamic, forecasting regime has thus
+received comparatively little attention, leaving a critical gap between the idealized
+assumptions of existing methods and the realities of deployment.
+Here, we consider the problem of forecasting network systems under misspe-
+cification of the topology in a high-dimensional setting, that is, for networks with
+a large number of nodes. Such noise or uncertainty may arise, for instance, from
+partial observability in social networks, abrupt changes such as road closures due to
+accidents, or equipment failure in electrical grids. These perturbations can signific-
+antly distort the learned graph signal representations and, consequently, degrade
+forecasting performance—an issue that becomes particularly acute at scale, where
+the number of potentially corrupted edges grows rapidly with the network size.
+Addressing this problem entails designing a scheme that mitigates the sensitivity
+to topology perturbations by probabilistically estimating the main components
+governing the evolution of the system state, that is, a robust model reduction
+scheme. Rather than attempting to recover the true topology explicitly—an ill-posed
+inverse problem in general—we pursue a complementary strategy: compressing the
+graph-structured signal into a low-dimensional, perturbation-resilient representation
+that retains the information most predictive of future system states. Specifically,
+our contributions are as follows:
+• We characterize the fundamental limits of predictability for network dynamical
+systems under random topology perturbations, identifying the noise regimes in
+which reliable forecasting is possible and those in which it necessarily breaks
+down.
+• We propose Network Coreset Forecasting (NCF), a robust and scalable fore-
+casting framework that leverages probabilistic model reduction to compress
+high-dimensional network dynamics into a compact, perturbation-resilient
+representation, which is then efficiently evolved in time for prediction.
+• We validate the proposed approach on synthetic and real-world network
+datasets, demonstrating competitive predictive accuracy under topology un-
+certainty alongside substantial reductions in computational cost relative to
+state-of-the-art methods.
+The rest of the paper is organized as follows. In Section 2, we review related
+work and contrast it with the question we address. In Section 3, we introduce the
+2
+problem setting, followed by the theoretical analysis of predictability under various
+noise regimes in Section 4. In Section 5, we present the proposed forecasting method,
+followed by numerical comparisons against the state of the art in Section 8. Finally,
+we discuss limitations in Section 9 and conclude in Section 10.
+2 Related work
+2.1 Time-varying graph neural networks
+To leverage the expressive power of GNNs [12] for graph time series forecasting,
+several architectures have been proposed. Early approaches evolved graph-extracted
+features with recurrent neural networks (RNNs) [13, 14] or used an RNN to evolve
+the weights of a graph convolutional network (GCN) [15]. More recently, various
+adaptive attention-based mechanisms have been proposed for spatial or temporal
+modelling [9, 16]. For instance, Lan et al. [7] combine a multi-order Chebyshev
+polynomial GCN with an adaptive self-attention mechanism to leverage dynamic
+spatial correlations within multi-scale neighbourhoods, whereas Shao et al. [8]
+combine a self-attention layer with a gated recurrent unit (GRU) [17] to model
+the non-diffusive component in traffic forecasting. Several approaches employ
+ordinary differential equations (ODEs) for temporal modelling [18–20], which offer
+a natural framework for handling irregularly sampled observations and learning
+latent continuous-time dynamics; we refer to Yan et al. [9] for an extensive review.
+Another recent approach targeting long-range forecasting is based on state-space
+models [21]. However, these approaches assume that the graph is given or lack
+scalability. In contrast, we propose a forecasting scheme designed to be robust to
+graph topology perturbation or misspecification.
+2.2 Robustness of graph neural networks
+For static tasks such as node or edge classification, the robustness of GNNs has been
+extensively studied [2, 3, 22–25], mainly focusing on adversarial defences against
+node or edge attacks. Entezari et al. [26] and Wu et al. [27] propose pre-processing
+techniques to overcome adversarial perturbations via low-rank approximation of
+the adjacency matrix or gradient averaging, while Zhang and Zitnik [28] propose
+a mechanism that assigns higher weights to edges connecting similar nodes. On
+the other hand, Wang et al. [3] and Zügner and Günnemann [2] propose certifiable
+defences against bounded adversarial attacks, via convex relaxation of the robust
+optimization target or randomized smoothing. More recently, Xia et al. [23] proposed
+the first deterministic certified defence, leveraging a majority vote among sub-graphs
+defined via an unperturbed hash function. Most of these approaches are too
+conservative for non-adversarial noise and do not scale to time-varying graphs, given
+the exponential explosion in the number of sub-graphs to consider once a temporal
+component is introduced.
+3
+2.3 Reduced-order modelling
+Model reduction of parametric evolution equations governing physical systems
+has been extensively studied [29], given the high computational cost of full-scale
+resolution. Two main families of methods have emerged: model-based projections
+and data-driven surrogates. Model-based approaches that leverage the structure of
+the governing equations include Galerkin projections [30], Krylov subspace methods
+[31], and dynamic low-rank approximations [32, 33]; they rely on different schemes
+to identify the underlying low-dimensional manifold that captures most of the
+system variability. More recently, data-driven and deep learning-based approaches
+have shown competitive performance, most notably Dynamic Mode Decomposition
+[34], physics-informed neural networks [35], and neural operator learning [36, 37].
+Nonetheless, most work has been restricted to low-dimensional noiseless dynamical
+systems, whereas we consider noisy high-dimensional network systems.
+3 Problem formulation and preliminaries
+A large class of natural and social processes can be described as high-dimensional
+dynamical systems evolving over a network. Despite the diversity of the underlying
+processes, the dynamics share a common mathematical structure: each node evolves
+according to its own self-dynamics while interacting with its neighbours according
+to the network topology. Formally,
+dxi(t)
+dt = f(xi(t)) +
+n∑︂
+j=1
+aij g(xi(t), xj(t)), i = 1, . . . , n, (1)
+with node states (x1, . . . , xn), where f describes the self-dynamics of xi, g captures
+theinteractionswithitsneighbours, andthenon-negativeweightsof A = (aij)1≤i,j≤n
+encode the network topology. A large number of real-world dynamic networks can
+be modelled in this way, including epidemic [38], traffic [39], and gene regulation
+[40] networks, among many others [41].
+Assume that f and g are unknown, but trajectories of the system nodes
+(x1(tj), . . . , xn(tj))j≤m are given for different initial conditions. The task we ad-
+dress is forecasting node states for unseen initial conditions, as well as for t > tm
+as long as (x1(t), . . . , xn(t)) is defined, under perturbation or misspecification of
+the network topology. We consider discrete random perturbations represented as
+a matrix (εij)1≤i,j≤n of independent and identically distributed (i.i.d.) Bernoulli
+random variables with success parameter p ∈ (0, 1).
+While (1) provides a general model for network dynamics, the critical question
+remains: to what extent can such systems be predicted when the underlying topology
+is perturbed? This is an open problem of both theoretical and practical importance,
+as the robustness of forecasts directly depends on whether the dynamics remain
+predictable under noisy or uncertain topologies. In the next section, we establish
+distinct noise regimes that characterize when reliable forecasting is possible and
+when it inevitably breaks down.
+4
+Definition 3.1 (Principal modes). Let x(t) ∈ Rn be the node-state vector and let
+t1 < ··· < tℓ be snapshot times. Define the snapshots zj := x(tj) and collect them
+in the snapshot matrix Z := [z1, . . . , zℓ] ∈ Rn×ℓ. For an integer m ≪ n, a set of
+vectors {yk}m k=1 ⊂ Rn is called a set of principal modes of rank m if it solves the
+best-approximation problem
+min
+y1,...,ym∈Rn
+y⊤ i yj=δij
+1
+ℓ
+ℓ∑︂
+j=1
+⃦⃦⃦zj − m∑︂
+k=1
+(y⊤ k zj) yk
+⃦⃦⃦ 2
+2
+. (2)
+For εPOD ∈ (0, 1), wesaythetrajectoryisapproximately supported on span{y1, . . . , ym}
+if the first m modes capture a (1 − εPOD) fraction of the snapshot energy,
+∑︁m
+k=1 σ2 k
+∑︁min(n,ℓ)
+k=1 σ2 k
+≥ 1 − εPOD, (3)
+where σ1 ≥ σ2 ≥ ··· ≥ 0 are the singular values of Z, that is, the diagonal entries of
+Σ in the singular value decomposition Z = UΣV ⊤.
+Example 3.2. To illustrate the approximate low-dimensional support assumption
+(Definition 3.1) on diverse nonlinear dynamics, we note that widely used models
+spanning epidemic spreading, synchronization, and neural population dynamics, such
+as the Susceptible-Infected-Susceptible (SIS), Kuramoto (KUR), and Wilson–Cowan
+(WC) systems, feature low-dimensional effective dynamics. That is, across these
+models, the proper orthogonal decomposition (POD) spectrum of the snapshot
+matrix decays rapidly [41], and m ≪ n principal modes effectively capture the entire
+snapshot energy. We provide further examples from real-world network dynamics
+in Table 1, which reports the state and effective dimensions of the traffic datasets
+of Guo et al. [16], collected by the Caltrans Performance Measurement System
+(PEMS), where the effective dimension is the smallest number of modes explaining
+more than 95% of the dynamics energy. This supports modelling the trajectories
+as evolving in a low-dimensional subspace, which motivates the regime analysis in
+Section 4.
+Table 1: PEMS datasets with state (number of nodes) and effective dimensions.
+PEMS03 PEMS04 PEMS07 PEMS08
+State dim. 358 307 883 170
+Effective dim. 9 19 21 12
+4 Forecasting sensitivity to noise
+4.1 Information-theoretic limits
+In this section, we investigate the predictability of networks with noisy topologies. In
+the limit of a large number of nodes, we identify distinct noise regimes. Under small
+5
+noise, the system remains arbitrarily predictable. For moderate noise, predictability
+persists but with limited accuracy. As expected, higher levels of random perturbation
+render the system effectively unpredictable. More precisely, we present two results,
+for discrete and continuous perturbations respectively. Throughout, given spatial
+modes y1, . . . , ym, we write
+κ :=
+(︂
+max
+k≤m
+∥yk∥∞
+)︂−1
+. (4)
+Proposition 4.1 (Discrete noise). Consider a binary adjacency matrix A =
+(aij)1≤i,j≤n and a noise matrix ε = (εij)1≤i,j≤n of i.i.d. Bernoulli random variables
+with success probability p ∈ (0, 1). Assume f and g are continuously differentiable
+and the system trajectory is supported on a space of dimension m ≪ n, where n is
+the number of nodes. Denote by y1, . . . , ym the spatial modes and by (xε(t))t∈T the
+trajectory, over a compact time domain T, of the perturbed system
+dxi(t)
+dt = f(xi(t)) +
+n∑︂
+j=1
+(aij + εij) g(xi(t), xj(t)). (5)
+Then:
+• If p ≤ κ n−(1+α) for some α > 0, then
+lim
+n→∞
+E
+[︂
+sup
+t∈T
+∥x(t) − xε(t)∥
+]︂
+= 0. (6)
+• If p = κ/n, then there exists M > 0 such that, for all n ≥ 2,
+E
+[︂
+sup
+t∈T
+∥x(t) − xε(t)∥
+]︂
+≤ M. (7)
+• If p > κ/n and ∥g∥L1 > δ, then, for all n > 2,
+E
+[︂
+sup
+t∈T
+∥x(t) − xε(t)∥
+]︂
+> δ. (8)
+Proof. Denote by Y the matrix whose rows are the reduced-space basis vectors of
+the system trajectory, and by E the noise matrix, that is,
+Y =
+⎛
+⎜⎝
+y⊤ 1
+...
+y⊤ m
+⎞
+⎟⎠ , E =
+⎛
+⎜⎝
+ε1
+...
+εn
+⎞
+⎟⎠ , with εi = (εij)j≤n. (9)
+Given a perturbed adjacency matrix ˆA = A + E, we have, for k ≤ m,
+∥ ˆAyk − Ayk∥1 = ∥Eyk∥1. (10)
+6
+Furthermore, setting without loss of generality x(0) = 0 and T = (0, 1), we have
+sup
+t∈T
+∥x(t) − xε(t)∥1 = sup
+t∈T
+⃦⃦⃦ ∫︂ t
+0
+∑︂
+i,j
+εij g(xi(s), xj(s)) ds
+⃦⃦⃦
+1
+≤ sup
+t∈T
+∫︂ t
+0
+⃦⃦⃦ ∑︂
+i,j
+εij g(xi(s), xj(s))
+⃦⃦⃦
+1
+ds
+≤
+∫︂ 1
+0
+⃦⃦⃦ ∑︂
+i,j
+εij g(xi(s), xj(s))
+⃦⃦⃦
+1
+ds,
+(11)
+leading to
+E
+[︂
+sup
+t∈T
+∥x(t) − xε(t)∥1
+]︂
+≤ E
+[︂∫︂ 1
+0
+⃦⃦⃦ ∑︂
+i,j
+εij g(xi(s), xj(s))
+⃦⃦⃦
+1
+ds
+]︂
+. (12)
+By regularity of g, x, xε and Fubini’s theorem,
+E
+[︂
+sup
+t∈T
+∥x(t) − xε(t)∥1
+]︂
+≤
+∫︂ 1
+0
+E
+⃦⃦⃦ ∑︂
+i,j
+εij g(xi(s), xj(s))
+⃦⃦⃦
+1
+ds. (13)
+Hence, by Proposition 2 in Section C of Prasse and Van Mieghem [41], it is enough
+to show that, for each k ≤ m,
+E[∥Eyk∥1] −→ n→∞ 0, (14)
+which is equivalent to
+∀ i ≥ 1, E[∥Y εi∥1] −→ n→∞ 0. (15)
+By Hölder’s inequality,
+E[∥Y εi∥1] ≤ np max k ∥yk∥∞ ≤ 1 nα −→ n→∞ 0. (16)
+The result also holds for ∥ · ∥2, since ∥ · ∥2 ≤ ∥ · ∥1. Similar reasoning yields the case
+p = κ/n.
+Finally, for the case p > κ/n and ∥g∥L1 > δ, let
+τ = inf
+{︁
+s > 0 : |g(x1(s), x2(s))| > δ
+}︁
+. (17)
+Then 0 < τ < ∞, thanks to the regularity of g and the fact that the considered
+differential system is autonomous. Hence,
+E
+[︂
+sup
+t∈T
+∥x(t) − xε(t)∥1
+]︂
+≥ E
+[︂∫︂ τ
+0
+∑︂
+i,j
+εij |g(xi(s), xj(s))| ds
+]︂
+≥ τδ
+∑︂
+i,j
+E[εij]
+≥ δκ
+≥ δ.
+(18)
+7
+Proposition 4.2 (Gaussian noise). Consider a noise matrix ε = (εij)1≤i,j≤n of
+i.i.d. centred Gaussian random variables with variance σ2 > 0. Under the same
+assumptions and notation as in Proposition 4.1, with xε the trajectory of the perturbed
+system (5):
+• If σ ≤ κ n−(1+α) for some α > 0, then
+lim
+n→∞
+E
+[︂
+sup
+t∈T
+∥x(t) − xε(t)∥
+]︂
+= 0. (19)
+• If σ = κ/n, then there exists M > 0 such that, for all n ≥ 2,
+E
+[︂
+sup
+t∈T
+∥x(t) − xε(t)∥
+]︂
+≤ M. (20)
+• If σ > κ/n and ∥g∥L1 > δ, then, for all n > 2,
+E
+[︂
+sup
+t∈T
+∥x(t) − xε(t)∥
+]︂
+> δ. (21)
+Proof. The proof proceeds as for Proposition 4.1, except that the noise is no longer
+non-negative. Since E|εij| = σ
+√︁
+2/π, we obtain
+E[∥Y εi∥1] ≤
+(︂∑︂
+j
+E|εij|
+)︂
+max
+k
+∥yk∥∞
+=
+√︁
+2/π nσ max
+k
+∥yk∥∞ ≤
+√︁
+2/π
+nα −→ n→∞ 0.
+(22)
+The remaining cases follow analogously.
+4.2 Practical implications
+Many networked dynamical systems exhibit structural invariances that constrain
+their node trajectories to evolve on (or near) a manifold of substantially lower
+dimension than the number of nodes. Although the ambient state space scales with
+network size, the effective dynamical complexity often remains comparatively low.
+This property, satisfied by several widely studied network models [41], has important
+consequences for forecasting. In particular, our theoretical results show that, for a
+broad class of such systems, moderate perturbations of the underlying topology do
+not fundamentally compromise predictability; low structural uncertainty does not
+render forecasting infeasible. These insights motivate the development of forecasting
+schemes that are inherently robust to topology perturbations. In the following
+sections, we propose such a method and demonstrate its empirical effectiveness.
+5 Network coreset forecasting
+The analysis in Section 4 establishes that, under certain noise regimes, forecasting
+network dynamics remains feasible. Motivated by this characterization, we now
+8
+design a forecasting scheme that explicitly aims to preserve predictability in the
+presence of topology perturbations. Our approach, termed Network Coreset Fore-
+casting (NCF), leverages probabilistic reduction via Bayesian coresets to identify
+a compact set of representative node embeddings, which are then evolved in time
+for efficient and robust prediction. The key problem is thus how to efficiently
+down-sample the processed node features for accurate prediction while keeping the
+sensitivity to topology perturbations as small as possible. Classical approaches
+such as max-pooling [42] or low-rank approximations [43] suffer from either poor
+performance or high computational cost. Indeed, the nodes with the highest values
+at different snapshots may be very different from those that should be tracked to
+approximate the system trajectory.
+Table 2: Algorithmic complexity per time step and robustness comparison. n is the
+number of nodes, e the number of edges, and m the coreset size (m ≪ n).
+Method Robustness Training Inference
+Spectral Denoising High O(n3) O(n2)
+Attention Denoising Moderate O(n2) O(n2)
+GNN Denoising Low–Mod. O(n + e) O(n)
+NCF (Ours) High O(n + e) O(m)
+Spectral node selection, in contrast, has desirable robustness properties but
+incurs a high computational cost of O(n3) operations. We therefore leverage a
+probabilistic representation of the network time series, selecting the nodes that
+best approximate the distribution of the whole system trajectory. Specifically, we
+consider a Bayesian setting in which the network time series are realizations of a
+given distribution, and we identify a subset of nodes {ik}k≤m such that the posterior
+given the embeddings of these nodes is closest to the full posterior; that is, we
+identify a Bayesian coreset [44, 45]. Below we describe the components of the
+proposed method, illustrated in Figure 1; pseudo-code is given in Appendix C, and
+Table 2 gives an informal summary of state-of-the-art approaches.
+5.1 Bayesian coreset approximation
+Bayesian coresets have been developed to reduce the cost of Bayesian inference
+on large datasets without compromising accuracy [44]. Consider a dataset (xi)i≤n
+of n observations, a likelihood p(xi | θ) for each observation given the parameter
+θ ∈ Θ ⊆ Rd, and a prior density π0 on Θ. The Bayesian posterior is
+π(θ) := 1 Z exp (︁ L(θ) )︁ π0(θ), (23)
+9
+(a)
+ (b)
+Figure 1: (a) Network Coreset Forecasting scheme. (b) Coreset selection.
+Alt text: Panel (a) is a schematic. Three network snapshots at successive times, labelled micro
+dynamics, pass through encoders, with Bayesian coreset selection and message passing, into a
+chain of recurrent neural network cells that evolve the macro dynamics in a lower-dimensional
+space; decoders then map the last cells back to three full network snapshots at times T-2, T-1, and
+T. Panel (b) shows two circles: one contains a dense cloud of points labelled full dataset, the other
+a sparse subset of about ten points labelled Bayesian coreset.
+where L(θ) := ∑︁n i=1 Li(θ) with Li(θ) := log p(xi | θ), and Z := ∫︁ exp(L(θ)) π0(θ) dθ.
+The Bayesian coreset framework seeks weights (wi)i≤n solving
+min
+w∈Rn
+⃦⃦⃦L − n∑︂
+i=1
+wiLi
+⃦⃦⃦
+π
+s.t. w ≥ 0,
+n∑︂
+i=1
+I[wi > 0] ≤ m,
+(24)
+where ∥·∥π is a functional norm involving a scaling by the posterior π. In our setting,
+we consider the (embedded) trajectory (xi(t1), . . . , xi(tℓ)) of each node i ≤ n as a
+multi-dimensional realization of a probability distribution, where ℓ is the predicted
+sequence length, and we look for the subset of nodes that best summarizes the whole
+network trajectory segment. Importantly, problem (24) can be relaxed [44] to
+min
+w∈Rn
+⃦⃦⃦L − n∑︂
+i=1
+wiLi
+⃦⃦⃦
+π
+s.t. w ≥ 0,
+n∑︂
+i=1
+σiwi = σ,
+(25)
+where σi := ∥Li∥π and σ := ∑︁n i=1 σi. This yields a continuous optimization problem
+with a more regular solution mapping, which can be solved by a Frank–Wolfe-type
+algorithm [44, 46]; see Campbell and Broderick [44] for details.
+10
+To simplify the algorithm and reduce the computational burden, we approximate
+the data distribution as Gaussian and adopt a Gaussian prior. As functional norm,
+we use the Fisher information distance induced by the inner product
+⟨Li,Lj⟩π := Eθ∼π
+[︁
+∇θLi(θ)⊤∇θLj(θ) ]︁ , (26)
+that is,
+∥Li − Lj∥π =
+(︂
+Eθ∼π
+⃦⃦∇θLi(θ) − ∇θLj(θ) ⃦⃦2 2 )︂1/2 . (27)
+To reduce the number of observations while preserving the posterior, we assign
+each realization a sensitivity quantifying its contribution to the inference. We
+illustrate this construction on a Gaussian model, for which the sensitivities admit a
+closed form.
+Example 5.1 (Coresets under a Gaussian model). Consider the posterior inference
+of an unknown mean µ ∼ N (µ0, I) from observations (xi)i≤n. The posterior is itself
+a multivariate Gaussian with mean µπ and covariance Σπ,
+µ | (xi)n i=1 ∼ N (µπ, Σπ),
+Σπ = 1 1 + nI, µπ = Σπ (︂ µ0 + n∑︂ i=1 xi )︂ , (28)
+from which the sensitivity σi of each realization follows in closed form,
+σi = 1 n
+(︄
+1 + (xi − ¯x)⊤(xi − ¯x) 1
+n
+∑︁n
+j=1 x⊤ j xj − ¯x⊤¯x
+)︄
+, (29)
+with ¯x := 1 n ∑︁n i=1 xi. Intuitively, the sensitivity grows with the squared deviation
+of xi from the empirical mean ¯x, so that atypical observations are preferentially
+retained in the coreset.
+Remark 5.2 (Computational complexity). Computing the sensitivities in (29) scales
+as O(n2), already an improvement over classical low-rank approximations, which
+scale as O(n3). To further improve scalability, we compute the norms via random
+projections, following Campbell and Broderick [44], reducing the cost to O(nq),
+where q is the dimension of the projection space.
+5.2 Probabilistic graph embedding
+Following previous work [6, 47], we extract node embeddings that incorporate
+graph information using a GNN [12]. Specifically, we train a graph convolutional
+encoder-decoder network, in which the encoder performs message passing between
+nodes by leveraging the network topology, and the decoder diffuses the updated
+states of the coreset-selected nodes. To this end, we first compute the coresets
+(the nodes retained in the reduced space) on the training data, with trajectories
+divided according to the forecasting range (sequence length). We then train the
+graph decoder to estimate the updates of the nodes discarded during the reduction
+step. Once this graph autoencoder is trained, we use its encoder to embed the node
+features before recomputing a new set of coresets, which are then evolved in time
+by training a sequence-to-sequence model, as described in the next subsection.
+11
+5.3 Distributional temporal evolution
+Once the embedded node subsets are extracted, we train a sequence-to-sequence
+model to capture the temporal evolution, as illustrated in Figure 2. For simplicity,
+we choose a lightweight long short-term memory (LSTM) network [17]. As a result
+of the reduction in dimensionality, the computational cost of modelling the temporal
+evolution is considerably reduced, enabling scalability to large networks. Such a
+reduction is necessary because the complexity of effective sequence-to-sequence
+models (RNNs, Transformers) is typically O(n2), where n is the dimension of the
+feature space. In the case of RNNs such as LSTMs, this arises from the standard
+choice of a hidden-state dimension that scales with the input dimension.
+Figure 2: Time evolution in the reduced space.
+Alt text: Schematic. A network snapshot passes through an encoder into a chain of three recurrent
+neural network cells linked by arrows, and a decoder then maps the result back to a full network
+snapshot.
+Once predictions in the reduced space are obtained, the node updates are diffused
+using the decoder. Given the probabilistic formulation of the model reduction
+component, the number of retained nodes may vary slightly across trajectory
+segments. Hence, we use the size of the largest coreset as the RNN input dimension
+and pad the inputs corresponding to smaller coresets with the mean encoded value.
+Remark 5.3 (Model reduction error bound). Bayesian coreset-based model reduction
+enjoys competitive error bounds with respect to classical computationally efficient
+network reduction schemes. More precisely, for a confidence level 1 − α with
+α ∈ (0, 1), Campbell and Broderick [44] derive the bound
+⃦⃦⃦L − n∑︂
+i=1
+wiLi
+⃦⃦⃦
+π
+≤ σ¯η√m (︂ 1 + √︃ 2 log 1 α )︂ , (30)
+where
+¯η := max
+i,j≤n
+⃦⃦⃦Li
+σi
+− Lj
+σj
+⃦⃦⃦
+π
+, (31)
+and σi and σ are defined as in Section 5.1. This implies that the dimension of the
+reduced space required to achieve a given accuracy level is chosen adaptively and
+depends on how well the trajectories align with one another. In contrast, selecting
+high-degree nodes may lead to an arbitrarily large error.
+6 Node selection analysis
+To analyse qualitatively which nodes NCF selects, we compare the average values of
+the selected nodes over time with the global average, as well as with the average
+12
+Figure 3: Average value evolution of
+selected nodes on the Barabási–Albert
+network.
+Alt text: Line plot of average magnitude
+against time, from 0 to about 390, with a
+legend listing NCF, max, global, high
+variance, and high centrality. The NCF
+curve fluctuates around the global-average
+curve near -4.5, the maximal-value curve
+stays near 0, and the high-centrality curve
+lies well below, between about -8 and -10.
+Figure 4: Average value evolution of
+selected nodes on the social web net-
+work.
+Alt text: Line plot of average magnitude
+against time, from 0 to about 390. The
+NCF curve overlaps the global-average
+curve near -0.06. The maximal-value curve
+lies above it, around 0. The high-centrality
+and high-variance curves lie below it,
+dipping to about -0.3 and -0.6, respectively,
+around time 80.
+values of the nodes with the highest centrality, the maximal values, and the highest
+dynamic variance. We report results for a Barabási–Albert network and a social
+web network from Li et al. [18] in Figures 3 and 4. Furthermore, we assess how well
+the distribution of the nodes selected by NCF tracks the global node distribution
+compared with the other selection methods, reporting the Wasserstein distances
+over time between the global network values and those of the selected nodes in
+Figures 5 and 6. NCF selects the nodes that best track the global system behaviour,
+from both the average and the distributional perspectives.
+7 Noise scaling analysis
+To investigate the robustness gains achieved by NCF, we analyse how the Bayesian
+coreset selection error scales with the topology noise level. We show that the error
+scales at the minimax-optimal rate [48, 49] in the noise variance—matching that of
+spectral denoising up to multiplicative constants—while incurring a computational
+cost that is orders of magnitude smaller (see Table 2). Hence, NCF naturally lends
+itself to robust forecasting of high-dimensional systems.
+Proposition 7.1 (Scaling under discrete noise). Let A′ = A + E be the perturbed
+adjacency matrix, where E is symmetric with independent centred Bernoulli-type
+13
+Figure 5: Distributional error evolu-
+tion for the Barabási–Albert network
+dynamics.
+Alt text: Line plot of the 1-Wasserstein
+distance to the full node distribution
+against time, from 0 to about 390. The
+NCF coreset curve is lowest, below about
+0.6. High-variance nodes stay near 1,
+maximal-value nodes fluctuate between
+about 1 and 8, and high-centrality nodes
+stay near 5.
+Figure 6: Distributional error evolu-
+tion for the social web network dy-
+namics.
+Alt text: Line plot of the 1-Wasserstein
+distance to the full node distribution
+against time, from 0 to about 390. The
+NCF coreset curve is lowest, below about 1.
+High-variance nodes stay near 7,
+maximal-value nodes fluctuate between
+about 2 and 16, and high-centrality nodes
+stay near 11.
+entries satisfying Var(Eij) = p(1 − p). Consider the ridge-regularized version of
+problem (25), with penalty λ∥w∥2 2 for some λ > 0, and denote by w∗ A its solution
+for topology A. Assume the log-likelihood (θ, H) ↦→ L(θ, H) has a bounded mixed
+derivative in operator norm, that is,
+sup
+H
+Eθ∼π
+⃦⃦∇H∇θL(θ, H) ⃦⃦2 F→2 ≤ C < ∞, (32)
+where ∥T∥F→2 denotes the operator norm of T as a map from (Rn×n,∥ · ∥F ) to
+(Rd,∥ · ∥2). Then
+E 1 n∥w∗ A′ − w∗ A∥2 2 = O (︁ p(1 − p) )︁ . (33)
+Proof. Wesketchtheproof, combiningthestabilitypropertiesoftheridge-regularized
+version of the constrained problem (25) with matrix Bernstein inequalities.
+Diffusion. Denote by D(·) the diffusion layer applied by the graph neural network,
+and define the diffused trajectories
+Ht(A) = D(A)Xt, ∥H(A)∥2 F =
+T∑︂
+t=1
+∥Ht(A)∥2 F, (34)
+where Xt = x(t). Since D(·) is locally Lipschitz with constant LD,
+∥Ht(A′) − Ht(A)∥F = ∥(D(A′) − D(A))Xt∥F ≤ LD∥E∥2→2∥Xt∥F. (35)
+14
+Summing over t,
+∥H(A′) − H(A)∥2 F ≤ L2 D∥E∥2 2→2
+T∑︂
+t=1
+∥Xt∥2 F. (36)
+Taking expectations and using the matrix Bernstein inequality [55],
+E∥H(A′) − H(A)∥2 F ≲ L2 D p(1 − p) n
+T∑︂
+t=1
+∥Xt∥2 F. (37)
+Score (log-likelihood) feature. To simplify notation, we drop the dependence
+of L on θ where unambiguous. By the integral mean-value theorem,
+∇θL(θ, H + ∆H) − ∇θL(θ, H) =
+∫︂ 1
+0
+∇H∇θL
+(︁
+θ, H + s∆H
+)︁
+∆H ds. (38)
+Using Jensen’s inequality and the curvature bound, we get
+E∥LA′ − LA∥2 π ≤ C E∥H(A′) − H(A)∥2 F. (39)
+NCF weights. For w ∈ Rn +, let Φ(w) := ∑︁n i=1 wiLi, let s := (σ1, . . . , σn)⊤, and
+write w = w∗ A, w′ = w∗ A′, L = LA, L′ = LA′, and ∆L := L′ − L. By the Karush–
+Kuhn–Tucker (KKT) conditions, there exist multipliers µ, µ′ ∈ R and u ∈ NRn +(w),
+u′ ∈ NRn +(w′) such that
+0 = Φ∗(Φw − L) + λw + µs + u,
+0 = Φ∗(Φw′ − L′) + λw′ + µ′s + u′, (40)
+where NRn + denotes the normal cone to Rn +. Subtracting,
+(Φ∗Φ + λI)(w′ − w) − Φ∗∆L + (µ′ − µ)s + (u′ − u) = 0. (41)
+Taking the inner product with ∆ := w′ − w,
+⟨∆, (Φ∗Φ + λI)∆⟩ = ⟨∆, Φ∗∆L⟩ − (µ′ − µ) s⊤∆ − ⟨∆, u′ − u⟩. (42)
+Because s⊤w′ = s⊤w = σ, we have s⊤∆ = 0, so the equality-multiplier term
+vanishes. Monotonicity of the normal cone mapping implies ⟨∆, u′ − u⟩ ≥ 0, hence
+⟨∆, (Φ∗Φ + λI)∆⟩ ≤ ⟨∆, Φ∗∆L⟩. (43)
+Since Φ∗Φ ⪰ 0, the left-hand side is at least λ∥∆∥2 2, and by Cauchy–Schwarz the
+right-hand side is at most ∥∆∥2∥Φ∗∆L∥2. Combining and dividing by ∥∆∥2 (if
+nonzero) gives
+∥∆∥2 ≤ 1 λ∥Φ∗∆L∥2 ≤ ∥Φ∗∥2→2 λ ∥∆L∥π. (44)
+15
+Synthesis. From (37), (39), and (44),
+E∥w∗ A′ − w∗ A∥2 2 ≲
+(︃∥Φ∗∥2→2
+λ
+)︃2
+C L2 D p(1 − p) n
+T∑︂
+t=1
+∥Xt∥2 F
+= O
+(︁
+np(1 − p)
+)︁
+.
+(45)
+Proposition 7.2 (Scaling under Gaussian noise). Let A′ = A + σZ be the perturbed
+adjacency matrix, where Z is symmetric with independent standard Gaussian entries.
+Under the assumptions of Proposition 7.1,
+E 1 n∥w∗ A′ − w∗ A∥2 2 = O(σ2). (46)
+Proof. The argument is the same as in the discrete case; only the noise scaling
+changes. The noise model enters only through E∥E∥2 2→2 in
+E∥H(A′) − H(A)∥2 F ≤ L2 D E∥E∥2 2→2
+T∑︂
+t=1
+∥Xt∥2 F. (47)
+For Gaussian noise, by the matrix Bernstein inequality,
+E∥E∥2 2→2 = σ2 E∥Z∥2 2→2 = O(nσ2). (48)
+Substituting into the corresponding bound yields the result.
+8 Forecasting numerical results
+We evaluate the proposed method on the real-world traffic forecasting datasets
+made publicly available by Guo et al. [16]. Traffic forecasting is a major practical
+problem that requires robust forecasting schemes, given the many sources of noise
+that can induce topology changes, such as weather events, traffic accidents, and
+road closures for maintenance. We compare against several state-of-the-art methods.
+First, we compare against D2STGNN [8], which was recently shown to perform
+best across datasets in the benchmarking study of Liu et al. [50]. Furthermore, we
+compare against ASTGNN [16], DiskNet [18], and mspace [21], which were proposed
+to handle the heterogeneity of spatio-temporal graph data.
+All reported test errors are mean absolute errors (MAEs). We train the com-
+peting methods with the hyper-parameters proposed by their respective authors,
+but truncate training to a computational time similar to that of NCF for a fair
+comparison. This choice is motivated by our goal of designing computationally
+efficient forecasting methods under limited resources. We assess the robustness of
+the different methods under discrete i.i.d. perturbations—specifically, Bernoulli noise
+matrices—in challenging settings with high noise levels. Additional experiments are
+reported in Appendix A, together with a comparison of training times.
+16
+Figure 7: Test error evolution on
+PEMS03, with 30% of the test data
+corrupted by discrete noise.
+Alt text: Line plot of mean absolute error
+against noise level (0, 5, 10, and 15) for
+NCF, D2STGNN, ASTGNN, MSpace, and
+DiskNet. The NCF curve is flat and lowest,
+at about 2.5. MSpace is flat near 25,
+D2STGNN is flat near 57, DiskNet lies
+between about 31 and 43, and ASTGNN
+rises from about 15 to about 70.
+Figure 8: State trajectories from the
+PEMS04 dataset.
+Alt text: Line plot of ten strongly oscillating
+traffic trajectories over 500 time steps, with
+values between 0 and about 570 and two
+broad peaks.
+Figures 7, 9, and 10 show that NCF significantly outperforms the competing
+methods. This is partly due to the highly noisy nature of the dataset, illustrated
+in Figure 8, which is representative of many real-world settings. Notably, NCF
+outperforms state-of-the-art competitors even in the absence of topology noise
+(noise level 0 in Figures 7, 9, and 10). Across models, datasets, and perturbations,
+performance stabilizes above a certain noise level: once the network structure is
+destroyed, the forecasting schemes no longer exploit the topology information. We
+further evaluate NCF under correlated noise in Appendix B.
+9 Limitations and outlook
+While NCF performs competitively, it has limitations that we aim to address in
+future research. First, it relies on a two-stage training procedure rather than an end-
+to-end formulation. Moreover, since its model reduction component is probabilistic,
+other approaches may perform better when system trajectories are known exactly.
+We investigate this aspect by testing the forecasting methods on a synthetic
+dataset based on the Kuramoto system of ODEs, which is widely used across the
+biological, chemical, and electrical domains to simulate systems such as circadian
+oscillators, cardiac pacemaker cells, and electrical power networks [51, 52]. For the
+topology, we generate an Erdős–Rényi random graph with connection probability
+17
+Figure 9: Test error evolution on
+PEMS04, with 30% of the test data
+corrupted by discrete noise.
+Alt text: Line plot of mean absolute error
+against noise level (0, 5, 10, and 15) for
+NCF, D2STGNN, ASTGNN, MSpace, and
+DiskNet. The NCF curve is flat and lowest,
+at about 2.3. DiskNet lies between about 29
+and 31, MSpace is flat near 33, D2STGNN
+rises from about 42 to about 51, and
+ASTGNN rises from about 19 to about 47.
+Figure 10: Test error evolution on
+PEMS08, with 30% of the test data
+corrupted by discrete noise.
+Alt text: Line plot of mean absolute error
+against noise level (0, 5, 10, and 15) for
+NCF, D2STGNN, ASTGNN, MSpace, and
+DiskNet. The NCF curve is flat and lowest,
+at about 5. D2STGNN lies between about
+14 and 16, MSpace is flat near 25, DiskNet
+lies between about 29 and 31, and
+ASTGNN rises from about 15 to about 38.
+0.3. We report results for a network of size n = 500 in Figure 12.
+NCF under-performs on smooth, uncertainty-free trajectories such as those
+illustrated in Figure 11. This behaviour stems from the probabilistic nature of
+NCF, whose randomized selection of the reduced model introduces a degree of non-
+smoothness, although this same randomization enables scalability. Consequently,
+when trained on clean data such as the smooth solutions of a Kuramoto system,
+NCF does not perform as well as randomization-free approaches like D2STGNN.
+This contrasts with the results obtained on real-world trajectories in the previous
+section, but is not unexpected, as learning methods are generally subject to an
+accuracy–robustness trade-off [53, 54].
+10 Conclusion
+In this work, we addressed the open problem of forecasting network dynamical
+systems under uncertainty in their underlying topology. We characterized the
+sensitivity of network trajectories to random perturbations, identifying noise regimes
+that delineate when reliable prediction is feasible and when it necessarily breaks
+down. On the algorithmic side, we developed a Bayesian coreset formulation of
+networkforecastingthatyieldsalow-dimensionalrepresentationofnetworkdynamics.
+Combined with GCN embeddings and RNN temporal modelling, this approach
+provides a robust and scalable forecasting scheme.
+Our results integrate theoretical analysis and probabilistic model reduction: the
+former clarifies the fundamental limits of predictability, while the latter delivers a
+practical and affordable method for achieving it. Evaluation on real-world datasets
+18
+Figure11: Noise-freestatetrajectories
+of the Kuramoto model.
+Alt text: Line plot of ten smooth Kuramoto
+trajectories over 500 time steps, with values
+between about -1 and 8.
+Figure 12: Test error evolution for a
+Kuramoto network of size n = 500,
+with 30% of the test data corrupted
+by discrete noise.
+Alt text: Line plot of mean absolute error
+against noise level from 0 to 15 for NCF
+and D2STGNN. The NCF error rises from
+about 3.4 to about 5.9, whereas the
+D2STGNN error stays close to 0.
+confirms that the proposed approach outperforms state-of-the-art baselines in noisy
+settings. By combining noise-regime analysis with Bayesian coreset-based reduction,
+we provide a methodology that can be extended to more complex settings involving
+structured or correlated perturbations, with direct impact on domains such as
+epidemiology, transportation, and power systems, where topology uncertainty is
+inherent.
+Data availability
+An implementation of the proposed method is available at https://zenodo.org/
+records/15496365. The PEMS traffic datasets analysed in this study are publicly
+available from Guo et al. [16], and the Barabási–Albert and social web network
+datasets from Li et al. [18]. The publicly available code of Guo et al. [16] and Shao
+et al. [8] is used for the baselines.
+Funding
+This work was supported by the Swiss National Science Foundation [grant number
+212876].
+19
+Acknowledgements
+We acknowledge computational resources from the Swiss National Supercomputing
+Centre (CSCS).
+A Experimental setup and additional numerical res-
+ults
+A.1 Experimental setup
+We train the competing methods with the hyper-parameters optimized by their
+respective authors [8, 16, 18, 21].
+Table 3: Training time of each forecasting method on PEMS03, for the number of
+epochs suggested by the respective authors.
+NCF ASTGNN D2STGNN DiskNet mspace
+Time (h) 3.41 19.57 6.83 3.96 0.16
+Table 3 compares training times. The significant gain over deep learning com-
+petitors stems notably from the fact that NCF performs the time evolution in a
+much smaller space. The mspace method is not deep learning based and hence has
+a very short execution time.
+During the preparation of this work, the authors used generative artificial
+intelligence (AI) tools, namely AI agents and large language model assistants, to
+support the implementation of the numerical experiments and to help with the
+writing and formatting of the manuscript. The authors reviewed and edited all
+AI-assisted output and take full responsibility for the content of the publication. No
+AI tool is listed as an author.
+A.2 Error bars and additional dataset
+We report additional results on the PEMS07 dataset of Guo et al. [16], alongside
+PEMS03, PEMS04, and PEMS08 considered in Section 8, together with error bars,
+in Figures 13–16. The competing methods incur a higher error once the topology
+is perturbed, but beyond a certain level the effect of the perturbation becomes
+negligible. This can be explained by the fact that, beyond a certain noise level, the
+graph information is completely destroyed; it also suggests that the static graph
+information could be leveraged more effectively. Overall, given the inherent noise in
+real-world time series, NCF, which is designed to be robust, performs considerably
+better.
+20
+Figure 13: Test error evolution on
+PEMS04, 30% corrupted test data
+with discrete noise, 2σ error bars.
+Alt text: Line plot of mean absolute error
+against noise level (0 to 15) with shaded
+error bands for NCF, D2STGNN, ASTGNN,
+MSpace, and DiskNet. The NCF curve is
+flat near 2 with a narrow band; the other
+methods lie between about 19 and 51 with
+much wider bands.
+Figure 14: Test error evolution on
+PEMS08, 30% corrupted test data
+with discrete noise, 2σ error bars.
+Alt text: Line plot of mean absolute error
+against noise level (0 to 15) with shaded
+error bands for NCF, D2STGNN, ASTGNN,
+MSpace, and DiskNet. The NCF curve is
+flat near 5 with a narrow band; the other
+methods lie between about 14 and 38 with
+wider bands.
+A.3 Bayesian coreset ablation and sensitivity
+We explore the sensitivity of the proposed method to the size m of the reduced
+space obtained via Bayesian coresets (Tables 4 and 5). The method is robust to
+the coreset size, which confirms a further computational advantage: no extensive
+coreset size optimization is required to reach good performance.
+Table 4: Effect of the coreset size m on loss and wall time for PEMS03.
+m 10 20 40 80
+MAE 2.686 ± 1.367 3.772 ± 2.065 3.699 ± 1.833 3.339 ± 1.799
+Wall time (s) 8663 8335 7974 7899
+Table 5: Effect of the coreset size m on loss and wall time for PEMS04.
+m 10 20 40 80
+MAE 2.565 ± 1.131 2.681 ± 0.858 2.973 ± 1.515 2.747 ± 1.305
+Wall time (s) 2291 2547 4627 4667
+Furthermore, Table 6 compares Bayesian and uniform coresets on different
+datasets. As expected, the Bayesian version improves performance, as it provides a
+form of inductive bias.
+21
+Figure 15: Test error evolution on
+PEMS03, 30% corrupted test data
+with discrete noise, 2σ error bars.
+Alt text: Line plot of mean absolute error
+against noise level (0 to 15) with shaded
+error bands for NCF, D2STGNN, ASTGNN,
+MSpace, and DiskNet. The NCF curve is
+flat near 2.5 with a narrow band; the other
+methods lie between about 15 and 70 with
+much wider bands.
+Figure 16: Test error evolution on
+PEMS07, 30% corrupted test data
+with discrete noise, 2σ error bars.
+Alt text: Line plot of mean absolute error
+against noise level (0 to 15) with shaded
+error bands for NCF, D2STGNN, ASTGNN,
+MSpace, and DiskNet. The NCF curve is
+flat near 11 with a narrow band; the other
+methods lie between about 20 and 71 with
+wider bands.
+Table 6: MAE comparison of Bayesian versus uniform coreset reduction.
+Model PEMS03 PEMS04 PEMS08
+Bayesian 2.49 ± 1.15 2.28 ± 0.63 4.99 ± 2.43
+Uniform 5.14 ± 2.22 4.96 ± 4.80 3.79 ± 0.09
+B Beyond i.i.d. noise
+We further evaluate NCF under high-dimensional correlated noise on the Barabási–
+Albert and social web networks of Li et al. [18], comparing against the most
+recent state-of-the-art approach, DiskNet, on the datasets introduced by its authors.
+Results are reported in Figures 17 and 18, with additional noise in the node values.
+NCF outperforms DiskNet as soon as there is noise in the topology, maintaining
+stable performance under correlated noise.
+C Code and pseudo-code
+An implementation of the proposed method is available at https://zenodo.org/
+records/15496365 (see also the Data availability statement). Pseudo-code is given
+in Algorithm 1.
+22
+Figure 17: Test error evolution on the
+social web dataset, 10% corrupted test
+data with discrete noise.
+Alt text: Line plot of mean absolute error
+against noise level from 0 to 4 per cent for
+NCF and DiskNet. The NCF error rises
+from about 2.2 to about 3.1 and then stays
+flat. The DiskNet error stays near 2 up to a
+noise level of 2 per cent and then rises to
+about 12.
+Figure 18: Test error evolution on the
+Barabási–Albert dataset, 10% corrup-
+ted test data with discrete noise.
+Alt text: Line plot of mean absolute error
+against noise level from 0 to 15 for NCF
+and DiskNet. The NCF error rises from
+about 2.5 to about 3.1 and then stays flat.
+The DiskNet error rises steadily from about
+2.3 to about 5.8.
+References
+[1] Ni D, Zhang S, Deng C et al. Exploring robustness of GNN against universal
+injection attack from a worst-case perspective. In: Proceedings of the 33rd ACM
+International Conference on Information and Knowledge Management. 2024,
+1785–94.
+[2] Zügner D, Günnemann S. Certifiable robustness and robust training for graph
+convolutionalnetworks.In: Proceedings of the 25th ACM SIGKDD International
+Conference on Knowledge Discovery & Data Mining. 2019, 246–56.
+[3] Wang B, Jia J, Cao X et al. Certified robustness of graph neural networks
+against adversarial structural perturbation. In: Proceedings of the 27th ACM
+SIGKDD Conference on Knowledge Discovery & Data Mining. 2021, 1645–53.
+[4] Li K, Chen Y, Liu Y et al. Boosting the adversarial robustness of graph neural
+networks: an OOD perspective. In: The Twelfth International Conference on
+Learning Representations. 2024.
+[5] Wang B, Chen J, Li C et al. Distributionally robust graph-based recommenda-
+tion system. In: Proceedings of the ACM Web Conference 2024. 2024, 3777–88.
+[6] Liu A, Zhang Y. Spatial–temporal dynamic graph convolutional network with
+interactive learning for traffic forecasting. IEEE Trans Intell Transp Syst 2024.
+23
+[7] Lan S, Ma Y, Huang W et al. DSTAGNN: dynamic spatial-temporal aware
+graph neural network for traffic flow forecasting. In: International Conference
+on Machine Learning. PMLR, 2022, 11906–17.
+[8] Shao Z, Zhang Z, Wei W et al. Decoupled dynamic spatial-temporal graph
+neural network for traffic forecasting. Proc VLDB Endow 2022;15:2733–46.
+[9] Yan Y, Hou J, Song Z et al. Signal processing over time-varying graphs: a
+systematic review. arXiv, arXiv:2412.00462, 2024, preprint: not peer reviewed.
+[10] Sardellitti S, Barbarossa S, Di Lorenzo P. Online learning of time-varying signals
+and graphs. In: 2021 IEEE International Conference on Acoustics, Speech and
+Signal Processing (ICASSP). IEEE, 2021, 5230–4.
+[11] Ceci E, Barbarossa S. Small perturbation analysis of network topologies. In:
+2018 IEEE International Conference on Acoustics, Speech and Signal Processing
+(ICASSP). IEEE, 2018, 4194–8.
+[12] Kipf TN, Welling M. Semi-supervised classification with graph convolutional
+networks. In: International Conference on Learning Representations. 2017.
+[13] Manessi F, Rozza A, Manzo M. Dynamic graph convolutional networks. Pattern
+Recognit 2020;97:107000.
+[14] Seo Y, Defferrard M, Vandergheynst P et al. Structured sequence modeling with
+graph convolutional recurrent networks. In: Neural Information Processing:
+25th International Conference, ICONIP 2018. Springer, 2018, 362–73.
+[15] ParejaA,DomeniconiG,ChenJet al.EvolveGCN:evolvinggraphconvolutional
+networks for dynamic graphs. Proc AAAI Conf Artif Intell 2020;34:5363–70.
+[16] Guo S, Lin Y, Wan H et al. Learning dynamics and heterogeneity of spatial-
+temporal graph data for traffic forecasting. IEEE Trans Knowl Data Eng
+2021;34:5415–28.
+[17] Cho K, Van Merriënboer B, Gulçehre Ç et al. Learning phrase representations
+using RNN encoder–decoder for statistical machine translation. In: Proceedings
+of the 2014 Conference on Empirical Methods in Natural Language Processing
+(EMNLP). 2014, 1724–34.
+[18] Li R, Wang H, Piao J et al. Predicting long-term dynamics of complex networks
+via identifying skeleton in hyperbolic space. In: Proceedings of the 30th ACM
+SIGKDD Conference on Knowledge Discovery and Data Mining. 2024, 1655–66.
+[19] Huang Z, Sun Y, Wang W. Learning continuous system dynamics from
+irregularly-sampled partial observations. Adv Neural Inf Process Syst
+2020;33:16177–87.
+[20] Luo X, Yuan J, Huang Z et al. HOPE: high-order graph ODE for modeling in-
+teracting dynamics. In: International Conference on Machine Learning. PMLR,
+2023, 23124–39.
+24
+[21] Rahman AU, Coon J. Node feature forecasting in temporal graphs: an inter-
+pretable online algorithm. Trans Mach Learn Res 2025.
+[22] Bojchevski A, Günnemann S. Certifiable robustness to graph perturbations.
+Adv Neural Inf Process Syst 2019;32.
+[23] Xia Z, Yang H, Wang B et al. GNNCert: deterministic certification of graph
+neural networks against adversarial perturbations. In: International Conference
+on Learning Representations. 2024, 49215–32.
+[24] Yang Y, Li Q, Jia J et al. Distributed backdoor attacks on federated graph
+learning and certified defenses. In: Proceedings of the 2024 ACM SIGSAC
+Conference on Computer and Communications Security. 2024, 2829–43.
+[25] Geisler S, Schmidt T, Şirin H et al. Robustness of graph neural networks at
+scale. Adv Neural Inf Process Syst 2021;34:7637–49.
+[26] Entezari N, Al-Sayouri SA, Darvishzadeh A et al. All you need is low (rank):
+defending against adversarial attacks on graphs. In: Proceedings of the 13th
+International Conference on Web Search and Data Mining. 2020, 169–77.
+[27] Wu H, Wang C, Tyshetskiy Y et al. Adversarial examples for graph data: deep
+insights into attack and defense. In: Proceedings of the 28th International Joint
+Conference on Artificial Intelligence. 2019, 4816–23.
+[28] Zhang X, Zitnik M. GNNGuard: defending graph neural networks against
+adversarial attacks. Adv Neural Inf Process Syst 2020;33:9263–75.
+[29] Benner P, Gugercin S, Willcox K. A survey of projection-based model reduction
+methods for parametric dynamical systems. SIAM Rev 2015;57:483–531.
+[30] Hesthaven JS, Warburton T. Nodal Discontinuous Galerkin Methods: Al-
+gorithms, Analysis, and Applications. New York: Springer, 2007.
+[31] Liesen J, Strakoš Z. Krylov Subspace Methods: Principles and Analysis. Oxford:
+Oxford University Press, 2013.
+[32] Kazashi Y, Nobile F, Zoccolan F. Dynamical low-rank approximation for
+stochastic differential equations. Math Comput 2025;94:1335–75.
+[33] Musharbash E, Nobile F, Vidličková E. Symplectic dynamical low rank ap-
+proximation of wave equations with random parameters. BIT Numer Math
+2020;60:1153–201.
+[34] Schmid PJ. Dynamic mode decomposition and its variants. Annu Rev Fluid
+Mech 2022;54:225–54.
+[35] Cai S, Mao Z, Wang Z et al. Physics-informed neural networks (PINNs) for
+fluid mechanics: a review. Acta Mech Sin 2021;37:1727–38.
+25
+[36] Lu L, Jin P, Pang G et al. Learning nonlinear operators via DeepONet based on
+the universal approximation theorem of operators. Nat Mach Intell 2021;3:218–
+29.
+[37] Li Z, Kovachki NB, Azizzadenesheli K et al. Fourier neural operator for para-
+metric partial differential equations. In: International Conference on Learning
+Representations. 2021.
+[38] Gao T-T, Yan G. Autonomous inference of complex network dynamics from
+incomplete and noisy data. Nat Comput Sci 2022;2:160–8.
+[39] Ding R, Ujang N, Hamid HB et al. Application of complex networks theory in
+urban traffic network researches. Netw Spat Econ 2019;19:1281–317.
+[40] Aubin-Frankowski P-C, Vert J-P. Gene regulation inference from single-cell
+RNA-seq data with linear differential equations and velocity inference. Bioin-
+formatics 2020;36:4774–80.
+[41] Prasse B, Van Mieghem P. Predicting network dynamics without requir-
+ing the knowledge of the interaction graph. Proc Natl Acad Sci USA
+2022;119:e2205517119.
+[42] Hamilton W, Ying Z, Leskovec J. Inductive representation learning on large
+graphs. Adv Neural Inf Process Syst 2017;30.
+[43] Savas B, Dhillon IS. Clustered low rank approximation of graphs in information
+science applications. In: Proceedings of the 2011 SIAM International Conference
+on Data Mining. SIAM, 2011, 164–75.
+[44] Campbell T, Broderick T. Automated scalable Bayesian inference via Hilbert
+coresets. J Mach Learn Res 2019;20:1–38.
+[45] Huggins J, Campbell T, Broderick T. Coresets for scalable Bayesian logistic
+regression. Adv Neural Inf Process Syst 2016;29.
+[46] Jaggi M. Revisiting Frank–Wolfe: projection-free sparse convex optimization.
+In: International Conference on Machine Learning. PMLR, 2013, 427–35.
+[47] Liu A, Zhang Y. Spatial-temporal interactive dynamic graph convolution net-
+work for traffic forecasting. arXiv, arXiv:2205.08689, 2022, preprint: not peer
+reviewed.
+[48] Vu VQ, Lei J. Minimax sparse principal subspace estimation in high dimensions.
+Ann Stat 2013;41:2905–47.
+[49] Cai T, Li H, Ma R. Optimal structured principal subspace estimation: metric
+entropy and minimax rates. J Mach Learn Res 2021;22:1–45.
+[50] Liu X, Xia Y, Liang Y et al. LargeST: a benchmark dataset for large-scale
+traffic forecasting. Adv Neural Inf Process Syst 2023;36:75354–71.
+26
+[51] Discacciati N, Hesthaven JS. Modeling synchronization in globally coupled
+oscillatory systems using model order reduction. Chaos 2021;31.
+[52] Dörfler F, Bullo F. Synchronization in complex networks of phase oscillators: a
+survey. Automatica 2014;50:1539–64.
+[53] Owhadi H, Scovel C, Sullivan T. On the brittleness of Bayesian inference. SIAM
+Rev 2015;57:566–82.
+[54] Dakhmouche R, Lunati I, Gorji H. Noise tolerance of distributionally robust
+learning. In: The Fourteenth International Conference on Learning Representa-
+tions. 2026. https://openreview.net/forum?id=mf35JXqWHS
+[55] Tropp JA. User-friendly tail bounds for sums of random matrices. Found
+Comput Math 2012;12:389–434.
+27
+Algorithm 1 Bayesian Coreset Forecasting with GNN-RNN and Encoder-Decoder
+Training
+Require: Node state time series {xt 1, . . . , xt n}T t=1, adjacency matrix A = (aij)n i,j=1,
+GNN encoder fGNN, GNN decoder gGNN, RNN model fRNN, Bayesian coreset
+selector C, forecasting horizon H
+Ensure: Forecasted node states {ˆxT +h i }n i=1 for h = 1, . . . , H
+— Encoder-decoder training with coreset reduction —
+1: for each training iteration do
+2: for t = 1 to T do
+3: Ht ← fGNN(A,{xt i}n i=1) ▷ Encode full graph embeddings
+4: ˜︁Ht ← C(Ht) ▷ Select coreset embeddings
+5: ˆHt ← gGNN(A, ˜︁Ht) ▷ Decode back to full embedding
+6: end for
+7: Lrec ← ∑︁T t=1 ∥Ht − ˆHt∥2 ▷ Reconstruction loss
+8: Update parameters of fGNN and gGNN by backpropagation on Lrec
+9: end for
+— Forecasting with trained encoder-decoder and RNN —
+10: for t = 1 to T do
+11: Ht ← fGNN(A,{xt i}n i=1) ▷ Embed node features with GNN
+12: ˜︁Ht ← C(Ht) ▷ Select Bayesian coreset embeddings
+13: end for
+14: Initialize RNN hidden state h0
+15: for t = 1 to T do
+16: ht ← fRNN( ˜︁Ht, ht−1) ▷ Evolve embeddings over time
+17: end for
+18: for h = 1 to H do
+19: hT +h ← fRNN(NULL, hT +h−1) ▷ Rollout without new input
+20: ˜︁HT +h ← Decoder(hT +h) ▷ Decode reduced embedding
+21: {ˆxT +h i }n i=1 ← gGNN(A, ˜︁HT +h) ▷ GNN decode to full node states
+22: end for
+23: return {ˆxT +h i }n i=1 for h = 1, . . . , H
+28

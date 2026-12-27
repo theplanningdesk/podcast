@@ -1,0 +1,2096 @@
+TITLE: Procurement and recycling decisions for critical materials under compound tail risks: A distributionally robust approach
+AUTHORS: Dung‐Ying Lin
+VENUE: International Journal of Production Economics (2026-12-22)
+DOI: https://doi.org/10.1016/j.ijpe.2026.110320
+LICENCE: cc-by-nc-nd
+LINK: https://doi.org/10.1016/j.ijpe.2026.110320
+
+Journal Pre-proof
+Procurement and Recycling Decisions for Critical Materials under Compound Tail
+Risks: A Distributionally Robust Approach
+Dung-Ying Lin
+PII: S0925-5273(26)00411-1
+DOI: https://doi.org/10.1016/j.ijpe.2026.110320
+Reference: PROECO 110320
+To appear in: International Journal of Production Economics
+Received Date: 22 April 2026
+Revised Date: 7 November 2026
+Accepted Date: 20 December 2026
+Please cite this article as: Lin, D.-Y., Procurement and Recycling Decisions for Critical Materials
+under Compound Tail Risks: A Distributionally Robust Approach, International Journal of Production
+Economics, https://doi.org/10.1016/j.ijpe.2026.110320.
+This is a PDF of an article that has undergone enhancements after acceptance, such as the addition
+of a cover page and metadata, and formatting for readability. This version will undergo additional
+copyediting, typesetting and review before it is published in its final form. As such, this version is no
+longer the Accepted Manuscript, but it is not yet the definitive Version of Record; we are providing
+this early version to give early visibility of the article. Please note that Elsevier’s sharing policy for the
+Published Journal Article applies to this version, see: https://www.elsevier.com/about/policies-and-
+standards/sharing#4-published-journal-article. Please also note that, during the production process,
+errors may be discovered which could affect the content, and all legal disclaimers that apply to the
+journal pertain.
+© 2026 Published by Elsevier B.V.
+Procurement and Recycling Decisions for Critical Materials under 
+Compound Tail Risks: A Distributionally Robust Approach 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Dung-Ying Lin† 
+ 
+Department of Industrial Engineering and Engineering Management 
+National Tsing Hua University 
+E-mail: dylin@ie.nthu.edu.tw 
+† Corresponding author 
+ 
+ 
+ 
+ACKNOWLEDGEMENT 
+ 
+The authors acknowledge the National Science and Technology Council, Taiwan, 
+ROC for providing partial funding support under contract numbers NSTC 114-
+2410-H-007-057-MY3 and NSTC 115-2410-H-007-077-MY2. The contents of the 
+article remain the sole responsibility of the author. 
+ 
+ 
+ 
+ 
+ 
+ 
+Submitted to International Journal of Production Economics 
+November, 2026 
+ 
+Journal Pre-proof
+1 
+ 
+Procurement and Recycling Decisions for Critical Materials under Compound 
+Tail Risks: A Distributionally Robust Approach 
+Abstract 
+The 2022 Ukraine-Russia conflict exposed severe vulnerabilities in critical material supply 
+chains, with semiconductor-grade spot neon rising roughly forty-fold within weeks. 
+Procurement organizations face compound tail risks: the joint distribution of prices and 
+disruptions is ambiguous, and tail outcomes are severe under any admissible distribution. 
+We develop a two-stage distributionally robust optimization model combining a type-one 
+Wasserstein ball with moment constraints, establish an exact finite linear-programming 
+counterpart of the worst-case problem on the empirical support, and prove a material-level 
+monotonicity property whose screening rule discharges dominated candidate decisions before 
+their worst-case evaluation. The model separates contract deliveries from spot purchases, 
+prices priority and compensation clauses in the contract menu, ties recycled output to 
+recoverable feedstock, and imposes the tail-risk constraint as a worst-case conditional value-
+at-risk over the ambiguity set, integrating it exactly into the decomposition. Numerical 
+experiments on a semiconductor specialty-gas instance calibrated to full supplier outages 
+show that all three gases warrant some recycling even under full confidence in the empirical 
+distribution. Ambiguity therefore determines how quickly capacity is built toward its ceiling 
+rather than whether to build it: neon reaches the ceiling first, then krypton, and xenon only 
+under near-severe ambiguity. Long-term contracts and in-house recycling play 
+complementary hedging roles, and contract value is governed by the delivery-reliability 
+clause rather than by the price premium: raising the priority-fulfilment fraction from zero to 
+0.8 lowers total cost by a factor of 14.6 at the 10% premium setting, a factor that falls to 2.6 
+once the backup capacity behind the clause covers only a quarter of the supplier’s capacity. 
+Out of sample, under fresh draws from the calibrated generator, distributional robustness 
+with a worst-case tail constraint lowers the 95% conditional value-at-risk by 29% and the 
+worst realized cost by 72% for a 16% premium in expected cost, a premium that disappears 
+once the crisis frequency is 50% higher than calibrated and turns into an 8% saving under a 
+rolling-horizon policy that observes one period at a time. 
+Keywords: Distributionally robust optimization; critical materials; compound tail risks; 
+recycling investment; semiconductor supply chain 
+1. Introduction 
+Journal Pre-proof
+2 
+ 
+In February 2022, the global supply of semiconductor-grade neon collapsed within 
+weeks. Ukraine and Russia supplied most of the purified neon used in deep-ultraviolet 
+lithography, and the Ukraine-Russia conflict disrupted the Odesa and Mariupol plants 
+producing the 99.9999% purity required by advanced fabs (Alper, 2022). The price of 
+Chinese spot neon rose from 400 yuan per cubic meter in October 2021 to 16,000 yuan per 
+cubic meter in March 2022, roughly a forty-fold increase within a quarter (Pan, 2022); 
+Ukrainian export unit values, which had already climbed from 51 USD/m3 in 2014 to 228 
+USD/m3 in 2021, place the 2022 peak at some fifty times the pre-Crimea base (DeCarlo et 
+al., 2022). The shock had the signature of a compound tail event: a disruption and a price 
+surge realized jointly, with a correlation structure that pre-crisis samples estimate poorly. 
+Procurement organizations lacked a framework for hedging simultaneously against 
+distributional ambiguity in tail events and against tail outcomes under any given 
+distribution. 
+Compound tail risks of this kind are a structural feature of critical material supply 
+chains, documented for xenon, krypton, rare earths, and battery metals (Khan et al., 2021; 
+European Commission, 2023). The decision maker faces two intertwined risks: the joint 
+distribution of prices and disruptions is ambiguous because tail samples are small, and 
+worst outcomes under any such distribution are severe because fab downtime costs reach 
+millions of USD per day. The procurement and recycling decisions at stake sharpen both 
+difficulties. Recycling capacity and long-term contracts are committed before the 
+uncertainty unfolds and cannot be adjusted once a crisis has begun, and their value is 
+concentrated in the joint tail in which a supplier is out and spot prices have surged. A pre-
+crisis record contains few such joint observations, so the part of the distribution that 
+determines the value of these commitments is the part that is estimated worst, and an 
+error in its specification feeds directly into an irreversible capital decision. Existing 
+optimization approaches address fragments of this problem. Stochastic programming 
+optimizes against the empirical tail and cannot hedge against its misspecification; in the 
+instance of Section 5, the risk-neutral plan is cheapest on average under the calibrated 
+generator, but its worst realized cost is more than three times that of the robust plan (Table 
+9). Wasserstein distributionally robust optimization (DRO) hedges the shape of the 
+distribution near the record but, at radii large enough to be informative about the tail, 
+admits reweightings whose outage frequency or recycling efficiency lie outside anything the 
+record or the engineering data support. Moment-based DRO encodes such bounds but 
+Journal Pre-proof
+3 
+ 
+constrains no shape, so its worst case concentrates on a few extreme points and overbuilds. 
+A Conditional Value-at-Risk (CVaR) constraint controls the tail within a given distribution 
+and is silent about which distribution governs. What is missing is a formulation in which 
+an irreversible recycling investment is priced against an ambiguous joint tail while the 
+within-distribution tail is held to a budget, and in which the resulting plan is tested under 
+operating rules a procurement desk can actually follow. 
+This study develops a two-stage distributionally robust optimization model for 
+procurement and recycling decisions under compound tail risks. The formulation introduces 
+a hybrid ambiguity set that combines a type-1 Wasserstein ball with moment constraints on 
+the first and second moments. The Wasserstein ball anchors the admissible distributions 
+near the empirical reference, whereas the moment constraints supply prior information on 
+correlations. The hybrid intersection follows constructions available in the literature; the 
+contribution here is an exact finite transportation-linear-program counterpart for two-stage 
+mixed-integer recourse over sample-supported uncertainty vectors whose coordinates 
+comprise continuous-valued prices and efficiencies and binary or fractional disruption 
+indicators (Theorem 4.1), the exact integration of a worst-case CVaR constraint within the 
+same column-and-constraint generation (CCG) scheme, and a problem-driven monotonicity-
+based screening rule for candidate first-stage decisions. 
+The numerical study yields three managerial findings. Distributional ambiguity governs 
+the pace and priority of recycling investment rather than initial adoption; long-term contracts 
+and in-house recycling act as complementary hedges, with contract value driven by the 
+delivery-reliability clause rather than by the price premium; distributional robustness and 
+tail aversion provide distinct, complementary forms of protection. 
+This paper is organized as follows. Section 2 reviews the relevant literature. Section 3 
+develops the two-stage DRO model with the hybrid ambiguity set and the CVaR constraint. 
+Section 4 presents the exact finite reformulation, the monotonicity result and its screening 
+rule, the CCG algorithm with its warm start and worst-case CVaR separation, and 
+convergence guarantees. Section 5 reports the numerical study on a semiconductor 
+specialty-gas instance calibrated from public sources, including an evaluation under 
+nonanticipative operations, a sensitivity analysis of the backup supply behind contract 
+reliability clauses, and a summary of the decision rules the study supports. Section 6 
+concludes. All proofs (Appendices A to F), the detailed parameter provenance, and the full 
+Journal Pre-proof
+4 
+ 
+versions of the condensed tables are provided in the Online Supplement accompanying this 
+paper, per the journal’s length policy. 
+2. Related Literature 
+The paper draws on four streams of literature: distributionally robust optimization in 
+supply chain contexts, critical material and specialty gas supply chains, recycling and 
+closed-loop supply chain investment, and risk-averse two-stage stochastic programming 
+with CVaR. We review each in turn. 
+2.1. Distributionally Robust Optimization in Supply Chains 
+Wasserstein-based DRO (Mohajerin Esfahani and Kuhn, 2018) hedges against 
+distributions near an empirical reference, whereas moment-based DRO (Delage and Ye, 
+2010) is tractable but often conservative (Wiesemann et al., 2014). For two-stage problems, 
+Zeng and Zhao (2013) introduced column-and-constraint generation; Bansal et al. (2018) 
+extended it to distributionally robust mixed binary programs, and problem-specific 
+structures have been used to scale it (Zhao and Jiang, 2018; Luo and Mehrotra, 2019). Hybrid 
+ambiguity sets intersecting the Wasserstein balls with moment information appear in 
+chance-constrained programs (Luo et al., 2023), the event-wise format of Chen et al. (2020), 
+and in the structural analysis of Gao and Kleywegt (2023); supply-chain applications of DRO 
+include inventory management (Hanasusanto et al., 2015), dual sourcing (Boulaksil et al., 
+2021), supplier selection (Zhao and Guan, 2018), and network design under disruption (Saif 
+and Delage, 2021; Cao et al., 2022). 
+2.2. Critical Material and Specialty Gas Supply Chains 
+The resilience of critical material supply chains has received attention following the 
+2022 Ukraine-Russia conflict and the critical raw materials policy designations (European 
+Commission, 2023; U.S. Department of Energy, 2022). Semiconductor specialty gases (neon, 
+xenon, krypton) are concentrated-source materials that are non-substitutable in deep-
+ultraviolet and extreme-ultraviolet lithography (D'Elia and Georgitzikis, 2022; Khan et al., 
+2021); neon export unit values rose 242% on annual averages during the 2014-15 episode 
+and Chinese spot prices increased roughly forty-fold in the first quarter of 2022 (DeCarlo et 
+al., 2022; Pan, 2022). 
+OR research on critical materials has addressed individual risk dimensions, including the 
+consequences of equity-market disruptions (Hendricks and Singhal, 2005), disruption-risk 
+classification (Chopra and Sodhi, 2014), contract portfolios under supply risk (Martinez-de-
+Albeniz and Simchi-Levi, 2005), network design (Snyder et al., 2016), disruption propagation 
+Journal Pre-proof
+5 
+ 
+(Lohmer et al., 2020), and the empirical link between practice and resilience (El Baz and 
+Ruel, 2021). Recent studies on semiconductor supply chains include those by Kumar et al. 
+(2024), Tsao et al. (2024), and Hu et al. (2024); joint price-disruption risk is addressed using 
+portfolio and scenario-based formulations (Sawik, 2019, 2022; Liu et al., 2024). 
+2.3. Recycling and Closed-loop Supply Chain Investment 
+Closed-loop optimization traditionally frames recycling through economic and 
+environmental objectives (Govindan et al., 2015; Souza, 2013), with capacity investment 
+under uncertainty studied using stochastic programming (Huang and Ahmed, 2009; 
+Bertsimas et al., 2023) and, within IJPE, by Alikhani et al. (2023, 2025). Public evidence on 
+the economics of specialty-gas recycling is thin. SK hynix (2024) disclosed an annual 
+operating saving of approximately 30 million USD per fab at a 72.7% neon recovery rate, but 
+we found no source that reports both the investment and the installed capacity of such a 
+facility, so the capital cost is treated here as a declared assumption and examined by 
+sensitivity analysis. 
+The treatment of recycling capacity as a tail-risk hedge rather than as a cost-reduction 
+investment remains underdeveloped in the OR literature. Most existing formulations 
+evaluate recycling through its impact on expected cost or environmental footprint, not 
+through its value in the distributional tail of a compound-risk event. 
+2.4. Risk-averse Two-stage Stochastic Programming with CVaR 
+Risk-averse stochastic programming substitutes an expectation-based objective with a 
+coherent risk measure such as CVaR (Rockafellar and Uryasev, 2000). The general theory 
+is presented in Shapiro et al. (2009). The use of CVaR as a constraint in supply chain 
+problems has been studied by Ahmed (2006) and Noyan (2012), among others. Two-stage 
+risk-averse stochastic programs with CVaR constraints admit tractable linear formulations 
+through the Rockafellar-Uryasev dual representation. 
+A small but growing literature combines DRO with CVaR (Homem-de-Mello and 
+Pagnoncelli, 2016; Postek et al., 2016). Within IJPE, Xu et al. (2015) derived optimal 
+decisions for loss-averse newsvendors under CVaR, Fan et al. (2020) studied risk-averse 
+buyer-led supply chains, and Jammernegg et al. (2024) examined Mean-CVaR newsvendor 
+orders. 
+These four streams have developed largely separately; a framework that handles 
+distributional ambiguity and within-distribution tail risk jointly for a two-stage mixed-
+integer problem with recycling as a first-stage hedge does not appear in the work reviewed 
+Journal Pre-proof
+6 
+ 
+above. The exact finite counterpart of Theorem 4.1, the worst-case CVaR integration of 
+Section 4.2.4, and the screening rule of Proposition 4.1 address this gap for the semiconductor 
+specialty-gas chain. 
+3. Model Formulation 
+3.1. Decision Environment and Modeling Strategy 
+We formulate a two-stage mixed-integer distributionally robust optimization model. The 
+decision maker is a procurement entity (a semiconductor manufacturer, industry 
+consortium, or procurement alliance) making long-horizon procurement and in-house 
+recycling investment decisions for a set of critical materials. First-stage decisions, taken 
+before uncertainty unfolds, comprise recycling capacity investments and the long-term 
+contract portfolio. Second-stage recourse decisions comprise spot purchases, recycling 
+utilization, and inventory adjustments. Every parameter is either tied to a verifiable source 
+or explicitly identified as a modeling assumption, and the assumptions that materially 
+affect the decisions are examined through sensitivity analysis (Section 5.1.2); therefore, the 
+instance is reproducible from public information. 
+The technical core is a hybrid ambiguity set combining a Wasserstein ball around a 
+reference distribution with moment constraints on the first and second moments. The 
+hybrid design addresses compound tail risks whose tail events arise jointly from price 
+shocks and supply disruptions with ambiguous correlation. Alone, the Wasserstein ball 
+captures shape deviations but underuses moment priors, whereas moments alone 
+underrepresent shape. 
+3.2. Sets, Parameters, and Decision Variables 
+3.2.1. Sets and Indices 
+The model employs the following sets and indices. 
+𝑖 ∈ 𝐼 ∶ category of critical material (e.g., neon, xenon, krypton). 
+𝑗 ∈ 𝐽 ∶ demand node representing a manufacturing cluster. 
+𝑘 ∈ 𝐾 ∶ supply source reflecting geopolitical risk heterogeneity. 
+ℓ ∈ 𝐿 ∶ candidate location for in-house recycling capacity. 
+𝑡 ∈ 𝑇 = {1, 2, … , 𝑇} ∶ planning period. 
+𝑐 ∈ 𝐶 ∶ long-term contract type, differing in volume-price, priority-fulfillment, and 
+compensation terms; every contract covers the full planning horizon (Supplement Table 
+S12). 
+Journal Pre-proof
+7 
+ 
+𝜔 ∈ 𝛯 ∶ realization of the random vector defined in Section 3.2.3. 
+3.2.2. Deterministic Parameters 
+The deterministic parameters of the model are grouped by their role in the decision 
+problem. Demand is represented by a deterministic baseline: 
+𝐷𝑖𝑗𝑡 : baseline demand for material 𝑖, at node 𝑗, in period 𝑡. 
+Capacity-investment parameters reflect the industry practice of dedicating each 
+recycling installation to a single material, since semiconductor-grade specialty-gas 
+purification equipment is designed around the physical properties of a specific gas. Each 
+location can therefore be indexed jointly by the material it processes and the site where it is 
+built. 
+𝐹𝑖ℓ𝑡 inv : unit cost of newly installed recycling capacity dedicated to material 𝑖 at location ℓ in 
+period 𝑡. 
+𝐺𝑖ℓ𝑡 fix : fixed charge for activating an investment project dedicated to material 𝑖 at location ℓ 
+in period 𝑡. 
+𝑂ℓ𝑡 rec : unit operating cost of recycling output at location ℓ in period 𝑡, independent of the 
+material processed. 
+𝜂ℓ𝑡 ∈ (0, 1) : baseline recycling efficiency at location ℓ in period 𝑡, reflecting the expected 
+throughput along the learning curve. Efficiency is attached to the location rather than the 
+material because the learning curve is driven by operational experience at a site. 
+𝑋𝑖ℓ𝑡 : maximum per-period investment capacity for material 𝑖 at location ℓ in period 𝑡. 
+The long-term contract parameters are as follows: 
+𝑃𝑖𝑘𝑐𝑡 L : long-term contract price from supplier 𝑘 for material 𝑖 in period 𝑡 under contract type 
+𝑐. 
+𝑄𝑖𝑘𝑐 min and 𝑄𝑖𝑘𝑐 max : minimum and maximum commitment quantities, respectively, under 
+contract type 𝑐. 
+𝐺𝑖𝑘𝑐
+sgn
+ : fixed contracting cost associated with signing contract type 𝑐. 
+𝜑𝑐 ∈ [0,1]: priority-fulfillment fraction of contract type c, that is, the share of the committed 
+volume delivered even when the supplier is disrupted, representing protected fulfillment 
+through reserved inventory, priority allocation, or alternative sourcing arrangements that do 
+not depend on the disrupted spot capacity. 
+𝑏𝑐 ≥ 0: shortfall compensation paid by the supplier per unit of committed volume not 
+delivered owing to disruption. 
+Journal Pre-proof
+8 
+ 
+Cap𝑖𝑘𝑡: deliverable capacity of supplier k for material i in period t, calibrated from pre-crisis 
+market shares. 
+𝑠ctr ∈ [0,1]: contractable share of a supplier’s deliverable capacity, that is, the maximum 
+fraction of Cap𝑖𝑘𝑡 that may be locked under long-term commitments (constraint (3.18b)). 
+Operational parameters cover transportation, holding, and shortage: 
+𝜏𝑘𝑗 : unit transportation cost from supply source 𝑘 to node 𝑗. 
+𝜏ℓ𝑗 : unit transportation cost from recycling location ℓ to node 𝑗. 
+ℎ𝑖𝑗𝑡 : unit inventory holding cost for material 𝑖 at node 𝑗 in period 𝑡. 
+𝜋𝑖𝑗𝑡 : unit shortage penalty for unmet demand. 
+The feedstock and coupling parameters are as follows: 
+𝜅𝑖 ∈ [0,1]: recoverable fraction of consumed material i in exhaust streams. 
+𝛾𝑗ℓ ∈ [0,1]: collection rate of recoverable exhaust from node j to recycling location ℓ; the node 
+total 𝛾̄𝑗 = ∑ 𝛾𝑗ℓℓ ≤ 1 is the calibrated quantity and is split across locations by fixed shares 
+(Supplement Table S11). 
+𝜓𝑖ℓ ∈ (0,1]: purification yield of material i at recycling location ℓ. 
+𝐵inv: total discounted investment budget. 
+ 𝑆ℓ: cumulative site capacity envelope at location ℓ. 
+Risk and discount parameters are as follows: 
+𝛼 ∈ (0, 1): confidence level of the Conditional Value-at-Risk (CVaR) constraint. 
+𝐾 : upper bound on the tail loss under the CVaR constraint. 
+𝛽𝑡 : discount factor for period 𝑡. 
+3.2.3. Random Parameters 
+We model three jointly distributed uncertainties as an aggregated random vector. 
+ 𝜔 = (𝑝𝑆, 𝛿, 𝜀) ∈ 𝛯 (3.1) 
+Its three components are defined as follows. The spot price vector 𝑝S has components 𝑝𝑖𝑘𝑡 S 
+representing the spot unit price charged by supplier 𝑘 for material 𝑖 in period 𝑡. This 
+component exhibits heavy-tailed behavior consistent with the historical price record of 
+semiconductor specialty gases. The supply-disruption indicator vector 𝛿 has binary 
+components 𝛿𝑘𝑡 ∈ {0, 1} that are equal to one when supplier 𝑘 is disrupted in period 𝑡 and 
+zero otherwise. The recycling-efficiency multiplier vector 𝜀 has components 𝜀ℓ𝑡 > 0 that 
+capture the realized efficiency at location ℓ in period 𝑡 relative to the baseline level 𝜂ℓ𝑡 
+Journal Pre-proof
+9 
+ 
+(calibrated as a normal variable with mean one and standard deviation 0.10, truncated to 
+[0.5, 1.3]; Supplement Table S11). 
+The disruption coordinate is generalized to 𝛿𝑘𝑡 ∈ [0,1], which is interpreted as the fraction 
+of supplier k’s deliverable capacity lost in period t; the binary case 𝛿𝑘𝑡 ∈ {0,1} is nested and 
+is used in the reference sample. 
+It is assumed that disruptions are generated by a latent geopolitical-crisis regime rather 
+than independently across sources and periods. A two-state Markov chain governs the entry 
+into and persistence of a crisis; the legacy source faces a high disruption hazard in a crisis, 
+whereas the diversified channels are exposed through contagion, and the price-surge 
+magnitude increases with the number of sources that are simultaneously out. This 
+structure is what makes the compound tail an object of study rather than an assumption; 
+the calibrated transition and hazard values, and the realized diagnostics of the generated 
+sample, are reported in Section 5.1.2. 
+The correlation structure among the three components, including the plausible 
+dependence between supply disruptions and subsequent spot-price surges, is treated as 
+ambiguous rather than imposed as a known functional form. The hybrid ambiguity set in 
+Section 3.3 accommodates this correlation ambiguity through its moment-information 
+component. 
+3.2.4. First-Stage Decision Variables 
+First-stage decisions are made before the random vector is realized and consist of four 
+groups of variables. The recycling-investment decisions are material-specific, reflecting the 
+dedicated-line design of specialty-gas purification equipment. 
+𝑥𝑖ℓ𝑡 ≥ 0: newly installed recycling capacity dedicated to material 𝑖 at location ℓ in period 𝑡 
+(continuous). 
+𝑧𝑖ℓ𝑡 ∈ {0, 1}: binary indicator that the investment project dedicated to material 𝑖 at location ℓ 
+is activated in period 𝑡; it is used to link the fixed activation cost. 
+𝑞𝑖𝑘𝑐𝑡 ≥ 0: committed quantity for material 𝑖 under supplier 𝑘, contract type 𝑐, in period 𝑡. 
+𝑦𝑖𝑘𝑐 {0, 1}: binary indicator that a contract of type 𝑐 is signed with supplier 𝑘 for material 𝑖 
+We collect the first-stage decisions into a single vector 
+ 𝜒 = (𝑥, 𝑧, 𝑞, 𝑦) (3.2) 
+and denote the first-stage feasible region by 𝜒 ∈ 𝑋. The set 𝑋 encodes the investment 
+capacity limits, contracting conditions, and linking constraints specified in Section 3.5. 
+Journal Pre-proof
+10 
+ 
+3.2.5. Second-Stage Decision Variables 
+Second-stage decisions are recourse actions that depend on the realized random vector. 
+𝑠𝑖𝑘𝑗𝑡(𝜔) ≥ 0: spot purchase from supplier 𝑘 delivered to node 𝑗 for material 𝑖 in period 𝑡. 
+𝑠𝑖𝑘𝑗𝑡 C (𝜔) ≥ 0: delivery against signed contracts from supplier k to node j for material i in period 
+t. 
+𝑟𝑖ℓ𝑗𝑡(𝜔) ≥ 0: recycled output shipped from location ℓ to node 𝑗 for material 𝑖 in period 𝑡. 
+𝐼𝑖𝑗𝑡(𝜔) ≥ 0: end-of-period inventory of material 𝑖 at node 𝑗 in period 𝑡. 
+𝑓𝑖ℓ𝑡(𝜔) ≥ 0: recyclable feedstock processed at location ℓ for material i in period t; 𝐵𝑖ℓ𝑡(𝜔) ≥
+ 0: end-of-period feedstock inventory. 
+𝑤𝑖𝑗𝑡(𝜔) ≥ 0: unmet demand for material 𝑖 at node 𝑗 in period 𝑡. 
+The dedicated-line investment design in the first stage implies that the recycling output 
+at a given location in a given period is bounded by the material-specific installed capacity at 
+that location; therefore, no additional utilization variable is required in the second stage. 
+For compactness, the second-stage decision vector is defined as follows: 
+ 𝑦(𝜔) = (𝑠(𝜔), 𝑠C(𝜔), 𝑟(𝜔), 𝑓(𝜔), 𝐵(𝜔), 𝐼(𝜔), 𝑤(𝜔)) (3.3) 
+3.3. Hybrid Ambiguity Set 
+Standing assumptions throughout the paper are as follows: (A1) the support Ξ of the 
+random vector ω is a compact subset of Euclidean space, and in the base formulation it is 
+the empirical scenario support 𝛯 = 𝛯𝑁 ≔ {𝜔1, … , 𝜔N}, so that every admissible distribution 
+reweights the reference scenarios only (the continuous-support extension is discussed in 
+Section 6); (A2) ω enters the second-stage LP linearly, with spot prices as objective 
+coefficients, disruption indicators and efficiency multipliers in right-hand-side and capacity 
+terms, and a deterministic recourse matrix; (A3) the admissible moment sets M1 and M2 
+are convex, closed, and bounded; (A4) for every feasible first-stage decision 𝜒 ∈ 𝑋 and every 
+scenario 𝜔𝑛 in the empirical support, the second-stage problem (3.12) is feasible and has a 
+finite optimal value; feasibility holds because unmet demand is absorbed by the 
+nonnegative shortage variables at a finite penalty (complete recourse), and finiteness holds 
+because all second-stage unit costs are nonnegative and the compensation credit in (3.13c) 
+does not depend on the recourse variables (Appendix B). Under (A1) to (A3), every 
+admissible distribution has finite first and second moments and worst-case distributions 
+exist. 
+3.3.1. Reference Distribution 
+The reference distribution serves as the center of the Wasserstein ball. Let the reference 
+scenarios be {𝜔1, 𝜔2, … , 𝜔𝑁}, where 𝑁 denotes their number; in the case study they are 
+Journal Pre-proof
+11 
+ 
+generated by the calibrated scenario generator of Section 5.1.2 rather than observed. The 
+reference distribution is the empirical distribution on these scenarios 
+ ℙ0 = 
+1
+𝑁 ∑ 𝛿𝜔 s𝑁 s=1 (3.4) 
+where 𝛿𝜔𝑠 denotes the Dirac measure at 𝜔𝑠. When historical samples of compound tail 
+events are sparse, as they are for the semiconductor instance, the reference scenarios are 
+simulated from a calibrated generator and the reference distribution is uniform on them; 
+alternatively, ℙ0 can be specified as an expert-calibrated discrete mixture with prior 
+weights 𝑤𝑠. 
+3.3.2. Wasserstein Ball 
+The Wasserstein distance of order one between two probability measures (Villani, 2009) 
+is defined as 
+ 𝑑𝑊(ℙ, ℙ′) = inf 𝛱 ∈ 𝐶(ℙ,ℙ′) ∫ ‖𝜔 − 𝜔′‖𝛩 𝛱(𝑑𝜔, 𝑑𝜔′) (3.5) 
+where 𝐶(ℙ, ℙ′) denotes the set of all couplings with marginals ℙ and ℙ′. The norm in 
+(3.5) is the normalized ground metric defined below, so that the distance and the radius are 
+measured in the same units. We adopt the order-one formulation to retain tractability of 
+the dual reformulation in Section 4.2. 
+The Wasserstein ball of radius 𝜌 ≥ 0 around the reference distribution is 
+ 𝑃W (𝜌) = {ℙ ∈ 𝑀(𝛯N) ∶ 𝑑𝑊(ℙ, ℙ0) ≤ 𝜌} (3.6) 
+where 𝑀(𝛯N) denotes the set of probability measures supported on 𝛯N. The radius 𝜌 
+parametrizes the decision maker's confidence in the empirical reference; calibration is 
+discussed in Section 4.5. 
+The ground metric is a weighted ℓ1 norm, ‖𝜔 − 𝜔′‖𝛩 ≔ ‖𝛩−1(𝜔 − 𝜔′)‖1, where 𝛩 is a 
+diagonal matrix holding one scale factor per coordinate. Each spot-price coordinate is divided 
+by its pre-crisis baseline price, so a price gap is counted as a multiple of the baseline rather 
+than in currency units; each disruption coordinate carries unit weight; therefore, a supplier 
+changing from an available state to an unavailable state contributes one unit of distance; the 
+efficiency coordinates are dimensionless multipliers around one, truncated to [0.5, 1.3] as 
+stated in Section 3.2.3, and are left unscaled. Each of the three coordinate blocks is then 
+divided by the number of coordinates it contains and by its empirical mean absolute 
+deviation, which prevents the price block from dominating the transport cost and the 
+disruption coordinates from being reduced to noise; the resulting block scales are reported in 
+Section 5.1.2. Admissible distributions reweight the empirical scenarios; therefore, the 
+Journal Pre-proof
+12 
+ 
+Wasserstein distance to the reference is a finite transportation problem. Reallocating 
+probability across the calibrated reference scenarios rather than fabricating configurations 
+outside the reference support is an explicit modeling choice. Its effect is assessed by the 
+support-enrichment experiment of Section 5.4, and the continuous-support extension is 
+discussed in Section 6. Under this normalization, the radius 𝜌 is a per-scenario transport 
+budget in comparable relative units, calibrated as described in Section 4.5. 
+3.3.3. Moment Constraints 
+Moment constraints complement the Wasserstein ball by accommodating prior beliefs 
+on moments difficult to express through a ball around an empirical reference. The first-
+moment constraint is 
+ 𝔼ℙ[𝐹1(𝜔)] ∈ 𝑀1 (3.7) 
+where 𝐹1 ∶ 𝛯 → ℝ𝑑1 collects the first-moment features used in this paper, namely the 
+mean normalized spot price, the outage rate across the sourcing channels, and the mean 
+recycling-efficiency multiplier (𝑑1 = 3), and 𝑀1 is the bounded box 
+ 𝑀1 = {𝑚 ∈ ℝ𝑑1 ∶ 𝜇lo ≤ m ≤ 𝜇hi} (3.8) 
+whose bounds 𝜇lo, 𝜇hi are the percentile-bootstrap confidence limits of Section 4.5 around 
+the empirical feature means. 
+Analogously, the second-moment constraint is 
+ 𝔼ℙ[𝐹2(𝜔)] ∈ 𝑀2 = {𝑚 ∈ ℝ𝑑2 ∶ 𝑚lo ≤ m ≤ 𝑚hi} (3.9) 
+where 𝐹2 ∶ 𝛯 → ℝ𝑑2 collects the second-moment features, namely the cross-moment 
+between the legacy-channel outage indicator and the normalized spot price and the second 
+moment of the normalized spot price (𝑑2 = 2), and 𝑚lo, 𝑚hi are again bootstrap confidence 
+limits. Positive association between supply disruptions and spot-price surges is expressed 
+through the bounds on the cross-moment, which are calibrated from the data in Section 4.5. 
+Both moment sets are bounded boxes, so assumption (A3) holds, their support functions in 
+the Lagrangian dual of Section 4.2 are piecewise linear, and on the empirical support every 
+feature mean is a linear function of the scenario weights (Theorem 4.1). 
+3.3.4. Hybrid Ambiguity Set and Why the Hybrid Design Is Needed 
+Combining the Wasserstein ball (3.6) with the moment constraints (3.7) and (3.9), stated 
+through the feature maps 𝐹1 and 𝐹2 of Section 3.3.3, yields our hybrid ambiguity set 
+ 𝑃 = {ℙ ∈ 𝑀(𝛯𝑁) ∶ 𝑑𝑊(ℙ, ℙ0) ≤ 𝜌, 𝔼ℙ[𝐹1(𝜔)] ∈ 𝑀1, 𝔼ℙ[𝐹2(𝜔)] ∈ 𝑀2} (3.10) 
+Journal Pre-proof
+13 
+ 
+A Wasserstein-only ambiguity set (dropping the moment constraints) is constructed 
+entirely from distances to the empirical reference. In our setting, joint tail realizations of 
+price shocks and supply disruptions are rare; once the radius is large enough to be 
+informative about the tail, a Wasserstein ball can also admit reweightings with implausible 
+first- and second-moment features, such as a disruption frequency well above anything the 
+record supports, a mean recycling efficiency below the documented range, or a disruption-
+price association that contradicts the observed co-movement. 
+A moment-only set is restricted solely by moment conditions. Since these do not 
+constrain shape, the worst-case distribution concentrates on a few extreme points satisfying 
+them, producing overly pessimistic decisions (Wiesemann et al., 2014). 
+The hybrid design addresses both failure modes. Wasserstein anchors admissible 
+distributions near the empirical reference, preventing extremization. Moments supply prior 
+information on the mean and correlation structure when joint tail samples are sparse. The 
+design is particularly suited to compound tail events where market analysts supply 
+qualitative correlation beliefs. On the calibrated instance of Section 5, the moment bounds 
+are inactive at the data-driven moderate radius, where the Wasserstein ball alone excludes 
+the relevant reweightings, and they bind at the severe and stress radii through the 
+disruption-rate and mean-efficiency bounds, tightening the worst-case certificate by up to 
+about three percent without altering the first-stage decision (Section 5.4). The role of the 
+moment component on this instance is therefore to discipline the certificate rather than to 
+change the recommendation. 
+From the standpoint of the procurement problem, the hybrid design matches the two 
+kinds of information a procurement organization holds. The first is a scenario record, here 
+the calibrated reference sample of Section 5.1.2, which describes how outages, surges, and 
+recycling yields have unfolded jointly; the Wasserstein ball expresses limited confidence in 
+that record without committing to a parametric form, and the normalized metric of Section 
+3.3.2 lets the radius be read as a transport budget per scenario. The second is a set of 
+aggregate bounds that come from outside the record: the outage frequency a sourcing channel 
+can plausibly have, which the 2014 and 2022 episodes bound from above; the recovery 
+efficiency a purification train can reach, which engineering disclosures bound from below; 
+and the direction of the association between outages and prices, which the 2022 episode 
+established. These are statements about moments, not about shapes, and the moment 
+component is the only part of the set that can carry them. In a compound-tail environment 
+Journal Pre-proof
+14 
+ 
+the two sources of information discipline each other. The record alone says little about joint 
+tail events because it contains few of them, and the aggregate bounds alone say nothing about 
+which joint configurations are plausible. The hybrid set is the formal counterpart of 
+combining a simulated record with engineering and market priors, which is how a 
+procurement desk reasons about a tail it has rarely observed. Section 5.4 reports which 
+bounds bind at each ambiguity level, so that a reader can see which prior is doing the work 
+on the instance. 
+Proposition 3.1. The set 𝑃 has the following properties: (i) it is convex; (ii) it is nonempty 
+whenever the reference distribution ℙ0 satisfies the moment constraints and 𝜌 ≥ 0; and 
+(iii) it is compact with respect to the weak topology on probability measures. 
+The three properties jointly ensure that the worst-case expectation problem is well posed 
+(see Appendix A for the proof). 
+3.4. Two-Stage DRO Formulation 
+3.4.1. First-Stage Cost 
+The first-stage cost contains three terms: recycling-capacity investment, long-term 
+contracting, and fixed contracting charges: 
+ 𝑐1(𝜒) = ∑ 𝛽𝑡 · (𝐹𝑖ℓ𝑡 inv · 𝑥𝑖ℓ𝑡 + 𝐺𝑖ℓ𝑡 fix · 𝑧𝑖ℓ𝑡) 𝑖,ℓ,𝑡 + ∑ 𝛽𝑡 · 𝑃𝑖𝑘𝑐𝑡 L · 𝑞𝑖𝑘𝑐𝑡𝑖,𝑘,𝑐,𝑡 + ∑ 𝐺𝑖𝑘𝑐 sgn · 𝑦𝑖𝑘𝑐𝑖,𝑘,𝑐 (3.11) 
+The three terms aggregate discounted investment expenditures with fixed activation 
+charges, contracted volumes priced at contract rates, and fixed contracting costs, 
+respectively. 
+3.4.2. Second-Stage Problem 
+Given the first-stage decisions and the realized random vector, the second-stage 
+recourse problem is formulated as follows: 
+ 𝑄(𝜒, 𝜔) = min𝑦 ≥ 0{𝑐2(𝑦; 𝜒, 𝜔) ∶ (3.16), (3.17), (3.19), (3.20), (3.21a), (3.21b)} (3.12) 
+The referenced set comprises only the genuinely second-stage constraints, namely, the flow 
+balance, recycling capacity, supplier availability, contract fulfillment, and feedstock 
+dynamics; nonnegativity of the recourse variables is imposed through the domain of the 
+minimization. The CVaR restriction (3.15a) is a distribution-level constraint on the overall 
+formulation and is not part of the recourse problem. The first-stage constraints define X 
+(Section 3.5.8). 
+The recourse program (3.12) is solved for a complete realization of the random vector, so 
+operational decisions within a scenario are taken with the full path of prices, outages, and 
+Journal Pre-proof
+15 
+ 
+efficiencies known. This is the standard two-stage treatment of a multiperiod horizon: the 
+recourse represents the best operational response to a scenario, and the objects of study are 
+the first-stage capacity and contract decisions. Because the recourse can anticipate, the 
+hedging value that inventory and spot timing contribute inside a scenario is an upper bound 
+on what an operator who observes one period at a time can realize. Section 5.8 therefore re-
+evaluates every first-stage decision under a rolling-horizon policy in which only the current 
+period is known, and reports how much of the advantage of the robust plan survives. 
+The second-stage cost aggregates spot procurement, recycling operations, 
+transportation, inventory holding, and shortage penalties: 
+ 𝑐2(𝑦; 𝜒, 𝜔) = ∑ 𝛽𝑡 · (𝑝𝑖𝑘𝑡 S + 𝜏𝑘𝑗) · 𝑠𝑖𝑘𝑗𝑡𝑖,𝑘,𝑗,𝑡 + ∑ 𝛽𝑡 · (𝑂ℓ𝑡 rec + 𝜏ℓ𝑗) · 𝑟𝑖ℓ𝑗𝑡𝑖,ℓ,𝑗,𝑡 (3.13a) 
+ + ∑ 𝛽𝑡 · ℎ𝑖𝑗𝑡 · 𝐼𝑖𝑗𝑡𝑖,𝑗,𝑡 + ∑ 𝛽𝑡 · 𝜋𝑖𝑗𝑡 · 𝑤𝑖𝑗𝑡𝑖,𝑗,𝑡 (3.13b) 
+ + ∑ 𝛽𝑡 · 𝜏𝑘𝑗 · 𝑠𝑖𝑘𝑗𝑡 C 𝑖,𝑘,𝑗,𝑡 − ∑ 𝛽𝑡 · 𝑏𝑐 · 𝛿𝑘𝑡 · (1 − 𝜑𝑐) · 𝑞𝑖𝑘𝑐𝑡𝑖,𝑘,𝑐,𝑡 (3.13c) 
+Contracted deliveries are therefore paid once, at contract prices; separating contract 
+deliveries from spot purchases is what prevents contracted volume from being charged a 
+second time at spot rates. The additional line (3.13c) charges transportation for contract 
+deliveries, while the contracted volumes themselves are paid at contract rates in the first 
+stage (3.11), and credits the shortfall compensation for committed volume not delivered under 
+disruption. 
+3.4.3. Overall Formulation 
+The overall two-stage DRO problem is 
+ min𝜒 ∈ 𝑋{𝑐1(𝜒) + supℙ ∈ 𝑃 𝔼ℙ[𝑄(𝜒, 𝜔)]} (3.14) 
+According to (3.14), the decision maker selects the first-stage investment and 
+contracting portfolio 𝜒 to minimize the committed first-stage cost plus the worst-case 
+expected second-stage cost over the ambiguity set. The outer minimization captures control 
+of the portfolio, whereas the inner maximization captures a prudent hedging posture 
+toward distributional ambiguity. 
+3.4.4. Tail-Risk Constraint via Conditional Value-at-Risk and Its Role Relative to 
+the DRO Objective 
+We supplement the DRO objective (3.14) with a CVaR constraint on second-stage 
+operational cost. DRO and CVaR encode risk sensitivity along distinct dimensions; 
+therefore, we clarify their roles. DRO addresses epistemic ambiguity (uncertainty about 
+Journal Pre-proof
+16 
+ 
+which distribution governs the random vector) through the worst-case expectation in (3.14). 
+CVaR addresses preference-level aversion to tail outcomes within a given distribution. The 
+two layers are distinct and complementary: DRO selects the distribution, whereas CVaR 
+governs the behavior within it, and Section 5.3 shows that the resulting decisions interact. 
+A procurement decision maker facing compound tail events holds both concerns 
+simultaneously. Dropping DRO leaves the model exposed to misspecification of the 
+reference distribution; dropping CVaR leaves the model risk-neutral within each admissible 
+distribution. Section 5.3 shows numerically how the investment patterns resulting from the 
+two risk layers can be combined, with effects neither layer produces alone. 
+ supℙ ∈ 𝑃 CVaR𝛼 ℙ[𝑄(𝜒, 𝜔)] ≤ 𝐾 (3.15a) 
+Using the Rockafellar-Uryasev dual representation, the CVaR constraint is linearized 
+by introducing an auxiliary scalar 𝜁 and a nonnegative function 𝜃(𝜔). 
+ 𝜁 + 
+1
+1 − 𝛼 · 𝔼ℙ[𝜃(𝜔)] ≤ 𝐾 (3.15b) 
+ 𝜃(𝜔) ≥ 𝑐2(𝑦; 𝜒, 𝜔) − 𝜁 (3.15c) 
+ 𝜃(𝜔) ≥ 0. (3.15d) 
+Constraint (3.15a) is a worst-case CVaR restriction over the ambiguity set. Its exact robust 
+counterpart, obtained from the Rockafellar-Uryasev representation (3.15b) to (3.15d) and a 
+minimax interchange justified by the convexity and weak compactness of P (Proposition 3.1), 
+is derived in Section 4.2.4 and is the form imposed in the computation. Section 4.4 integrates 
+this counterpart into the master problem, separation subproblems, and the bound updates of 
+the algorithm. The SP+CVaR benchmark imposes CVaR under the empirical distribution and 
+is labeled as such. In the numerical study (Section 5.3), we isolate the separate effects of DRO 
+and CVaR by comparing the full model against (i) a DRO-only variant without CVaR and (ii) 
+a CVaR-only stochastic program without DRO. 
+3.5. Constraint System 
+3.5.1. Flow Balance 
+For each material-node-period combination, inflows plus shortage balance demand and 
+ending inventory: 
+ ∑ (𝑠𝑖𝑘𝑗𝑡 + 𝑠𝑖𝑘𝑗𝑡 C )𝑘 + ∑ 𝑟𝑖ℓ𝑗𝑡ℓ + 𝐼𝑖𝑗,𝑡−1 + 𝑤𝑖𝑗𝑡 = 𝐷𝑖𝑗𝑡 + 𝐼𝑖𝑗𝑡 (3.16) 
+for all 𝑖 ∈ 𝐼, 𝑗 ∈ 𝐽, and 𝑡 ∈ 𝑇, with the initial inventory 𝐼𝑖𝑗0 given by the data. 
+Journal Pre-proof
+17 
+ 
+Unmet demand 𝑤𝑖𝑗𝑡 appears once in this balance as a supply-side slack and once in the 
+objective with penalty 𝜋𝑖𝑗𝑡; inventory and shortage are separate nonnegative variables linked 
+only through this balance, so no unit of demand can be charged for both holding and shortage 
+simultaneously. Inventory dynamics are fully captured by this balance; a separate inventory-
+recursion constraint would be an algebraic rearrangement of (3.16) and is therefore not 
+imposed. 
+3.5.2. Recycling-Capacity Availability 
+The total recycled output is bounded by a material-dedicated cumulative installed 
+capacity, scaled by baseline and realized efficiencies: 
+ ∑ 𝑟𝑖ℓ𝑗𝑡𝑗 ≤ 𝜂ℓ𝑡 · 𝜀ℓ𝑡 · (∑ 𝑥𝑖ℓ𝜏 𝑡 τ = 1 ) (3.17) 
+for all 𝑖, ℓ, and 𝑡. The summation over 𝜏 captures the cumulative investment across 
+periods, whereas the time-varying baseline efficiency 𝜂ℓ𝑡 reflects the learning curve 
+attached to the location. Because each investment project 𝑥𝑖ℓ𝑡 is dedicated to a single 
+material, the capacity constraint is decoupled across materials, and no utilization variable 
+is needed. 
+3.5.3. Long-Term Contract Compliance 
+If a contract of type 𝑐 is signed with supplier 𝑘 for material 𝑖, the per-period committed 
+quantity must fall between the minimum and maximum commitment quantities: 
+ 𝑄𝑖𝑘𝑐 min · 𝑦𝑖𝑘𝑐 ≤ 𝑞𝑖𝑘𝑐𝑡 ≤ 𝑄𝑖𝑘𝑐 max · 𝑦𝑖𝑘𝑐 (3.18a) 
+for all 𝑖, 𝑘, 𝑐, 𝑡. 
+In addition, the volume committed to a given supplier across contract types cannot exceed 
+the share of that supplier’s allocatable capacity which may be locked under long-term terms. 
+ ∑ 𝑞𝑖𝑘𝑐𝑡𝑐 ≤ 𝑠𝑐𝑡𝑟 · Cap𝑖𝑘𝑡 (3.18b) 
+for all i, k, and t, with 𝑠𝑐𝑡𝑟 = 0.70 in the instance. Without this restriction, the contract 
+portfolio alone can cover the total demand several times over, and no other instrument can 
+enter the solution. 
+3.5.4. Spot Supply under Disruption 
+Spot purchases from supplier 𝑘 are limited by the deliverable capacity that remains after 
+accounting for supplying the volume already committed under contract and which is scaled 
+by the realized capacity-loss fraction 𝛿𝑘𝑡 ∈ [0,1] (a value of one corresponding to full 
+disruption): 
+ ∑ 𝑠𝑖𝑘𝑗𝑡𝑗 ≤ (1 − 𝛿𝑘𝑡)(Cap𝑖𝑘𝑡 − ∑ 𝑞𝑖𝑘𝑐𝑡𝑐 ) (3.19) 
+Journal Pre-proof
+18 
+ 
+for all 𝑖, 𝑘, 𝑡. The capacity Cap𝑖𝑘𝑡 is a documented physical parameter calibrated from pre-
+crisis market shares (Section 5.1.2), so no Big-M constant appears in the formulation. 
+Because 𝛿𝑘𝑡 is a component of the realized random vector rather than a decision variable, 
+(3.19) contains no binary variable in either stage; the constant it replaces served only as an 
+upper bound on spot volume, and Cap𝑖𝑘𝑡 gives that bound a physical meaning and keeps the 
+recourse program well scaled. Section 5.7 reports a sensitivity study on capacity tightness. 
+Committed contract volume consumes the capacity that the supplier has allocated to the 
+buyer; therefore, the contract portfolio carries a genuine opportunity cost rather than being 
+a costless overlay on the spot channel. Forward buying remains feasible because capacity is 
+per period, while inventory carries across periods. 
+3.5.5. Contracted Volume Fulfillment 
+Deliveries against signed contracts equal the committed volume, scaled by the priority-
+fulfillment clause when the supplier is disrupted. 
+ ∑ 𝑠𝑖𝑘𝑗𝑡 C 𝑗 = ∑ (1 − 𝛿𝑘𝑡 · (1 − 𝜑𝑐)) · 𝑞𝑖𝑘𝑐𝑡𝑐 (3.20) 
+for all i, k, and t. Setting 𝜑𝑐 = 0 recovers a contract whose delivery is fully conditional on 
+supplier availability, whereas 𝜑𝑐 > 0 represents protected contractual fulfillment that 
+remains available independently of the disrupted spot and unreserved capacity in (3.19), 
+through reserved inventory, priority allocation, or alternative sourcing arrangements on the 
+supplier side. A full outage (𝛿𝑘𝑡 = 1) therefore removes the spot channel entirely, while the 
+protected share 𝜑𝑐 of the committed volume is still delivered. Contract deliveries incur only 
+transportation cost in the second stage (3.13c), and undelivered committed volume triggers 
+the compensation credit 𝑏𝑐. 
+The protected share is a contractual promise rather than a physical guarantee. The base 
+formulation places no limit on the backup capacity behind it and lets it survive any outage. 
+Section 5.9 relaxes both features, by capping protected deliveries at a share of the supplier’s 
+capacity and by letting the backup fail inside the crisis regime, and reports how the contract 
+and recycling recommendations respond. 
+3.5.6. Recyclable-Feedstock Dynamics 
+Recycled output requires recyclable input. Served demand generates recoverable exhaust 
+in proportion to 𝜅𝑖, which is collected at rate 𝛾𝑗ℓ into the feedstock inventory at each recycling 
+location. 
+ 𝐵𝑖ℓ𝑡 = 𝐵𝑖ℓ,𝑡−1 + ∑ 𝛾𝑗ℓ · 𝜅𝑖 · (𝐷𝑖𝑗𝑡 − 𝑤𝑖𝑗𝑡)𝑗 − 𝑓𝑖ℓ𝑡 (3.21a) 
+Journal Pre-proof
+19 
+ 
+for all 𝑖, ℓ, and t, with 𝐵𝑖ℓ0 = 0. The processed feedstock is converted into recycled output at 
+the purification yield: 
+ ∑ 𝑟𝑖ℓ𝑗𝑡𝑗 ≤ 𝜓𝑖ℓ · 𝑓𝑖ℓ𝑡 (3.21b) 
+for all 𝑖, ℓ, and t. A period represents one calendar year (Section 5.1.1), and collection, 
+purification, and re-use of recovered material are assumed to take place within the period, so 
+recycled output in period t can serve demand of the same period, while unprocessed feedstock 
+carries across periods through 𝐵𝑖ℓ𝑡. A one-period lag between collection and re-use would only 
+shift the inflow term of (3.21a) to the next period and would leave the structure of the recourse 
+problem unchanged. Together with the capacity bound (3.17), the recycled output is limited 
+by both installed capacity and the physical availability of recyclable input; contamination 
+and fab-compatibility restrictions are absorbed into the calibration ranges of 𝜅𝑖 and 𝜓𝑖ℓ. 
+Across these three stages, the recovery chain can recover at most 0.73 of the neon consumed, 
+0.80 of xenon consumption, and 0.70 of krypton consumption; these limits constrain the 
+extent to which recycling can serve as a hedge. 
+The collection rates partition each node’s recoverable stream: ∑ 𝛾𝑗ℓℓ = 𝛾𝑗 ≤ 1 for every 
+node j, so that the chain can never recover more material than was consumed. Treating these 
+rates 𝛾𝑗ℓ as independent location-specific rates would allow the same exhaust stream to be 
+collected at every site and would overstate recycled output by a factor which is equal to the 
+number of locations. 
+3.5.7. Investment Activation, Budget, and Site Limits 
+ 𝑥𝑖ℓ𝑡 ≤ 𝑋𝑖ℓ𝑡 · 𝑧𝑖ℓ𝑡 (3.22) 
+for all 𝑖, ℓ, 𝑡. 
+Across materials, investments are coupled through a shared discounted budget and 
+cumulative site envelopes. 
+ ∑ 𝛽𝑡 · (𝐹𝑖ℓ𝑡 inv · 𝑥𝑖ℓ𝑡 + 𝐺𝑖ℓ𝑡 fix · 𝑧𝑖ℓ𝑡) 𝑖,ℓ,𝑡 ≤ 𝐵inv (3.22a) 
+ ∑ ∑ 𝑥𝑖ℓ𝜏𝑡𝜏=1𝑖 ≤ 𝑆ℓ, for all ℓ, t (3.22b) 
+Budget competition and shared site envelopes couple the materials’ first-stage decisions, 
+while supplier disruptions 𝛿𝑘𝑡 are common to all materials sourced from supplier k. 
+Therefore, the worst-case distribution can concentrate simultaneous cross-material shocks. 
+Second-stage processing remains material-dedicated, which preserves the separability 
+underlying Proposition 4.1. 
+Journal Pre-proof
+20 
+ 
+3.5.8. Non-Negativity and Binary Restrictions 
+ 𝑥𝑖ℓ𝑡, 𝑞𝑖𝑘𝑐𝑡, 𝑠𝑖𝑘𝑗𝑡, 𝑠𝑖𝑘𝑗𝑡 C , 𝑟𝑖ℓ𝑗𝑡, 𝑓𝑖ℓ𝑡, 𝐵𝑖ℓ𝑡, 𝐼𝑖𝑗𝑡, 𝑤𝑖𝑗𝑡 ≥ 0 (3.23a) 
+ 𝑧𝑖ℓ𝑡 ∈ {0, 1}, 𝑦𝑖𝑘𝑐 ∈ {0, 1} (3.23b) 
+The first-stage feasible region X is defined by (3.18a), (3.18b), (3.22), (3.22a), (3.22b), and the 
+first-stage restrictions in (3.23), projected onto the first-stage variable space. 
+3.6. Model Properties 
+3.6.1. Convexity and Solvability 
+We organize the structural properties of the model in increasing order of generality. 
+Property 3.1 (Second-stage convexity). For any fixed first-stage decision 𝜒 and 
+realization 𝜔, the second-stage problem 𝑄(𝜒, 𝜔) is a linear program and can be solved in 
+polynomial time. 
+Property 3.2 (Linearity of the inner worst-case problem). For any fixed first-stage 
+decision 𝜒, the inner worst-case problem is a linear optimization problem over the compact 
+polytope 𝑃. Hence an optimal worst-case distribution exists and may be chosen at an extreme 
+point of 𝑃, which is the form exploited by Theorem 4.1. 
+Property 3.3 (Overall structure). The problem is a two-stage mixed-integer 
+distributionally robust optimization problem. Conditional on the first-stage integer decisions, 
+the recourse problem and the distributional separation problem are convex and admit the 
+linear reformulations developed in Section 4. 
+3.6.2. Special Cases and Connections to Known Models 
+The model admits three special cases that serve as sanity checks and as benchmarks for 
+the numerical study. With a zero radius and both moment sets collapsed to singletons, the 
+ambiguity set collapses to the empirical reference, and the model reduces to a two-stage 
+stochastic program, which quantifies the value added by distributional robustness. With the 
+random vector degenerate at its expectation, the model reduces to a deterministic mixed-
+integer program, which serves as the mean-value benchmark. With the recycling variables 
+constrained to zero, the model reduces to a procurement-portfolio problem in the spirit of 
+Martínez de Albéniz and Simchi-Levi (2005), which quantifies the value of the in-house 
+recycling option. 
+4. Solution Algorithm 
+4.1. Column-and-Constraint Generation Framework 
+Journal Pre-proof
+21 
+ 
+We employ column-and-constraint generation (CCG; Zeng and Zhao, 2013) to solve (3.14). 
+The master problem computes the best first-stage decision under the worst-case distributions 
+found so far; the subproblem identifies the worst-case distribution for the current first-stage 
+decision and returns it as a distributional optimality cut, with its positive-weight empirical 
+atoms being the only ones for which recourse variables need to be instantiated. Algorithm 4.1 
+states the iteration. 
+At iteration k, with accumulated worst-case weight vectors 𝑝0, … , 𝑝k (the first from the 
+warm start of Step 1, the others from Step 3), worst-case tail weight vectors 𝑝̃1, … , 𝑝̃𝑘′ from 
+Step 3′, and 𝑆𝑘 denoting the set of empirical atoms with positive weight in at least one of 
+them, the master problem is formulated as follows: 
+ min𝜒 ∈ 𝑋,𝑡,𝜁 ∈ ℝ,𝑦,𝜃 ≥ 0𝑐1(𝜒) + 𝑡 (4.1a) 
+ 𝑡 ≥ ∑ 𝑝𝑛 v 𝑛 ∈ 𝑆𝑘 𝑐2(𝑦𝑛; 𝜒, 𝜔𝑛), 𝑣 = 0, 1, … , 𝑘 (4.1b) 
+ 𝜁 + 
+1
+1 − 𝛼 ∑ 𝑝̃𝑛 u 𝑛 ∈ 𝑆𝑘 𝜃𝑛 ≤ 𝐾, 𝜃𝑛 ≥ 𝑐2(𝑦𝑛; 𝜒, 𝜔𝑛) − 𝜁, 𝑢 = 1, … , 𝑘′ (4.1c) 
+ 𝑦𝑛 satisfies (3.16), (3.17), (3.19), (3.20), (3.21a), (3.21b) at 𝜔𝑛, 𝑛 ∈ 𝑆𝑘 (4.1d) 
+Each atom in 𝑆𝑘 is instantiated with its own recourse variables 𝑦𝑛 and tail-excess variable 
+𝜃𝑛, so that (4.1) is a mixed-integer linear program. Constraints (4.1b) are the optimality cuts, 
+(4.1c) the worst-case CVaR feasibility cuts of Section 4.2.4, and (4.1d) the recourse feasibility 
+at each instantiated atom. Because both cut families consist of finitely many elements of the 
+ambiguity set, the master is a relaxation of (3.14) under (3.15a), and its optimal value is a 
+lower bound. 
+Given the master solution 𝜒∗, the subproblem identifies the worst-case distribution over 𝑃: 
+ supℙ ∈ 𝑃 𝔼ℙ[𝑄(𝜒∗, 𝜔)] (4.2) 
+The optimal value of (4.2), added to the first-stage cost of the master solution, is an upper 
+bound (UB) on the optimum, and the master value is a lower bound (LB). 
+4.2. Dual Reformulation of the Inner Problem 
+4.2.1. Lagrangian 
+Treating 𝑄(𝜒∗, 𝜔) as a known function of 𝜔 (solved on demand via (3.12)), the inner 
+problem (4.2) is 
+ maxℙ ∈ 𝑃 ∫ 𝑄(𝜒∗, 𝜔) ℙ(𝑑𝜔) (4.3) 
+We introduce three groups of Lagrangian multipliers: 𝜆 ≥ 0 for the Wasserstein 
+constraint, 𝜇 ∈ ℝ𝑑1 for the first-moment box, and 𝜈 ∈ ℝ𝑑2 for the second-moment box. The 
+Lagrangian dual of (4.3) is 
+Journal Pre-proof
+22 
+ 
+ inf𝜆 ≥ 0,𝜇,𝜈{𝜆 · 𝜌 + σ𝑀1(𝜇) + σ𝑀2(𝜈) + 𝔼ℙ0[𝛷(𝜔𝑠; 𝜆, 𝜇, 𝜈)]} (4.4) 
+where σ𝑀1 and σ𝑀2 are the support functions of the respective moment sets, and 
+ 𝛷(𝜔𝑠; 𝜆, 𝜇, 𝜈) = sup𝜔′ ∈ 𝛯{𝑄(𝜒∗, 𝜔′) − 𝜆 · ‖𝜔′ − 𝜔𝑠‖ − ⟨𝜇, 𝐹1(𝜔′)⟩ − ⟨𝜈, 𝐹2(𝜔′)⟩} (4.5) 
+On the empirical support, the supremum over 𝜔′ in (4.5) is a maximum over the N sample 
+atoms; the primal transportation form of Theorem 4.1 below is the computational vehicle, 
+while the Lagrangian dual ((4.4) to (4.5)) is retained for the interpretation of the multipliers; 
+for the box-shaped moment sets of Section 3.3.3, the support functions are piecewise linear. 
+4.2.2. Tractable Reformulation 
+Because admissible distributions are supported on the empirical scenarios, the inner 
+supremum in (4.5) is a finite-dimensional problem over the scenario weights and transport 
+plans; the recourse values entering the objective are fixed numbers once the first-stage 
+decision is fixed. Theorem 4.1 states the resulting linear program. 
+Theorem 4.1 (Exact finite reformulation on the empirical support). Under (A1) to (A4), with 
+the ambiguity set supported on the empirical scenarios, the inner problem (4.3) equals the 
+optimal value of the finite linear program 
+ max𝑝 ≥ 0,𝜋 ≥ 0 ∑ 𝑝𝑛 · 𝑄(𝜒∗, 𝜔𝑛) 𝑁 𝑛=1 (4.6a) 
+subject to 
+ ∑ 𝜋𝑚𝑛𝑛 = 1 𝑁 ∀m, ∑ 𝜋𝑚𝑛𝑚 = 𝑝𝑛 ∀n, ∑ 𝑑𝛩(𝜔𝑚, 𝜔𝑛) · 𝜋𝑚𝑛𝑚,𝑛 ≤ ρ (4.6b) 
+ 𝑙𝑜𝑗 ≤ ∑ 𝑝𝑛 · 𝐹𝑗(𝜔𝑛) 𝑛 ≤ ℎ𝑖𝑗 ∀j, ∑ 𝑝𝑛𝑛 = 1 (4.6c) 
+where 𝜋 is the transport plan between the empirical reference and the candidate distribution, 
+𝑑𝛩 is the normalized ground metric of Section 3.3.2, and the 𝐹𝑗 collect the first- and second-
+moment features of Section 3.3.3 (including the disruption-price cross-moments), which are 
+linear in p on the fixed support. The LP dual attaches a multiplier 𝜆 ≥ 0 to the transport 
+budget and multipliers (𝜇, 𝜈) to the moment bounds, recovering the familiar Wasserstein-
+plus-support-function structure of the hybrid duals; strong linear-programming duality 
+makes the reformulation exact; no auxiliary matrix variable is required because the second-
+moment terms are linear in the probability weights. The optimal p* is attained at a vertex of 
+the polytope P and is the cut passed to the master problem. Nothing semi-infinite remains. 
+The reformulation used in computation is this finite LP, solved once per iteration. The proof 
+is provided in Appendix B. 
+Journal Pre-proof
+23 
+ 
+Relative to standard Wasserstein DRO, whose dual involves only 𝜆 and the sample-linked 
+variables, Theorem 4.1 introduces additional multipliers 𝜇 and 𝜈 for the moment constraints, 
+whose support functions enter the objective linearly when the moment sets have tractable 
+geometric representations; this preserves tractability at scale. The optimal weight vector 
+directly identifies the worst-case distribution, and no new realizations are generated. The 
+adversary merely reallocates probability across the reference scenarios, and the empirical 
+atoms receiving positive weights are the ones instantiated in the master, as required by 
+Algorithm 4.1. 
+4.2.3. A Structural Property: Monotonicity of the Worst-Case Cost 
+For a first-stage decision 𝜒 and a given material 𝑖, let 𝑥𝑖ℓ𝑡(𝜒) denote the recycling 
+investment component of material-𝑖. Let 𝜒1 and 𝜒2 be two first-stage decisions that agree on 
+all the components except the recycling investment in material-𝑖, with 𝑥𝑖ℓ𝑡(𝜒1) ≤ 𝑥𝑖ℓ𝑡(𝜒2) for 
+all ℓ and 𝑡. Define the worst-case second-stage cost 
+ 𝑊(𝜒) = supℙ ∈ 𝑃 𝔼ℙ[𝑄(𝜒, 𝜔)] (4.7) 
+Proposition 4.1 (Material-level monotonicity). Fix a material i. For 𝜒1 and 𝜒2 as 
+defined above, the worst-case second-stage cost taken over the hybrid ambiguity set of Section 
+3.3 satisfies 
+ 𝑊(𝜒2) ≤ 𝑊(𝜒1) (4.8) 
+that is, the additional recycling capacity for material i does not increase the worst-case 
+second-stage cost. 
+Proof sketch. Fix any realization. Every second-stage solution feasible under 𝜒1 remains 
+feasible under 𝜒2 , because raising material-i recycling capacity relaxes that capacity 
+constraint and leaves every other recourse constraint, including the feedstock balance, 
+unchanged. The optimal recourse cost is therefore weakly lower under 𝜒2 for every 
+realization. Taking the supremum over the same ambiguity set preserves the inequality. The 
+details are explained in Appendix C.1 of the Online Supplement. 
+Remark 4.1 (When the screening rule has bite). The nesting argument uses only the 
+material-dedicated design and no condition on prices, because additional capacity can always 
+be left idle; the property is therefore unaffected by the feedstock block of Section 3.5.6. A 
+simple sufficient condition under which the bound of Corollary 4.1 is likely to be informative 
+is cost dominance in the tail: the unit cost of recycled output of material i (operating plus 
+transportation cost) is weakly below the unit cost of spot procurement of material i (spot price 
+Journal Pre-proof
+24 
+ 
+plus transportation cost) on the realizations that carry the worst-case weight. Under this 
+condition the worst-case saving from additional capacity is large relative to the capital saved 
+by removing it, so the bound discharges many candidates. The condition is not necessary for 
+the rule to be valid, and it is verifiable ex ante from calibrated parameters; Section 5.5 reports 
+the minimum unit-cost margins for the three gases and Section 5.7 measures the resulting 
+screening rate. The material-level form identifies, for each material separately, whether the 
+screening rule is worth applying. 
+Corollary 4.1 (Material-level screening rule). For any material 𝑖, if a candidate first-
+stage decision 𝜒 has been evaluated with objective value 𝑉(𝜒) = 𝑐1(𝜒) + 𝑊(𝜒), then any 
+decision 𝜒′ that differs from 𝜒 only by a reduction in recycling investment for material 𝑖 
+satisfies 𝑉(𝜒′) ≥ 𝑐1(𝜒′) + 𝑊(𝜒). If 𝑐1(𝜒′) + 𝑊(𝜒) exceeds the best incumbent objective 
+value, 𝜒′ can be discharged without explicit evaluation. 
+4.2.4. Worst-Case CVaR: Exact Robust Counterpart 
+The tail-risk restriction (3.15a) is a worst-case CVaR constraint. By the Rockafellar-
+Uryasev representation, CVaR𝛼 ℙ[𝑄(𝜒, 𝜔)] = min𝜁{𝜁 + (1 − 𝛼)−1 · Eℙ[(𝑄(𝜒, 𝜔) − 𝜁)+]} . 
+Because P is convex and weakly compact (Proposition 3.1) and the functional is convex in 𝜁 
+and linear in ℙ, Sion’s minimax theorem permits interchanging supℙ and min𝜁, so (3.15a) 
+holds if and only if there exists 𝜁 ∈ ℝ with 
+ ζ + 
+1
+1 − 𝛼 · supℙ ∈ 𝑃𝔼ℙ[(𝑄(𝜒, 𝜔) − ζ)+] ≤ 𝐾 (4.9) 
+On the empirical support, the inner supremum in (4.9) is a worst-case expectation of the 
+values (𝑄(𝜒, 𝜔n) − 𝜁)+ and is evaluated exactly by the transportation LP of Theorem 4.1. 
+Moreover, for fixed p the Rockafellar-Uryasev function 𝜁 + 
+1
+1 − 𝛼 ∑ 𝑝𝑛𝑛 (𝑄(𝜒, 𝜔n) − 𝜁)+ is 
+convex and piecewise linear in ζ with breakpoints at the sample values, so its minimum over 
+ζ is attained at a sample value, and for fixed ζ it is affine in p. Hence CVaR𝛼
+p
+ is the lower 
+envelope of finitely many affine functions of p, concave and piecewise linear, and the 
+certification problem sup𝑝 ∈ PCVaR𝛼
+p
+(𝑄) is a single finite LP with one hypograph constraint 
+per breakpoint. The exact counterpart of (3.15a) is therefore 
+ ζ + 
+1
+1 − 𝛼 · max𝑝 ∈ 𝑃 ∑ 𝑝𝑛 · (𝑄(𝜒, 𝜔𝑛) − ζ)+𝑛 ≤ 𝐾 for some ζ ∈ ℝ (4.10) 
+ max𝑝 ∈ 𝑃 CVaR𝛼
+𝑝
+[𝑄(𝜒, 𝜔)] = max{u ∶ u ≤ 𝜁𝑚 + 1 1 − 𝛼 ∑ 𝑝𝑛(𝑄𝑛 − 𝜁𝑚)+𝑛 ∀m, p ∈ P}(4.11) 
+where the range of 𝜁𝑚 includes the distinct sample values of Q (the breakpoints of the inner 
+minimization). The complete derivation is given in Appendix F. Section 4.4 embeds (4.10) 
+Journal Pre-proof
+25 
+ 
+into the decomposition. The master problem enforces the restriction on the accumulated 
+worst-case tail distributions through (4.1c), a valid relaxation; the tail-excess separation at 
+the master’s ζ (Step 3′ of Algorithm 4.1) verifies the feasibility of each iterate exactly, upper 
+bounds are recorded only at verified iterates, and the certification LP (4.11) supplies the 
+attained worst-case CVaR reported in Section 5.3. 
+4.3. Warm-Start Strategy 
+The warm start solves the risk-neutral formulation, obtained by setting the radius to zero 
+and collapsing both moment sets to the reference moments, 
+ min𝜒 ∈ 𝑋{𝑐1(𝜒) + 𝔼ℙ0[𝑄(𝜒, 𝜔)]} (4.12) 
+ to obtain the risk-neutral solution 𝜒0. Second, we evaluate the recourse cost at every 
+reference scenario and solve the separation problem (4.6) once at 𝜒0; the returned worst-
+case weight vector 𝑝0 ∈ ℙ is the first optimality cut of the master problem, and its positive-
+weight atoms form the initial atom set 
+ 𝑆0 = {𝑛 ∶ 𝑝𝑛 0 > 0}, 𝑝0 ∈ argmax𝑝 ∈ ℙ ∑ 𝑝𝑛𝑄(𝜒0, 𝜔𝑛)𝑛 (4.13) 
+Because 𝑝0 belongs to ℙ, the first master problem is a relaxation of (3.14) and its value 
+is a valid lower bound (Proposition 4.2); the cold start used for comparison in Section 5.7 
+takes the reference distribution ℙ0 itself as the first cut. The strategy relies on the 
+observation that the worst-case distribution under the risk-neutral solution remains 
+informative under the DRO solution, so starting from it shortens the convergence path. 
+Proposition 4.2 (Conservativeness of warm-start). The warm-start initialization 
+produces an initial lower bound LB0 that satisfies LB0 ≤ LB∗ ≤ UB∗, where LB∗ and UB∗ 
+denote the converged lower and upper bounds. The warm start does not alter the feasible 
+region, the optimization problem, or its exact optimal value; therefore, under exact 
+convergence, the initialization cannot exclude an optimal solution; with a positive 
+termination tolerance, the two initialization strategies may return different 𝜀-optimal 
+incumbents, as Section 5.7 documents. 
+4.4. CCG with Risk-Neutral Warm Start and Problem-Driven Candidate Screening 
+Algorithm 4.1 (CCG with risk-neutral warm start and worst-case CVaR separation 
+for the hybrid-ambiguity two-stage DRO problem). 
+Input: Model parameters; ambiguity parameters (𝜌, 𝑀1, 𝑀2); reference sample {𝜔1, … , 𝜔𝑁}; 
+tolerance 𝜀. 
+Journal Pre-proof
+26 
+ 
+Output: An 𝜀-optimal first-stage decision with certified lower and upper bounds (tolerance 
+𝜀). 
+Step 1 (Warm-start). Solve the risk-neutral problem (4.12) to obtain 𝜒0, evaluate the 
+recourse costs at all reference scenarios, and solve (4.6) at that decision to obtain the first 
+cut 𝑝0; set the cut family to {𝑝0} and the atom set 𝑆0 via (4.13). Set LB ← −∞, UB ← +∞, 
+and 𝑘 ← 0; the incumbent 𝜒̂ is initially empty. 
+Step 2 (Master problem). Solve (4.1) over the accumulated cuts 𝑝0, … , 𝑝k and their atom 
+set 𝑆𝑘 to obtain 𝜒k and 𝑉𝑀𝑃 k . Update LB ← 𝑉𝑀𝑃 k . 
+Master augmentation. The master problem also carries 𝜁 and the per-atom tail-excess 
+variables of (4.1c), which enforce the worst-case CVaR restriction (4.10) on the accumulated 
+tail weight vectors returned by Step 3′ for the atoms in 𝑆k. Because 𝑆k and the accumulated 
+tail weight vectors under-approximate the ambiguity set, the master remains a valid 
+relaxation, and LB remains a valid lower bound. 
+Step 3 (Subproblem). Given 𝜒k, solve the transportation program (4.6) to obtain the 
+worst-case weight vector 𝑝k over the empirical scenarios; its positive-weight atoms 
+constitute the worst-case support. Compute the candidate upper bound UB𝑘 = 𝑐1(𝜒k) +
+ Eℙk[𝑄(𝜒k,𝜔)], but do not update the incumbent upper bound yet. 
+Step 3′ (Robust-CVaR feasibility and bound update). Solve the CVaR separation 
+problem supℙ ∈ 𝑃Eℙ[(𝑄(𝜒k,𝜔) − 𝜁k)+] with the dual machinery of Section 4.2.4. If 𝜁k plus 
+(1 − 𝛼)−1 times the separation value exceeds K, append the recovered worst-case tail 
+weight vector to the family in (4.1c), add its positive-weight atoms to 𝑆𝑘+1, and leave the 
+incumbent unchanged; otherwise the iterate is robust-CVaR feasible, and if UB𝑘 < UB, set 
+UB ← UB𝑘 and 𝜒̂ ← 𝜒𝑘. 
+Step 4 (Termination). If UB − LB ≤ 𝜀, return the incumbent 𝜒̂ and UB, and terminate. 
+Otherwise append 𝑝k to the cut family, add its positive-weight atoms to 𝑆𝑘+1, set 𝑘 ← 𝑘 + 1, 
+and return to Step 2. 
+Candidate screening (Corollary 4.1). Whenever a family of candidate first-stage decisions 
+is enumerated, as in the policy sweeps of Sections 5.5 and 5.6, a candidate whose material-i 
+recycling investment is a pointwise reduction of an already-evaluated candidate (all else 
+equal) is discharged by the bound of Corollary 4.1, without evaluating its N recourse 
+programs, whenever the bound exceeds the incumbent. The rule is valid for every material 
+(Proposition 4.1), is worth applying under the cost-dominance condition of Remark 4.1, and 
+Journal Pre-proof
+27 
+ 
+operates outside the separation problems, so it cannot affect their exactness; its measured 
+effect is reported in Section 5.7. 
+4.4.1. Convergence Analysis 
+We establish finite convergence under exact separation. 
+Theorem 4.2 (Finite convergence under exact separation). Suppose the empirical reference 
+has finite sample support and the separation problems of Theorem 4.1 and Section 4.2.4 are 
+solved exactly. Then Algorithm 4.1 terminates in a finite number of iterations at an 𝜀-
+optimal, robust-CVaR-feasible solution, whether or not the screening rule of Corollary 4.1 is 
+used. 
+Finiteness holds by construction: both separation problems are linear programs over the fixed 
+polytope P (respectively its tail-excess analogue), and every generated cut is a vertex of that 
+polytope. The vertex set is finite, and each non-terminating iteration adds a cut that was not 
+previously present or closes the gap below 𝜀. Screening discards only provably dominated 
+candidates (Corollary 4.1), and the feasibility cuts of Step 3′ preserve bound validity. A formal 
+proof is provided in Appendix E. 
+4.4.2. Per-Iteration Complexity 
+Each iteration solves one mixed-integer master and two finite transportation separation 
+programs, one for the worst-case expectation and one for the worst-case tail excess. The 
+master carries the integer complexity and is the bottleneck of a single solve, which is what 
+the risk-neutral warm start addresses; the separation programs are linear programs solved 
+in polynomial time, and the positive-weight atoms of the worst-case distributions are read 
+directly from their optimal solutions. The monotonicity screening acts outside the iteration, 
+reducing the number of candidate first-stage decisions evaluated. Empirical scaling is 
+reported in Section 5.7. 
+4.5. Calibrating the Ambiguity Set 
+Radius. The Wasserstein radius is selected by bootstrap out-of-sample coverage in the 
+spirit of Mohajerin Esfahani and Kuhn (2018). For a fixed reference decision (the risk-neutral 
+solution), the reference sample is split 𝐵 = 200 times into training and validation halves; for 
+each candidate radius on a grid, the DRO cost certificate of that decision computed on the 
+training half, with the moment bounds re-bootstrapped on the same half, is compared with 
+the realized mean cost on the validation half. 𝜌(𝛽) is the smallest radius whose certificate 
+covers the realized cost in at least a fraction 1 − 𝛽 of the resamples. The policy labels of low, 
+Journal Pre-proof
+28 
+ 
+moderate, and severe ambiguity correspond to coverage targets of 80%, 90% and 99%, which 
+in the semiconductor instance select radii of 0.0634, 0.088 and 0.9859, with achieved 
+coverages of 85%, 90.5% and 100%, against a median pairwise scenario distance of 3.52; the 
+radius 0.7042, one grid point below the severe selection, reaches 98.5% coverage. Because the 
+metric is normalized (Section 3.3.2), the Wasserstein radius 𝜌 is interpretable as a per-
+scenario transport budget in relative units. Because the reference scenarios are simulated 
+from the calibrated generator, the coverage statement is conditional on that generator, a 
+parametric-bootstrap calibration rather than a distribution-free guarantee. Two further 
+qualifications apply. The procedure checks the certificate of one fixed decision, so it 
+establishes empirical coverage of the realized cost of that decision under the assumed 
+generator; it does not certify coverage of the distribution itself, and it does not by itself 
+describe how the certificate behaves at the decisions the model later recommends. Section 5.8 
+reports an independent check of the certificate at the optimized decisions on fresh samples 
+from the generator. 
+Moment sets. 𝑀1 and 𝑀2 are boxes whose componentwise bounds are percentile-bootstrap 
+confidence intervals around the empirical means of the feature vectors F1 and F2 (bounds 
+𝜇lo, 𝜇hi, 𝑚lo, 𝑚hi at the 95% confidence level from B = 1,000 resamples), and they include data-
+calibrated lower and upper bounds on the disruption-price cross-moment, which is how the 
+co-movement described in Section 3.3.4 enters. Wasserstein radii beyond the data-driven grid 
+are reported as stress tests and labeled as such. 
+5. Numerical Study 
+This section instantiates the model in the semiconductor specialty-gas supply chain, a 
+compound tail-risk environment since the 2022 Ukraine-Russia conflict (Alper, 2022; Khan 
+et al., 2021). The study proceeds through a case-study setup (5.1), baseline decision 
+structures (5.2), DRO-CVaR separation (5.3), ambiguity sensitivity together with 
+dependence-structure and support-enrichment checks (5.4), monotonicity verification (5.5), 
+threshold policies with the budget and capital-cost analyses (5.6), algorithm performance 
+(5.7), out-of-sample evaluation under anticipative and nonanticipative operations with 
+bootstrap intervals (5.8), the backup supply behind the priority clause (5.9), and the 
+decision rules the study supports (5.10). 
+5.1. Case-study Setup 
+5.1.1. Materials and supply-chain topology 
+Journal Pre-proof
+29 
+ 
+The study considers three critical specialty gases: neon, xenon, and krypton. These 
+share three features that align with the model assumptions. First, they are concentrated-
+source materials. Ukraine and Russia supplied a substantial majority of the global market 
+prior to 2022. Second, they are non-substitutable in deep-ultraviolet and extreme-
+ultraviolet lithography. Third, semiconductor-grade purification requires material-
+dedicated equipment, matching our modeling assumption of separable material networks. 
+The topology comprises six demand nodes (major fab clusters in Taiwan, South Korea, 
+Japan, China, the U.S. Southwest, and Europe), four supplier sources (the Ukraine-Russia 
+legacy channel plus three diversified alternatives: new Chinese capacity, Western retrofits, 
+and Japanese and Korean domestic production), and four candidate in-house recycling 
+locations co-located with major fab clusters. The planning horizon is ten periods, each 
+representing one calendar year. 
+5.1.2. Parameter calibration 
+Parameter values are drawn from publicly documented information from industry trade 
+press, sector-focused analyses, and peer-reviewed literature; where a parameter is not 
+directly reported, a calibration rule links it to an observable quantity. Every parameter is 
+either tied to a verifiable source or explicitly declared as an assumption (Part S2 and Table 
+S11 of the Online Supplement); the assumptions that materially affect the decisions, namely 
+the recycling capital cost, the priority-fulfillment and compensation terms, the xenon and 
+krypton demand volumes, and the shortage penalty, are examined through sensitivity 
+analysis (Sections 5.4 to 5.6 and Supplement Table S13). 
+A brief summary of the provenance is provided below; the complete sourcing and 
+derivations are given in Part S2 of the Online Supplement. The recycling chain is calibrated 
+to a published aggregate: SK hynix (2024) disclosed a 72.7% overall neon recovery rate 
+obtained as the product of the same three stages modeled in this study, and our per-stage 
+values yield an overall recovery rate of 0.728; the xenon and krypton stages follow Hughes et 
+al. (2005), Luo et al. (2022), Chang and Friedmann (2023), Ebert et al. (2017), Yashiro et al. 
+(2017) and Choi et al. (2025). Supply shares follow DeCarlo et al. (2022), Berg et al. (2024), 
+Alper (2022), and the customs-based import shares of D’Elia and Georgitzikis (2022). The 
+crisis regime is anchored to the McKinsey Global Institute (2020) report, the USITC unit-
+value series and the documented 2022 timeline, and implies a stationary crisis share of 0.28. 
+All monetary totals, including the objective V, are expressed in thousands of U.S. dollars 
+(kUSD). Unit procurement, operating, holding, and shortage costs are expressed in kUSD per 
+Journal Pre-proof
+30 
+ 
+thousand normal cubic meters (kUSD per kNm3). The recycling capital cost is a one-time 
+outlay per unit of installed annual processing capacity, expressed in kUSD per (kNm3 per 
+year), and the activation and contract-signing charges are one-time amounts in kUSD. The 
+pre-crisis neon unit price is normalized to 1 kUSD per kNm3, and the xenon and krypton 
+baselines are set to 15 and 2 kUSD per kNm3, in proportion to their documented price ratios. 
+Spot prices are the material baseline multiplied by the realized surge factor and the material 
+amplifier, and contract prices carry the supplier premium and the priority-fulfillment uplift. 
+Each cost coefficient multiplies the quantity or capacity it applies to, so every term of (3.11) 
+and (3.13) is in kUSD. Price normalization, that is, division of spot prices by the baseline 
+path, is used only to construct the ground metric (Section 3.3.2) and the moment features 
+(Section 3.3.3); it does not replace the monetary prices that enter the procurement and 
+operating cost functions. Because one normalization constant is common to all monetary 
+quantities, every ratio reported in Section 5 is unaffected by it. 
+Parameters without direct public counterparts, namely the neon purification yield, fab-level 
+collection efficiency, normal-regime outage hazard, capital cost of recycling capacity, and 
+xenon and krypton demand volumes, are treated explicitly as assumptions; those among 
+them that materially affect the decisions are examined in Sections 5.4 to 5.6 and Supplement 
+Table S13, and their derivations are presented in Part S2. 
+The ambiguity parameters follow the procedures described in Section 4.5. The block scales of 
+the normalized metric of Section 3.3.2 are the empirical mean absolute deviations of the three 
+coordinate blocks after the per-coordinate scaling, 21.37 for the price block, 0.18 for the 
+disruption block, and 0.08 for the efficiency block; dividing each block by its scale and by its 
+coordinate count makes the three blocks contribute comparably to the transport cost. 
+The reference sample has 300 scenarios, a size that balances statistical fidelity against 
+computational load. The scenarios are drawn from the crisis-regime generator discussed in 
+Section 3.2.3: the latent regime path is simulated first, disruptions are drawn from the 
+regime-dependent hazards, and the surge amplifiers and bounded efficiency multipliers are 
+drawn conditionally, with surge magnitude increasing in the number of sources 
+simultaneously out. The realized sample carries a legacy-channel disruption rate of 0.279, a 
+mean outage run of 1.74 periods, a probability of 0.157 that two or more sources are down 
+simultaneously, and a correlation of 0.54 between the number of sources that are out and the 
+mean price level. Therefore, the compound tail for which the model is designed is present in 
+the calibrated sample. 
+Journal Pre-proof
+31 
+ 
+ 
+Journal Pre-proof
+32 
+ 
+Table 1. Summary of calibrated parameters. 
+Parameter Neon / Xenon / Krypton Source 
+Year-1 aggregate demand (kNm3) 450 / 1.5 / 15 
+Alper (2022); D'Elia 
+and Georgitzikis 
+(2022); assumption for 
+Xe, Kr 
+Pre-crisis baseline price (kUSD/kNm3) 1 / 15 / 2 (normalized to the neon baseline) normalized; see Section 5.1.2 
+Capex per kNm3/yr capacity (kUSD) 100 / 400 / 150 Assumption; Section 5.1.2 and Table 7 
+Activation charge (kUSD) 500 / 2000 / 800 Assumption (Supplement Part S2) 
+Operating cost (kUSD/kNm3) 0.5 (all) Assumption (Supplement Part S2) 
+Shortage penalty (kUSD/kNm3) 5000 (all) Assumption (Supplement Part S2) 
+Surge amplifier (material-specific) 1.2 / 1.5 / 0.7 2022 crisis data 
+Crisis regime (entry, stay) and in-crisis 
+hazards (legacy, contagion) 0.175, 0.55; 0.85, 0.25 
+McKinsey Global 
+Institute (2020); 
+DeCarlo et al. (2022); 
+Part S2 
+Periods / Demand nodes / Suppliers / Rec. 
+locs 10 / 6 / 4 / 4 Study design 
+5.2. Baseline Decision Structures 
+In this subsection, we report first-stage decisions and objective values under three 
+benchmark paradigms: stochastic programming (SP) with the empirical reference, DRO 
+with a Wasserstein ball (DRO-W), and the hybrid Wasserstein-and-moment specification 
+(DRO-Hybrid). 
+Table 2. Baseline results across modeling paradigms. 
+Model V (kUSD) Neon Xenon Krypton Contracts Runtime (s) 
+Deterministic 
+(mean scenario) 13,429 35.00 0.13 0.00 24 9.0 
+SP 23,982 105.00 0.26 2.36 24 121.3 
+DRO-W (𝛒 =
+ 𝟎. 𝟎𝟖𝟖) 27,140 140.00 0.26 3.54 24 223.7 
+DRO-Hybrid (𝛒 =
+ 𝟎. 𝟎𝟖𝟖) 27,140 140.00 0.26 3.54 24 210.5 
+DRO-W (𝛒 =
+ 𝟎. 𝟗𝟖𝟓𝟗) 43,679 140.00 0.52 4.71 24 250.1 
+DRO-Hybrid (𝛒 =
+ 𝟎. 𝟗𝟖𝟓𝟗) 42,817 140.00 0.52 4.71 24 261.0 
+Three observations follow from Table 2. First, the deterministic model is misleading 
+rather than merely suboptimal: its mean-scenario optimum of 13,429 becomes 379,956 when 
+Journal Pre-proof
+33 
+ 
+the same first-stage decision is evaluated on the full scenario set, 28 times the in-sample 
+figure and an order of magnitude above any stochastic or robust plan, because it plans for an 
+average in which no source is ever out. Second, recycling is warranted for all three gases even 
+under full confidence in the empirical distribution: the stochastic program builds 105.00 
+kNm3, 0.26 kNm3, and 2.36 kNm3 of neon, xenon, and krypton capacities, respectively. 
+Therefore, the question that ambiguity answers is not whether to invest but how quickly to 
+build toward the capacity ceiling. Third, long-term contracts enter every solution at the same 
+scale, 24 of the 36 available material-supplier-type combinations (three materials, four 
+suppliers, three contract types), and are not displaced by recycling: the two instruments cover 
+different states. 
+The ordering runs SP below the two robust models, which coincide at the calibrated 
+radius; the 13.2% premium of the robust plans over the stochastic program is the price of 
+ambiguity protection at 𝜌 = 0.088 . Section 5.4 discusses when and why the moment 
+component starts to bind. 
+Neon dominates the recycling portfolio because it accounts for 450 of the 466.5 kNm3 the 
+network consumes in Year 1, which outweighs xenon’s fifteenfold higher unit price. Sections 
+5.4 and 5.6 examine how the build-out deepens as the radius grows. 
+Contracts and recycling play complementary roles rather than substituting for each other. 
+Contracts carry normal-market demand at premiums ranging from 15% to 36% over the pre-
+crisis baseline, and the portfolio signs the same 24 contracts at every ambiguity level; 
+recycling covers the disruption tail in which contracted delivery fails and spot capacity is 
+unavailable at any price. 
+The contract menu makes the mechanism explicit. As seen from Table 3, the priority-
+fulfilment fraction and priority premium vary uniformly across contract types. Increasing the 
+fraction from zero to 0.8 lowers the total cost from 267,948 kUSD to 18,377 kUSD, a factor of 
+14.6, and raises the number of contracts the buyer is willing to sign from 20 to 24, while 
+raising the premium fivefold at a fixed fraction changes cost by at most 8.2%. In a compound-
+tail environment, the clause that determines the value of a supply contract is therefore the 
+share of committed volume that survives a supplier outage, not the negotiated price premium. 
+A contract whose delivery is fully conditional on supplier availability is close to being 
+worthless as a hedge. The converse also holds: a protected share is only as good as the backup 
+Journal Pre-proof
+34 
+ 
+capacity behind it, and Section 5.9 shows that the factor of 14.6 collapses to 2.6 once that 
+capacity covers a quarter of the supplier’s deliverable volume. 
+Table 3. Contract value: priority-fulfilment fraction versus priority premium. 
+Priority 
+fraction Premium uplift Contracts signed Committed volume V (kUSD) 
+0 0.1 20 1,816 267,948 
+0 0.3 20 1,816 267,948 
+0 0.5 20 1,816 267,948 
+0.4 0.1 24 3,324 91,804 
+0.4 0.3 24 3,272 92,106 
+0.4 0.5 24 3,181 92,400 
+0.8 0.1 24 4,259 18,377 
+0.8 0.3 24 4,105 19,123 
+0.8 0.5 24 4,023 19,889 
+5.3. DRO and CVaR: Separate Risk Dimensions 
+Section 3 argued that distributional robustness and tail aversion operate on distinct and 
+complementary dimensions. This subsection tests that claim on five configurations: the 
+stochastic program alone, the stochastic program with an empirical CVaR constraint, the 
+Wasserstein-only robust model, the hybrid robust model, and the hybrid model with the 
+worst-case CVaR constraint of Section 4.2.4. Table 4 reports the investment portfolio, the 
+objective, and both the empirical and the worst-case CVaR of every configuration, so that the 
+two panels can be compared on a common scale. 
+Table 4. Separation of DRO and CVaR contributions. 
+Configuration V (kUSD) Risk budget K CVaR (empirical) CVaR (worst case) Ne / Xe / Kr Contracts 
+SP 23,982 n/a 67,627 185,892 105.00 / 0.26 / 2.36 24 
+SP + CVaR 24,206 57,483 46,539 147,662 114.07 / 0.26 / 2.36 24 
+DRO-W 27,140 n/a 11,817 51,429 140.00 / 0.26 / 3.54 24 
+DRO-Hybrid 27,140 n/a 11,817 51,429 140.00 / 0.26 / 3.54 24 
+DRO-Hybrid + 
+worst-case CVaR 27,186 48,857 10,969 47,841 140.00 / 0.26 / 4.71 24 
+The two layers price different risks: the empirical CVaR constraint moves the stochastic 
+program by expanding neon, whereas the worst-case CVaR constraint moves the robust 
+model by expanding krypton to its ceiling, which raises the objective by only 0.17% while 
+reducing the worst-case tail by a further 7.0%. The robust models also start from an empirical 
+Journal Pre-proof
+35 
+ 
+tail that is already far below the level achieved by the tail-constrained stochastic program, 
+which is why the additional constraint is inexpensive for them. 
+The robust panel’s risk budget is anchored on the hybrid model’s own worst-case tail, 
+because a budget anchored on the stochastic program would have left the constraint slack 
+and the experiment uninformative. Budgets at or below 0.90 times the unconstrained worst-
+case CVaR (K ≤ 46,286) are infeasible: at each of them the master problem is already 
+infeasible on the first accumulated tail weight vector, and because the master is a relaxation 
+of the full problem, no first-stage decision attains such a budget. The smallest attainable level 
+on the ladder reported in Supplement Table S14 is K = 47,572 (0.925 times), at which xenon 
+capacity also rises to 0.39 kNm3; Table 4 reports the 0.95 level, K = 48,857, whose decision 
+differs from the unconstrained one only in krypton. The empirical budget of the stochastic 
+program, by contrast, is satisfied with slack (46,539 against 57,483): the constraint forces a 
+change of activation pattern, additional neon capacity at 114.07 kNm3 whose fixed charge is 
+incurred regardless, after which the empirical tail sits well below the budget; the constraint 
+binds only once the budget is tightened to 0.65 of the unconstrained empirical tail 
+(Supplement Table S14). DRO acts on distribution selection, and CVaR on the within-
+distribution tail; each layer acting alone leaves the protection incomplete. 
+5.4. Ambiguity-set Sensitivity 
+The Wasserstein radius 𝜌 and the surge log-dispersion parameter 𝜗 are the two most 
+consequential instance-level inputs. This subsection examines the sensitivity of optimal 
+decisions and V to each. 
+Table 5. Build-out across the ambiguity radius at selected radii, DRO-Hybrid at 
+𝜗 = 1.0. (Complete grids, including the extended threshold sweep, appear in 
+Supplement Tables S1 and S2.) 
+𝝆 V (kUSD) Neon Xenon Krypton Contracts 
+0 23,982 105.00 0.26 2.36 24 
+0.0634 (low) 26,578 140.00 0.26 3.54 24 
+0.088 (moderate) 27,140 140.00 0.26 3.54 24 
+0.2465 30,443 140.00 0.26 4.71 24 
+0.7042 38,366 140.00 0.52 4.71 24 
+0.9859 (severe) 42,817 140.00 0.52 4.71 24 
+Table 5 traces the build-out across the radius grid. The worst-case objective and the 
+recycling capacity of each material are nondecreasing in the radius (Supplement Table S2), 
+an empirical pattern that Proposition 4.1 does not imply, and the contract portfolio is 
+Journal Pre-proof
+36 
+ 
+unchanged throughout, as one would expect if contracts hedge the central mass of the 
+distribution and recycling hedges its tail. Section 5.6 reads this pattern as a policy. 
+The decision structure is robust to the tail calibration: across the three surge-dispersion 
+settings, the objective moves by at most 0.20% and the first-stage decision is identical 
+(Supplement Table S8); the three settings are separately generated samples, each with its 
+own metric normalization, so the objective need not be monotone in the dispersion. The 
+portfolio therefore need not be re-optimized when the tail calibration is revised; estimation 
+effort is better spent on the ambiguity radius. 
+What the moment component contributes: The moment constraints are inactive at 
+the calibrated moderate radius 𝜌 = 0.088, where the Wasserstein ball alone excludes the 
+relevant implausible reweightings, and become increasingly important as ambiguity 
+expands. Their role is to cap the disruption rate, joined at the severe radii by the bound on 
+mean recycling efficiency; the disruption-price cross-moment bound, imposed as a safeguard 
+on the co-movement, never binds, because the Wasserstein ball already excludes 
+reweightings that would break the observed association. Under a Wasserstein-only set, the 
+adversary buys tail severity by moving the mass onto high-outage scenarios, and the moment 
+bound caps that channel exactly. The hybrid construction therefore matters more at higher 
+radii, toward the severe calibrated region and in the stress tests beyond it. 
+Table 6. Contribution of the moment component over a Wasserstein-only set at 
+selected radii. (The complete grid is presented in Supplement Table S3.) 
+𝝆 V (DRO-W) V (DRO-Hybrid) Reduction (%) Active moment bounds 
+0.088 27,140 27,140 0.00 none 
+0.2465 30,452 30,443 0.03 disruption rate 
+0.3521 32,517 32,406 0.34 disruption rate 
+0.7042 38,951 38,366 1.50 disruption rate, mean efficiency 
+0.9859 43,679 42,817 1.97 disruption rate, mean efficiency 
+2.1127 60,170 58,290 3.12 disruption rate, mean efficiency 
+Re-certifying the Wasserstein-only decision under the hybrid set reproduces the entire 
+reduction at every radius (Supplement Table S3): the moment bounds tighten the certificate 
+of essentially the same decision, and the part of the reduction attributable to a changed 
+decision is at most 0.02%. Dependence structure: Regenerating the scenario set under 
+independent, calibrated, and comonotone disruption-price coupling, holding the marginal law 
+of the surge path fixed so that the comparison isolates dependence, moves the objective from 
+27,104 through 27,140 to 27,177, rising with the strength of the coupling as expected, and 
+leaves the first-stage decision unchanged across the three dependence specifications 
+Journal Pre-proof
+37 
+ 
+(Supplement Table S10). The worst-case distribution recovered from the dual tilts toward the 
+joint tail, raising the disruption rate across the four sourcing channels from 0.1397 to 0.1438 
+and the disruption-price cross-moment from 13.03 to 13.10. Once the ambiguity set is 
+calibrated, the recommendation is insensitive to the analyst-specified dependence structure 
+in the tested instance. 
+Two further checks bound the influence of the modeling choices. Enriching the reference 
+support with 60 synthetic tail scenarios while keeping the reference distribution on the 
+original 300 atoms, so that the enriched ambiguity set contains the original one and the 
+worst-case value cannot decrease, leaves the objective unchanged at 27,140 and the first-
+stage decision unchanged: at the calibrated radius the worst-case distribution places no mass 
+on the synthetic atoms, so the adversary does not need configurations outside the reference 
+support to reach the certificate. The same holds at the radii 0.2465, 0.7042, and 0.9859, where 
+the moment bounds are active (Supplement Table S17): with the metric, the moment bounds, 
+and the reference fixed, the objective and the first-stage decision are unchanged at every 
+radius, the certificate of the original decision under the enriched set equals its certificate 
+under the original set, and the worst case places no mass on any synthetic atom. The 
+synthetic atoms carry higher spot prices than the record (their mean normalized price is 24.0 
+against 16.5) but fewer outage periods, and the worst case is built from outages, which the 
+shortage penalty makes far costlier than any surge. This is evidence that the adversary does 
+not need these particular configurations at any radius we use; it is not evidence that the 
+reference support is adequate for every purpose. Configurations with longer or more 
+simultaneous outages than the record contains are excluded by construction, and the 
+fractional-outage results below and in Section 5.8 show that the recommendation is sensitive 
+to outage severity, so the support restriction should be read as a modeling choice that bounds, 
+rather than removes, the influence of the scenario generator. Generalizing outages to 
+fractional capacity losses, so that a realized outage removes only part of a supplier’s capacity, 
+lowers the objective to 13,254 and the recycling portfolio to 28.61 kNm3 of neon alone, 
+indicating that outage severity, rather than frequency, drives the depth of the hedge. The 
+full-outage calibration of the base case, in which both Ukrainian purifiers stopped entirely 
+as in 2022, and the fractional variant therefore bracket the recycling recommendation: the 
+pace-of-build findings of Section 5.6 are stated for full outages, and under partial outages the 
+case for xenon and krypton recycling disappears while the neon build-out shrinks to about a 
+fifth of its full-outage level. 
+Journal Pre-proof
+38 
+ 
+5.5. Monotonicity Verification 
+Proposition 4.1 states that the worst-case second-stage cost is nonincreasing in material-
+specific recycling capacity. This subsection verifies the property numerically and checks the 
+cost-dominance condition of Remark 4.1 under which the screening rule of Corollary 4.1 has 
+bite. 
+Building full-capacity recycling at period zero strictly reduces the worst-case second-stage 
+cost for every material, with marginal worst-case saving per unit of first-stage cost of 65.6 for 
+neon, 27.3 for krypton, and 9.5 for xenon, and all ten random ordered pairs satisfy the 
+monotonicity relation (Supplement Table S9). The sufficient condition of Remark 4.1 holds 
+on every reference scenario for xenon and krypton (the margin between the cheapest spot 
+delivery and the most expensive recycled delivery is 9.36 and 0.04 kUSD per kNm3, 
+respectively) and for neon on all but its cheapest realizations (the margin is 0.05 below zero 
+at the minimum and positive above the first percentile of spot prices); the screening rule of 
+Corollary 4.1 is valid regardless and empirically effective for all three materials (Section 5.7), 
+and the ordering of the three ratios governs the capital-rationing experiment of Section 5.6. 
+5.6. Threshold Policies 
+The material-specific monotonicity of Section 5.5 and the 𝜌-sensitivity pattern of Section 
+5.4 suggest that optimal investment behaves in a threshold fashion with respect to the 
+ambiguity level. This subsection extracts the thresholds. 
+The radius sweep of Table 5 and the complete threshold sweep of Supplement Table S2 
+reveal a pace-of-build rather than an entry-threshold policy; the ceilings toward which each 
+stream is built are the first-period installation limits of Section 3.5.7 (35 kNm3 of neon per 
+site per period across four sites, hence 140 kNm3) rather than the feedstock bounds of Section 
+3.5.6; capacity beyond this amount can only be installed in later periods and becomes 
+available later, which the base case never finds worthwhile, whereas the backup-limited 
+cases of Section 5.9 do. All three materials are already positive at 𝜌 = 0, so confidence in the 
+empirical record alone justifies building every stream at partial scale. Low ambiguity 
+completes neon at 𝜌 = 0.0634; further ambiguity expands krypton, which reaches its ceiling 
+at 𝜌 = 0.1232; and only near-severe ambiguity completes the xenon build-out at 𝜌 = 0.7042, 
+the grid point with 98.5% bootstrap coverage. The order in which the three streams saturate 
+tracks the marginal ratios reported in Section 5.5 rather than the unit prices; therefore, an 
+Journal Pre-proof
+39 
+ 
+organization unsure of its own tail data loses little by committing to neon immediately and 
+staging krypton and xenon. 
+Budget-constrained priority ordering. Tightening the shared investment budget (3.22a) 
+from the unconstrained outlay 𝐶∗ = 17,022 downward reveals the crowding-out order 
+(Supplement Table S4): xenon is cut first, and is gone by 0.7 𝐶∗; krypton next, and is gone at 
+0.55 𝐶∗; neon survives up to a tenth of the outlay. The ordering follows the marginal worst-
+case saving per unit of committed capital listed in Supplement Table S9 and inverts the 
+intuition that the most expensive gas deserves protection first. At 0.25 𝐶∗ the model 
+concentrates capacity on fewer fully used sites because of the fixed activation charge, so the 
+order is a tendency rather than a strict monotonicity. Rationing is expensive: at a tenth of 
+the unconstrained budget, the objective rises from 27,140 to 120,805. 
+Capital-cost sensitivity. Because the capital cost of recycling capacity is a declared 
+assumption (Section 5.1.2), Table 7 reports how the solution moves as it is scaled, holding 
+everything else fixed. Within the ±50% band neon is unaffected and stays at its ceiling of 140 
+kNm3, whereas the two smaller streams do respond: at 1.5 times the assumed cost xenon 
+capacity halves, from 0.26 to 0.13 kNm3, and krypton falls by a third, from 3.54 to 2.36 kNm3, 
+while at half the assumed cost krypton rises to its ceiling of 4.71 kNm3. Recycling leaves the 
+portfolio only between 25 and 30 times the assumed cost. The qualitative conclusion that 
+recycling belongs in the portfolio therefore survives an order-of-magnitude error in the 
+assumption, but the recommended xenon and krypton volumes do not, and they should be 
+read as conditional on the capital-cost assumption. The full grid with the break-even 
+extension is presented in Supplement Table S5. 
+Table 7. Sensitivity to the assumed capital cost of recycling capacity at selected multipliers. 
+(A complete grid with the break-even extension is presented in Supplement Table S5.) Neon 
+is unaffected within the ±50% band; xenon and krypton respond within it; recycling leaves 
+the portfolio between 25 and 30 times the assumed cost. 
+Capex (x 
+assumed) 
+Neon 
+(kUSD/kNm3/yr) V (kUSD) V / V at baseline Neon / Xenon / Krypton built 
+0.5 50 19,781 0.729 140.00 / 0.26 / 4.71 
+1 100 27,140 1.000 140.00 / 0.26 / 3.54 
+1.5 150 34,424 1.268 140.00 / 0.13 / 2.36 
+10 1,000 105,615 3.891 56.70 / 0.00 / 0.00 
+25 2,500 149,531 5.510 10.98 / 0.00 / 0.00 
+30 3,000 152,228 5.609 0.00 / 0.00 / 0.00 
+5.7. Algorithm Performance 
+Journal Pre-proof
+40 
+ 
+In this subsection, the runtime and iteration performances of Algorithm 4.1 are 
+analyzed on an eight-core workstation using Gurobi 13.0, with the termination tolerance of 
+0.1% and the master MIP gap of 0.01% used for every table in this section. 
+Table 8. Four-way ablation of the computational workflow at the largest sample 
+size (𝑁 = 600), 𝜌 = 0.088. (The four-way ablation of the computational workflow 
+for three sizes having the same pattern is presented in Supplement Table S6). The 
+screening phase does not depend on the start strategy and is measured once per 
+pruning setting; recourse LPs count the CCG and screening phases together, and 
+the warm-start CCG time includes the risk-neutral solve that produces its 
+starting point. 
+Configuration V (kUSD) CCG iter. Master nodes Cand. evals (of 27) Recourse LPs CCG (s) Screening (s) Total (s) 
+Standard CCG 26,877 3 193 27 18,000 1,389.0 514.2 1,903.2 
+Warm start 
+only 26,877 2 69 27 18,000 1,072.3 514.2 1,586.5 
+Pruning only 26,877 3 193 4 4,200 1,389.0 78.3 1,467.3 
+Complete 
+algorithm 26,877 2 69 4 4,200 1,072.3 78.3 1,150.5 
+Table 8 and Supplement Table S6 report the four-way ablation on the workload of solving 
+the model and screening the 27-candidate policy grid of Section 5.6, which are the two phases 
+affected by the two enhancements. The warm start reduces the CCG time by 14%, 10%, and 
+23% at N = 100, 300, and 600, including the risk-neutral solve that produces its starting 
+point, and lowers the master branch-and-bound node count from 22, 21, and 193 to 12, 1, and 
+69. Monotonicity screening provides the larger gain: it eliminates 23 of 27 candidate 
+evaluations and cuts screening time by a factor of about 6.5 at every size. Together, the two 
+devices cut the combined workload of solving the model and screening the policy grid by 40% 
+to 55%. 
+Exact re-evaluation under a common worst-case oracle, rather than a comparison of 
+objectives truncated by the termination tolerance, confirms that the two starts reach the 
+same decision at every size. Proposition 4.2 guarantees that the warm start cannot exclude 
+an optimal solution. 
+Across every run reported in this section, the lower bound never exceeded the upper bound 
+at any iteration, and upper bounds were recorded only at iterates certified robust-CVaR-
+feasible through the exact separation procedure derived in Section 4.2.4, which ensures the 
+validity of the bounds established in Section 4.4. 
+Journal Pre-proof
+41 
+ 
+A capacity-tightness sweep, scaling Cap𝑖𝑘𝑡 from 0.85 to 8 times its calibrated level, shows 
+that the objective responds to supplier capacity as a physically meaningful parameter should, 
+moving from 41,403 to 16,092 kUSD and saturating beyond a factor of four, that the master 
+branch-and-bound node count stays below 50 across the whole range (38, 1, 41, 37, and 31 
+nodes at 0.85, 1, 1.5, 4, and 8 times the calibrated level), and that separation is never the 
+bottleneck. 
+5.8. Out-of-Sample Evaluation 
+The first-stage decisions from all five models are fixed and are evaluated on 2,000 
+scenarios with common random numbers under six mechanisms: fresh draws from the 
+calibrated generator (correct specification), resampling of the 300 reference scenarios, a 
+crisis-entry rate inflated by 50% with in-crisis hazards inflated by 20%, a surge log-dispersion 
+raised from 1.0 to 1.5, disruption-price dependence shifted to comonotone, and fractional 
+outages with capacity losses drawn from U[0.3, 1]. Table 9 reports the mean total cost, 95% 
+CVaR, worst realized cost, mean total shortage per simulated scenario, and service level for 
+the fresh-draw and crisis-intensification mechanisms; the remaining four mechanisms are 
+presented in Supplement Table S7. Under fresh draws from the calibrated generator, the 
+fully robust plan gives up 15.6% in expected cost in exchange for a 29% reduction in the 95% 
+CVaR and a 72% reduction in the worst realized cost. Paired percentile-bootstrap intervals 
+over the 2,000 common scenarios (Supplement Table S16) place the premium at 13.2% to 
+17.6%, the CVaR reduction at 15.1% to 40.2%, and the worst-cost reduction at 59.3% to 80.1%, 
+so all three differences are distinguishable from zero. Once the crisis-entry rate is 50% higher 
+than calibrated the robust plan has the lower sample mean (26,014 against 27,223), but the 
+interval for the difference, a reduction of 4.4% with limits of 9.8% below and 1.1% above, 
+includes zero, so the claim supported by the data is that the expected-cost premium 
+disappears, not that it reverses; the CVaR reduction of 67% (interval 59.9% to 71.9%) is 
+unambiguous. The ranking is stable across the five full-outage mechanisms and widens 
+under crisis intensification. Under the fractional-outage mechanism it reverses, the robust 
+plans costing 19% more on average with a higher tail, because they hedge full outages that 
+do not occur (Supplement Table S7); this is the other end of the bracket discussed in Section 
+5.4. Mean unserved demand falls from 0.15 to 0.02 kNm3 under fresh draws; the 5,000 kUSD 
+shortage penalty is what turns these small volumes into the cost-tail differences reported in 
+Journal Pre-proof
+42 
+ 
+the other columns. Expected-cost-optimal and tail-robust decisions are different decisions, 
+and comparing model-specific objective values would obscure the difference. 
+The DRO-W and DRO-Hybrid rows are the same for a given sample because the two 
+models select the same first-stage decision at the calibrated radius (Table 2); therefore, the 
+incremental contribution of the moment bounds is identified by Table 6 and not by Table 2. 
+Coverage at the optimized decisions. Section 4.5 calibrates the radius on the realized cost 
+of the risk-neutral decision. To check whether the certificate also covers the decisions the 
+model recommends, each of the three optimized plans (the stochastic program, DRO-Hybrid 
+at the moderate radius, and DRO-Hybrid at the severe radius) was evaluated on 30 
+independent samples of 300 scenarios drawn from the generator with unused seeds, and its 
+certificate on the reference sample was compared with the realized mean on each 
+(Supplement Table S15). In the 30 validation samples considered here, every certificate at a 
+calibrated radius exceeds the corresponding realized mean; at a radius of zero, where the 
+certificate is the in-sample mean, coverage is 87%, 80%, and 70% for the three plans, which 
+is the in-sample optimism the radius is meant to absorb. This is empirical evidence of 
+certificate coverage under the assumed scenario generator, and it does not establish a 
+distribution-free coverage guarantee for optimized plans. The certificate of the moderate-
+radius plan exceeds its realized mean by 9% (27,140 against 24,904), and the severe-radius 
+certificate exceeds its realized mean by a factor of 1.7, which is the price of the 99% coverage 
+target. These checks are conditional on the generator, as is the calibration itself. 
+Nonanticipative operations. The evaluations above, like the model, let the recourse 
+program see the whole realized path within a scenario. To measure what an operator who 
+observes one period at a time can achieve with the same first-stage plans, every decision was 
+re-evaluated on 1,000 fresh scenarios under a rolling-horizon policy: at the start of each 
+period the realized prices, outages, and efficiencies to date are known, the remaining periods 
+are replaced by a forecast, the recourse program is solved over the remaining horizon, only 
+the current period’s purchases, recycling throughput, and inventories are implemented, and 
+the horizon rolls forward. Two forecasts are used: the unconditional per-period mean of the 
+reference sample, and a regime-aware forecast that conditions on whether any source is 
+currently out. Table 10 reports the results next to the anticipative evaluation on the same 
+scenarios; the crisis-intensified set is in Supplement Table S18. 
+ 
+Journal Pre-proof
+43 
+ 
+Table 10. Out-of-sample cost under anticipative and rolling-horizon operations 
+(1,000 fresh scenarios; kUSD). 
+Model Operations Mean CVaR 95% Worst Shortage (kNm3) Mean vs. SP 
+SP anticipative 21,613 41,153 266,470 0.16 
+SP rolling, mean forecast 32,800 224,700 676,377 2.75 
+SP rolling, regime- aware 32,832 225,538 701,906 2.71 
+SP+CVaR anticipative 22,590 36,305 206,122 0.10 +4.5% 
+SP+CVaR rolling, mean forecast 31,992 193,805 612,569 2.26 −2.5% 
+SP+CVaR rolling, regime- aware 32,206 195,641 622,499 2.26 −1.9% 
+DRO-Hybrid anticipative 24,696 29,549 79,207 0.02 +14.3% 
+DRO-Hybrid rolling, mean forecast 30,218 116,110 590,131 1.19 −7.9% 
+DRO-Hybrid rolling, regime- aware 29,970 109,593 412,577 1.10 −8.7% 
+DRO-
+Hybrid+CVaR anticipative 24,984 29,333 75,270 0.02 +15.6% 
+DRO-
+Hybrid+CVaR 
+rolling, mean 
+forecast 30,396 114,976 588,204 1.16 −7.3% 
+DRO-
+Hybrid+CVaR 
+rolling, regime-
+aware 30,133 108,207 405,857 1.07 −8.2% 
+Two findings follow. First, the planning-level recourse overstates what operations achieve 
+for every plan, and the overstatement is largest for the plans that rely on timing. Under the 
+regime-aware policy the mean cost of the stochastic program rises by 52% and its 95% CVaR 
+by a factor of 5.5, because the inventory it carries into an outage has to be bought before the 
+outage is known; the robust plan’s mean rises by 21% and its CVaR by a factor of 3.7, because 
+recycling capacity, once built, needs no foresight to be used. Mean unserved demand under 
+rolling operations is 2.7 kNm3 for the stochastic program and 1.1 kNm3 for the robust plan, 
+against 0.16 and 0.02 under anticipative recourse. The worst-case certificates of Section 5.2 
+and the figures of Table 9 are therefore statements about the two-stage planning problem, 
+and the implementable cost of any plan is higher than they indicate. Second, the ranking of 
+the plans survives and strengthens once anticipation is removed: under both rolling policies 
+the robust plan is about 8% cheaper on average than the stochastic program and its CVaR is 
+48% to 51% lower, against a 14% premium and a 28% reduction under anticipative recourse. 
+The results suggest that the value of recycling capacity does not rest on perfect foresight, 
+whereas the value of inventory and spot-purchase timing is sensitive to what the operator 
+knows at the time. The rolling-horizon policies are heuristic implementations rather than 
+optimal nonanticipative policies, so the differences between their costs and the anticipative 
+Journal Pre-proof
+44 
+ 
+benchmark should not be read as the nonanticipativity gap itself; the optimal nonanticipative 
+cost lies at or below the rolling columns, and where it lies between them and the anticipative 
+column is not determined here. A multistage formulation, or an operating policy designed for 
+sequential information revelation, would be needed to establish the achievable performance. 
+Table 9. Out-of-sample performance under correct specification (fresh draws 
+from the calibrated generator) and crisis intensification (2,000 scenarios per 
+mechanism, common random numbers; costs in kUSD). (The resampling, 
+amplified-dispersion, comonotone, and fractional-outage mechanisms are 
+presented in Supplement Table S7.) 
+Model Mechanism Mean CVaR 95% Worst 
+Mean 
+shortage 
+(kNm3) 
+Service 
+level 
+SP fresh draws 21,612 41,169 266,470 0.15 1.0000 
+SP crisis x1.5 27,223 142,740 806,142 1.28 0.9997 
+SP+CVaR fresh draws 22,576 36,015 206,122 0.09 1.0000 
+SP+CVaR crisis x1.5 26,736 110,822 715,295 0.91 0.9998 
+DRO-W fresh draws 24,690 29,485 79,207 0.02 1.0000 
+DRO-W crisis x1.5 25,851 49,291 442,309 0.19 1.0000 
+DRO-Hybrid fresh draws 24,690 29,485 79,207 0.02 1.0000 
+DRO-Hybrid crisis x1.5 25,851 49,291 442,309 0.19 1.0000 
+DRO-
+Hybrid+CVaR fresh draws 24,976 29,228 75,270 0.02 1.0000 
+DRO-
+Hybrid+CVaR crisis x1.5 26,014 47,445 433,150 0.16 1.0000 
+5.9. Backup Capacity and Reliability behind the Priority Clause 
+The priority-fulfillment clause of Section 3.5.5 delivers the protected share of a committed 
+volume whatever the supplier’s outage, with no limit on the backup capacity that makes the 
+delivery possible and no failure of that backup. Both features are relaxed here. Let θ denote 
+the share of a supplier’s deliverable capacity that its backup arrangements (reserved stock, 
+priority allocation, alternative sourcing) can cover, and let a backup-failure indicator, carried 
+by the scenario, mark the periods in which the backup is itself unavailable; failures are drawn 
+only inside the latent crisis regime with probability ξ per supplier and period, so they are 
+positively correlated with the main outages. Protected deliveries under disruption are then 
+bounded by both the contractual protected volume and the surviving backup capacity, the 
+contract-delivery equation (3.20) is adjusted accordingly, and compensation is credited on all 
+committed volume that is not delivered. The adjustment adds one nonnegative recourse 
+variable per contract and period. It preserves the linear-programming structure of the 
+recourse problem and the finite empirical-support representation of the ambiguity set, so the 
+Journal Pre-proof
+45 
+ 
+finite transportation reformulation of Theorem 4.1, the worst-case CVaR counterpart, and 
+the column-and-constraint generation framework remain applicable to the extended model. 
+The material-level monotonicity and screening results of Section 4.2.3 continue to rest on the 
+feasibility-nesting and separability conditions stated there; the extension changes only the 
+contract block and leaves the recycling-capacity constraint untouched, so those conditions are 
+not affected by it. The ground metric and the moment features are unchanged, so the 
+calibrated radius is comparable across cases. The stochastic program and DRO-Hybrid were 
+re-solved at the tight tolerance for θ in {0.50, 0.25, 0.10} with ξ = 0 and for θ = 0.25 with ξ in 
+{0.25, 0.50}, and every plan was evaluated on 1,000 fresh scenarios with the same backup 
+mechanism applied to the fresh regimes. Table 11 reports the DRO-Hybrid plans and, for 
+each case, the out-of-sample performance of the base-case plan that was optimized without 
+the limit. 
+Table 11. Backup capacity and reliability behind the priority clause (1,000 fresh 
+scenarios; kUSD). 
+Case Plan Ne / Xe / Kr built #ctr Volume Mean CVaR 95% Short. 
+base (no 
+limit) re-opt. 140.00 / 0.26 / 3.54 24 3,757 24,696 29,549 0.02 
+θ = 0.50 re-opt. 140.00 / 0.26 / 3.54 24 3,832 24,668 29,126 0.02 
+θ = 0.50 base plan 140.00 / 0.26 / 3.54 24 3,757 24,669 29,546 0.02 
+θ = 0.25 re-opt. 245.00 / 0.52 / 5.89 21 2,664 58,123 384,190 4.45 
+θ = 0.25 base plan 140.00 / 0.26 / 3.54 24 3,757 78,601 769,716 11.32 
+θ = 0.10 re-opt. 342.06 / 0.78 / 9.43 19 1,972 113,534 802,801 13.51 
+θ = 0.10 base plan 140.00 / 0.26 / 3.54 24 3,757 205,863 1,851,968 39.10 
+θ = 0.25, ξ = 
+0.25 re-opt. 280.00 / 0.52 / 7.07 21 2,409 81,782 673,056 8.46 
+θ = 0.25, ξ = 
+0.25 base plan 140.00 / 0.26 / 3.54 24 3,757 125,822 1,289,229 21.51 
+θ = 0.25, ξ = 
+0.50 re-opt. 280.00 / 0.65 / 7.07 21 2,477 108,043 864,568 13.85 
+θ = 0.25, ξ = 
+0.50 base plan 140.00 / 0.26 / 3.54 24 3,757 183,903 1,747,573 34.22 
+The backup limit changes the plan in a threshold fashion. At θ = 0.50 the protected volume 
+of the base-case portfolio fits within the backup, and nothing moves. At θ = 0.25 the limit 
+binds on every protected contract: the portfolio drops from 24 to 21 contracts and the 
+committed volume falls by 29%, while neon capacity rises from 140 to 245 kNm3, with 105 
+kNm3 added in the second period beyond the first-period installation limit, xenon doubles to 
+0.52 kNm3, and krypton rises to 5.89 kNm3. The objective rises from 27,140 to 105,331 
+because contracts can no longer carry the outage states they carried before and recycling, 
+which is capped by installation limits and by the recovery chain, can replace only part of that 
+Journal Pre-proof
+46 
+ 
+volume; out of sample, mean unserved demand rises from 0.02 to 4.45 kNm3. Tightening the 
+backup further to a tenth of capacity or letting it fail inside crises with probability 0.25 or 
+0.50 continues the same movement: fewer and smaller contracts, 280 to 342 kNm3 of neon 
+built over two or three periods, and tails that grow with the unreliability of the clause. Two 
+further observations matter for the managerial reading. At θ = 0.25 and θ = 0.10 the 
+stochastic program and DRO-Hybrid select the same plan, and under backup failure they 
+differ by one contract or by the krypton volume only, so once the clause is known to be 
+physically limited, the record alone justifies the heavier build-out and ambiguity adds little 
+to it. And the base-case plan, evaluated under a backup it did not know to be limited, performs 
+far worse than the re-optimized plan in every case: at θ = 0.25 its mean cost is 78,601 against 
+58,123 and its unserved demand 11.3 against 4.5 kNm3. The contract-reliability sweep of 
+Table 3 repeated at θ = 0.25 (Supplement Table S19) shows the same thing from the contract 
+side: raising the priority fraction from 0.4 to 0.8 no longer changes the plan, because the 
+backup rather than the clause is binding, and the factor of 14.6 between a fully conditional 
+and a 0.8-protected menu falls to 2.6. The value of a reliability clause is therefore bounded 
+by the backup capacity behind it, and a procurement organization should verify that capacity, 
+or size its recycling build-out for the case in which the clause is not honored, rather than 
+treat the clause as a substitute for physical protection. 
+5.10. Decision Rules Supported by the Study 
+Table 12 collects the procurement and recycling decision rules that the experiments 
+support, organized by the risk condition under which each applies. The rules are stated for 
+the calibrated instance and should be read with its two limits in mind: recycled output is 
+bounded by the first-period installation limits of Section 3.5.7 and by the recovery chain of 
+Section 3.5.6, which can return at most 0.73 of the neon, 0.80 of the xenon, and 0.70 of the 
+krypton consumed; and the results are stated for full supplier outages and for the planning-
+level recourse, with Sections 5.4 and 5.8 reporting how they change under partial outages 
+and under nonanticipative operations. 
+ 
+Journal Pre-proof
+47 
+ 
+Table 12. Decision rules by risk condition. 
+Risk condition Long-term contracts In-house recycling Rule 
+Full confidence in 
+the record (ρ = 0) 
+24 of 36 contracts; carry 
+normal-market demand at 
+a 15% to 36% premium 
+Every stream at partial 
+scale (105 / 0.26 / 2.36 
+kNm3) 
+Build all three streams; 
+the record alone 
+justifies entry 
+Low to moderate 
+ambiguity (ρ ≤ 
+0.088) 
+Unchanged 
+Neon to its first-period 
+limit of 140 kNm3; krypton 
+to 3.54 
+Complete neon first; 
+stage krypton 
+Severe ambiguity (ρ 
+up to 0.9859) Unchanged 
+Krypton to 4.71 at ρ = 
+0.1232; xenon to 0.52 at ρ = 
+0.7042 
+Ambiguity sets the pace 
+and order of the build-
+out, not whether to 
+build 
+Binding tail budget 
+(worst-case CVaR) Unchanged Krypton to 4.71 before xenon 
+Spend the tail budget 
+on the stream with the 
+largest worst-case 
+saving per unit of 
+capital 
+Capital rationing 
+Unchanged until the 
+budget is a tenth of the 
+outlay 
+Cut xenon first (gone by 
+0.7 C*), then krypton (0.55 
+C*); neon last 
+Rank by worst-case 
+saving per unit of 
+committed capital (65.6 
+/ 27.3 / 9.5), not by unit 
+price 
+Contract reliability 
+clause with 
+adequate backup (θ 
+≥ 0.50) 
+Protected share 0 to 0.8 
+cuts cost by a factor of 
+14.6; premium matters 
+little 
+Shrinks as the protected 
+share rises 
+Negotiate the protected 
+share, not the price 
+premium 
+Backup behind the 
+clause limited (θ ≤ 
+0.25) or unreliable 
+Fewer and smaller 
+contracts (21 of 36; 
+committed volume down 
+29%) 
+Neon 245 to 342 kNm3 
+built over two to three 
+periods; xenon and krypton 
+up 
+Verify the backup; 
+otherwise size recycling 
+for the case in which 
+the clause is not 
+honored 
+Partial rather than 
+full outages Unchanged 
+Neon only, about a fifth of 
+the full-outage level (28.6 
+kNm3) 
+Outage severity, not 
+frequency, sets the 
+depth of the hedge 
+Nonanticipative 
+operations Unchanged Unchanged; needs no foresight to be used 
+Prefer capacity over 
+inventory timing; the 
+robust plan is cheaper 
+on average once 
+anticipation is removed 
+Physical limit of 
+recycling 
+Needed for the volume 
+recycling cannot reach 
+At most 0.73 / 0.80 / 0.70 of 
+consumption recoverable, 
+and 140 kNm3 of neon per 
+period installable 
+Recycling alone cannot 
+cover a full legacy-
+channel outage; pair it 
+with protected contracts 
+Two threads run through the table. Distributional ambiguity governs how fast and in 
+what order recycling capacity is built, and under capital rationing it governs which stream is 
+cut first; it does not govern whether to build, which the record settles, and it does not change 
+the contract portfolio, which hedges the central mass of the distribution rather than its tail. 
+The physical constraints on recycled supply, the installation limits and the recovery chain, 
+are what keep long-term contracts in the portfolio at every ambiguity level: recycling can 
+return at most about three quarters of what is consumed and only 140 kNm3 of neon can be 
+installed in a period, so a full outage of a channel that supplied half of the neon cannot be 
+Journal Pre-proof
+48 
+ 
+absorbed by recycling alone, and the protected share of the contract portfolio covers the 
+remainder. When that protected share is itself unreliable, the plan tilts toward recycling and 
+accepts the higher cost and the residual shortage that the physical limits impose. 
+6. Conclusion 
+This study developed a two-stage distributionally robust optimization model for 
+procurement and recycling under compound tail risks, instantiated on the semiconductor 
+specialty-gas supply chain. The paper makes three contributions: an exact finite linear-
+programming counterpart of the worst-case problem under the hybrid Wasserstein-moment 
+ambiguity set on the empirical support (Theorem 4.1), together with the exact integration of 
+a worst-case CVaR constraint into the same column-and-constraint generation scheme; a 
+monotonicity-based screening rule for candidate decisions (Proposition 4.1 and Corollary 
+4.1); and pace-of-build managerial policies linking the ambiguity level to portfolio decisions. 
+On the instance studied, the moment component of the ambiguity set tightens the worst-
+case certificate at severe ambiguity without altering the recommendation. 
+Three managerial implications follow. First, ambiguity primarily governs the pace and 
+priority of resilience investment rather than whether to invest, and under capital rationing 
+the priority ranking is worst-case saving per unit of committed capital, rather than unit price. 
+Second, long-term contracts and in-house recycling serve complementary hedging roles. 
+Contracts carry normal-market demand, whereas recycling absorbs the disruption tail, and 
+a negotiating organization should spend its bargaining capital on the share of committed 
+volume that survives an outage rather than on the headline price concession, while verifying 
+the backup capacity behind that share: once the backup covers a quarter of the supplier’s 
+capacity or fails together with the main outage, the clause loses most of its value and the 
+plan shifts toward a heavier, slower recycling build-out (Section 5.9). Third, distributional 
+robustness and tail aversion are complementary layers that act on different instruments; out 
+of sample (Section 5.8), the tail protection of the robust specification costs about 16% in 
+expected cost under the calibrated generator, costs nothing distinguishable from zero once 
+the crisis frequency is understated, and provides more protection than is needed if outages 
+turn out to be partial rather than complete. Under a rolling-horizon operating policy that 
+observes one period at a time, the premium turns into a saving of about 8% and the tail 
+reduction widens, because the value of recycling capacity does not depend on foresight 
+whereas the value of inventory and spot timing does. 
+Journal Pre-proof
+49 
+ 
+Six limitations bound our conclusions. First, the instance dimensions reflect a single 
+industry at moderate scale. Second, parameter calibration draws on public sources whose 
+accuracy during tail events is uncertain, and the coverage statements of Sections 4.5 and 
+5.8 are conditional on the calibrated generator. Third, supplier disruption probabilities and 
+spot-surge multipliers are treated as exogenous. Fourth, the hybrid ambiguity set is 
+specified at the aggregate distributional level and on the empirical support. Fifth, the 
+recycling recommendation is stated for full supplier outages; under partial outages it 
+contracts to neon alone (Section 5.4). Sixth, the recourse is a planning-level anticipative 
+program; the implementable cost of every plan is higher than its two-stage value, and 
+although the ranking of the plans strengthens under the rolling-horizon policies of Section 
+5.8, a multistage or policy-based formulation would be needed to optimize the operating 
+rule itself. 
+Five directions for future research follow. A multistage extension in which the operating 
+policy is optimized under nonanticipativity, for instance through linear decision rules over 
+the empirical support, would close the gap between the planning-level recourse and the 
+rolling-horizon costs of Section 5.8. Incorporating strategic supplier or competitor responses 
+through a game-theoretic extension of DRO would address the exogeneity limitation. 
+Extending the monotonicity property to multi-material substitution structures would 
+broaden problem-driven pruning. Applying the framework to other critical materials (rare 
+earths, lithium, cobalt, photoresists) would test the generalizability of the threshold-policy 
+insight. Further directions include shared multi-material processing lines, which would 
+break the separability underlying the pruning rule and require new algorithmic ideas, and 
+richer price-indexed contract menus. Extending the ambiguity set from the reference 
+support to a continuous support, which reintroduces semi-infinite constraints or requires a 
+finite discretization with a controlled error, is the fourth direction and the one that removes 
+the support restriction of Section 3.3.2. 
+ 
+Journal Pre-proof
+50 
+ 
+References 
+Ahmed, S. (2006). Convexity and decomposition of mean-risk stochastic programs. 
+Mathematical Programming, 106(3), 433-446. https://doi.org/10.1007/s10107-005-0638-
+8 
+Alikhani, R., Eskandarpour, M., & Jahani, H. (2023). Collaborative distribution network 
+design with surging demand and facility disruptions. International Journal of 
+Production Economics, 262, 108912. https://doi.org/10.1016/j.ijpe.2023.108912 
+Alikhani, R., Ranjbar, A., Torabi, S. A., & Zobel, C. W. (2025). Performance evaluation of 
+concurrent supply chain resilience strategies. International Journal of Production 
+Economics, 279, 109446. https://doi.org/10.1016/j.ijpe.2024.109446 
+Alper, A. (2022, March 11). Exclusive: Ukraine halts half of world's neon output for chips, 
+clouding outlook. Reuters. https://www.reuters.com/technology/exclusive-ukraine-halts-
+half-worlds-neon-output-chips-clouding-outlook-2022-03-11/ 
+Bansal, M., Huang, K.-L., & Mehrotra, S. (2018). Decomposition algorithms for two-stage 
+distributionally robust mixed binary programs. SIAM Journal on Optimization, 28(3), 
+2360-2383. https://doi.org/10.1137/17M1115046 
+Berg, R. C., Ziemer, H., & Polo Anaya, E. (2024, May 15). Mineral demands for resilient 
+semiconductor supply chains: The role of the Western Hemisphere. Center for 
+Strategic and International Studies. https://www.csis.org/analysis/mineral-demands-
+resilient-semiconductor-supply-chains 
+Bertsimas, D., Shtern, S., & Sturt, B. (2023). A data-driven approach to multistage 
+stochastic linear optimization. Management Science, 69(1), 51-74. 
+https://doi.org/10.1287/mnsc.2022.4352 
+Bertsimas, D., & Tsitsiklis, J. N. (1997). Introduction to linear optimization. Athena 
+Scientific. ISBN 978-1-886529-19-9 
+Boulaksil, Y., Hamdouch, Y., Ghoudi, K., & Fransoo, J. C. (2021). Comparing policies for 
+the stochastic multi-period dual sourcing problem from a supply chain perspective. 
+International Journal of Production Economics, 232, 107923. 
+https://doi.org/10.1016/j.ijpe.2020.107923 
+Cao, Y., Zhu, X., & Yan, H. (2022). Data-driven Wasserstein distributionally robust 
+mitigation and recovery against random supply chain disruption. Transportation 
+Research Part E: Logistics and Transportation Review, 163, 102751. 
+https://doi.org/10.1016/j.tre.2022.102751 
+Journal Pre-proof
+51 
+ 
+Chang, C., & Friedmann, M. (2023). Collecting and recycling rare gases in semiconductor 
+processing equipment (U.S. Patent No. 11,557,462 B2). U.S. Patent and Trademark 
+Office. 
+Chen, Z., Sim, M., & Xiong, P. (2020). Robust stochastic optimization made easy with 
+RSOME. Management Science, 66(8), 3329-3339. 
+https://doi.org/10.1287/mnsc.2020.3603 
+Choi, Y., Choi, K. M., & Park, K. (2025). Four-bed vacuum pressure swing adsorption for 
+xenon recycling from semiconductor waste gas. Separation and Purification 
+Technology, 359, 130477. https://doi.org/10.1016/j.seppur.2024.130477 
+Chopra, S., & Sodhi, M. S. (2014). Reducing the risk of supply chain disruptions. MIT Sloan 
+Management Review, 55(3), 73-80. https://sloanreview.mit.edu/article/reducing-the-
+risk-of-supply-chain-disruptions/ 
+DeCarlo, S., Goodman, S., & Riker, D. (2022). A PE model of neon exports from Ukraine 
+(Economics Working Paper No. 2022-07-C). U.S. International Trade Commission. 
+https://www.usitc.gov/publications/332/working_papers/ecwp_2022-07-c_as_pdf.pdf 
+Delage, E., & Ye, Y. (2010). Distributionally robust optimization under moment uncertainty 
+with application to data-driven problems. Operations Research, 58(3), 595-612. 
+https://doi.org/10.1287/opre.1090.0741 
+D'Elia, E., & Georgitzikis, K. (2022). Raw materials and the war in Ukraine: Rare gases 
+(krypton, neon, xenon): Impact assessment for supply security (JRC130349). European 
+Commission, Joint Research Centre. 
+https://publications.jrc.ec.europa.eu/repository/handle/JRC130349 
+Ebert, C., Stout, S., Heimerl, K., & Adams, M. (2017). Neon recovery for photolithography. 
+In 2017 28th Annual SEMI Advanced Semiconductor Manufacturing Conference 
+(ASMC) (pp. 380-383). IEEE. https://doi.org/10.1109/ASMC.2017.7969265 
+El Baz, J., & Ruel, S. (2021). Can supply chain risk management practices mitigate the 
+disruption impacts on supply chains' resilience and robustness? Evidence from an 
+empirical survey in a COVID-19 outbreak era. International Journal of Production 
+Economics, 233, 107972. https://doi.org/10.1016/j.ijpe.2020.107972 
+European Commission. (2023). Proposal for a regulation of the European Parliament and of 
+the Council establishing a framework for ensuring a secure and sustainable supply of 
+critical raw materials (COM(2023) 160 final). CELEX 52023PC0160. https://eur-
+lex.europa.eu/legal-content/EN/TXT/?uri=celex:52023PC0160 
+Journal Pre-proof
+52 
+ 
+Fan, Y., Feng, Y., & Shou, Y. (2020). A risk-averse and buyer-led supply chain under option 
+contract: CVaR minimization and channel coordination. International Journal of 
+Production Economics, 219, 66-81. https://doi.org/10.1016/j.ijpe.2019.05.021 
+Gao, R., & Kleywegt, A. J. (2023). Distributionally robust stochastic optimization with 
+Wasserstein distance. Mathematics of Operations Research, 48(2), 603-655. 
+https://doi.org/10.1287/moor.2022.1275 
+Govindan, K., Soleimani, H., & Kannan, D. (2015). Reverse logistics and closed-loop supply 
+chain: A comprehensive review to explore the future. European Journal of Operational 
+Research, 240(3), 603-626. https://doi.org/10.1016/j.ejor.2014.07.012 
+Hanasusanto, G. A., Kuhn, D., Wallace, S. W., & Zymler, S. (2015). Distributionally robust 
+multi-item newsvendor problems with multimodal demand distributions. 
+Mathematical Programming, 152(1-2), 1-32. https://doi.org/10.1007/s10107-014-0776-y 
+Hendricks, K. B., & Singhal, V. R. (2005). An empirical analysis of the effect of supply chain 
+disruptions on long-run stock price performance and equity risk of the firm. Production 
+and Operations Management, 14(1), 35-52. https://doi.org/10.1111/j.1937-
+5956.2005.tb00008.x 
+Homem-de-Mello, T., & Pagnoncelli, B. K. (2016). Risk aversion in multistage stochastic 
+programming: A modeling and algorithmic perspective. European Journal of 
+Operational Research, 249(1), 188-199. https://doi.org/10.1016/j.ejor.2015.05.048 
+Hu, M., Liu, X.-X., & Jia, F. (2024). Optimal emergency order policy for supply disruptions 
+in the semiconductor industry. International Journal of Production Economics, 272, 
+109247. https://doi.org/10.1016/j.ijpe.2024.109247 
+Huang, K., & Ahmed, S. (2009). The value of multistage stochastic programming in capacity 
+planning under uncertainty. Operations Research, 57(4), 893-904. 
+https://doi.org/10.1287/opre.1080.0623 
+Hughes, C., Condon, N., Dean, J., & Stockman, P. (2005). High efficiency xenon recycling 
+for EUV sources [Poster 2-SO-30]. International EUVL Symposium, San Diego, CA. 
+https://euvlsymposium.lbl.gov/pdf/2005/poster/2-SO-
+30%20Hughes_BOC%20Edwards%20Poster.pdf 
+Jammernegg, W., Kischka, P., & Silbermayr, L. (2024). Risk preferences, newsvendor 
+orders and supply chain coordination using the Mean-CVaR model. International 
+Journal of Production Economics, 270, 109171. 
+https://doi.org/10.1016/j.ijpe.2024.109171 
+Journal Pre-proof
+53 
+ 
+Khan, S. M., Mann, A., & Peterson, D. (2021). The semiconductor supply chain: Assessing 
+national competitiveness. Center for Security and Emerging Technology. 
+https://doi.org/10.51593/20190016 
+Kumar, D., Soni, G., Mangla, S. K., Liao, J., Rathore, A. P. S., & Kazancoglu, Y. (2024). 
+Integrating resilience and reliability in semiconductor supply chains during 
+disruptions. International Journal of Production Economics, 276, 109376. 
+https://doi.org/10.1016/j.ijpe.2024.109376 
+Liu, M., Ding, Y., Chu, F., Dolgui, A., & Zheng, F. (2024). Robust actions for improving 
+supply chain resilience and viability. Omega, 123, 102972. 
+https://doi.org/10.1016/j.omega.2023.102972 
+Lohmer, J., Bugert, N., & Lasch, R. (2020). Analysis of resilience strategies and ripple effect 
+in blockchain-coordinated supply chains: An agent-based simulation study. 
+International Journal of Production Economics, 228, 107882. 
+https://doi.org/10.1016/j.ijpe.2020.107882 
+Luo, F., & Mehrotra, S. (2019). Decomposition algorithm for distributionally robust 
+optimization using Wasserstein metric with an application to a class of regression 
+models. European Journal of Operational Research, 278(1), 20-35. 
+https://doi.org/10.1016/j.ejor.2019.03.008 
+Luo, X., Berger, A. D., & Herron, D. M. (2022). Recovery of krypton and xenon from liquid 
+oxygen (U.S. Patent No. 11,460,246 B2). U.S. Patent and Trademark Office. 
+Luo, Z., Yin, Y., Wang, D., Cheng, T. C. E., & Wu, C.-C. (2023). Wasserstein distributionally 
+robust chance-constrained program with moment information. Computers & 
+Operations Research, 152, 106150. https://doi.org/10.1016/j.cor.2023.106150 
+Martinez-de-Albeniz, V., & Simchi-Levi, D. (2005). A portfolio approach to procurement 
+contracts. Production and Operations Management, 14(1), 90-114. 
+https://doi.org/10.1111/j.1937-5956.2005.tb00012.x 
+McKinsey Global Institute. (2020, August). Risk, resilience, and rebalancing in global value 
+chains. McKinsey & Company. https://www.mckinsey.com/capabilities/operations/our-
+insights/risk-resilience-and-rebalancing-in-global-value-chains 
+Mohajerin Esfahani, P., & Kuhn, D. (2018). Data-driven distributionally robust 
+optimization using the Wasserstein metric: Performance guarantees and tractable 
+reformulations. Mathematical Programming, 171(1-2), 115-166. 
+https://doi.org/10.1007/s10107-017-1172-1 
+Journal Pre-proof
+54 
+ 
+Noyan, N. (2012). Risk-averse two-stage stochastic programming with an application to 
+disaster management. Computers & Operations Research, 39(3), 541-559. 
+https://doi.org/10.1016/j.cor.2011.03.017 
+Pan, C. (2022, March 17). War in Ukraine inflates price of neon for chip-making, but it 
+might be good for China. South China Morning Post. https://www.scmp.com/tech/tech-
+trends/article/3170869/ 
+Postek, K., den Hertog, D., & Melenberg, B. (2016). Computationally tractable counterparts 
+of distributionally robust constraints on risk measures. SIAM Review, 58(4), 603-650. 
+https://doi.org/10.1137/151005221 
+Rockafellar, R. T., & Uryasev, S. (2000). Optimization of conditional value-at-risk. Journal 
+of Risk, 2(3), 21-41. https://doi.org/10.21314/JOR.2000.038 
+Saif, A., & Delage, E. (2021). Data-driven distributionally robust capacitated facility 
+location problem. European Journal of Operational Research, 291(3), 995-1007. 
+https://doi.org/10.1016/j.ejor.2020.09.026 
+Sawik, T. (2019). Disruption mitigation and recovery in supply chains using portfolio 
+approach. Omega, 84, 232-248. https://doi.org/10.1016/j.omega.2018.05.006 
+Sawik, T. (2022). Stochastic optimization of supply chain resilience under ripple effect: A 
+COVID-19 pandemic related study. Omega, 109, 102596. 
+https://doi.org/10.1016/j.omega.2022.102596 
+Shapiro, A., Dentcheva, D., & Ruszczynski, A. (2009). Lectures on stochastic programming: 
+Modeling and theory (MPS-SIAM Series on Optimization, Vol. 9). SIAM. 
+https://doi.org/10.1137/1.9780898718751 
+Sion, M. (1958). On general minimax theorems. Pacific Journal of Mathematics, 8(1), 171-
+176. https://doi.org/10.2140/pjm.1958.8.171 
+SK hynix. (2024, April 1). SK hynix teams up with local partners to develop pioneering 
+neon gas recycling tech. SK hynix Newsroom. https://news.skhynix.com/sk-hynix-
+teams-up-with-local-partners-to-develop-pioneering-neon-gas-recycling-tech/ 
+Snyder, L. V., Atan, Z., Peng, P., Rong, Y., Schmitt, A. J., & Sinsoysal, B. (2016). OR/MS 
+models for supply chain disruptions: A review. IIE Transactions, 48(2), 89-109. 
+https://doi.org/10.1080/0740817X.2015.1067735 
+Souza, G. C. (2013). Closed-loop supply chains: A critical review, and future research. 
+Decision Sciences, 44(1), 7-38. https://doi.org/10.1111/j.1540-5915.2012.00394.x 
+Journal Pre-proof
+55 
+ 
+Tsao, Y.-C., Balo, H. T., & Lee, C. K. H. (2024). Resilient and sustainable semiconductor 
+supply chain network design under trade credit and uncertainty of supply and 
+demand. International Journal of Production Economics, 274, 109318. 
+https://doi.org/10.1016/j.ijpe.2024.109318 
+U.S. Department of Energy. (2022, February). Semiconductor supply chain deep dive 
+assessment. Office of Manufacturing and Energy Supply Chains. 
+https://www.energy.gov/sites/default/files/2022-
+02/Semiconductor%20Supply%20Chain%20Report%20-%20Final.pdf 
+Villani, C. (2009). Optimal transport: Old and new (Grundlehren der mathematischen 
+Wissenschaften, Vol. 338). Springer. https://doi.org/10.1007/978-3-540-71050-9 
+Wiesemann, W., Kuhn, D., & Sim, M. (2014). Distributionally robust convex optimization. 
+Operations Research, 62(6), 1358-1376. https://doi.org/10.1287/opre.2014.1314 
+Xu, X., Meng, Z., Shen, R., Jiang, M., & Ji, P. (2015). Optimal decisions for the loss-averse 
+newsvendor problem under CVaR. International Journal of Production Economics, 164, 
+146-159. https://doi.org/10.1016/j.ijpe.2015.03.019 
+Yashiro, M., Oouchi, T., Tsushima, H., Kurosu, A., Ohta, T., Matsunaga, T., & Mizoguchi, 
+H. (2017). Excimer laser gas usage reduction technology for semiconductor 
+manufacturing. In Optical Microlithography XXX (Vol. 10147, 101471O). SPIE. 
+https://doi.org/10.1117/12.2257972 
+Zeng, B., & Zhao, L. (2013). Solving two-stage robust optimization problems using a 
+column-and-constraint generation method. Operations Research Letters, 41(5), 457-
+461. https://doi.org/10.1016/j.orl.2013.05.003 
+Zhao, C., & Guan, Y. (2018). Data-driven risk-averse stochastic optimization with 
+Wasserstein metric. Operations Research Letters, 46(2), 262-267. 
+https://doi.org/10.1016/j.orl.2018.01.011 
+Zhao, C., & Jiang, R. (2018). Distributionally robust contingency-constrained unit 
+commitment. IEEE Transactions on Power Systems, 33(1), 94-102. 
+https://doi.org/10.1109/TPWRS.2017.2699121 
+ 
+ 
+Journal Pre-proof
