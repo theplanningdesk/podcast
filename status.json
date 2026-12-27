@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T04:58:39.269944+00:00",
+ "fetched_at": "2026-12-27T09:24:19.282380+00:00",
  "window_days": 8,
  "sources_ok": 75,
  "sources_total": 75,
@@ -149,8 +149,8 @@
    "url": "https://www.di.se/rss",
    "ok": true,
    "method": "feed https://www.di.se/rss",
-   "items": 0,
-   "error": "no matching posts in the window (normal for this source)",
+   "items": 1,
+   "error": null,
    "raw_items": 20,
    "lane": "planning"
   },
@@ -271,7 +271,7 @@
    "method": "feed https://theconversation.com/uk/business/articles.atom",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 2,
+   "raw_items": 3,
    "lane": "management"
   },
   {

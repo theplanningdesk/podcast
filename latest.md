@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-27 04:58 UTC
+# Source digest, fetched 2026-12-27 09:24 UTC
 75 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 94, freight 46, management 8, companies 10
+Items per lane: planning 95, freight 46, management 8, companies 10
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -211,7 +211,8 @@ Items per lane: planning 94, freight 46, management 8, companies 10
   Den stora fordonskoncernen drar ned på produktionen för att hantera låg efterfrågan på nya bilar. Fordonskoncernen Stellantis stoppar produktionen vid fabriken i Rennes i västra Frankrike under hela februari till följd av svag efterfrågan och höga lager. Fabriken, som tillverkar Citroën C5 Aircross, har omkring 2 000 anställda och ska även hålla stängt i två veckor i januari. Även fabriken i Sochaux får ytterligare 7,5 produktionsdagars stopp under februari. Beskedet följer tidigare aviserade…
 
 ## Dagens Industri
-(nothing in the window)
+- 2026-12-27 08:27 | Vallokalerna öppna i Serbien | https://www.di.se/nyheter/vallokalerna-oppna-i-serbien/
+  Omkring sex och en halv miljon får rösta när Serbien väljer president på söndagen. Valet kommer efter en turbulent höst – inte minst på grund av den dödliga explosionen i en fabrik i mitten av december.
 
 ## MIT Sloan Management Review
 (nothing in the window)
@@ -516,8 +517,8 @@ Items per lane: planning 94, freight 46, management 8, companies 10
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 417.0 cm, measured 2026-12-27T05:45:00+01:00
-- KAUB (Rhine km 546.23): 142.0 cm, measured 2026-12-27T05:45:00+01:00
-- KÖLN (Rhine km 688.0): 240.0 cm, measured 2026-12-27T05:45:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 351.0 cm, measured 2026-12-27T05:45:00+01:00
-- EMMERICH (Rhine km 851.9): 192.0 cm, measured 2026-12-27T05:45:00+01:00
+- MAXAU (Rhine km 362.327): 413.0 cm, measured 2026-12-27T10:15:00+01:00
+- KAUB (Rhine km 546.23): 146.0 cm, measured 2026-12-27T10:15:00+01:00
+- KÖLN (Rhine km 688.0): 240.0 cm, measured 2026-12-27T10:15:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 351.0 cm, measured 2026-12-27T10:15:00+01:00
+- EMMERICH (Rhine km 851.9): 193.0 cm, measured 2026-12-27T10:15:00+01:00
