@@ -1,0 +1,747 @@
+{
+  "show": "The Planning Desk",
+  "episode_title": "Stellantis Halts, AI Agents, Rare Earths",
+  "week": "2026-W52",
+  "run_date": "2026-12-27",
+  "brief_file": "news-brief-2026-12-27.md",
+  "target_runtime_sec": 900,
+  "word_count": 2582,
+  "hosts": {
+    "F": {
+      "name": "Anna",
+      "voice": "female, senior news anchor, calm, quick, warm"
+    },
+    "M": {
+      "name": "Erik",
+      "voice": "male, senior news anchor, calm, quick, dry"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 10
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-W52-01",
+        "2026-W52-T1"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Stellantis now has nineteen of its forty-five car plants stopped or slowed into early 2027, with too many cars in France and too few parts in Italy."
+        },
+        {
+          "speaker": "M",
+          "text": "One carmaker with two opposite problems, in a week when the plan met its limits. This is The Planning Desk, the week in review."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-W52-T1",
+        "2026-W52-T3",
+        "2026-W52-T4"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, this is The Planning Desk and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic. Our first thread is Stellantis, which has idled almost half its plants."
+        },
+        {
+          "speaker": "M",
+          "text": "The second is A I agents with an independent checker attached, and the third is chips and rare earths, now a supply risk for Europe from two sides."
+        }
+      ]
+    },
+    {
+      "id": "week_threads",
+      "type": "speech",
+      "items": [
+        "2026-W52-T1",
+        "2026-W52-01",
+        "2026-W52-T4",
+        "2026-W52-22",
+        "2026-W52-23",
+        "2026-W52-T3",
+        "2026-W52-09",
+        "2026-W52-10",
+        "2026-W52-08",
+        "2026-W52-11",
+        "2026-W52-13"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Our first thread is Stellantis. On Tuesday the company confirmed that Rennes, its Citroën C5 Aircross plant with about two thousand workers, stops for all of February."
+        },
+        {
+          "speaker": "M",
+          "text": "That comes on top of a shutdown running from mid-December to the eighteenth of January. Sochaux loses another seven and a half days in February, and Mulhouse and Poissy get stops too."
+        },
+        {
+          "speaker": "F",
+          "text": "A spokesperson said the company is adapting to demand that is not at its peak. In Italy the problem runs the other way."
+        },
+        {
+          "speaker": "M",
+          "text": "Melfi, which builds the Jeep Compass and the new Lancia Gamma, has been idle since Monday and stays shut until the tenth of February. Unions blame suppliers that can't guarantee parts."
+        },
+        {
+          "speaker": "F",
+          "text": "On Wednesday L'Argus counted nineteen of Stellantis's forty-five assembly plants worldwide with production interruptions into early 2027. That includes all nine in North America, last week's thread."
+        },
+        {
+          "speaker": "M",
+          "text": "AutoForecast Solutions puts the North American cut at about eighty thousand vehicles in the first quarter."
+        },
+        {
+          "speaker": "F",
+          "text": "Rennes will run about one month in three, so its suppliers should plan labour and raw material around a stop-start schedule."
+        },
+        {
+          "speaker": "M",
+          "text": "Melfi's suppliers face the opposite test, whether they can deliver when the line restarts. Either way, first-quarter call-offs need scenarios plant by plant, not one group-level cut."
+        },
+        {
+          "speaker": "F",
+          "text": "Second thread, chips and rare earths. Congress passed the Export Controls Modernization Act with no votes against, unanimously in the Senate and three hundred thirty-one to nothing in the House."
+        },
+        {
+          "speaker": "M",
+          "text": "On Thursday President Trump said he will sign it, while warning it could cause lots of problems."
+        },
+        {
+          "speaker": "F",
+          "text": "As reported, the law caps lower-tier chip shipments to China and Macau at half the volumes bound for the U S. Allies such as the Netherlands and Japan get a hundred and fifty days to align controls on chipmaking equipment."
+        },
+        {
+          "speaker": "M",
+          "text": "China said it would take countermeasures, and E U leaders criticised the law on Tuesday. On Wednesday Reuters reported Beijing is weighing broad rare earth export restrictions, possibly an outright ban."
+        },
+        {
+          "speaker": "F",
+          "text": "Europe gets almost ninety-four percent of its imported rare earth magnets from China, according to EUobserver."
+        },
+        {
+          "speaker": "M",
+          "text": "The same day the U S and China extended their trade truce to the tenth of July, six months past its old end date in January. A U S official said it doesn't cover export controls."
+        },
+        {
+          "speaker": "F",
+          "text": "Move the tariff snapback scenario to early July, and keep the export-control scenario live, because the truce doesn't touch it."
+        },
+        {
+          "speaker": "M",
+          "text": "Magnets in motors and drives would feel a ban first. Review safety stocks and second sources for magnet and chip-dependent parts in January, with a named owner."
+        },
+        {
+          "speaker": "F",
+          "text": "Third thread, A I agents with a checker attached. On Tuesday Supply Chain Management Review argued that agents following outdated business rules end up confidently wrong, so checking those rules has to become a standing management task."
+        },
+        {
+          "speaker": "M",
+          "text": "A day later SupplyChainBrain called for a stop drill before procurement agents may touch a purchase order."
+        },
+        {
+          "speaker": "F",
+          "text": "And a new preprint showed what the guarded version can do. Agents found seventy better schedules on a hundred and fifty open job shop benchmarks, and an independent layer certified every one."
+        },
+        {
+          "speaker": "M",
+          "text": "On Christmas Eve and Christmas Day, ARC's Logistics Viewpoints added that agents need defined commercial authority, and that measured human judgment still matters."
+        },
+        {
+          "speaker": "F",
+          "text": "The week agreed on one design rule. Agents search, people set the objectives and limits, and something independent checks the result before an agent changes a plan or an order."
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "type": "speech",
+      "items": [
+        "2026-W52-04",
+        "2026-W52-05",
+        "2026-W52-06",
+        "2026-W52-07",
+        "2026-W52-20"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "On the planning desk, GE Aerospace plans to spend nearly three hundred fifty million dollars on a new plant in southwest Ohio, run by its Edison Works unit, for military engines."
+        },
+        {
+          "speaker": "M",
+          "text": "It adds about two hundred fifty jobs and four hundred forty thousand square feet, all of it for military engine production. Defence demand now justifies dedicated greenfield capacity instead of squeezing it into civil lines."
+        },
+        {
+          "speaker": "F",
+          "text": "European defence suppliers face the same footprint question, whether to give military volume its own plant or share civil lines. In steel, Cleveland-Cliffs and the United Steelworkers ratified four-year contracts that come with plans for four billion dollars of plant investment."
+        },
+        {
+          "speaker": "M",
+          "text": "Wages, pensions and healthcare are guaranteed through August 2030. The reports don't say which plants get the money, or when."
+        },
+        {
+          "speaker": "F",
+          "text": "Writing capital spending into a labour deal turns footprint into a contract term. Buyers of U S flat steel can expect the Cliffs mill network to stay put through 2030."
+        },
+        {
+          "speaker": "M",
+          "text": "Two analysis pieces from ARC's Logistics Viewpoints. The first says integrated business planning, I B P, falls short on decisions rather than on plans."
+        },
+        {
+          "speaker": "F",
+          "text": "It separates a plan, which is a management artifact, from a decision, a commitment to change what the business does. Judge the cycle on whether you decide better and earlier."
+        },
+        {
+          "speaker": "M",
+          "text": "A quick test, count the decisions logged with an owner and a date at your last executive review, and ignore the slide count."
+        },
+        {
+          "speaker": "F",
+          "text": "The second piece says transformations fail between the boardroom and the loading dock, because nothing turns strategy into site decisions, work instructions and measured outcomes."
+        },
+        {
+          "speaker": "M",
+          "text": "If the network plan changes but site targets, shift patterns and replenishment parameters don't, the plan never left the boardroom. Check whether last year's footprint decision ever reached a site's replenishment settings."
+        },
+        {
+          "speaker": "F",
+          "text": "And a preprint for inventory planners, not yet peer reviewed, on joint replenishment, ordering several items together to share one fixed order cost."
+        },
+        {
+          "speaker": "M",
+          "text": "The authors give a method guaranteed within about one point five eight times the optimal cost. The previous best, about one point seven nine, had stood since 2014."
+        },
+        {
+          "speaker": "F",
+          "text": "They also raise the known lower bound on the standard relaxation's gap, from about one point two five to four thirds. This is theory, not a tool."
+        },
+        {
+          "speaker": "M",
+          "text": "But it's the maths under every rule that orders a supplier's items together, and tighter guarantees tend to reach solvers a few years later."
+        }
+      ]
+    },
+    {
+      "id": "ai_tech",
+      "type": "speech",
+      "items": [
+        "2026-W52-08",
+        "2026-W52-10",
+        "2026-W52-11",
+        "2026-W52-13",
+        "2026-W52-12"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "On the A I desk, more on that scheduling preprint, called SchedAgent and not yet peer reviewed. Large language model agents write and run programs to find better schedules and tighter lower bounds."
+        },
+        {
+          "speaker": "F",
+          "text": "Who sets the goals?"
+        },
+        {
+          "speaker": "M",
+          "text": "People set the objectives and the compute budgets, and a certification layer checks every schedule and every proof before it counts."
+        },
+        {
+          "speaker": "F",
+          "text": "Beyond the seventy better schedules, it found twenty-five stronger lower bounds and closed ten flexible job shop instances."
+        },
+        {
+          "speaker": "M",
+          "text": "On ten Taillard benchmarks with a million operations each, it cut the optimality gap by ten to thirteen percent, according to the abstract. And two agents closed all nine open instances of a sequence-dependent setup benchmark."
+        },
+        {
+          "speaker": "F",
+          "text": "The design matters more than the agent. People set the goal, the agent searches, a checker verifies, and that's the pattern to ask for before any A I touches a production schedule."
+        },
+        {
+          "speaker": "M",
+          "text": "SupplyChainBrain's stop drill piece argues that an agent acting for procurement executives needs an extra acceptance test before it may act on purchase orders."
+        },
+        {
+          "speaker": "F",
+          "text": "Rehearse switching it off. If nobody can stop the agent and restore manual ordering within an hour, it isn't ready for live orders."
+        },
+        {
+          "speaker": "M",
+          "text": "It ties back to the stale-rules warning. Someone has to own the lot sizes, safety stock rules and sourcing priorities an agent obeys, and recheck them on a calendar."
+        },
+        {
+          "speaker": "F",
+          "text": "A parameter review on a fixed calendar costs little, and it's the first control to put in place."
+        },
+        {
+          "speaker": "M",
+          "text": "ARC's agent-to-agent piece says connected agents aren't enough. The agentic enterprise needs commercial authority, institutional trust and accountable execution."
+        },
+        {
+          "speaker": "F",
+          "text": "When your purchasing agent talks to a supplier's order agent, someone has to decide in advance what each may commit to. That's a policy call, and it belongs with the business."
+        },
+        {
+          "speaker": "M",
+          "text": "ARC's Christmas Day piece adds the human side. Intelligence depends on keeping human expertise, defining who holds decision authority, and measuring the quality of judgment."
+        },
+        {
+          "speaker": "F",
+          "text": "If planners' overrides are never scored against what happened, nobody can say whether the human or the model should have the last word on a given item."
+        },
+        {
+          "speaker": "M",
+          "text": "And SupplyChainBrain reports that Europe is betting on its automated factories, their production data and dense supplier networks, in the A I robotics race with the U S and China."
+        },
+        {
+          "speaker": "F",
+          "text": "That data is the asset, and it only pays if production and planning data are clean enough to train on. Start with the master data planners already fight with."
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "type": "speech",
+      "items": [
+        "2026-W52-15",
+        "2026-W52-14",
+        "2026-W52-19",
+        "2026-W52-21"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "In management and operations, PVA TePla, the German semiconductor equipment maker, says 2026 earnings will miss its forecast, even though orders ran well above market expectations."
+        },
+        {
+          "speaker": "M",
+          "text": "It blames delays in recognising revenue and higher overheads. In August it had already steered earnings to the lower half of its twenty-six to thirty-one million euro range, after first-half orders rose eighty percent and capacity use fell."
+        },
+        {
+          "speaker": "F",
+          "text": "Orders up and profit down is what a delivery backlog looks like from inside. Capacity and acceptance-test planning, not demand, is the constraint to watch."
+        },
+        {
+          "speaker": "M",
+          "text": "Seed company KWS changed its outlook after Russia suspended import quotas for sugar beet seed. It now also expects possible one-off costs from cost cuts."
+        },
+        {
+          "speaker": "F",
+          "text": "When one government can switch off a market by quota, the plan for that market needs a pre-agreed exit, where the stock goes and what stopping costs. Any market served under a quota carries the same risk."
+        },
+        {
+          "speaker": "M",
+          "text": "Two researchers writing in the Danish trade site SCM dot dk argue that supply chains are really steered by people outside the supply chain function, in finance, sales and R and D. They set out four micro-foundations for spreading that knowledge."
+        },
+        {
+          "speaker": "F",
+          "text": "Every sales and operations planning meeting, or S and OP, proves the point. A sales promotion or an R and D spec change is a supply decision."
+        },
+        {
+          "speaker": "M",
+          "text": "The cheapest planning upgrade may be teaching those teams what their choices do to stock and lead time."
+        },
+        {
+          "speaker": "F",
+          "text": "And ARC closed the year with ten developments that reshaped supply chain management in 2026, from uneven trade growth to governed A I. Its verdict is that competitiveness now depends on the ability to change."
+        },
+        {
+          "speaker": "M",
+          "text": "Take the ten to the January S and OP offsite, and ask which one your 2027 plan still assumes away."
+        }
+      ]
+    },
+    {
+      "id": "nordics_dach",
+      "type": "speech",
+      "items": [
+        "2026-W52-02",
+        "2026-W52-03",
+        "2026-W52-17",
+        "2026-W52-18",
+        "2026-W52-16"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "Over to the Nordics. Boliden will buy all of Viscaria's copper for the first eight years after the Kiruna-area mine opens, Dagens Industri reports."
+        },
+        {
+          "speaker": "F",
+          "text": "Viscaria still has to secure financing to reach production, and the report gives no volumes or prices."
+        },
+        {
+          "speaker": "M",
+          "text": "An all-output deal for a mine that doesn't exist yet is sourcing design. Boliden's concentrate plan now carries a start-date risk it will have to buffer."
+        },
+        {
+          "speaker": "F",
+          "text": "SKF has completed its purchase of Luberr, an Indian maker of automatic lubrication systems, adding customers in original equipment and the aftermarket. The release gives no price or volumes."
+        },
+        {
+          "speaker": "M",
+          "text": "In-country production shortens lead times for India, compared with serving it from Europe, in an aftermarket business where availability is the product."
+        },
+        {
+          "speaker": "F",
+          "text": "Ingka Group, the largest IKEA retailer, finished a four-month cyber pilot with ten suppliers. Five security partners took part, and no results were published. In 2027 it brings in more suppliers and adds self-service tools."
+        },
+        {
+          "speaker": "M",
+          "text": "A supplier locked out of its own systems is a capacity outage. Supplier cyber readiness belongs in the risk tiering that drives safety stock and second sources."
+        },
+        {
+          "speaker": "F",
+          "text": "Dun and Bradstreet found about one thousand seven hundred fifty Swedish company bankruptcies since mid-2024 that look like fraud. The count covers limited companies up to September this year. In construction and transport the share runs forty to fifty percent above average."
+        },
+        {
+          "speaker": "M",
+          "text": "A haulier that disappears is a capacity gap, so vetting Swedish transport partners needs more than a credit score. Build the check into onboarding and risk tiering."
+        },
+        {
+          "speaker": "F",
+          "text": "In DACH, Jenoptik signed a deal to sell its metrology unit Hommel Etamic to Hypax, and adjusted its forecast for continuing operations. The release gives no price or new guidance numbers."
+        },
+        {
+          "speaker": "M",
+          "text": "Carve-outs move a supplier into a new owner's hands. Customers of Hommel Etamic gauges should confirm that service and spare-parts terms carry over."
+        }
+      ]
+    },
+    {
+      "id": "market_moves",
+      "type": "speech",
+      "items": [
+        "2026-W52-24",
+        "2026-W52-T2"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "In market moves, S A P is in exclusive talks to buy Pigment, the Paris-based planning software company, with closing expected in the first half of 2027. No price was disclosed, and CNBC reported about three billion dollars."
+        },
+        {
+          "speaker": "M",
+          "text": "According to S A P, Pigment becomes its enterprise planning platform of choice, while S A P Analytics Cloud and S A P I B P stay core offerings. Pigment raised two hundred fifty million dollars in October and names Unilever, Siemens and Danone as customers."
+        },
+        {
+          "speaker": "F",
+          "text": "Silicon UK put the valuation at three billion euros, which would be S A P's largest deal since Qualtrics. S A P customers now have three S A P-owned planning options, so any planning tool decision due in 2027 should ask which one S A P will fund first."
+        }
+      ]
+    },
+    {
+      "id": "week_ahead",
+      "type": "speech",
+      "items": [
+        "2026-W52-F3",
+        "2026-W52-F5",
+        "2026-W52-F4",
+        "2026-W52-F2",
+        "2026-W52-F1",
+        "2026-W52-E1",
+        "2026-W52-E2",
+        "2026-W52-E3",
+        "2026-W52-E4",
+        "2026-W52-E5",
+        "2026-W52-E6",
+        "2026-W52-E7",
+        "2026-W52-T4"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Here's the week ahead, starting with the freight desk. Ocean schedule reliability is ending the year at its worst since the pandemic, according to Sea-Intelligence. Further out, Tradlinx expects container spot rates about twenty-five percent lower in 2027, as new ships and Suez returns add capacity."
+        },
+        {
+          "speaker": "M",
+          "text": "Traffic through the Strait of Hormuz runs about eighty percent below pre-war levels. Drewry's composite rate is up to about four thousand six hundred dollars per forty-foot container, its highest since July. The Rhine at Kaub is lower, but well above the level a full channel needs."
+        },
+        {
+          "speaker": "F",
+          "text": "On the calendar, China's export controls on advanced robots, robotic joints and related software take effect on Tuesday. Buyers of Chinese actuators need delivery confirmations before the licence rule starts."
+        },
+        {
+          "speaker": "M",
+          "text": "On Wednesday the E U deforestation regulation applies to large and medium operators and traders, who must file due-diligence statements."
+        },
+        {
+          "speaker": "F",
+          "text": "In Germany, New Year's Eve is the cutoff in the grid-fee reform. On-site generation and storage only keep protection from the new 2029 network charges if the final investment decision is taken by then."
+        },
+        {
+          "speaker": "M",
+          "text": "Energy-intensive plants should fold that into their site cost models. On New Year's Day E U commodity codes change and Indonesia loses its tariff preferences, so master data and landed-cost models need updating."
+        },
+        {
+          "speaker": "F",
+          "text": "The Volkswagen no-strike period also ends on New Year's Eve, and talks on pay and on Zwickau, Emden and Hannover resume on the seventh of January."
+        },
+        {
+          "speaker": "M",
+          "text": "That puts strike risk into V W suppliers' January call-offs. N R F's Retail's Big Show follows in New York from the tenth, with more than forty thousand attendees. Germany's final December purchasing managers' index is due early in January, after the flash reading fell to fifty-two point one."
+        },
+        {
+          "speaker": "F",
+          "text": "And Chinese New Year closes factories around the sixth of February. With a pre-holiday shipping rush already lifting rates, book and ship February and March volumes before then."
+        },
+        {
+          "speaker": "M",
+          "text": "The one thing to watch is Beijing. If its rare earth review turns into a ban, magnet-dependent parts are the first to run short."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-W52-T1",
+        "2026-W52-T3"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the week in review on The Planning Desk. The daily briefing is back tomorrow morning, and the next weekly review comes next Sunday."
+        },
+        {
+          "speaker": "M",
+          "text": "Plan Stellantis call-offs plant by plant, and put a checker on every agent. See you tomorrow morning."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 10
+    }
+  ],
+  "linkedin": {
+    "page_post": "Stellantis now has 19 of its 45 assembly plants interrupted into early 2027, for two opposite reasons.\n\nRennes stops for all of February to cut stock, after a shutdown already running into January, while Melfi in Italy is idle until 10 February as suppliers can't guarantee parts. Suppliers now need plant-by-plant call-off scenarios for Q1, not one group-level cut.\n\nThe week's AI news agreed on a design rule. A new preprint had LLM agents improve 70 of 150 open job shop benchmarks, with every schedule checked by an independent certification layer, while SCMR warned that agents on stale business rules end up confidently wrong. Set that bar before an agent changes a plan or a purchase order.\n\nThe US export controls bill is heading for signature and Reuters reports China is weighing a rare earth ban, with Europe getting almost 94% of its imported magnets from China. Magnet- and chip-dependent parts need their safety stocks and second sources reviewed in January.\n\nWho in your team could switch off a planning agent and restore manual ordering within an hour?\n\nWatch or listen: The Planning Desk, the week in review every Sunday.\n#supplychain #supplychainplanning #rareearths",
+    "tags": [
+      "Stellantis",
+      "SCMR"
+    ]
+  },
+  "newsletter": {
+    "subject": "Stellantis plant halts, AI agent checks and rare earth risk",
+    "body_md": "Too much stock in one place and too few parts in another set the plan this week. Agents got a checker attached, and chips and rare earths turned into a supply risk for Europe from two sides.\n\n**Stellantis interrupts 19 of 45 plants**\nRennes, the Citroën C5 Aircross plant, stops for all of February on top of a shutdown into January, and Sochaux loses another 7.5 days ([Reuters via Euronext](https://live.euronext.com/en/financial-news/stellantis-extend-stoppages-french-factories-cut-excess-stock)). Melfi is idle until 10 February because suppliers can't guarantee parts ([Reuters via Euronext](https://live.euronext.com/en/financial-news/stellantis-halt-jeep-factory-italy-almost-two-months-unions-say)). L'Argus counts 19 of 45 assembly plants with interruptions into early 2027 ([L'argus](https://www.largus.fr/pros/actualite-automobile/stellantis-suspend-la-production-de-dix-neuf-usines-dans-le-monde-40023399.html)). For planners: Q1 call-offs need scenarios plant by plant.\n\n**Chips and rare earths, a two-sided risk**\nPresident Trump says he will sign the Export Controls Modernization Act, which gives allies 150 days to align controls on chipmaking equipment ([Tech Times](https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm)). Reuters reports China is weighing broad rare earth export restrictions, and Europe gets almost 94% of its imported magnets from China ([EUobserver](https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in/)). The US-China truce now runs to 10 July 2027 but leaves export controls out ([Supply Chain Dive](https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/)). Review magnet and chip buffers in January.\n\n**Agents with a checker attached**\nA preprint reports LLM agents found 70 better schedules on 150 open job shop benchmarks, with every result certified independently ([arXiv](https://arxiv.org/abs/2612.38480v1)). SCMR warns that agents on stale business rules end up confidently wrong ([SCMR](https://www.scmr.com/article/supply-chain-ai-governance-outdated-business-rules)), and SupplyChainBrain wants a stop drill before procurement agents touch a PO ([SupplyChainBrain](https://www.supplychainbrain.com/technology/artificial-intelligence/article/16582735/procurements-ai-agents-need-a-stop-drill-before-touching-a-purchase-order)). People set objectives and limits, agents search, something independent checks.\n\n**SAP moves to buy Pigment**\nSAP is in exclusive talks to buy Paris-based Pigment, with closing expected in the first half of 2027; CNBC reported about USD 3 billion ([SiliconANGLE](https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/)). SAP says SAP Analytics Cloud and SAP IBP stay core offerings ([ITPro](https://www.itpro.com/business/acquisition/sap-to-acquire-ai-planning-platform-pigment)). Anyone choosing a planning tool in 2027 should ask which option SAP will invest in first.\n\n**Nordics and DACH in brief**\nBoliden will take all of Viscaria's copper for eight years ([Dagens Industri](https://www.di.se/live/boliden-ska-kopa-koppar-av-viscaria/)), SKF bought Indian lubrication maker Luberr ([SKF](https://mfn.se/cis/a/skf/skf-strengthens-its-lubrication-business-through-acquisition-in-india-43a58b1f)), and PVA TePla will miss its 2026 profit target despite strong orders ([PVA TePla](https://www.finanznachrichten.de/nachrichten-2026-12/70444049-eqs-adhoc-pva-tepla-ag-pva-tepla-erwartet-unterschreitung-der-ebitda-prognose-fuer-2026-auftragseingang-deutlich-ueber-markterwartungen-022.htm)). Dun & Bradstreet finds about 1,750 suspected fraud bankruptcies in Sweden, with transport and construction worst hit ([SC Effect](https://sceffect.se/en/dun-bradstreet-1-800-misstankta-bedragerikonkurser-bygg-och-transport-sticker-ut/)).\n\nNext week: China's robot export controls start on 29 December, and Volkswagen talks resume on 7 January."
+  },
+  "show_notes": {
+    "summary": "Stellantis halts Rennes for February and now has 19 of 45 car plants interrupted, as Melfi stops for missing parts. AI scheduling agents improve 70 of 150 open benchmarks under an independent checker, and the US chip export bill meets a possible Chinese rare earth ban. Also: SAP's planned purchase of Pigment, GE Aerospace, Cleveland-Cliffs, PVA TePla, Boliden, SKF and the week ahead.",
+    "sources": [
+      {
+        "title": "Reuters via Euronext: Stellantis extends stoppages at French factories",
+        "url": "https://live.euronext.com/en/financial-news/stellantis-extend-stoppages-french-factories-cut-excess-stock"
+      },
+      {
+        "title": "Reuters via Euronext: Stellantis halts Jeep factory in Italy",
+        "url": "https://live.euronext.com/en/financial-news/stellantis-halt-jeep-factory-italy-almost-two-months-unions-say"
+      },
+      {
+        "title": "L'argus: Stellantis suspends production at 19 plants worldwide",
+        "url": "https://www.largus.fr/pros/actualite-automobile/stellantis-suspend-la-production-de-dix-neuf-usines-dans-le-monde-40023399.html"
+      },
+      {
+        "title": "Milano Finanza: Stellantis stops at almost half its plants",
+        "url": "https://www.milanofinanza.it/news/stellantis-stop-produttivi-in-quasi-la-meta-delle-fabbriche-nel-mondo-coinvolti-19-stabilimenti-su-202612230949185858"
+      },
+      {
+        "title": "Ny Teknik: Stellantis stops production in French factories",
+        "url": "https://www.nyteknik.se/fordon/stellantis-stoppar-produktionen-i-franska-fabriker-i-tva-manader/4525685"
+      },
+      {
+        "title": "Manufacturing Dive: Congress passes bill tightening chip export controls",
+        "url": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/"
+      },
+      {
+        "title": "Tech Times: Trump will sign AI chip export law, truce leaves curbs outside",
+        "url": "https://www.techtimes.com/articles/332988/20261225/trump-will-sign-ai-chip-export-law-china-truce-extension-leaves-curbs-outside-deal.htm"
+      },
+      {
+        "title": "SiliconANGLE: Trump says he will sign the Export Controls Modernization Act",
+        "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/"
+      },
+      {
+        "title": "EUobserver: China considers rare earth export ban",
+        "url": "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in/"
+      },
+      {
+        "title": "Supply Chain Dive: US and China extend trade truce by six months",
+        "url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/"
+      },
+      {
+        "title": "SupplyChainBrain: US and China extend trade truce despite chip tensions",
+        "url": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582909/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions"
+      },
+      {
+        "title": "SCMR: AI governance and outdated business rules",
+        "url": "https://www.scmr.com/article/supply-chain-ai-governance-outdated-business-rules"
+      },
+      {
+        "title": "SupplyChainBrain: Procurement's AI agents need a stop drill",
+        "url": "https://www.supplychainbrain.com/technology/artificial-intelligence/article/16582735/procurements-ai-agents-need-a-stop-drill-before-touching-a-purchase-order"
+      },
+      {
+        "title": "arXiv 2612.38480: SchedAgent, LLM agents for job shop scheduling (preprint)",
+        "url": "https://arxiv.org/abs/2612.38480v1"
+      },
+      {
+        "title": "Logistics Viewpoints: From agent-to-agent communication to human-to-human trust",
+        "url": "https://logisticsviewpoints.com/2026/12/24/from-agent-to-agent-communication-to-human-to-human-trust/"
+      },
+      {
+        "title": "Logistics Viewpoints: The human side of the intelligent supply chain",
+        "url": "https://logisticsviewpoints.com/2026/12/25/the-human-side-of-the-intelligent-supply-chain-what-technology-cannot-replace/"
+      },
+      {
+        "title": "DC Velocity: GE Aerospace to build USD 350 million engine factory in Ohio",
+        "url": "https://www.dcvelocity.com/logistics/manufacturing/ge-aerospace-to-build-350-million-engine-factory-in-ohio"
+      },
+      {
+        "title": "Manufacturing Dive: United Steelworkers and Cleveland-Cliffs ratify labor agreement",
+        "url": "https://www.manufacturingdive.com/news/united-steelworkers-cleveland-cliffs-ratify-4-year-labor-agreement/886742/"
+      },
+      {
+        "title": "Logistics Viewpoints: IBP has a decision-making problem",
+        "url": "https://logisticsviewpoints.com/2026/12/20/integrated-business-planning-has-a-decision-making-problem-not-a-planning-problem/"
+      },
+      {
+        "title": "Logistics Viewpoints: Why supply chain transformation fails",
+        "url": "https://logisticsviewpoints.com/2026/12/24/why-supply-chain-transformation-fails-between-the-boardroom-and-the-loading-dock/"
+      },
+      {
+        "title": "arXiv 2612.39243: Joint replenishment approximation (preprint)",
+        "url": "https://arxiv.org/abs/2612.39243v1"
+      },
+      {
+        "title": "SupplyChainBrain: Europe bets on factory know-how in AI robot race",
+        "url": "https://www.supplychainbrain.com/warehousing/warehouse-automation/article/16582839/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china"
+      },
+      {
+        "title": "PVA TePla ad hoc: EBITDA below 2026 forecast, strong order intake",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70444049-eqs-adhoc-pva-tepla-ag-pva-tepla-erwartet-unterschreitung-der-ebitda-prognose-fuer-2026-auftragseingang-deutlich-ueber-markterwartungen-022.htm"
+      },
+      {
+        "title": "goldesel.de: PVA TePla steers 2026 EBITDA to lower range",
+        "url": "https://goldesel.de/aktien/news/pva-tepla-dampft-2026-ergebnis-ebitda-in-unterer-bandbreite-erwartet-auftragseingang-steigt-deutlich"
+      },
+      {
+        "title": "KWS Saat ad hoc: Impact of suspended Russian import quotas",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70437102-eqs-adhoc-kws-saat-se-co-kgaa-kws-informiert-ueber-auswirkungen-auf-die-geschaeftsentwicklung-und-prognosen-nach-aussetzung-von-importquoten-fuer-zu-022.htm"
+      },
+      {
+        "title": "SCM.dk: Spreading supply chain knowledge across the company",
+        "url": "https://www.scm.dk/der-er-brug-for-at-sprede-viden-om-scm-til-alle-i-din-virksomhed"
+      },
+      {
+        "title": "Logistics Viewpoints: Ten developments that reshaped supply chain management in 2026",
+        "url": "https://logisticsviewpoints.com/2026/12/26/ten-developments-reshaped-supply-chain-management-2026/"
+      },
+      {
+        "title": "Dagens Industri: Boliden to buy copper from Viscaria",
+        "url": "https://www.di.se/live/boliden-ska-kopa-koppar-av-viscaria/"
+      },
+      {
+        "title": "SKF: Acquisition in India strengthens lubrication business",
+        "url": "https://mfn.se/cis/a/skf/skf-strengthens-its-lubrication-business-through-acquisition-in-india-43a58b1f"
+      },
+      {
+        "title": "SCM.dk: IKEA strengthens cybersecurity across the supply chain",
+        "url": "https://www.scm.dk/ikea-vil-styrke-cybersikkerheden-pa-tvaers-af-forsyningskaeden"
+      },
+      {
+        "title": "Retail Technology Innovation Hub: IKEA wraps supplier cyber pilot",
+        "url": "https://retailtechinnovationhub.com/home/2026/12/17/ikea-wraps-pilot-as-retailer-looks-to-boost-global-supplier-cyber-resilience"
+      },
+      {
+        "title": "SC Effect: Dun & Bradstreet on suspected fraud bankruptcies",
+        "url": "https://sceffect.se/en/dun-bradstreet-1-800-misstankta-bedragerikonkurser-bygg-och-transport-sticker-ut/"
+      },
+      {
+        "title": "Jenoptik ad hoc: Sale of Hommel Etamic to Hypax",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70461641-eqs-adhoc-jenoptik-aktiengesellschaft-jenoptik-schliesst-vertrag-ueber-die-veraeusserung-von-hommel-etamic-an-hypax-und-passt-prognose-fuer-fortgefuehrte-022.htm"
+      },
+      {
+        "title": "SiliconANGLE: SAP to acquire Pigment",
+        "url": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/"
+      },
+      {
+        "title": "ITPro: SAP to acquire AI planning platform Pigment",
+        "url": "https://www.itpro.com/business/acquisition/sap-to-acquire-ai-planning-platform-pigment"
+      },
+      {
+        "title": "Silicon UK: SAP and Pigment",
+        "url": "https://www.silicon.co.uk/e-enterprise/start-up/sap-pigment-632772"
+      },
+      {
+        "title": "SAP News: SAP to acquire Pigment",
+        "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+      },
+      {
+        "title": "The Loadstar: Ocean carrier schedule reliability at its worst since Covid",
+        "url": "https://theloadstar.com/ocean-carrier-schedule-reliability-at-its-worst-since-covid/"
+      },
+      {
+        "title": "DC Velocity: Container rates could fall 25% in 2027",
+        "url": "https://www.dcvelocity.com/transportation/ocean/container-rates-could-fall-25-in-2027"
+      },
+      {
+        "title": "SCM.dk: Hormuz traffic almost at a standstill",
+        "url": "https://www.scm.dk/sejlads-gennem-hormuzstraedet-naesten-gaet-i-sta"
+      },
+      {
+        "title": "Container News: Asia-Europe freight rates surge",
+        "url": "https://container-news.com/asia-europe-freight-rates-surge-as-global-benchmarks-extend-gains/"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "Manufacturing Dive: China's robot export restrictions",
+        "url": "https://www.manufacturingdive.com/news/how-chinas-tightened-robot-restrictions-impact-us-manufacturing-humanoids-parts/876807/"
+      },
+      {
+        "title": "European Commission: EUDR implementation",
+        "url": "https://trade.ec.europa.eu/access-to-markets/de/news/verzoegerung-bis-dezember-2026-und-weitere-entwicklungen-bei-der-umsetzung-der-eudr-verordnung"
+      },
+      {
+        "title": "Bundesnetzagentur: AgNes grid-fee decision",
+        "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html"
+      },
+      {
+        "title": "Dagens Logistik: New customs rules at year-end",
+        "url": "https://dagenslogistik.se/nya-tullregler-vid-arsskiftet/"
+      },
+      {
+        "title": "IG Metall: Tarifrunde Volkswagen 2026",
+        "url": "https://www.igmetall.de/tarif/tarifrunden/tarifrunde-volkswagen-2026"
+      },
+      {
+        "title": "Supply Chain Dive: Top supply chain conferences of 2027",
+        "url": "https://supplychaindive.com/news/top-supply-chain-conferences-of-2027/832190"
+      },
+      {
+        "title": "The Loadstar: Fears of a pre-CNY shipping rush",
+        "url": "https://theloadstar.com/fears-a-pre-cny-shipping-rush-could-increase-port-congestion/"
+      }
+    ]
+  }
+}

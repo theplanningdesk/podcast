@@ -1,0 +1,1533 @@
+{
+  "stem": "2026-12-27",
+  "cues": [
+    {
+      "line": 0,
+      "kicker": "Stellantis",
+      "headline": "19 of 45 Stellantis plants interrupted into early 2027",
+      "sub": "Too many cars in France, too few parts in Italy.",
+      "kpis": [
+        {
+          "value": 19,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "assembly plants interrupted",
+          "accent": true
+        },
+        {
+          "value": 45,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "assembly plants worldwide"
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Stellantis assembly plants worldwide",
+          "decimals": 0,
+          "items": [
+            {
+              "label": "Interrupted into early 2027",
+              "value": 19,
+              "highlight": true
+            },
+            {
+              "label": "Other plants",
+              "value": 26
+            }
+          ]
+        }
+      },
+      "source": "L'Argus"
+    },
+    {
+      "line": 1,
+      "keep": true,
+      "kicker": "The week in review",
+      "headline": "The week the plan met its limits"
+    },
+    {
+      "line": 2,
+      "kicker": "The Planning Desk",
+      "headline": "The week in review, week 52"
+    },
+    {
+      "line": 4,
+      "kicker": "Disclosure",
+      "headline": "This show is made with AI",
+      "sub": "AI agents gather the news, and the voices are synthetic."
+    },
+    {
+      "line": 4,
+      "at": "Our first thread",
+      "kicker": "This week",
+      "headline": "Three threads from week 52",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Stellantis idles almost half its plants",
+              "detail": "Too much stock in one place, too few parts in another",
+              "say": "Stellantis"
+            },
+            {
+              "label": "AI agents with a checker attached",
+              "detail": "Agents search, people set limits, a checker verifies",
+              "say": "independent checker"
+            },
+            {
+              "label": "Chips and rare earths",
+              "detail": "A two-sided supply risk for Europe",
+              "say": "chips and rare earths"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 6,
+      "kicker": "Rennes, France",
+      "headline": "Rennes stops for all of February",
+      "sub": "The Citroën C5 Aircross plant employs about 2,000 people.",
+      "kpis": [
+        {
+          "value": 2000,
+          "prefix": "about ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "workers at Rennes"
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 3,
+          "routes": [],
+          "points": [
+            {
+              "name": "Rennes",
+              "lat": 48.11,
+              "lon": -1.68,
+              "alert": true
+            },
+            {
+              "name": "Poissy",
+              "lat": 48.93,
+              "lon": 2.05
+            },
+            {
+              "name": "Sochaux",
+              "lat": 47.51,
+              "lon": 6.83
+            },
+            {
+              "name": "Mulhouse",
+              "lat": 47.75,
+              "lon": 7.34
+            },
+            {
+              "name": "Melfi",
+              "lat": 40.99,
+              "lon": 15.65,
+              "alert": true
+            }
+          ]
+        }
+      },
+      "source": "Reuters"
+    },
+    {
+      "line": 7,
+      "keep": true,
+      "kicker": "Stellantis, France",
+      "headline": "Rennes runs about one month in three",
+      "sub": "Shut mid-December to 18 January, then all of February. Mulhouse and Poissy stop too.",
+      "kpis": [
+        {
+          "value": 7.5,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 1,
+          "label": "more days lost at Sochaux in February",
+          "accent": true
+        }
+      ],
+      "source": "Reuters"
+    },
+    {
+      "line": 8,
+      "keep": true,
+      "kicker": "Stellantis",
+      "headline": "Demand is not at its peak, the company says"
+    },
+    {
+      "line": 9,
+      "keep": true,
+      "kicker": "Melfi, Italy",
+      "headline": "Melfi stops for missing parts, not excess stock",
+      "sub": "Idle from 21 December to 10 February. Unions blame suppliers unable to guarantee parts.",
+      "source": "Reuters"
+    },
+    {
+      "line": 10,
+      "kicker": "Stellantis worldwide",
+      "headline": "Almost half of Stellantis's plants are interrupted",
+      "kpis": [
+        {
+          "value": 19,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "of 45 plants interrupted",
+          "accent": true
+        },
+        {
+          "value": 9,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "of them in North America"
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Stellantis assembly plants with interruptions",
+          "decimals": 0,
+          "items": [
+            {
+              "label": "Worldwide",
+              "value": 19,
+              "highlight": true
+            },
+            {
+              "label": "North America",
+              "value": 9
+            },
+            {
+              "label": "All plants",
+              "value": 45
+            }
+          ]
+        }
+      },
+      "source": "L'Argus"
+    },
+    {
+      "line": 12,
+      "kicker": "For planners",
+      "headline": "Rennes suppliers plan around a stop-start schedule",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "Mid-Dec",
+              "detail": "Rennes shutdown starts",
+              "say": "mid-December"
+            },
+            {
+              "label": "18 Jan",
+              "detail": "Rennes restarts",
+              "say": "eighteenth of January"
+            },
+            {
+              "label": "Feb",
+              "detail": "Rennes stops again, Sochaux loses 7.5 days",
+              "alert": true,
+              "say": "February"
+            },
+            {
+              "label": "10 Feb",
+              "detail": "Melfi due to restart",
+              "say": "tenth of February"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 13,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Q1 call-offs need scenarios plant by plant"
+    },
+    {
+      "line": 14,
+      "kicker": "Washington, US",
+      "headline": "Congress passes the chip export bill without a vote against",
+      "kpis": [
+        {
+          "value": 331,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "House votes for, none against",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "20 Dec",
+              "detail": "Senate passes it unanimously",
+              "say": "Senate"
+            },
+            {
+              "label": "21 Dec",
+              "detail": "House passes it 331-0",
+              "say": "House"
+            },
+            {
+              "label": "23 Dec",
+              "detail": "Truce extended, export controls left out",
+              "say": "trade truce"
+            },
+            {
+              "label": "24 Dec",
+              "detail": "Trump says he will sign",
+              "alert": true,
+              "say": "he will sign it"
+            }
+          ]
+        }
+      },
+      "source": "Manufacturing Dive, SiliconANGLE"
+    },
+    {
+      "line": 16,
+      "kicker": "Export Controls Modernization Act",
+      "headline": "A 150-day clock for allies on chipmaking equipment",
+      "sub": "Lower-tier chip shipments to China and Macau capped at 50% of US-bound volumes.",
+      "kpis": [
+        {
+          "value": 50,
+          "prefix": "",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "cap on lower-tier chips, vs US volumes"
+        },
+        {
+          "value": 150,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "days for allies to align",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 8,
+          "routes": [],
+          "points": [
+            {
+              "name": "Netherlands",
+              "lat": 52.1,
+              "lon": 5.3,
+              "alert": true
+            },
+            {
+              "name": "Japan",
+              "lat": 36.2,
+              "lon": 138.3,
+              "alert": true
+            },
+            {
+              "name": "China",
+              "lat": 35.0,
+              "lon": 105.0,
+              "muted": true
+            }
+          ]
+        }
+      },
+      "source": "Tech Times"
+    },
+    {
+      "line": 17,
+      "kicker": "Beijing, China",
+      "headline": "China weighs a rare earth export ban",
+      "sub": "Reuters reported broad restrictions are under consideration.",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Share of Europe's imported rare earth magnets, %",
+          "suffix": "%",
+          "decimals": 0,
+          "items": [
+            {
+              "label": "From China",
+              "value": 94,
+              "highlight": true
+            },
+            {
+              "label": "Rest of the world",
+              "value": 6
+            }
+          ]
+        }
+      },
+      "source": "Reuters via EUobserver"
+    },
+    {
+      "line": 19,
+      "kicker": "US and China",
+      "headline": "Truce extended to 10 July 2027, export controls left out",
+      "sub": "It had been due to run out on 10 January 2027.",
+      "source": "Supply Chain Dive, Reuters"
+    },
+    {
+      "line": 20,
+      "kicker": "For planners",
+      "headline": "Tariff snapback in July, export controls live now"
+    },
+    {
+      "line": 21,
+      "kicker": "For planners",
+      "headline": "Review magnet and chip buffers in January, with a named owner",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "Magnets in motors and drives",
+              "say": "Magnets in motors and drives"
+            },
+            {
+              "label": "Safety stocks",
+              "say": "safety stocks"
+            },
+            {
+              "label": "Second sources",
+              "say": "second sources"
+            },
+            {
+              "label": "A named owner",
+              "say": "named owner"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 22,
+      "kicker": "AI agents",
+      "headline": "Agents on stale rules end up confidently wrong",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "22 Dec",
+              "detail": "SCMR: stale rules",
+              "say": "On Tuesday"
+            },
+            {
+              "label": "23 Dec",
+              "detail": "Stop drill, SchedAgent preprint",
+              "say": "A day later"
+            },
+            {
+              "label": "24 Dec",
+              "detail": "ARC: commercial authority",
+              "say": "Christmas Eve"
+            },
+            {
+              "label": "25 Dec",
+              "detail": "ARC: human judgment",
+              "alert": true,
+              "say": "Christmas Day"
+            }
+          ]
+        }
+      },
+      "source": "SCMR"
+    },
+    {
+      "line": 23,
+      "keep": true,
+      "kicker": "Procurement agents",
+      "headline": "A stop drill before an agent touches a PO",
+      "source": "SupplyChainBrain"
+    },
+    {
+      "line": 24,
+      "kicker": "Preprint, arXiv",
+      "headline": "Agents beat 70 of 150 open scheduling benchmarks",
+      "sub": "Not peer reviewed. An independent layer certified every schedule.",
+      "kpis": [
+        {
+          "value": 70,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "strictly better schedules",
+          "accent": true
+        },
+        {
+          "value": 150,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "long-open instances"
+        }
+      ],
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Open job shop instances, SchedAgent",
+          "decimals": 0,
+          "items": [
+            {
+              "label": "Open instances",
+              "value": 150
+            },
+            {
+              "label": "Better schedules found",
+              "value": 70,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "arXiv"
+    },
+    {
+      "line": 25,
+      "keep": true,
+      "kicker": "ARC, Logistics Viewpoints",
+      "headline": "Agents need commercial authority and human judgment",
+      "source": "Logistics Viewpoints"
+    },
+    {
+      "line": 26,
+      "kicker": "For planners",
+      "headline": "Set this bar before an agent changes a plan or an order",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "People set objectives and limits",
+              "say": "people set the objectives"
+            },
+            {
+              "label": "Agents search",
+              "say": "Agents search"
+            },
+            {
+              "label": "An independent check",
+              "say": "something independent checks"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 27,
+      "kicker": "Ohio, US",
+      "headline": "GE Aerospace builds a new military engine plant",
+      "kpis": [
+        {
+          "value": 350,
+          "prefix": "nearly $",
+          "suffix": "m",
+          "decimals": 0,
+          "label": "new Ohio plant",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 3,
+          "routes": [],
+          "points": [
+            {
+              "name": "Southwest Ohio",
+              "lat": 39.3,
+              "lon": -84.5,
+              "alert": true
+            }
+          ]
+        }
+      },
+      "source": "DC Velocity"
+    },
+    {
+      "line": 28,
+      "keep": true,
+      "kicker": "GE Aerospace",
+      "headline": "Defence demand justifies its own greenfield plant",
+      "kpis": [
+        {
+          "value": 250,
+          "prefix": "about ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "jobs"
+        },
+        {
+          "value": 440000,
+          "prefix": "about ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "square feet"
+        }
+      ],
+      "source": "DC Velocity"
+    },
+    {
+      "line": 29,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Military volume in its own plant, or on civil lines?"
+    },
+    {
+      "line": 29,
+      "at": "In steel",
+      "kicker": "Cleveland-Cliffs, US",
+      "headline": "A labour deal with $4bn of plant investment attached",
+      "kpis": [
+        {
+          "value": 4,
+          "prefix": "$",
+          "suffix": "bn",
+          "decimals": 0,
+          "label": "planned facility investment",
+          "accent": true
+        },
+        {
+          "value": 4,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "years, the contract term"
+        }
+      ],
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Four-year contracts",
+              "say": "four-year contracts"
+            },
+            {
+              "label": "$4bn of facility investment",
+              "say": "four billion dollars"
+            },
+            {
+              "label": "Wages, pensions, healthcare",
+              "detail": "Guaranteed through August 2030",
+              "say": "Wages, pensions and healthcare"
+            }
+          ]
+        }
+      },
+      "source": "Manufacturing Dive"
+    },
+    {
+      "line": 31,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Expect the Cliffs mill network to stay put through 2030"
+    },
+    {
+      "line": 32,
+      "kicker": "ARC, Logistics Viewpoints",
+      "headline": "IBP's weak spot is decisions, not plans",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "A plan",
+              "detail": "A management artifact",
+              "say": "a plan"
+            },
+            {
+              "label": "A decision",
+              "detail": "A commitment to change what the business does",
+              "say": "a decision"
+            }
+          ]
+        }
+      },
+      "source": "Logistics Viewpoints"
+    },
+    {
+      "line": 33,
+      "keep": true,
+      "kicker": "Integrated business planning",
+      "headline": "Judge IBP on better and earlier decisions"
+    },
+    {
+      "line": 34,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Count decisions with an owner and a date, not slides"
+    },
+    {
+      "line": 35,
+      "kicker": "ARC, Logistics Viewpoints",
+      "headline": "Transformations fail between boardroom and loading dock",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "Enterprise strategy",
+              "say": "strategy"
+            },
+            {
+              "label": "Site decisions",
+              "say": "site decisions"
+            },
+            {
+              "label": "Work instructions",
+              "say": "work instructions"
+            },
+            {
+              "label": "Measured outcomes",
+              "say": "measured outcomes"
+            }
+          ]
+        }
+      },
+      "source": "Logistics Viewpoints"
+    },
+    {
+      "line": 36,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Change site targets and parameters with the network plan"
+    },
+    {
+      "line": 37,
+      "kicker": "Preprint, arXiv",
+      "headline": "A better guarantee for ordering items together",
+      "sub": "Not peer reviewed. Discrete-time joint replenishment with general holding costs.",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Worst-case cost vs. the optimum",
+          "decimals": 2,
+          "suffix": "x",
+          "items": [
+            {
+              "label": "Best since 2014",
+              "value": 1.79
+            },
+            {
+              "label": "New method",
+              "value": 1.58,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "arXiv"
+    },
+    {
+      "line": 38,
+      "keep": true,
+      "kicker": "Joint replenishment",
+      "headline": "First better guarantee in over a decade",
+      "kpis": [
+        {
+          "value": 1.58,
+          "prefix": "",
+          "suffix": "x",
+          "decimals": 2,
+          "label": "times optimal cost, new bound",
+          "accent": true
+        },
+        {
+          "value": 1.79,
+          "prefix": "",
+          "suffix": "x",
+          "decimals": 2,
+          "label": "previous best, from 2014"
+        }
+      ],
+      "source": "arXiv"
+    },
+    {
+      "line": 39,
+      "keep": true,
+      "kicker": "Joint replenishment",
+      "headline": "A tighter floor for the standard relaxation too",
+      "kpis": [
+        {
+          "value": 1.33,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 2,
+          "label": "new lower bound on the gap, 4/3"
+        },
+        {
+          "value": 1.25,
+          "prefix": "about ",
+          "suffix": "",
+          "decimals": 2,
+          "label": "previous lower bound"
+        }
+      ]
+    },
+    {
+      "line": 40,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Theory today, solver features a few years from now"
+    },
+    {
+      "line": 41,
+      "kicker": "SchedAgent, arXiv",
+      "headline": "Agents write and run their own scheduling programs",
+      "sub": "Not peer reviewed.",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "People set objectives and budgets",
+              "say": "objectives"
+            },
+            {
+              "label": "Agents write and run programs",
+              "say": "write and run programs"
+            },
+            {
+              "label": "Certification layer checks",
+              "say": "certification layer"
+            },
+            {
+              "label": "Result accepted",
+              "say": "before it counts"
+            }
+          ]
+        }
+      },
+      "source": "arXiv"
+    },
+    {
+      "line": 43,
+      "keep": true,
+      "kicker": "SchedAgent, arXiv",
+      "headline": "Every schedule and proof is checked before it counts"
+    },
+    {
+      "line": 44,
+      "kicker": "SchedAgent, arXiv",
+      "headline": "70 better schedules, 25 stronger bounds, 10 closed",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Results on 150 long-open instances",
+          "decimals": 0,
+          "items": [
+            {
+              "label": "Better schedules",
+              "value": 70,
+              "highlight": true
+            },
+            {
+              "label": "Stronger lower bounds",
+              "value": 25
+            },
+            {
+              "label": "Flexible job shop closed",
+              "value": 10
+            }
+          ]
+        }
+      },
+      "source": "arXiv"
+    },
+    {
+      "line": 45,
+      "keep": true,
+      "kicker": "Taillard, one million operations",
+      "headline": "Optimality gap cut by 10 to 13%",
+      "kpis": [
+        {
+          "value": 13,
+          "prefix": "up to ",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "gap cut, best case",
+          "accent": true
+        },
+        {
+          "value": 10,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "instances with 1m operations"
+        }
+      ],
+      "source": "arXiv"
+    },
+    {
+      "line": 46,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Ask for the checker before AI touches a schedule"
+    },
+    {
+      "line": 47,
+      "kicker": "SupplyChainBrain",
+      "headline": "An extra acceptance test before agents act on POs",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "steps": [
+            {
+              "label": "Stop the agent",
+              "say": "stop the agent"
+            },
+            {
+              "label": "Restore manual ordering",
+              "say": "restore manual ordering"
+            },
+            {
+              "label": "Within an hour",
+              "say": "within an hour"
+            }
+          ]
+        }
+      },
+      "source": "SupplyChainBrain"
+    },
+    {
+      "line": 48,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Rehearse switching the agent off"
+    },
+    {
+      "line": 49,
+      "kicker": "SCMR",
+      "headline": "Own the parameters an agent obeys",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Lot sizes",
+              "say": "lot sizes"
+            },
+            {
+              "label": "Safety stock rules",
+              "say": "safety stock rules"
+            },
+            {
+              "label": "Sourcing priorities",
+              "say": "sourcing priorities"
+            }
+          ]
+        }
+      },
+      "source": "SCMR"
+    },
+    {
+      "line": 50,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Recheck agent parameters on a calendar"
+    },
+    {
+      "line": 51,
+      "kicker": "ARC, Logistics Viewpoints",
+      "headline": "Agent-to-agent commerce needs commercial authority",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Commercial authority",
+              "say": "commercial authority"
+            },
+            {
+              "label": "Institutional trust",
+              "say": "institutional trust"
+            },
+            {
+              "label": "Accountable execution",
+              "say": "accountable execution"
+            }
+          ]
+        }
+      },
+      "source": "Logistics Viewpoints"
+    },
+    {
+      "line": 52,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Decide in advance what each agent may commit to"
+    },
+    {
+      "line": 53,
+      "kicker": "ARC, Logistics Viewpoints",
+      "headline": "Intelligent supply chains still need human judgment",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Keep human expertise",
+              "say": "human expertise"
+            },
+            {
+              "label": "Define decision authority",
+              "say": "decision authority"
+            },
+            {
+              "label": "Measure judgment quality",
+              "say": "quality of judgment"
+            }
+          ]
+        }
+      },
+      "source": "Logistics Viewpoints"
+    },
+    {
+      "line": 54,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Score planner overrides against what happened"
+    },
+    {
+      "line": 55,
+      "kicker": "Europe",
+      "headline": "Europe bets its factory know-how on AI robotics",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Automated factories",
+              "say": "automated factories"
+            },
+            {
+              "label": "Real production data",
+              "say": "production data"
+            },
+            {
+              "label": "Dense supplier networks",
+              "say": "dense supplier networks"
+            }
+          ]
+        }
+      },
+      "source": "SupplyChainBrain"
+    },
+    {
+      "line": 56,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Clean planning data is what makes the asset pay"
+    },
+    {
+      "line": 57,
+      "kicker": "PVA TePla, Germany",
+      "headline": "Orders up, 2026 earnings below forecast",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Earlier 2026 EBITDA range, EUR m",
+          "decimals": 0,
+          "items": [
+            {
+              "label": "Low end",
+              "value": 26,
+              "highlight": true
+            },
+            {
+              "label": "High end",
+              "value": 31
+            }
+          ]
+        }
+      },
+      "source": "PVA TePla"
+    },
+    {
+      "line": 58,
+      "keep": true,
+      "kicker": "PVA TePla, Germany",
+      "headline": "Revenue delays and higher overheads",
+      "kpis": [
+        {
+          "value": 80,
+          "prefix": "+",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "first-half orders",
+          "accent": true
+        }
+      ],
+      "source": "PVA TePla, goldesel.de"
+    },
+    {
+      "line": 59,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Capacity and acceptance tests are the constraint"
+    },
+    {
+      "line": 60,
+      "kicker": "KWS, Germany",
+      "headline": "Russia's quota stop forces a new outlook at KWS",
+      "sub": "Possible one-off costs from cost-cutting measures.",
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 10,
+          "routes": [],
+          "points": [
+            {
+              "name": "Germany",
+              "lat": 51.2,
+              "lon": 10.4
+            },
+            {
+              "name": "Russia",
+              "lat": 55.75,
+              "lon": 37.62,
+              "alert": true
+            }
+          ]
+        }
+      },
+      "source": "KWS Saat"
+    },
+    {
+      "line": 61,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Agree the exit plan before a market closes"
+    },
+    {
+      "line": 62,
+      "kicker": "SCM.dk, Denmark",
+      "headline": "Supply chains are steered from outside the function",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Finance",
+              "say": "finance"
+            },
+            {
+              "label": "Sales",
+              "say": "sales"
+            },
+            {
+              "label": "R&D",
+              "say": "R and D"
+            }
+          ]
+        }
+      },
+      "source": "SCM.dk"
+    },
+    {
+      "line": 63,
+      "keep": true,
+      "kicker": "S&OP",
+      "headline": "A promotion or a spec change is a supply decision"
+    },
+    {
+      "line": 64,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Teach finance, sales and R&D what their choices cost"
+    },
+    {
+      "line": 65,
+      "kicker": "ARC, Logistics Viewpoints",
+      "headline": "Ten developments that reshaped 2026",
+      "sub": "From uneven trade growth to governed AI. Competitiveness now depends on the ability to change.",
+      "kpis": [
+        {
+          "value": 10,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "structural developments of 2026"
+        }
+      ],
+      "source": "Logistics Viewpoints"
+    },
+    {
+      "line": 66,
+      "kicker": "For planners",
+      "headline": "Which of the ten does your 2027 plan assume away?"
+    },
+    {
+      "line": 67,
+      "kicker": "Kiruna, Sweden",
+      "headline": "Boliden takes all of Viscaria's copper for eight years",
+      "kpis": [
+        {
+          "value": 8,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "years of full output to Boliden",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 3,
+          "routes": [],
+          "points": [
+            {
+              "name": "Viscaria, Kiruna",
+              "lat": 67.85,
+              "lon": 20.23,
+              "alert": true
+            }
+          ]
+        }
+      },
+      "source": "Dagens Industri"
+    },
+    {
+      "line": 69,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Long sourcing deals carry a start-date risk to buffer"
+    },
+    {
+      "line": 70,
+      "kicker": "SKF, India",
+      "headline": "SKF buys a lubrication systems maker in India",
+      "visual": {
+        "template": "route",
+        "props": {
+          "pad": 10,
+          "routes": [],
+          "points": [
+            {
+              "name": "India",
+              "lat": 20.6,
+              "lon": 78.96,
+              "alert": true
+            }
+          ]
+        }
+      },
+      "source": "SKF"
+    },
+    {
+      "line": 71,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Local production where availability is the product"
+    },
+    {
+      "line": 72,
+      "kicker": "IKEA, Ingka Group",
+      "headline": "IKEA widens its supplier cyber programme in 2027",
+      "kpis": [
+        {
+          "value": 10,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "suppliers in the pilot"
+        },
+        {
+          "value": 4,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0,
+          "label": "months of pilot"
+        }
+      ],
+      "source": "SCM.dk, Retail Technology Innovation Hub"
+    },
+    {
+      "line": 73,
+      "kicker": "For planners",
+      "headline": "Put supplier cyber readiness into risk tiering"
+    },
+    {
+      "line": 74,
+      "kicker": "Dun & Bradstreet, Sweden",
+      "headline": "About 1,750 Swedish bankruptcies look like fraud",
+      "sub": "Limited companies, June 2024 to September 2026. Construction and transport run 40 to 50% above average.",
+      "kpis": [
+        {
+          "value": 1750,
+          "prefix": "about ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "suspected fraud bankruptcies",
+          "accent": true
+        },
+        {
+          "value": 50,
+          "prefix": "up to +",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "above average, transport"
+        }
+      ],
+      "source": "SC Effect"
+    },
+    {
+      "line": 75,
+      "kicker": "For planners",
+      "headline": "Vet transport partners beyond the credit score"
+    },
+    {
+      "line": 76,
+      "kicker": "Jenoptik, Germany",
+      "headline": "Jenoptik sells Hommel Etamic to Hypax",
+      "sub": "Forecast for continuing operations adjusted. No price given.",
+      "source": "Jenoptik"
+    },
+    {
+      "line": 77,
+      "kicker": "For planners",
+      "headline": "Confirm service and spare-parts terms carry over"
+    },
+    {
+      "line": 78,
+      "kicker": "Market moves",
+      "headline": "SAP in exclusive talks to buy Pigment",
+      "sub": "Closing expected in the first half of 2027, after works-council consultation and approvals.",
+      "kpis": [
+        {
+          "value": 3,
+          "prefix": "about $",
+          "suffix": "bn",
+          "decimals": 0,
+          "label": "reported price, per CNBC",
+          "accent": true
+        }
+      ],
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "2019",
+              "detail": "Pigment founded in Paris",
+              "say": "Paris-based"
+            },
+            {
+              "label": "22 Dec 2026",
+              "detail": "Exclusive negotiations announced",
+              "say": "exclusive talks"
+            },
+            {
+              "label": "H1 2027",
+              "detail": "Expected closing",
+              "alert": true,
+              "say": "first half of 2027"
+            }
+          ]
+        }
+      },
+      "source": "SiliconANGLE, ITPro"
+    },
+    {
+      "line": 79,
+      "keep": true,
+      "kicker": "Market moves",
+      "headline": "Pigment to be SAP's planning platform of choice",
+      "sub": "SAP says SAP Analytics Cloud and SAP IBP stay core offerings.",
+      "source": "SAP News"
+    },
+    {
+      "line": 80,
+      "keep": true,
+      "kicker": "For buyers",
+      "headline": "Ask which planning tool SAP will fund first"
+    },
+    {
+      "line": 81,
+      "kicker": "Freight desk",
+      "headline": "Schedule reliability at its worst since the pandemic",
+      "visual": {
+        "template": "list",
+        "props": {
+          "items": [
+            {
+              "label": "Schedule reliability",
+              "detail": "Worst since the pandemic",
+              "say": "schedule reliability"
+            },
+            {
+              "label": "Strait of Hormuz",
+              "detail": "Traffic about 80% below pre-war",
+              "say": "Strait of Hormuz"
+            },
+            {
+              "label": "Drewry WCI composite",
+              "detail": "About $4,600 per 40ft, highest since July",
+              "say": "Drewry"
+            },
+            {
+              "label": "2027 outlook",
+              "detail": "Tradlinx expects spot rates about 25% lower",
+              "say": "Tradlinx"
+            },
+            {
+              "label": "Rhine at Kaub",
+              "detail": "Lower, still above full-channel level",
+              "say": "Rhine at Kaub"
+            }
+          ]
+        }
+      },
+      "source": "Sea-Intelligence, Tradlinx, SCM.dk, Container News"
+    },
+    {
+      "line": 82,
+      "keep": true,
+      "kicker": "Freight desk",
+      "headline": "Hormuz near standstill, container rates climb",
+      "kpis": [
+        {
+          "value": 80,
+          "prefix": "-",
+          "suffix": "%",
+          "decimals": 0,
+          "label": "Hormuz traffic vs pre-war",
+          "accent": true
+        },
+        {
+          "value": 4600,
+          "prefix": "about $",
+          "suffix": "",
+          "decimals": 0,
+          "label": "Drewry WCI per 40ft"
+        }
+      ]
+    },
+    {
+      "line": 83,
+      "kicker": "Week ahead",
+      "headline": "China's robot export controls start Tuesday",
+      "visual": {
+        "template": "timeline",
+        "props": {
+          "items": [
+            {
+              "label": "29 Dec",
+              "detail": "China's robot export controls",
+              "say": "on Tuesday"
+            },
+            {
+              "label": "30 Dec",
+              "detail": "EU deforestation rules apply",
+              "say": "On Wednesday"
+            },
+            {
+              "label": "31 Dec",
+              "detail": "German grid-fee cutoff, VW no-strike ends",
+              "say": "New Year's Eve"
+            },
+            {
+              "label": "1 Jan",
+              "detail": "EU customs code changes",
+              "say": "New Year's Day"
+            },
+            {
+              "label": "7 Jan",
+              "detail": "VW talks resume",
+              "say": "seventh of January"
+            },
+            {
+              "label": "6 Feb",
+              "detail": "Chinese New Year closures",
+              "alert": true,
+              "say": "sixth of February"
+            }
+          ]
+        }
+      },
+      "source": "Manufacturing Dive"
+    },
+    {
+      "line": 85,
+      "keep": true,
+      "kicker": "Germany",
+      "headline": "Grid-fee reform, investment decisions by 31 December",
+      "sub": "On-site generation and storage keep protection from 2029 network charges only if decided in time.",
+      "source": "Bundesnetzagentur"
+    },
+    {
+      "line": 86,
+      "keep": true,
+      "kicker": "European Union",
+      "headline": "New commodity codes and tariff changes on 1 January",
+      "sub": "Indonesia loses its preferences. Update master data and landed-cost models.",
+      "source": "Dagens Logistik"
+    },
+    {
+      "line": 87,
+      "keep": true,
+      "kicker": "Volkswagen, Germany",
+      "headline": "Strike risk in VW suppliers' January call-offs",
+      "source": "IG Metall"
+    },
+    {
+      "line": 88,
+      "keep": true,
+      "kicker": "New York, US",
+      "headline": "NRF 2027 opens on 10 January",
+      "kpis": [
+        {
+          "value": 40000,
+          "prefix": "more than ",
+          "suffix": "",
+          "decimals": 0,
+          "label": "attendees"
+        }
+      ],
+      "source": "Supply Chain Dive"
+    },
+    {
+      "line": 89,
+      "keep": true,
+      "kicker": "China",
+      "headline": "Book February and March volumes before 6 February",
+      "source": "The Loadstar"
+    },
+    {
+      "line": 90,
+      "kicker": "One to watch",
+      "headline": "Does China's rare earth review become a ban?",
+      "source": "Reuters via EUobserver"
+    },
+    {
+      "line": 91,
+      "kicker": "The Planning Desk",
+      "headline": "The daily briefing is back tomorrow morning"
+    },
+    {
+      "line": 92,
+      "kicker": "The Planning Desk",
+      "headline": "Plant-by-plant call-offs, a checker on every agent"
+    }
+  ]
+}
