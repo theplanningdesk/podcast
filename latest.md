@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-27 09:24 UTC
-75 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2026-12-27 11:28 UTC
+73 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 95, freight 46, management 8, companies 10
+Items per lane: planning 94, freight 46, management 8, companies 10
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -120,7 +120,7 @@ Items per lane: planning 95, freight 46, management 8, companies 10
   Additionally, Canada-based MDA Space purchased a 70% ownership stake in Collecte Localisation Satellites, an AI-powered Earth geointelligence provider.
 
 ## demand-planning.com (IBF)
-(nothing in the window)
+(failed: https://demand-planning.com/feed/: ConnectTimeout: HTTPSConnectionPool(host='demand-planning.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host; https://demand-planning.com/: ConnectTimeout: HTTPSConnectionPool(host='demand-planning.com', port)
 
 ## Logistics Viewpoints
 - 2026-12-26 13:00 | The Ten Developments That Reshaped Supply Chain Management in 2026 | https://logisticsviewpoints.com/2026/12/26/ten-developments-reshaped-supply-chain-management-2026/
@@ -200,8 +200,7 @@ Items per lane: planning 95, freight 46, management 8, companies 10
   Der Warenhandel zwischen Deutschland und Kanada legte von Januar bis Oktober 2026 um 12,6 Prozent zu. Besonders stark stiegen die Maschinenexporte und die Energieimporte. Nach aktuellen Daten des Statistischen Bundesamtes (Destatis) erreichte der deutsch-kanadische Außenhandelsumsatz in den ersten zehn Monaten des Jahres 2026 insgesamt 20,2 Milliarden Euro. Damit war Kanada nach den USA und Mexiko Deutschlands drittwichtigster Handelspartner auf dem amerikanischen Doppelkontinent. Weltweit…
 
 ## BVL
-- 2026-12-21 09:55 | Geschäftsstelle schließt vom 24. Dezember bis zum 1. Januar | http://www.bvl.de/veranstaltungen
-  Die Geschäftsstelle der BVL ist aufgrund der Weihnachtspause vom 24. Dezember bis einschließlich 1. Januar nicht erreichbar. Die Mitarbeiterinnen und Mitarbeiter freuen sich ab Montag, 4. Januar wieder auf Ihre Anrufe und Nachrichten. Anmeldungen zu den Veranstaltungen sind natürlich jederzeit online möglich.
+(failed: https://www.bvl.de/: ConnectTimeout: HTTPSConnectionPool(host='www.bvl.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bvl.de', port=443) at )
 
 ## produktion.de
 (nothing in the window)
@@ -211,7 +210,7 @@ Items per lane: planning 95, freight 46, management 8, companies 10
   Den stora fordonskoncernen drar ned på produktionen för att hantera låg efterfrågan på nya bilar. Fordonskoncernen Stellantis stoppar produktionen vid fabriken i Rennes i västra Frankrike under hela februari till följd av svag efterfrågan och höga lager. Fabriken, som tillverkar Citroën C5 Aircross, har omkring 2 000 anställda och ska även hålla stängt i två veckor i januari. Även fabriken i Sochaux får ytterligare 7,5 produktionsdagars stopp under februari. Beskedet följer tidigare aviserade…
 
 ## Dagens Industri
-- 2026-12-27 08:27 | Vallokalerna öppna i Serbien | https://www.di.se/nyheter/vallokalerna-oppna-i-serbien/
+- 2026-12-27 09:42 | Nu går Serbien till presidentval | https://www.di.se/nyheter/nu-gar-serbien-till-presidentval/
   Omkring sex och en halv miljon får rösta när Serbien väljer president på söndagen. Valet kommer efter en turbulent höst – inte minst på grund av den dödliga explosionen i en fabrik i mitten av december.
 
 ## MIT Sloan Management Review
@@ -446,9 +445,7 @@ Items per lane: planning 95, freight 46, management 8, companies 10
 ## DC Velocity
 - 2026-12-22 18:14 | GE Aerospace to build $350 million engine factory in Ohio | https://www.dcvelocity.com/logistics/manufacturing/ge-aerospace-to-build-350-million-engine-factory-in-ohio [planning terms]
   Defense contractor GE Aerospace has announced plans to invest nearly $350 million to build and equip a new manufacturing facility in southwest Ohio , expanding capacity to support advanced engine production for the U.S. military. The new facility, which will be operated by GE Aerospace's Edison Works business, is expected to create approximately 250 new jobs and add about 442,000 square feet of…
-- 2026-12-23 16:48 | Truckload profit margins fell 24% from 2023 to 2025 | https://www.dcvelocity.com/transportation/trucking/truckload-profit-margins-fell-24-from-2023-to-2025
-  Gross profit margins among truckload carriers declined approximately 24% between 2023 and 2025, underscoring the importance of identifying performance gaps and controlling operating costs, according to an analysis from the Truckload Carriers Association (TCA). To help its members address that challenge, TCA has announced a partnership with KSM Transport Advisors (KSMTA) to modernize the…
-- 2026-12-23 16:43 | Container rates could fall 25% in 2027 | https://www.dcvelocity.com/transportation/ocean/container-rates-could-fall-25-in-2027
+- 2026-12-23 16:45 | Container rates could fall 25% in 2027 | https://www.dcvelocity.com/transportation/ocean/container-rates-could-fall-25-in-2027
   Container spot rates are expected to fall about 25% in 2027 as capacity grows faster than cargo volumes, but arrival times will remain hard to predict, leading to “a year of lower freight rates but no less uncertainty,” according to a report from Tradlinx. That trend will occur due to new ship deliveries and to the return of Asia-Europe services to the Suez Canal, Seoul, South Korea-based supply…
 - 2026-12-22 18:15 | Port of Los Angeles logs busiest November in its history | https://www.dcvelocity.com/transportation/maritime-ocean/ports/port-of-los-angeles-logs-busiest-november-in-its-history
   The Port of Los Angeles handled 974,089 twenty-foot equivalent units (TEUs) in November, 25% more than a year ago and the busiest November in the Port’s history, the group said Thursday. “The American consumer and strong demand from U.S. manufacturers continue to drive our cargo volume,” said Port of Los Angeles Executive Director Gene Seroka. “Shifts in trade policy and global shipping routes…
@@ -456,6 +453,8 @@ Items per lane: planning 95, freight 46, management 8, companies 10
   As supply chain risk is increasingly external in origin, success depends on making a strategic shift from working with business "partners" to "co-architects," according to a report from The Kearney Supply Chain Institute, an internal think tank within the global strategy and management consulting firm Kearney. The report, titled “The externalized enterprise: why influence, not control,…
 - 2026-12-21 21:39 | Colliers: U.S. commercial real estate market improves, but AI is a wild card | https://www.dcvelocity.com/logistics/warehousing/colliers-u-s-commercial-real-estate-market-improves-but-ai-is-a-wild-card
   The U.S. commercial real estate market continued to improve in 2026 despite trade uncertainty, geopolitical turmoil, continued inflation, and elevated borrowing costs, according to a report from real estate firm Colliers. As we head into 2027 and the next phase of the recovery, a healthier operating environment is taking shape, fueled by stronger tenant demand and a pullback in new construction,…
+- 2026-12-21 21:35 | Manhattan Assocs: Fragmented supply chains are capping what AI can deliver | https://www.dcvelocity.com/technology/artificial-intelligence/manhattan-assocs-fragmented-supply-chains-are-capping-what-ai-can-deliver
+  Fragmented supply chains are quietly capping what AI can deliver, due to siloed data and divided decision-making, according to a report from software vendor Manhattan Associates. The firm’s research shows that over the next five years, supply chain leaders expect to be measured on business outcomes, even as fragmented organizations make those outcomes increasingly harder to achieve. That was the…
 
 ## Sea-Intelligence
 - 2026-12-22 13:47 | Asia-ISC Capacity Shows No Signs of Slowing | https://www.sea-intelligence.com/press-room/431-asia-isc-capacity-shows-no-signs-of-slowing
@@ -517,8 +516,8 @@ Items per lane: planning 95, freight 46, management 8, companies 10
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 413.0 cm, measured 2026-12-27T10:15:00+01:00
-- KAUB (Rhine km 546.23): 146.0 cm, measured 2026-12-27T10:15:00+01:00
-- KÖLN (Rhine km 688.0): 240.0 cm, measured 2026-12-27T10:15:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 351.0 cm, measured 2026-12-27T10:15:00+01:00
-- EMMERICH (Rhine km 851.9): 193.0 cm, measured 2026-12-27T10:15:00+01:00
+- MAXAU (Rhine km 362.327): 414.0 cm, measured 2026-12-27T12:30:00+01:00
+- KAUB (Rhine km 546.23): 148.0 cm, measured 2026-12-27T12:30:00+01:00
+- KÖLN (Rhine km 688.0): 240.0 cm, measured 2026-12-27T12:30:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 350.0 cm, measured 2026-12-27T12:30:00+01:00
+- EMMERICH (Rhine km 851.9): 194.0 cm, measured 2026-12-27T12:30:00+01:00
