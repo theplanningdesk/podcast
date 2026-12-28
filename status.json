@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-27T11:28:29.590250+00:00",
+ "fetched_at": "2026-12-28T03:12:35.135752+00:00",
  "window_days": 8,
- "sources_ok": 73,
+ "sources_ok": 75,
  "sources_total": 75,
  "sources": [
   {
@@ -57,10 +57,11 @@
   {
    "source": "demand-planning.com (IBF)",
    "url": "https://demand-planning.com/feed/",
-   "ok": false,
-   "method": null,
+   "ok": true,
+   "method": "feed https://demand-planning.com/feed/",
    "items": 0,
-   "error": "https://demand-planning.com/feed/: ConnectTimeout: HTTPSConnectionPool(host='demand-planning.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host; https://demand-planning.com/: ConnectTimeout: HTTPSConnectionPool(host='demand-planning.com', port",
+   "error": null,
+   "raw_items": 0,
    "lane": "planning"
   },
   {
@@ -116,10 +117,11 @@
   {
    "source": "BVL",
    "url": "https://www.bvl.de/",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://www.bvl.de/: ConnectTimeout: HTTPSConnectionPool(host='www.bvl.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bvl.de', port=443) at ",
+   "ok": true,
+   "method": "feed https://www.bvl.de/presse/rss/bvl-news",
+   "items": 1,
+   "error": null,
+   "raw_items": 1,
    "lane": "planning"
   },
   {
@@ -239,7 +241,7 @@
    "method": "feed https://phys.org/rss-feed/science-news/economics-business/",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 20,
+   "raw_items": 18,
    "lane": "management"
   },
   {
@@ -249,7 +251,7 @@
    "method": "feed https://idw-online.de/de/pressreleasesrss",
    "items": 1,
    "error": null,
-   "raw_items": 111,
+   "raw_items": 109,
    "lane": "management"
   },
   {
@@ -679,7 +681,7 @@
    "method": "feed https://www.dcvelocity.com/feeds/feed.rss",
    "items": 6,
    "error": null,
-   "raw_items": 11,
+   "raw_items": 12,
    "lane": "freight"
   },
   {

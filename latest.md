@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-27 11:28 UTC
-73 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2026-12-28 03:12 UTC
+75 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 94, freight 46, management 8, companies 10
+Items per lane: planning 95, freight 46, management 8, companies 10
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -92,6 +92,8 @@ Items per lane: planning 94, freight 46, management 8, companies 10
   True supply chain diversification must extend beyond procurement to encompass how inventory is positioned, managed and delivered...
 - 2026-12-22 20:00 | Industry 4.0 to 5.0: Why Factories of the Future Start with Real-Time Data | https://www.sdcexec.com/software-technology/emerging-technologies/article/22979267/rain-alliance-industry-50-realtime-data-powers-factory-success [planning terms]
   The digitalization of Industry 4.0 has unlocked a myriad of benefits for both businesses and end users alike.
+- 2026-12-27 17:30 | Immigration Policy Impact on Manufacturing Workforce 2027 | https://www.sdcexec.com/professional-development/hiring/article/22979186/equifax-workforce-solutions-immigration-policy-impact-on-manufacturing-workforce-2027
+  As 2027 approaches, manufacturers may need to look beyond recorded expiration dates, monitor developments that may affect their...
 - 2026-12-26 17:30 | Industry 4.0 Supply Chain: Beyond Cost to Resilience | https://www.sdcexec.com/software-technology/emerging-technologies/article/22979183/protolabs-digital-transformation-reshapes-modern-supply-chain-strategy
   By combining industrial history with the predictive power of Industry 4.0, the industry can move beyond simply reacting to supply...
 - 2026-12-24 17:30 | Building Psychological Safety: Technology's Role in Workplace Risk Management | https://www.sdcexec.com/safety-security/risk-compliance/article/22977650/origami-risk-modern-safety-technology-builds-trust-fast
@@ -102,8 +104,6 @@ Items per lane: planning 94, freight 46, management 8, companies 10
   AI should not replace physical verification and physical verification should not operate independently from AI. Here's why.
 - 2026-12-21 17:30 | Governance by Design: Building Resilient AI Supply Chains | https://www.sdcexec.com/software-technology/ai-ar/article/22976111/tarleton-state-university-industry-40-governance-by-design-beyond-algorithms
   The failure was not the algorithm. It was the architecture around the algorithm. Here's why.
-- 2026-12-19 17:30 | How Contingent Labor is Reshaping Warehouse Economics | https://www.sdcexec.com/professional-development/retention/article/22979180/aarete-contingent-labor-reshapes-warehouse-economics
-  As autonomous technology rapidly advances, organizations should be reshaping labor rather than replacing it.
 
 ## Manufacturing Dive
 - 2026-12-23 17:29 | USW, Cleveland-Cliffs ratify contract with $4B facility investment plans | https://www.manufacturingdive.com/news/united-steelworkers-cleveland-cliffs-ratify-4-year-labor-agreement/886742/
@@ -120,9 +120,11 @@ Items per lane: planning 94, freight 46, management 8, companies 10
   Additionally, Canada-based MDA Space purchased a 70% ownership stake in Collecte Localisation Satellites, an AI-powered Earth geointelligence provider.
 
 ## demand-planning.com (IBF)
-(failed: https://demand-planning.com/feed/: ConnectTimeout: HTTPSConnectionPool(host='demand-planning.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host; https://demand-planning.com/: ConnectTimeout: HTTPSConnectionPool(host='demand-planning.com', port)
+(nothing in the window)
 
 ## Logistics Viewpoints
+- 2026-12-27 13:00 | What Supply Chain Technology Buyers Got Right—and Wrong—in 2026 | https://logisticsviewpoints.com/2026/12/27/supply-chain-technology-buyers-right-wrong-2026/
+  The most valuable supply chain technology investments connect measurable business outcomes with operational feasibility, architectural flexibility and disciplined governance. The post What Supply Chain Technology Buyers Got Right—and Wrong—in 2026 appeared first on Logistics Viewpoints .
 - 2026-12-26 13:00 | The Ten Developments That Reshaped Supply Chain Management in 2026 | https://logisticsviewpoints.com/2026/12/26/ten-developments-reshaped-supply-chain-management-2026/
   From uneven trade growth to governed AI, ten structural developments reveal why supply chain competitiveness depends on the ability to change. The post The Ten Developments That Reshaped Supply Chain Management in 2026 appeared first on Logistics Viewpoints .
 - 2026-12-25 13:00 | The Human Side of the Intelligent Supply Chain: What Technology Cannot Replace | https://logisticsviewpoints.com/2026/12/25/the-human-side-of-the-intelligent-supply-chain-what-technology-cannot-replace/
@@ -141,8 +143,6 @@ Items per lane: planning 94, freight 46, management 8, companies 10
   As transportation management systems evolve from freight execution tools into intelligent logistics platforms, emerging providers are challenging traditional approaches. Deep Insights’ recognition in ARC Advisory Group’s 2026 TMS MarketMap raises an important question: Is the next competitive advantage in transportation management about better visibility or the ability to act on it? The Next…
 - 2026-12-22 18:00 | The Hidden Economics of Logistics Paperwork | https://logisticsviewpoints.com/2026/12/22/the-hidden-economics-of-logistics-paperwork/
   A documentation defect is not merely an administrative inconvenience. It can immobilize inventory, consume transportation capacity and delay the realization of revenue. The post The Hidden Economics of Logistics Paperwork appeared first on Logistics Viewpoints .
-- 2026-12-22 13:00 | The More Autonomous Our Enterprises Become, the More Human Our Leadership Must Be | https://logisticsviewpoints.com/2026/12/22/the-more-autonomous-our-enterprises-become-the-more-human-our-leadership-must-be/
-  Industrial AI is redistributing operational decision-making authority. Executive leadership must evolve at least as rapidly as the technology. The post The More Autonomous Our Enterprises Become, the More Human Our Leadership Must Be appeared first on Logistics Viewpoints .
 
 ## SCM.dk
 - 2026-12-21 11:00 | IKEA vil styrke cybersikkerheden på tværs af forsyningskæden | https://www.scm.dk/ikea-vil-styrke-cybersikkerheden-pa-tvaers-af-forsyningskaeden [planning terms]
@@ -200,7 +200,8 @@ Items per lane: planning 94, freight 46, management 8, companies 10
   Der Warenhandel zwischen Deutschland und Kanada legte von Januar bis Oktober 2026 um 12,6 Prozent zu. Besonders stark stiegen die Maschinenexporte und die Energieimporte. Nach aktuellen Daten des Statistischen Bundesamtes (Destatis) erreichte der deutsch-kanadische Außenhandelsumsatz in den ersten zehn Monaten des Jahres 2026 insgesamt 20,2 Milliarden Euro. Damit war Kanada nach den USA und Mexiko Deutschlands drittwichtigster Handelspartner auf dem amerikanischen Doppelkontinent. Weltweit…
 
 ## BVL
-(failed: https://www.bvl.de/: ConnectTimeout: HTTPSConnectionPool(host='www.bvl.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bvl.de', port=443) at )
+- 2026-12-21 09:55 | Geschäftsstelle schließt vom 24. Dezember bis zum 1. Januar | http://www.bvl.de/veranstaltungen
+  Die Geschäftsstelle der BVL ist aufgrund der Weihnachtspause vom 24. Dezember bis einschließlich 1. Januar nicht erreichbar. Die Mitarbeiterinnen und Mitarbeiter freuen sich ab Montag, 4. Januar wieder auf Ihre Anrufe und Nachrichten. Anmeldungen zu den Veranstaltungen sind natürlich jederzeit online möglich.
 
 ## produktion.de
 (nothing in the window)
@@ -210,8 +211,8 @@ Items per lane: planning 94, freight 46, management 8, companies 10
   Den stora fordonskoncernen drar ned på produktionen för att hantera låg efterfrågan på nya bilar. Fordonskoncernen Stellantis stoppar produktionen vid fabriken i Rennes i västra Frankrike under hela februari till följd av svag efterfrågan och höga lager. Fabriken, som tillverkar Citroën C5 Aircross, har omkring 2 000 anställda och ska även hålla stängt i två veckor i januari. Även fabriken i Sochaux får ytterligare 7,5 produktionsdagars stopp under februari. Beskedet följer tidigare aviserade…
 
 ## Dagens Industri
-- 2026-12-27 09:42 | Nu går Serbien till presidentval | https://www.di.se/nyheter/nu-gar-serbien-till-presidentval/
-  Omkring sex och en halv miljon får rösta när Serbien väljer president på söndagen. Valet kommer efter en turbulent höst – inte minst på grund av den dödliga explosionen i en fabrik i mitten av december.
+- 2026-12-27 14:01 | Volvo EX60 är en succé – men förseningarna oroar | https://www.di.se/bil/volvo-ex60-ar-en-succe-men-forseningarna-oroar/
+  Intresset för Volvos nya elsuv EX60 är snudd på unikt starkt. Det säger Mats Silfver, Sverigechef på DNB-ägda Autolease. Men förseningarna i produktionen är ett orosmoment.
 
 ## MIT Sloan Management Review
 (nothing in the window)
@@ -419,6 +420,8 @@ Items per lane: planning 94, freight 46, management 8, companies 10
   Asia–North America is now rated high risk on capacity, on-time performance and transit time in the four-week outlook. The post WiseTech says Asia-North America ocean schedule reliability forecast plunges on capacity cuts appeared first on FreightWaves .
 - 2026-12-21 20:32 | Freightos 2027 forecast: Ocean rates likely to ease as overcapacity looms, air cargo holds steady | https://www.freightwaves.com/news/freightos-2027-forecast-ocean-rates-likely-to-ease-as-overcapacity-looms-air-cargo-holds-steady [planning terms]
   Freightos expects ocean rates to trend lower in 2027 as new capacity arrives, while air cargo prices should stay near 2026 levels The post Freightos 2027 forecast: Ocean rates likely to ease as overcapacity looms, air cargo holds steady appeared first on FreightWaves .
+- 2026-12-27 12:00 | Borderlands Mexico: US risks alienating key trade partners | https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners
+  Former U.S. Ambassador Ken Salazar warned that Washington's trade policies are potentially weakening North America's competitive position in the global supply chain. The post Borderlands Mexico: US risks alienating key trade partners appeared first on FreightWaves .
 - 2026-12-26 18:37 | Parcel carrier UniUni ceases Canada operations, completing collapse | https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse
   UniUni has closed its doors and stopped delivering packages in Canada, completing the company’s swift failure after exiting the U.S. market before Christmas. The post Parcel carrier UniUni ceases Canada operations, completing collapse appeared first on FreightWaves .
 - 2026-12-24 12:00 | Anti-trafficking push by CVSA on passengers open for FMCSA comments | https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments
@@ -427,8 +430,6 @@ Items per lane: planning 94, freight 46, management 8, companies 10
   CloudTrucks is repositioning itself as a trucking software provider following weeks of uncertainty surrounding its motor carrier operations. The post CloudTrucks shifts to software as ex-drivers face uncertainty appeared first on FreightWaves .
 - 2026-12-23 22:52 | US Rail Traffic Up 11.3%: Coal and Intermodal Surprises | https://www.freightwaves.com/news/us-rail-traffic-up-11-3-coal-and-intermodal-surprises
   Rail traffic volumes just jumped 11.4% overall, with carloads and intermodal units showing major gains across North America. Trains Magazine editor Bill Stephens breaks down the latest Association of American Railroads weekly rail traffic numbers, coal volume shifts in Wyoming’s Powder River Basin, intermodal container milestones, and the ongoing STB merger reviews for Class I […] The post US…
-- 2026-12-23 22:52 | NTI Hits $5.03! | https://www.freightwaves.com/news/nti-hits-5-03
-  NTI sits at $5.03 as freight markets navigate holiday week data shifts. Watch for the latest numbers on truckload rejections and spot rates. The National Truckload Index hit a record high of $3.83 per mile as of Wednesday, December 23, rising roughly 5 cents week over week — even as diesel prices fell sharply — […] The post NTI Hits $5.03! appeared first on FreightWaves .
 
 ## Splash247
 - 2026-12-24 15:44 | Yinson adds fourth Brazilian FPSO project with $3.6bn win | https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/
@@ -445,7 +446,9 @@ Items per lane: planning 94, freight 46, management 8, companies 10
 ## DC Velocity
 - 2026-12-22 18:14 | GE Aerospace to build $350 million engine factory in Ohio | https://www.dcvelocity.com/logistics/manufacturing/ge-aerospace-to-build-350-million-engine-factory-in-ohio [planning terms]
   Defense contractor GE Aerospace has announced plans to invest nearly $350 million to build and equip a new manufacturing facility in southwest Ohio , expanding capacity to support advanced engine production for the U.S. military. The new facility, which will be operated by GE Aerospace's Edison Works business, is expected to create approximately 250 new jobs and add about 442,000 square feet of…
-- 2026-12-23 16:45 | Container rates could fall 25% in 2027 | https://www.dcvelocity.com/transportation/ocean/container-rates-could-fall-25-in-2027
+- 2026-12-23 16:48 | Truckload profit margins fell 24% from 2023 to 2025 | https://www.dcvelocity.com/transportation/trucking/truckload-profit-margins-fell-24-from-2023-to-2025
+  Gross profit margins among truckload carriers declined approximately 24% between 2023 and 2025, underscoring the importance of identifying performance gaps and controlling operating costs, according to an analysis from the Truckload Carriers Association (TCA). To help its members address that challenge, TCA has announced a partnership with KSM Transport Advisors (KSMTA) to modernize the…
+- 2026-12-23 16:43 | Container rates could fall 25% in 2027 | https://www.dcvelocity.com/transportation/ocean/container-rates-could-fall-25-in-2027
   Container spot rates are expected to fall about 25% in 2027 as capacity grows faster than cargo volumes, but arrival times will remain hard to predict, leading to “a year of lower freight rates but no less uncertainty,” according to a report from Tradlinx. That trend will occur due to new ship deliveries and to the return of Asia-Europe services to the Suez Canal, Seoul, South Korea-based supply…
 - 2026-12-22 18:15 | Port of Los Angeles logs busiest November in its history | https://www.dcvelocity.com/transportation/maritime-ocean/ports/port-of-los-angeles-logs-busiest-november-in-its-history
   The Port of Los Angeles handled 974,089 twenty-foot equivalent units (TEUs) in November, 25% more than a year ago and the busiest November in the Port’s history, the group said Thursday. “The American consumer and strong demand from U.S. manufacturers continue to drive our cargo volume,” said Port of Los Angeles Executive Director Gene Seroka. “Shifts in trade policy and global shipping routes…
@@ -453,8 +456,6 @@ Items per lane: planning 94, freight 46, management 8, companies 10
   As supply chain risk is increasingly external in origin, success depends on making a strategic shift from working with business "partners" to "co-architects," according to a report from The Kearney Supply Chain Institute, an internal think tank within the global strategy and management consulting firm Kearney. The report, titled “The externalized enterprise: why influence, not control,…
 - 2026-12-21 21:39 | Colliers: U.S. commercial real estate market improves, but AI is a wild card | https://www.dcvelocity.com/logistics/warehousing/colliers-u-s-commercial-real-estate-market-improves-but-ai-is-a-wild-card
   The U.S. commercial real estate market continued to improve in 2026 despite trade uncertainty, geopolitical turmoil, continued inflation, and elevated borrowing costs, according to a report from real estate firm Colliers. As we head into 2027 and the next phase of the recovery, a healthier operating environment is taking shape, fueled by stronger tenant demand and a pullback in new construction,…
-- 2026-12-21 21:35 | Manhattan Assocs: Fragmented supply chains are capping what AI can deliver | https://www.dcvelocity.com/technology/artificial-intelligence/manhattan-assocs-fragmented-supply-chains-are-capping-what-ai-can-deliver
-  Fragmented supply chains are quietly capping what AI can deliver, due to siloed data and divided decision-making, according to a report from software vendor Manhattan Associates. The firm’s research shows that over the next five years, supply chain leaders expect to be measured on business outcomes, even as fragmented organizations make those outcomes increasingly harder to achieve. That was the…
 
 ## Sea-Intelligence
 - 2026-12-22 13:47 | Asia-ISC Capacity Shows No Signs of Slowing | https://www.sea-intelligence.com/press-room/431-asia-isc-capacity-shows-no-signs-of-slowing
@@ -516,8 +517,8 @@ Items per lane: planning 94, freight 46, management 8, companies 10
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 414.0 cm, measured 2026-12-27T12:30:00+01:00
-- KAUB (Rhine km 546.23): 148.0 cm, measured 2026-12-27T12:30:00+01:00
-- KÖLN (Rhine km 688.0): 240.0 cm, measured 2026-12-27T12:30:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 350.0 cm, measured 2026-12-27T12:30:00+01:00
-- EMMERICH (Rhine km 851.9): 194.0 cm, measured 2026-12-27T12:30:00+01:00
+- MAXAU (Rhine km 362.327): 414.0 cm, measured 2026-12-28T04:00:00+01:00
+- KAUB (Rhine km 546.23): 157.0 cm, measured 2026-12-28T04:00:00+01:00
+- KÖLN (Rhine km 688.0): 242.0 cm, measured 2026-12-28T04:00:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 349.0 cm, measured 2026-12-28T04:00:00+01:00
+- EMMERICH (Rhine km 851.9): 195.0 cm, measured 2026-12-28T04:00:00+01:00
