@@ -1,0 +1,139 @@
+{
+  "stem": "2026-12-28",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Volvo EX60",
+        "title": "Demand outruns what Torslanda can build"
+      }
+    },
+    {
+      "line": 0,
+      "at": "faster than Torslanda",
+      "template": "route",
+      "props": {
+        "kicker": "Torslanda, Sweden",
+        "title": "Volvo Cars' EX60 plant",
+        "points": [
+          {
+            "name": "Torslanda",
+            "lat": 57.72,
+            "lon": 11.77,
+            "alert": true
+          }
+        ],
+        "pad": 4
+      }
+    },
+    {
+      "line": 1,
+      "template": "headline",
+      "props": {
+        "kicker": "Autolease, Sweden",
+        "title": "Interest close to unique in strength",
+        "detail": "Mats Silfver to Dagens Industri"
+      }
+    },
+    {
+      "line": 1,
+      "at": "production delays are a concern",
+      "template": "takeaway",
+      "props": {
+        "kicker": "But",
+        "text": "Production delays are a concern"
+      }
+    },
+    {
+      "line": 2,
+      "template": "stat",
+      "props": {
+        "kicker": "October build rate",
+        "value": 200,
+        "label": "EX60s a week",
+        "source": "NewsBytes"
+      }
+    },
+    {
+      "line": 2,
+      "at": "against a plan of two thousand",
+      "template": "bars",
+      "props": {
+        "title": "EX60s per week, October",
+        "items": [
+          {
+            "label": "Plan",
+            "value": 2000
+          },
+          {
+            "label": "Built",
+            "value": 200,
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "line": 3,
+      "template": "list",
+      "props": {
+        "title": "What held it back",
+        "items": [
+          {
+            "label": "Battery and motors",
+            "say": "integrating batteries and motors"
+          },
+          {
+            "label": "Megacasting tooling",
+            "say": "tooling issues"
+          }
+        ]
+      }
+    },
+    {
+      "line": 3,
+      "at": "pushed larger U S deliveries",
+      "template": "headline",
+      "props": {
+        "kicker": "United States",
+        "title": "Larger deliveries slip to H2 2027"
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "When orders outrun a new line, the ramp-up is the plan"
+      }
+    },
+    {
+      "line": 4,
+      "at": "Decide who gets scarce output",
+      "template": "list",
+      "props": {
+        "title": "Allocate scarce output by",
+        "items": [
+          {
+            "label": "Market",
+            "say": "by market"
+          },
+          {
+            "label": "Customer",
+            "say": "and customer"
+          }
+        ]
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
