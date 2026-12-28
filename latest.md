@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-28 03:12 UTC
+# Source digest, fetched 2026-12-28 10:20 UTC
 75 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 95, freight 46, management 8, companies 10
+Items per lane: planning 96, freight 46, management 8, companies 10
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -12,6 +12,12 @@ Items per lane: planning 95, freight 46, management 8, companies 10
   An AI agent that can act on behalf of procurement executives now needs an additional acceptance test.
 - 2026-12-21 10:57 | Building a More Resilient Supply Chain by Eliminating Inventory Blind Spots | https://www.supplychainbrain.com/blogs/think-tank/blog/16582496/building-a-more-resilient-supply-chain-by-eliminating-inventory-blind-spots [planning terms]
   The future of supply chain management and resilience depends on connecting accurate inventory data across systems and locations...
+- 2026-12-28 08:40 | Can AI Live Up to Its Promises for Supply Chains in 2027? | https://www.supplychainbrain.com/technology/artificial-intelligence/article/16582819/can-ai-live-up-to-its-promises-for-supply-chains-in-2027
+  If the potential of AI is to be fully realized in 2027, businesses will first have to start strengthening the foundations it's...
+- 2026-12-28 08:34 | China Completes U.S. Trade Barrier Probes, Holds Back Findings | https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16583574/china-completes-us-trade-barrier-probes-holds-back-findings
+  The announcement comes at a delicate moment for the world's two largest economies.
+- 2026-12-28 08:27 | The Hidden Cost of Technology Investments | https://www.supplychainbrain.com/blogs/think-tank/article/16581112/the-hidden-cost-of-technology-investments
+  A company can succeed in every major technology investment it undertakes and still fail to allocate its resources effectively...
 - 2026-12-25 08:49 | Gina Hinojosa Responds to Deadly Warehouse Collapse in South Texas | https://www.supplychainbrain.com/warehousing/article/16583014/gina-hinojosa-responds-to-deadly-warehouse-collapse-in-south-texas
   The cause of the collapse remains unknown, but the Governor-Elect said local authorities are investigating.
 - 2026-12-24 18:20 | Iran Claims More Tankers Ablaze in Strait of Hormuz | https://www.supplychainbrain.com/logistics/ocean-transportation/article/16582910/iran-claims-more-tankers-ablaze-in-strait-of-hormuz
@@ -40,12 +46,6 @@ Items per lane: planning 95, freight 46, management 8, companies 10
   Supply chain and finance leaders can close four common audit triggers before a CBP Form 28 Request for Information arrives.
 - 2026-12-22 18:12 | China and EU Threaten Retaliation Over U.S. Chip Export Controls | https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582703/china-and-eu-threaten-retaliation-over-us-chip-export-controls
   One EU leader accused the U.S. of 'crossing a red line' in its attempt to dictate how other nations should approach trade with...
-- 2026-12-22 16:42 | U.S. Agrees to Extend Trump Tariff Refunds for Smaller Importers | https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582686/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers
-  Judge Richard Eaton in Manhattan ordered the government to update its electronic refund system and allow access to more importers...
-- 2026-12-22 14:44 | U.S., Colombia Tie up Trade Deal Easing Tariffs on Key Exports | https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582659/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports
-  Colombia said 81% of the value of its exports to the United States would be exempt from the reciprocal tariff, up from 69% currently...
-- 2026-12-22 08:00 | Costco to Funnel Tariff Refund into Price Cuts for Customers | https://www.supplychainbrain.com/industries/retail/article/16582609/costco-to-funnel-tariff-refund-into-price-cuts-for-customers
-  Costco will look to slash prices on a handful of items starting in the first quarter of 2027, including ribeye steaks, bath tissue...
 
 ## SCMR
 - 2026-12-23 14:44 | First Shift: War risk and trade volatility reshape 2027 planning | https://www.scmr.com/article/first-shift-war-risk-and-trade-volatility-reshape-2027-planning [planning terms]
@@ -147,6 +147,8 @@ Items per lane: planning 95, freight 46, management 8, companies 10
 ## SCM.dk
 - 2026-12-21 11:00 | IKEA vil styrke cybersikkerheden på tværs af forsyningskæden | https://www.scm.dk/ikea-vil-styrke-cybersikkerheden-pa-tvaers-af-forsyningskaeden [planning terms]
   IKEA har gennemført et pilotprojekt med ti leverandører og fem cybersikkerhedspartnere. I 2027 skal initiativet udvides for at styrke den digitale resiliens i forsyningskæden.
+- 2026-12-28 07:00 | Ahlsell øger lagerkapaciteten med nyt automatiseret lager | https://www.scm.dk/ahlsell-oger-lagerkapaciteten-med-nyt-automatiseret-lager
+  Ahlsell samler sine norske lageraktiviteter i Eidsvoll, hvor automatiseringsgraden overstiger 75 procent, og kapaciteten øges fra 34.000 til næsten 56.000 pallepladser.
 - 2026-12-23 11:13 | Maersk containerskib ramt ud for De Forenede Arabiske Emirater | https://www.scm.dk/maersk-containerskib-ramt-ud-for-de-forenede-arabiske-emirater
   Det dansk flagede containerskib Charlotte Maersk blev tirsdag ramt af "flydende genstande" ud for havnebyen Khor Fakkan i De Forenede Arabiske Emirater. Ingen personer kom til skade og skibet fik kun overfladiske skader.
 - 2026-12-23 11:12 | Sejlads gennem Hormuzstrædet næsten gået i stå | https://www.scm.dk/sejlads-gennem-hormuzstraedet-naesten-gaet-i-sta
@@ -165,8 +167,6 @@ Items per lane: planning 95, freight 46, management 8, companies 10
   Supply chain management bliver reelt styret af alle andre end supply chain-afdelingen. Det vil derfor give stor forretningsværdi, at kollegaer i finans, salg, R&D og så videre får basal indsigt i ledelse af forsyningskæden. Det argumenterer to forskere for, og de introducerer fire ’mikrofundamenter’.
 - 2026-12-21 07:00 | Spraylim kan reducere forbruget af plastfolie ved transport | https://www.scm.dk/spraylim-kan-reducere-forbruget-af-plastfolie-ved-transport
   Med skærpede EU-krav til emballage fra 2030 peger Dana Lim på spraylim som en mulighed for at reducere materialeforbruget ved pallesikring.
-- 2026-12-20 06:45 | Julemanden har det nemt. I gennemsnit | https://www.scm.dk/julemanden-har-det-nemt-i-gennemsnit
-  Fjerde og sidste låge i vores adventskalender ”Jul i produktionen”.
 
 ## SC Effect
 - no date | Merry Christmas & Happy New Year! | https://sceffect.se/en/god-jul-gott-nytt-ar-3-2026/
@@ -207,12 +207,14 @@ Items per lane: planning 95, freight 46, management 8, companies 10
 (nothing in the window)
 
 ## Ny Teknik
+- 2026-12-28 05:00 | TECH Från papper till tokens – nu ska Kvarnsveden bli en ai-fabrik Papperseran är över och några batterier blev det aldrig. I stället ska ett ai-datacenter byggas: ”Självklar del av vanlig industriutveckling”, säger John Wernvik på Ecodatacenter. | https://www.nyteknik.se/tech/haer-tillverkades-papper-nu-ska-de-oeppna-en-ai-fabrik-i-kvarnsveden/4524553 [planning terms]
+  Papperseran är över och några batterier blev det aldrig. I stället ska ett ai-datacenter byggas: ”Självklar del av vanlig industriutveckling”, säger John Wernvik på Ecodatacenter. På anrik industrimark i Kvarnsveden växer en av Sveriges framtida ai-fabriker fram. ”Datacenter och beräkningskraft kommer att bli en självklar del av vanlig industriutveckling”, säger John Wernvik på Ecodatacenter – som planerar att ta den nya anläggningen i drift 2027. Prova Ny Teknik – 149 kr 3 månader Tillgång…
 - 2026-12-22 12:27 | Stellantis stoppar produktionen i franska fabriker i två månader | https://www.nyteknik.se/fordon/stellantis-stoppar-produktionen-i-franska-fabriker-i-tva-manader/4525685 [planning terms]
   Den stora fordonskoncernen drar ned på produktionen för att hantera låg efterfrågan på nya bilar. Fordonskoncernen Stellantis stoppar produktionen vid fabriken i Rennes i västra Frankrike under hela februari till följd av svag efterfrågan och höga lager. Fabriken, som tillverkar Citroën C5 Aircross, har omkring 2 000 anställda och ska även hålla stängt i två veckor i januari. Även fabriken i Sochaux får ytterligare 7,5 produktionsdagars stopp under februari. Beskedet följer tidigare aviserade…
 
 ## Dagens Industri
-- 2026-12-27 14:01 | Volvo EX60 är en succé – men förseningarna oroar | https://www.di.se/bil/volvo-ex60-ar-en-succe-men-forseningarna-oroar/
-  Intresset för Volvos nya elsuv EX60 är snudd på unikt starkt. Det säger Mats Silfver, Sverigechef på DNB-ägda Autolease. Men förseningarna i produktionen är ett orosmoment.
+- 2026-12-28 08:36 | AI-utmanaren bygger Nordenkontor i Stockholm: ”Går hem här” | https://www.di.se/nyheter/ai-utmanaren-bygger-nordenkontor-i-stockholm-gar-hem-har/
+  Mistrals budskap om suverän AI-kapacitet, byggd på Europas enda stora språkmodell, tas emot väl i Sverige. Bolaget bygger nu upp en organisation i Stockholm som ska fungera som ett nordiskt nav. ”Suveränitetsbudskapet går hem bättre här än i Storbritannien, särskilt inom försvar, kritisk infrastruktur och tung tillverkningsindustri”, säger Jon Nicholson, Mistrals kommersiella chef för norra…
 
 ## MIT Sloan Management Review
 (nothing in the window)
@@ -287,7 +289,8 @@ Items per lane: planning 95, freight 46, management 8, companies 10
 (nothing in the window)
 
 ## STT Info (Finnish releases)
-(nothing in the window)
+- 2026-12-28 06:00 | Luottamusindikaattorit nousivat palveluja lukuun ottamatta | https://www.sttinfo.fi/tiedote/72616079/luottamusindikaattorit-nousivat-palveluja-lukuun-ottamatta?lang=fi
+  Suomen elinkeinoelämän luottamus pysyi joulukuussa 2026 keskimäärin edelliskuun tasolla. Teollisuuden luottamusindikaattori kohentui hieman – rakentamisessa ja vähittäiskaupassa luottamus parani selvemmin. Palveluyritysten luottamus sen sijaan heikkeni.
 
 ## DACH ad hoc releases (finanznachrichten)
 - 2026-12-23 19:21 | EQS-Adhoc: JENOPTIK Aktiengesellschaft: Jenoptik schließt Vertrag über die Veräußerung von HOMMEL ETAMIC an Hypax und passt Prognose für fortgeführte Geschäftsbereiche an | https://www.finanznachrichten.de/nachrichten-2026-12/70461641-eqs-adhoc-jenoptik-aktiengesellschaft-jenoptik-schliesst-vertrag-ueber-die-veraeusserung-von-hommel-etamic-an-hypax-und-passt-prognose-fuer-fortgefuehrte-022.htm [planning terms]
@@ -296,8 +299,6 @@ Items per lane: planning 95, freight 46, management 8, companies 10
   Highlights: Zusätzlich hat der Vorstand beschlossen die bereits laufenden Restrukturierungsmaßnahmen zu erweitern, um im Folgejahr größere und zukunftsgerichtete Kostenreduktionen zu erreichen. Beide Effekte wie auch die laufenden Entwicklungskosten in den KI-Stack des eigenen Rechenzentrums führen zu einer Verringerung des Unternehmensergebnisses. Aufgrund der wirtschaftlichen Lage, verzögerter Kundenentscheidungen sowie Erweiterungen von Restrukturierungsmaßnahmen und KI-Investitionen sinkt das erwartete EBITDA auf eine Bandbreite von 7,1 bis 7,4 Mio.
 - 2026-12-23 07:15 | EQS-Adhoc: freenet AG: freenet erhöht Prognose 2026 für adjusted EBITDA und adjusted Free Cashflow | https://www.finanznachrichten.de/nachrichten-2026-12/70455253-eqs-adhoc-freenet-ag-freenet-erhoeht-prognose-2026-fuer-adjusted-ebitda-und-adjusted-free-cashflow-022.htm [planning terms]
   Highlights: Die freenet AG (ISIN: DE000A0Z2ZZ5) hebt ihre Prognose für die finanziellen Leistungsindikatoren adjusted EBITDA und adjusted Free Cashflow für das Geschäftsjahr 2026 an. Der adjusted Free Cashflow wird nun zwischen 290 und 310 Mio. Alle übrigen Prognosen für die finanziellen und nichtfinanziellen Leistungsindikatoren bleiben unverändert ebenso wie die Dividendenpolitik, 80 % des adjusted Free Cashflows auszuschütten, jedoch mindestens 2 EUR je Aktie. EUR), während der adjusted Free Cashflow auf 290 bis 310 Mio. Die Dividendenpolitik bleibt unverändert bei einer Ausschüttung von 80 % des adjusted Free Cashflows (mindestens 2 EUR pro Aktie).
-- 2026-12-22 16:09 | EQS-Adhoc: pferdewetten.de AG: Anpassung der Guidance für 2026 | https://www.finanznachrichten.de/nachrichten-2026-12/70451650-eqs-adhoc-pferdewetten-de-ag-anpassung-der-guidance-fuer-2026-022.htm [planning terms]
-  Highlights: Gründe für die Abweichungen sind Schwächen im operativen Geschäft, Sondereffekte aus der Rückabwicklung von Equity-Akquisitionen sowie erhöhte Kosten für Rechtsberatung, Wirtschaftsprüfung und Administration.
 
 ## INFORMS newsroom
 (nothing in the window)
@@ -432,23 +433,21 @@ Items per lane: planning 95, freight 46, management 8, companies 10
   Rail traffic volumes just jumped 11.4% overall, with carloads and intermodal units showing major gains across North America. Trains Magazine editor Bill Stephens breaks down the latest Association of American Railroads weekly rail traffic numbers, coal volume shifts in Wyoming’s Powder River Basin, intermodal container milestones, and the ongoing STB merger reviews for Class I […] The post US…
 
 ## Splash247
+- 2026-12-28 08:14 | South Korea sweetens newbuild financing for smaller shipowners | https://splash247.com/south-korea-sweetens-newbuild-financing-for-smaller-shipowners/
+  South Korea is stepping up financial incentives for smaller domestic shipowners to order vessels at home, offering preferential borrowing terms alongside an expansion of state-backed shipbuilding guarantees. The Korea Ocean Business Corporation (KOBC) unveiled measures on Monday under which smaller shipping companies contracting vessels at domestic small and midsized yards could qualify for…
+- 2026-12-28 08:07 | Wilson goes bigger with Indian newbuild quartet | https://splash247.com/wilson-goes-bigger-with-indian-newbuild-quartet/
+  Norwegian shortsea shipping heavyweight Wilson has extended its newbuilding drive in India, turning to Swan Defence and Heavy Industries for four ships that will become the largest in its fleet. The Bergen-based owner has contracted four 9,000 dwt methanol-ready dry cargo vessels at the Pipavav shipyard, with the first ship due within 27 months and …
+- 2026-12-28 08:01 | ADNOC L&S splashes $525m on VLGC quartet | https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet/
+  Abu Dhabi-listed ADNOC Logistics & Services has returned to the secondhand market with a $525m deal for four very large gas carriers, extending one of the biggest fleet expansion drives in energy shipping. The company said that all four ships, equivalent to an average investment of around $131m per unit, are earmarked for immediate employment …
 - 2026-12-24 15:44 | Yinson adds fourth Brazilian FPSO project with $3.6bn win | https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/
   Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos basin, some 110 km off Rio de Janeiro, with first …
 - 2026-12-24 15:40 | Eldorado Drilling strikes deal for SFL semisub | https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/
   John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subject to customary closing conditions, with SFL expecting to wrap up the sale by the end …
-- 2026-12-24 15:34 | Saipem and Subsea 7 backers extend merger pact into 2027 | https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/
-  The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year. Saipem shareholders Eni and CDP Equity and Subsea 7’s Siem Industries signed the amendment to extend the memorandum of understanding, originally signed …
-- 2026-12-24 15:30 | Shearwater finds buyer for two idle seismic vessels | https://splash247.com/shearwater-finds-buyer-for-two-idle-seismic-vessels/
-  Norwegian seismic player Shearwater GeoServices has struck a deal to sell two cold-stacked vessels for conversion out of the seismic market. The Bergen-based company said the pair would undergo extensive modifications before taking up work in another sector. It did not name the ships, the buyer or their next assignment. The sale, for an undisclosed …
-- 2026-12-24 15:25 | Finder hands SLB OneSubsea full Timor-Leste contract | https://splash247.com/finder-hands-slb-onesubsea-full-timor-leste-contract/
-  Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste. The engineering, procurement and construction deal follows an early works award announced on December 3, when Finder gave the go-ahead for engineering and orders for long-lead equipment. SLB OneSubsea will …
 
 ## DC Velocity
 - 2026-12-22 18:14 | GE Aerospace to build $350 million engine factory in Ohio | https://www.dcvelocity.com/logistics/manufacturing/ge-aerospace-to-build-350-million-engine-factory-in-ohio [planning terms]
   Defense contractor GE Aerospace has announced plans to invest nearly $350 million to build and equip a new manufacturing facility in southwest Ohio , expanding capacity to support advanced engine production for the U.S. military. The new facility, which will be operated by GE Aerospace's Edison Works business, is expected to create approximately 250 new jobs and add about 442,000 square feet of…
-- 2026-12-23 16:48 | Truckload profit margins fell 24% from 2023 to 2025 | https://www.dcvelocity.com/transportation/trucking/truckload-profit-margins-fell-24-from-2023-to-2025
-  Gross profit margins among truckload carriers declined approximately 24% between 2023 and 2025, underscoring the importance of identifying performance gaps and controlling operating costs, according to an analysis from the Truckload Carriers Association (TCA). To help its members address that challenge, TCA has announced a partnership with KSM Transport Advisors (KSMTA) to modernize the…
-- 2026-12-23 16:43 | Container rates could fall 25% in 2027 | https://www.dcvelocity.com/transportation/ocean/container-rates-could-fall-25-in-2027
+- 2026-12-23 16:45 | Container rates could fall 25% in 2027 | https://www.dcvelocity.com/transportation/ocean/container-rates-could-fall-25-in-2027
   Container spot rates are expected to fall about 25% in 2027 as capacity grows faster than cargo volumes, but arrival times will remain hard to predict, leading to “a year of lower freight rates but no less uncertainty,” according to a report from Tradlinx. That trend will occur due to new ship deliveries and to the return of Asia-Europe services to the Suez Canal, Seoul, South Korea-based supply…
 - 2026-12-22 18:15 | Port of Los Angeles logs busiest November in its history | https://www.dcvelocity.com/transportation/maritime-ocean/ports/port-of-los-angeles-logs-busiest-november-in-its-history
   The Port of Los Angeles handled 974,089 twenty-foot equivalent units (TEUs) in November, 25% more than a year ago and the busiest November in the Port’s history, the group said Thursday. “The American consumer and strong demand from U.S. manufacturers continue to drive our cargo volume,” said Port of Los Angeles Executive Director Gene Seroka. “Shifts in trade policy and global shipping routes…
@@ -456,6 +455,8 @@ Items per lane: planning 95, freight 46, management 8, companies 10
   As supply chain risk is increasingly external in origin, success depends on making a strategic shift from working with business "partners" to "co-architects," according to a report from The Kearney Supply Chain Institute, an internal think tank within the global strategy and management consulting firm Kearney. The report, titled “The externalized enterprise: why influence, not control,…
 - 2026-12-21 21:39 | Colliers: U.S. commercial real estate market improves, but AI is a wild card | https://www.dcvelocity.com/logistics/warehousing/colliers-u-s-commercial-real-estate-market-improves-but-ai-is-a-wild-card
   The U.S. commercial real estate market continued to improve in 2026 despite trade uncertainty, geopolitical turmoil, continued inflation, and elevated borrowing costs, according to a report from real estate firm Colliers. As we head into 2027 and the next phase of the recovery, a healthier operating environment is taking shape, fueled by stronger tenant demand and a pullback in new construction,…
+- 2026-12-21 21:35 | Manhattan Assocs: Fragmented supply chains are capping what AI can deliver | https://www.dcvelocity.com/technology/artificial-intelligence/manhattan-assocs-fragmented-supply-chains-are-capping-what-ai-can-deliver
+  Fragmented supply chains are quietly capping what AI can deliver, due to siloed data and divided decision-making, according to a report from software vendor Manhattan Associates. The firm’s research shows that over the next five years, supply chain leaders expect to be measured on business outcomes, even as fragmented organizations make those outcomes increasingly harder to achieve. That was the…
 
 ## Sea-Intelligence
 - 2026-12-22 13:47 | Asia-ISC Capacity Shows No Signs of Slowing | https://www.sea-intelligence.com/press-room/431-asia-isc-capacity-shows-no-signs-of-slowing
@@ -492,33 +493,33 @@ Items per lane: planning 95, freight 46, management 8, companies 10
   Für einen Umzug von Deutschland nach Frankreich reicht meist ein Möbelwagen. Geht es dagegen nach Kanada, Australien oder Singapur, stellt sich die Frage, ob der Hausrat per Schiff oder Flugzeug transportiert werden soll. Bei kleineren Sendungen kann es sinnvoll sein, sich einen Seecontainer mit anderen Haushalten zu teilen. Auch eine Kombination verschiedener Transportwege ist möglich. [...]
 
 ## Dagens Logistik
+- 2026-12-28 10:00 | Dalshult köper gamla Nederman-fastigheten | https://dagenslogistik.se/dalshult-koper-gamla-nederman-fastigheten/
+  Industri- och entreprenadföretaget Dalshult förvärvar Nedermans tidigare fastighet i Helsingborgs hamn, sedan miljöteknikföretaget flyttat till nya lokaler.
+- 2026-12-28 09:00 | Nowaste gör WMS till nytt affärsområde | https://dagenslogistik.se/nowaste-gor-wms-till-nytt-affarsomrade/
+  Nowaste har för första gången sålt sitt lagersystem till en extern kund. Företaget bygger dessutom upp ett nytt affärsområde för WMS.
+- 2026-12-28 07:03 | Ny hyresgäst för SLP i Torsvik | https://dagenslogistik.se/ny-hyresgast-for-slp/
+  Rosenlunds Logistic hyr 13 500 kvadratmeter i SLP:s logistikfastighet i Torsvik utanför Jönköping. Fastigheten förvärvades i mars från Ikea, som är den största hyresgästen.
 - 2026-12-23 07:00 | Industriell AI på frammarsch | https://dagenslogistik.se/industriell-ai-pa-frammarsch/
   Industriell AI ger allt större avtryck i företagens verksamhet. Få har dock infört formella kontroller för hur AI används i verksamheten. Det uppger AI- och mjukvaruleverantören IFS som undersökt frågan. – Svenska industriföretag har mycket att vinna på att använda AI närmare den dagliga driften, kommenterar Mattias Bolander, Nordenchef på IFS.
 - 2026-12-22 07:00 | Nya tullregler vid årsskiftet | https://dagenslogistik.se/nya-tullregler-vid-arsskiftet/
   Vid årsskiftet byter EU tulltaxans varukoder och Indonesien förlorar sina tullförmåner och flera frihandelsavtal sänker tullen ytterligare. Under 2027 följer krav på koldioxid, avskogning och stål. Det visar Tullklars Tullkalendern 2027 som listar de kommande förändringarna för importörer.
-- 2026-12-21 11:00 | Svenska Hus gör trippelköp av Revelop | https://dagenslogistik.se/svenska-hus-gor-trippelkop-av-revelop/
-  Fastighetsbolaget Svenska Hus förvärvar tre lättindustrifastigheter i Malmö från Revelop. Affären omfattar lokaler om drygt 12 000 kvm för 224 miljoner kronor.
-- 2026-12-21 10:33 | Åhléns väljer STL för sitt nästa automationsprojekt | https://dagenslogistik.se/ahlens-valjer-stl-for-sitt-nasta-automationsprojekt/
-  Danska STL, återförsäljare åt AMR-tillverkaren Geek+ startade 2024 ett nytt säljbolag i Sverige: STL Sverige AB, med Johan Nordström som ny Head of Sales. Nu drar man in sitt första projekt; en automationslösning för Åhléns. Några detaljer har ännu inte släppts.
-- 2026-12-21 08:20 | Aldos Åkeri fördubblar ytan med ny Malmöterminal | https://dagenslogistik.se/aldos-akeri-fordubblar-ytan/
-  Familjeägda Aldos Åkeri i Malmö flyttar från Nyhamnen till Stora Bernstorp i norra Malmö och fördubblar logistikytan till nästan 5 000 kvm. Hyresvärd i båda fallen är Wihlborgs, sedan fastighetsbolaget köpte upp Castellums skånska fastigheter tidigare i år.
 
 ## MT Logistikk
-- 2026-12-23 08:11 | Samskips første hydrogenskip er på vannet | https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385945
-  Det første av Samskips to hydrogendrevne containerskip er sjøsatt i India. Det 138 meter lange skipet skal etter planen gå i fast trafikk mellom Rotterdam og Oslofjorden. I midten av desember ble det første av Samskips to SeaShuttle-fartøy sjøsatt ved Cochin Shipyard i India, melder både Samskip og verftet. Sjøsettingen markerer en viktig milepæl i det Enova-støttede prosjektet, som har vært under utvikling i flere år. Ambisjonen er å etablere en utslippsfri sjøtransportløsning mellom Norge og…
+- 2026-12-28 09:10 | NTEX vokser på gods som krever litt ekstra | https://www.mtlogistikk.no/andreas-hoel-nikolic-kaffepraten-kristin-johansen-furuseth/ntex-vokser-pa-gods-som-krever-litt-ekstra/1380130
+  VESTBY: Bildeler, varmepumper og vin stiller ulike krav til speditøren. NTEX har gjort skreddersøm til en del av vekststrategien, og nye avtaler er en viktig grunn til en omsetningsvekst på rundt 30 prosent i Norge i år. I løpet av 2026 har vi i Logistikk Inside publisert rundt 1500 artikler. Selv den mest trofaste leser har nok gått glipp av en og annen godbit på veien. På tampen av året har vi derfor tatt en tur i arkivet og plukket frem et knippe saker vi mener fortjener en ny runde i…
+- 2026-12-28 08:03 | Over dobbelt så mange uavhentede pakker som for tre år siden | https://www.mtlogistikk.no/hentesteder-netthandel-pakkevolumer/over-dobbelt-sa-mange-uavhentede-pakker-som-for-tre-ar-siden/1386817
+  Etter en rekordtravel førjulstid ligger fortsatt 144.299 pakker og venter på mottakerne hos Posten. Det er nærmere 30 prosent flere enn på samme tid i fjor. Aldri tidligere har Posten Bring håndtert så mange pakker i førjulstiden som i år. Hver uke ble mer enn 2,5 millioner pakker sortert og distribuert over hele landet, opplyser konsernet i en pressemelding mandag. Veksten i netthandelen trekkes frem som den viktigste driveren bak de økte pakkevolumene. Det gjenspeiles også i antallet…
+- 2026-12-28 07:34 | Tror åtte av ti nye varebiler blir elektriske i 2027 | https://www.mtlogistikk.no/elektrifisering-elektriske-varebiler-engangsavgift/tror-atte-av-ti-nye-varebiler-blir-elektriske-i-2027/1386769
+  Fra nyttår øker engangsavgiften på fossile varebiler med rundt 30.000 kroner. Norsk elbilforening tror avgiftsendringene vil sette ytterligere fart på elektrifiseringen av varebilparken. Mer enn 80 prosent av alle nye varebiler som registreres i Norge i 2027, kan bli elektriske. Det anslår Norsk elbilforening i en pressemelding mandag. I november 2026 var elandelen i nybilsalget for varebiler på 65 prosent, ifølge tall fra Opplysningsrådet for veitrafikken (OFV).
+- 2026-12-25 07:50 | – Takk for jobben dere gjør | https://www.mtlogistikk.no/broyting-lastebil-nlf/takk-for-jobben-dere-gjor/1386786
+  Faren kjørte brøytebil i julen. Nå sender Knut Gravråk en varm hilsen til alle sjåfører på jobb gjennom høytiden. PÅ JOBB I JULEN: Akkurat nå sitter noen i brøytebilen ute på veien, mens vi andre koser oss med familie og venner. Faren til NLF-sjef Knut Gravråk var en av dem, og stolen hans sto ofte tom under julemiddagen. Nå takker Gravråk alle som holder hjulene igang gjennom høytiden. – Det har vært et utrolig hektisk år, både for lastebilnæringa og for oss i NLF. Og jeg tror det er lenge…
 - 2026-12-23 08:05 | Samskips første hydrogenskip er på vannet | https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385848
   Det første av Samskips to hydrogendrevne containerskip er sjøsatt i India. Det 138 meter lange skipet skal etter planen gå i fast trafikk mellom Rotterdam og Oslofjorden. I midten av desember ble det første av Samskips to SeaShuttle-fartøy sjøsatt ved Cochin Shipyard i India, melder både Samskip og verftet. Sjøsettingen markerer en viktig milepæl i det Enova-støttede prosjektet, som har vært under utvikling i flere år. Ambisjonen er å etablere en utslippsfri sjøtransportløsning mellom Norge og…
-- 2026-12-23 06:41 | Skyter panten rett inn i containeren | https://www.mtlogistikk.no/infinitum-nordic-recycling-systems-panteautomater/skyter-panten-rett-inn-i-containeren/1382393
-  Ansatte i store dagligvarebutikker bruker mye tid på å håndtere pant. Nå kan en ny løsning gjøre at flasker og bokser bokstavelig talt flyr ut av butikken og inn i spesialutviklede conantainere. De siste årenes innføring av panteautomater med kapasitet til å ta imot store mengder pant på én gang har skapt logistikkutfordringer for flere av landets største dagligvarebutikker. For å effektivisere denne håndteringen av tomgods har Infinitum, i samarbeid med Nordic Recycling Systems og Tomra,…
-- 2026-12-23 05:36 | 31 timer, 348 millioner stopp og svært liten tid til grøt | https://www.mtlogistikk.no/distribusjon-julelevering-julenissen/31-timer-348-millioner-stopp-og-svaert-liten-tid-til-grot/1384102
-  Julenissen sprenger alle kjente rammer for leveringseffektivitet. Men strengt tatt stjeler han æren fra noen. Kanskje fra deg? Når julefreden senker seg og pakkene ligger under treet, er det tradisjonelt én aktør som stikker av med all æren: Julenissen. Men hva innebærer egentlig distribusjonsoppdraget han angivelig gjennomfører hver eneste jul? Også i år har vi tatt frem kalkulatoren og sett på nissens logistikkoperasjon med faglige briller.
-- 2026-12-22 09:03 | Avdekker dekkfeil med kunstig intelligens for å unngå milliontap | https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385161
-  Ett fastkjørt vogntog kan koste samfunnet opp mot 7,5 millioner kroner. Nå tar Statens vegvesen i bruk ny skannerteknologi for å unngå at dårlige dekk stanser vareflyten. Statens vegvesen utvider bruken av dekkskannere langs strategisk viktige transportårer, ifølge en pressemelding. Teknologien skal identifisere uegnede dekk før de forårsaker stans i trafikken på vinterføre. Når tunge kjøretøy kjører seg fast, rammer det næringstransporten, andre trafikanter og beredskapen i store områder.…
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 414.0 cm, measured 2026-12-28T04:00:00+01:00
-- KAUB (Rhine km 546.23): 157.0 cm, measured 2026-12-28T04:00:00+01:00
-- KÖLN (Rhine km 688.0): 242.0 cm, measured 2026-12-28T04:00:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 349.0 cm, measured 2026-12-28T04:00:00+01:00
-- EMMERICH (Rhine km 851.9): 195.0 cm, measured 2026-12-28T04:00:00+01:00
+- MAXAU (Rhine km 362.327): 410.0 cm, measured 2026-12-28T11:15:00+01:00
+- KAUB (Rhine km 546.23): 159.0 cm, measured 2026-12-28T11:15:00+01:00
+- KÖLN (Rhine km 688.0): 244.0 cm, measured 2026-12-28T11:15:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 349.0 cm, measured 2026-12-28T11:15:00+01:00
+- EMMERICH (Rhine km 851.9): 195.0 cm, measured 2026-12-28T11:15:00+01:00

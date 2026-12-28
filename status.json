@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T03:12:35.135752+00:00",
+ "fetched_at": "2026-12-28T10:20:09.301748+00:00",
  "window_days": 8,
  "sources_ok": 75,
  "sources_total": 75,
@@ -11,7 +11,7 @@
    "method": "feed https://www.supplychainbrain.com/rss/articles",
    "items": 20,
    "error": null,
-   "raw_items": 29,
+   "raw_items": 32,
    "lane": "planning"
   },
   {
@@ -139,7 +139,7 @@
    "url": "https://www.nyteknik.se/",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 1,
+   "items": 2,
    "error": null,
    "raw_items": 40,
    "lane": "planning"
@@ -251,7 +251,7 @@
    "method": "feed https://idw-online.de/de/pressreleasesrss",
    "items": 1,
    "error": null,
-   "raw_items": 109,
+   "raw_items": 95,
    "lane": "management"
   },
   {
@@ -339,8 +339,8 @@
    "url": "https://www.sttinfo.fi/rss/releases/latest",
    "ok": true,
    "method": "feed https://www.sttinfo.fi/rss/releases/latest",
-   "items": 0,
-   "error": "no matching posts in the window (normal for this source)",
+   "items": 1,
+   "error": null,
    "raw_items": 25,
    "lane": "management"
   },
@@ -349,7 +349,7 @@
    "url": "https://www.finanznachrichten.de/rss-aktien-adhoc/",
    "ok": true,
    "method": "feed https://www.finanznachrichten.de/rss-aktien-adhoc/",
-   "items": 4,
+   "items": 3,
    "error": null,
    "raw_items": 20,
    "lane": "management"
@@ -451,7 +451,7 @@
    "method": "feed https://mfn.se/all/a/essity.rss",
    "items": 0,
    "error": "no releases in the window (normal off-season)",
-   "raw_items": 2,
+   "raw_items": 4,
    "lane": "companies"
   },
   {
@@ -681,7 +681,7 @@
    "method": "feed https://www.dcvelocity.com/feeds/feed.rss",
    "items": 6,
    "error": null,
-   "raw_items": 12,
+   "raw_items": 11,
    "lane": "freight"
   },
   {
@@ -731,7 +731,7 @@
    "method": "feed https://dagenslogistik.se/feed/",
    "items": 5,
    "error": null,
-   "raw_items": 6,
+   "raw_items": 9,
    "lane": "freight"
   },
   {
