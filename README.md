@@ -1,6 +1,6 @@
 # The Planning Desk: engagement scorecard
 
-Updated 2026-12-27. Numbers refresh every morning; the full data is in the CSV files on this branch.
+Updated 2026-12-28. Numbers refresh every morning; the full data is in the CSV files on this branch.
 
 OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 
@@ -9,7 +9,7 @@ OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 | Channel | Metric | Now |
 |---|---|---|
 | instagram | followers | 5 |
-| instagram | posts | 60 |
+| instagram | posts | 61 |
 | newsletter | last email | Stellantis plant halts, AI agent checks and rare earth risk |
 | newsletter | last email clicks | 0 |
 | newsletter | last email deliveries | 2 |
@@ -18,18 +18,15 @@ OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 | newsletter | last email recipients | 2 |
 | newsletter | last email unsubscriptions | 0 |
 | newsletter | subscribers | 2 |
-| podcast | github mp3 fetches all episodes | 2603 |
-| podcast | op3 downloads all episodes | 58 |
+| podcast | github mp3 fetches all episodes | 2720 |
+| podcast | op3 downloads all episodes | 85 |
 | youtube | subscribers | 8 |
-| youtube | total views | 1213 |
-| youtube | videos | 80 |
-| spotify (typed in 2026-10-30) | followers | 1 |
-| spotify (typed in 2026-10-30) | plays | 8 |
-| linkedin (typed in 2026-10-30) | followers | 3 |
-| linkedin (typed in 2026-10-30) | impressions | 227 |
-| linkedin (typed in 2026-10-30) | reactions | 4 |
-| linkedin (typed in 2026-10-30) | comments | 0 |
-| note (typed in 2026-10-30) |  | Spotify claimed 30 Oct; 39m36s consumption, all plays since launch; LinkedIn since launch (to 28 Oct): 17 page views, 7 unique visitors, 0 reposts |
+| youtube | total views | 1232 |
+| youtube | videos | 81 |
+| spotify (typed in 2026-12-27) | plays | 0 |
+| apple (typed in 2026-12-27) | followers | 12 |
+| linkedin (typed in 2026-12-27) | followers | 13 |
+| note (typed in 2026-12-27) |  | LinkedIn: 13 followers, all organic; 10 gained 25 Oct-30 Nov, 2 in Dec, none since ~13 Dec. Spotify shows no follower count; 30 days to 27 Dec: 18 plays, 3 listeners (2 returning, 1 new), 89% aged 35-59, 100% male. Spotify plays 7 days from Creators export.; Apple Podcasts, last 60 days to 27 Dec: 12 followers, 19 listeners, 11 engaged listeners, 106 plays (+1225%). 7-day listeners not read. |
 
 ## Episodes, newest first
 
@@ -37,24 +34,25 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 
 | Date | Format | Episode | Podcast 7d | Raw | YouTube | Short | IG |
 |---|---|---|---|---|---|---|---|
-| 2026-12-27 | weekly | Supply Chain News, Week 52: Stellantis Halts, AI Agents, Rare Earths |  | 13 | 0 |  |  |
-| 2026-12-26 | saturday | The Travels of a T-Shirt by Rivoli: Book Summary |  | 29 | 5 | 2 | 35 |
-| 2026-12-25 | daily | Network Design: When the Solver Times Out |  | 32 |  | 6 | 11 |
-| 2026-12-24 | daily | Production Scheduling: AI Agents Beat the Benchmarks |  | 30 |  | 2 | 12 |
-| 2026-12-23 | daily | Production Planning: Stellantis Halts Rennes |  | 59 |  | 8 | 11 |
-| 2026-12-22 | daily | AI Demand Forecasting: Chipotle Cooks to Need |  | 29 |  | 1 | 8 |
-| 2026-12-21 | daily | Supplier Risk: One Earthquake Hits CSG's Year |  | 33 |  | 7 | 18 |
-| 2026-12-20 | weekly | Supply Chain News, Week 51: Volvo Geely Deal, Auto Inventory, US Chip Fabs |  | 43 | 6 |  |  |
+| 2026-12-28 | daily | Volvo EX60: Orders Outrun the Ramp-Up |  | 12 |  | 10 | 22 |
+| 2026-12-27 | weekly | Supply Chain News, Week 52: Stellantis Halts, AI Agents, Rare Earths |  | 38 | 10 |  |  |
+| 2026-12-26 | saturday | The Travels of a T-Shirt by Rivoli: Book Summary |  | 86 | 5 | 2 | 35 |
+| 2026-12-25 | daily | Network Design: When the Solver Times Out |  | 34 |  | 8 | 11 |
+| 2026-12-24 | daily | Production Scheduling: AI Agents Beat the Benchmarks |  | 32 |  | 2 | 12 |
+| 2026-12-23 | daily | Production Planning: Stellantis Halts Rennes |  | 66 |  | 8 | 11 |
+| 2026-12-22 | daily | AI Demand Forecasting: Chipotle Cooks to Need |  | 31 |  | 1 | 8 |
+| 2026-12-21 | daily | Supplier Risk: One Earthquake Hits CSG's Year |  | 34 |  | 7 | 18 |
+| 2026-12-20 | weekly | Supply Chain News, Week 51: Volvo Geely Deal, Auto Inventory, US Chip Fabs | 10 | 45 | 7 |  |  |
 | 2026-12-19 | saturday | This Is Lean by Modig and Åhlström: Book Summary |  | 42 | 2 | 15 | 20 |
 | 2026-12-18 | daily | Chip Supply: TSMC's Texas Fab Moves to Orders |  | 39 |  | 25 | 3 |
 | 2026-12-17 | daily | Volkswagen Plants: Strikes Possible From January |  | 41 |  | 0 | 69 |
 | 2026-12-16 | daily | Volvo Ghent Plant: Geely Talks Confirmed |  | 37 |  | 6 | 6 |
 | 2026-12-15 | daily | Production Ramp-Up: Volvo's EX60 Line Keeps Stopping |  | 46 |  | 59 | 155 |
 | 2026-12-14 | daily | Battery Supply Chain: Talga's Luleå Plant in Doubt |  | 48 |  | 8 |  |
-| 2026-12-13 | weekly | Supply Chain News, Week 50: Mercedes Plants, Cyberattacks, Retail Destocking | 56 | 169 | 10 |  |  |
+| 2026-12-13 | weekly | Supply Chain News, Week 50: Mercedes Plants, Cyberattacks, Retail Destocking | 56 | 174 | 10 |  |  |
 | 2026-12-12 | saturday | Thinking, Fast and Slow by Kahneman: Book Summary |  | 55 | 1 | 6 | 23 |
 | 2026-12-11 | daily | Distribution Networks: PepsiCo Shelves the Merger |  | 50 |  | 10 | 5 |
-| 2026-12-10 | daily | Fossil-Free Steel: SSAB Luleå Timeline Under Review |  | 43 |  | 10 | 18 |
+| 2026-12-10 | daily | Fossil-Free Steel: SSAB Luleå Timeline Under Review |  | 43 |  | 11 | 18 |
 | 2026-12-09 | daily | Manufacturing Footprint: Thule Closes Connecticut Plant |  | 43 |  | 20 | 6 |
 | 2026-12-08 | daily | Manufacturing Footprint: Mercedes Keeps All German Plants |  | 43 |  | 10 | 16 |
 | 2026-12-07 | daily | Network Design: J&J Snack Foods Fights Freight Costs |  | 48 |  | 8 | 11 |
@@ -67,13 +65,13 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 | 2026-11-30 | daily | German Auto Suppliers: Business Slips to 1.6 |  | 40 |  | 2 |  |
 | 2026-11-29 | weekly | Supply Chain News, Week 48: Section 301 Tariffs, AI Agents, Defence Capacity |  | 46 | 13 |  |  |
 | 2026-11-28 | saturday | S&OP: The How-To Handbook by Wallace and Stahl: Book Summary |  | 47 | 8 | 9 | 9 |
-| 2026-11-27 | daily | Defence Supply Chain: Rheinmetall Breaks Ground in Kassel |  | 43 |  | 9 | 17 |
-| 2026-11-26 | daily | Capacity Planning: ams OSRAM Reserves Fab for Samsung |  | 40 |  | 1 | 32 |
+| 2026-11-27 | daily | Defence Supply Chain: Rheinmetall Breaks Ground in Kassel |  | 44 |  | 9 | 17 |
+| 2026-11-26 | daily | Capacity Planning: ams OSRAM Reserves Fab for Samsung |  | 41 |  | 1 | 32 |
 | 2026-11-25 | daily | Critical Raw Materials: German Industry Pools Buying |  | 46 |  | 10 | 1 |
 | 2026-11-24 | daily | Black Week Sweden: 34 Billion Kronor Tests Forecasts |  | 43 |  | 6 | 89 |
 | 2026-11-23 | daily | Swedish Sawmills: Closures Spread, More Expected |  | 44 |  | 18 | 20 |
 | 2026-11-22 | weekly | Supply Chain News, Week 47: Plant Closures, IG Metall Strikes, AI Capacity |  | 49 | 18 |  |  |
-| 2026-11-21 | saturday | Financial Intelligence by Berman and Knight: Book Summary |  | 46 | 17 | 14 | 76 |
+| 2026-11-21 | saturday | Financial Intelligence by Berman and Knight: Book Summary |  | 46 | 21 | 14 | 76 |
 | 2026-11-20 | daily | Production Planning: Jim Beam Idles Clermont |  | 41 |  | 14 | 28 |
 | 2026-11-19 | daily | Inventory Planning: Wrangler's Owner Restocks |  | 38 |  | 10 | 2 |
 | 2026-11-18 | daily | Network Design: Conagra Shuts a Missouri Plant |  | 36 |  | 8 | 17 |
@@ -105,13 +103,13 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 ## Top podcast episodes so far
 
 1. Supply Chain News, Week 50: Mercedes Plants, Cyberattacks, Retail Destocking (weekly, Sun): 56
-2. The Travels of a T-Shirt by Rivoli: Book Summary (saturday, Sat): 29
+2. Production Planning: Stellantis Halts Rennes (daily, Wed): 32
 3. BMW Q3 Results: China Deliveries Drop a Quarter (daily, Thu): 24
 
 ## Source status
 
 - buttondown: ok
-- carried: ok: 126 numbers kept from the previous run where today's lookup came back empty
+- carried: ok: 131 numbers kept from the previous run where today's lookup came back empty
 - github: ok
 - instagram: ok
 - op3: ok
