@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-30",
+  "publish_local": "12:00",
+  "topic": "Line balancing",
+  "kicker": "Research",
+  "series": "Research",
+  "viz": "paper",
+  "source": {
+    "cite": "Beldar, Mahmoodi, Kermani, Linnéusson & Battaïa (2026). Balancing and scheduling of transfer lines for cycle time and peak power minimisation. International Journal of Production Research. Open access, CC BY.",
+    "card": "Beldar et al. (2026), International Journal of Production Research. Open access, CC BY.",
+    "title": "Balancing and scheduling of transfer lines for cycle time and peak power minimisation: a learning-enhanced multi-objective variable neighbourhood search",
+    "authors": [
+      "Pedram Beldar",
+      "Ehsan Mahmoodi",
+      "Mostafa Kermani",
+      "Gary Linnéusson",
+      "Olga Battaïa"
+    ],
+    "institutions": [
+      "University of Skövde",
+      "KEDGE Business School"
+    ],
+    "venue": "International Journal of Production Research",
+    "year": 2026,
+    "doi": "https://doi.org/10.1080/00207543.2026.2741382",
+    "openalex": "W7220372069",
+    "licence": "cc-by",
+    "fulltext": "Published version, saved full text papers/W7220372069.txt on the sources branch (theplanningdesk/podcast)",
+    "checked": [
+      "In machining transfer lines all stations run at the same time, so high-power blocks overlap and create a recurring peak each cycle; total energy per cycle is largely fixed, so the lever is how power is spread within the cycle: Introduction, pp. 1-2",
+      "Peak power drives demand charges and grid or transformer limits: Abstract, Section 7.2",
+      "Existing approaches optimise line balancing or scheduling separately, shown inadequate when both cycle time and peak power matter: Introduction, p. 2; Section 7.4 (RQ1)",
+      "Search starts from a plan built with the Ranked Positional Weight rule, which balances workload and does not consider power: Algorithm 1 line 1, Section 4.1. Calling it 'a classic workload-balancing rule' and treating the 'initial solution' in Section 7.1 as this starting plan is our reading",
+      "Industrial-scale test case based on an automotive engine cylinder head transfer line: 148 tasks, 10 workstations, 9 blocks: Section 7.1",
+      "Starting plan: cycle time 485 s, peak power 1,469 kW, peak-to-average power ratio 2.35: Section 7.1",
+      "Balanced (knee-point) plan from the new method: cycle time 428 s (-11.8%), peak power 542 kW (-63.1%), peak-to-average ratio 1.49: Section 7.1, Abstract. Percentages checked: (485-428)/485 = 11.8%, (1469-542)/1469 = 63.1% (our arithmetic); 11.8% shown as 12% (our rounding)",
+      "Gains come from splitting large power-hungry blocks and spreading them across stations: Section 7.1",
+      "Same total energy per cycle; peaks cut by shifting load in time, not by cutting energy: Sections 7.2, 8",
+      "Six benchmark tests: peak cuts 33.33% to 73.17%, shown as 33 to 73%; cycle time rose by 5.7% on average, at most 12.7% (T30): Section 7.2, Table 13",
+      "Largest gains where the starting power profile is most uneven (peak-to-average above 2.0): Section 7.3",
+      "Method: joint balancing and scheduling, solved by a variable neighbourhood search guided by deep reinforcement learning; exact constraint programming only solves small instances: Abstract, Section 8",
+      "Limits: deterministic task times and power; benchmark power values estimated from machine catalogs, not measured; single product, single cycle: Section 8",
+      "Results are computational; no live deployment on the line is reported: Section 7"
+    ]
+  },
+  "acts": [
+    {
+      "start": 0,
+      "head": "Every station draws power at once.",
+      "sub": "On a car engine cylinder-head line with 148 tasks, the starting plan peaked at 1,469 kW, 2.35 times the line's average draw. Peaks set demand charges."
+    },
+    {
+      "start": 210,
+      "head": "Balancing for speed ignores the peak.",
+      "sub": "Plants usually balance work first and schedule later. The starting plan came from a classic workload-balancing rule that never looks at power."
+    },
+    {
+      "start": 420,
+      "head": "Balance and schedule together: peak down 63%.",
+      "sub": "Splitting power-hungry work and spreading it across stations cut the peak to 542 kW and the cycle from 485 to 428 s. Same energy per cycle."
+    },
+    {
+      "start": 630,
+      "head": "Lower peaks can cost some speed.",
+      "sub": "In six benchmark tests, peaks fell 33 to 73% while cycle time rose 5.7% on average. Power data was estimated, times fixed, one product."
+    }
+  ],
+  "endStart": 810,
+  "total": 900,
+  "endTitle": "Spread the load, not the energy",
+  "endTag": "Peak power down 63% and cycle time down 12% on a cylinder-head line, using the same energy per cycle.",
+  "footnote": "Source: Beldar et al. (2026), Int J Prod Res, Section 7.1 and Table 13.",
+  "cta": "New research explainer every Wednesday · Paper link in the post",
+  "goodFrom": 434,
+  "kpis": [
+    {
+      "label": "Peak power draw",
+      "decimals": 0,
+      "suffix": " kW",
+      "steps": [
+        [
+          40,
+          1469
+        ],
+        [
+          434,
+          542
+        ]
+      ]
+    },
+    {
+      "label": "Cycle time per part",
+      "decimals": 0,
+      "suffix": " s",
+      "steps": [
+        [
+          40,
+          485
+        ],
+        [
+          434,
+          428
+        ]
+      ]
+    }
+  ],
+  "model": {
+    "flow": {
+      "title": "How the joint plan is built",
+      "steps": [
+        "Tasks, power draw, constraints",
+        "Start: classic balancing rule",
+        "Assign and time tasks together",
+        "AI steers which change to try next",
+        "Pick the balanced speed-peak plan"
+      ],
+      "reveal": [
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "lit": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    "compare": {
+      "title": "Peak power, kW",
+      "rightTitle": "Cycle time, s",
+      "decimals": 0,
+      "rightDecimals": 0,
+      "unit": " kW",
+      "rightUnit": " s",
+      "rightWorse": false,
+      "best": 1,
+      "rows": [
+        {
+          "label": "Classic balancing rule",
+          "value": 1469,
+          "right": 485,
+          "act": 1
+        },
+        {
+          "label": "Balanced and scheduled jointly",
+          "value": 542,
+          "right": 428,
+          "act": 2
+        }
+      ]
+    }
+  },
+  "post": {
+    "linkedin": "Plan line balance and power together, and the peak can fall by more than half. On a car engine cylinder-head line, a new study cut peak power 63% and cycle time 12%, using the same energy per cycle.\n\nNew open-access research in the International Journal of Production Research, from authors at the University of Skövde and KEDGE Business School, looks at machining transfer lines, where all stations run at once and power-hungry steps stack into peaks that set demand charges.\n\nThe usual way: balance work first, schedule later. Starting from a plan built with a classic balancing rule, the authors assign tasks and time them in one go with AI steering the search. On a 148-task cylinder-head test case, the peak fell from 1,469 to 542 kW and the cycle from 485 to 428 seconds.\n\nThe trade-off: in six benchmark tests, peaks fell 33 to 73% but cycle time rose 5.7% on average. Power values were estimated from machine catalogs, task times fixed, one product, and nothing was run on a live line.\n\nWho owns peak power on your sites: production planning or the energy team?\n\nPaper link in the first comment. A new research explainer every Wednesday.\n\nFull show: The Planning Desk, supply chain news every weekday on Apple Podcasts and Spotify.\n\n#productionplanning #manufacturing #energy #linebalancing",
+    "comment_paper": "Paper (open access): Beldar, Mahmoodi, Kermani, Linnéusson & Battaïa (2026). Balancing and scheduling of transfer lines for cycle time and peak power minimisation: a learning-enhanced multi-objective variable neighbourhood search. International Journal of Production Research. https://doi.org/10.1080/00207543.2026.2741382",
+    "short_title": "63% Lower Peak Power on a Car Engine Line | Research",
+    "short_caption": "On a car engine cylinder-head line, balancing and scheduling work together cut peak power 63% and cycle time 12% in a new study, with the same energy per cycle. Beldar, Mahmoodi, Kermani, Linnéusson & Battaïa (2026), International Journal of Production Research, open access. AI-generated explainer.",
+    "hashtags": [
+      "productionplanning",
+      "manufacturing",
+      "energy",
+      "linebalancing"
+    ],
+    "tags": [
+      "University of Skövde",
+      "KEDGE Business School",
+      "International Journal of Production Research"
+    ]
+  }
+}
