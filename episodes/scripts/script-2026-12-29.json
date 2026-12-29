@@ -1,0 +1,289 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "Network Design: Ahlsell Puts Norway in One Hub",
+  "week": "2026-W53",
+  "run_date": "2026-12-29",
+  "brief_file": "news-brief-daily-2026-12-29.md",
+  "target_runtime_sec": 265,
+  "word_count": 764,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-12-29-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Ahlsell is putting its whole Norwegian stock under one roof, with room for almost fifty-six thousand pallets."
+        },
+        {
+          "speaker": "M",
+          "text": "One building, a lot more space, and one place where everything can stop at once. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-12-29-01",
+        "2026-12-29-02",
+        "2026-12-29-03",
+        "2026-12-29-04",
+        "2026-12-29-05"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, it's Tuesday the twenty-ninth of December, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "On the desk today, Ahlsell's new hub in Norway, another factory closure at Hilding Anders, two warnings on what A I is really worth, and China's unpublished trade findings."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2026-12-29-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Our top story is from Norway. Ahlsell, the Nordic distributor of building materials and installation products, is bringing its Norwegian warehouse operations together in Eidsvoll, north of Oslo, the Danish trade site S C M dot D K reports."
+        },
+        {
+          "speaker": "M",
+          "text": "We covered the move into Eidsvoll earlier this month. What's new is the scope, the whole country's stock in one building, and the size of it."
+        },
+        {
+          "speaker": "F",
+          "text": "Capacity goes from thirty-four thousand pallet places to almost fifty-six thousand, about twenty-two thousand more, and more than three quarters of the site is automated."
+        },
+        {
+          "speaker": "M",
+          "text": "That's about sixty percent more pallet space, in one building instead of several."
+        },
+        {
+          "speaker": "F",
+          "text": "Fewer sites means fewer stock positions to keep in balance, and one point to plan replenishment around."
+        },
+        {
+          "speaker": "M",
+          "text": "It also means one point of failure. If the automation or the warehouse system goes down, there's no second Norwegian warehouse to ship from."
+        },
+        {
+          "speaker": "F",
+          "text": "That's why the replenishment plan and the fallback for a systems outage have to be designed together, rather than one after the other."
+        },
+        {
+          "speaker": "M",
+          "text": "If you're consolidating, write down what you'd ship, and from where, on the first day the robots stop, and test that plan before peak season comes round."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2026-12-29-02",
+        "2026-12-29-03",
+        "2026-12-29-04",
+        "2026-12-29-05",
+        "2026-12-29-F1",
+        "2026-12-29-F2"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "Staying in the Nordics, Swedish bed and mattress maker Hilding Anders has filed for bankruptcy for its Danish subsidiary, and the Danish factory will close, Dagens Industri reports."
+        },
+        {
+          "speaker": "F",
+          "text": "Denmark is the third country where its operations have gone bankrupt, after Italy and Belgium, while the Swedish group itself is in company reconstruction."
+        },
+        {
+          "speaker": "M",
+          "text": "The report gives no headcount or volumes. For customers, the question is which remaining plant makes their products next, and at what lead time."
+        },
+        {
+          "speaker": "F",
+          "text": "Ask that now, while you can still shape the answer, before the order book moves for you."
+        },
+        {
+          "speaker": "M",
+          "text": "On the A I desk, the advisory firm A R C writes on its Logistics Viewpoints site that A I in supply chains moved forward this year, but that better operations and money in the bank are two different measures."
+        },
+        {
+          "speaker": "F",
+          "text": "It proposes a framework of five gates linking what the A I produces to economic value. The summary we have doesn't list the gates, and names no companies or figures."
+        },
+        {
+          "speaker": "M",
+          "text": "The planner's version is simple. A forecast that got five percent more accurate is only worth money if someone lowered the safety stock afterwards."
+        },
+        {
+          "speaker": "F",
+          "text": "The thing to track is that parameter change, as well as the model score."
+        },
+        {
+          "speaker": "M",
+          "text": "In a related piece, the trade magazine S C M R argues that agentic A I faces a value reckoning in twenty twenty-seven, with leaders pushed to show measurable returns as adoption speeds up."
+        },
+        {
+          "speaker": "F",
+          "text": "It names three problems to manage, software costs that are hard to predict, applications that overlap, and governance risk."
+        },
+        {
+          "speaker": "M",
+          "text": "When agents are priced by use, the software bill moves with volume. An agent's business case needs a cost per decision, rather than a flat licence fee."
+        },
+        {
+          "speaker": "F",
+          "text": "On trade, China has finished its trade barrier investigations into United States practices but is holding back the findings, SupplyChainBrain reports. The probes were widened at the end of September to cover U S supply chain practices and green products."
+        },
+        {
+          "speaker": "M",
+          "text": "No measures or dates have been announced. Findings that are done but unpublished are a lever Beijing can pull at any point in the truce that runs to the tenth of July."
+        },
+        {
+          "speaker": "F",
+          "text": "Keep a China retaliation scenario next to the export control one in your first quarter sourcing reviews. In Washington, President Trump will let the chip export bill become law without his signature, SupplyChainBrain reports."
+        },
+        {
+          "speaker": "M",
+          "text": "On the freight desk, the Rhine at Kaub rose to a hundred and sixty-one centimetres this morning, about double what full channel depth needs, so barges can load fully."
+        },
+        {
+          "speaker": "F",
+          "text": "And in Los Angeles, C M A C G M and the port plan to invest about a billion dollars to expand a container terminal."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-12-29-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Tuesday. China's robot export controls take effect today, and the E U deforestation rules apply from tomorrow."
+        },
+        {
+          "speaker": "M",
+          "text": "We're back tomorrow morning with the next desk."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "Warehouse Consolidation: Ahlsell Puts Norway in One Hub",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "One automated building is replacing all of Ahlsell's Norwegian warehouses."
+      },
+      {
+        "speaker": "M",
+        "text": "The Nordic building materials distributor is bringing its Norwegian stock together in Eidsvoll, north of Oslo, the Danish trade site S C M dot D K reports."
+      },
+      {
+        "speaker": "F",
+        "text": "Capacity rises from thirty-four thousand pallet places to almost fifty-six thousand, about sixty percent more, and more than three quarters of the site is automated."
+      },
+      {
+        "speaker": "M",
+        "text": "The catch is that the whole country now runs through one node. If the automation or the systems go down, there's no second warehouse to ship from."
+      },
+      {
+        "speaker": "F",
+        "text": "For planners, design the replenishment plan and the outage fallback together, and do it before the first bad day."
+      },
+      {
+        "speaker": "M",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "Ahlsell is consolidating its Norwegian warehouses into one site in Eidsvoll, lifting capacity from 34,000 to almost 56,000 pallet places, more than 75% automated, SCM.dk reports. Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "networkdesign",
+      "warehouseautomation",
+      "inventory"
+    ]
+  },
+  "linkedin": {
+    "page_post": "Ahlsell is folding its Norwegian warehouses into one automated site, with about 60% more pallet space.\n\nThe building-materials and installation distributor is consolidating its Norwegian stock in Eidsvoll, north of Oslo, SCM.dk reports. Capacity rises from 34,000 to almost 56,000 pallet places, and more than 75% of the site is automated.\n\nOne node also means one point of failure. If you consolidate, design replenishment and the fallback for a systems outage together.\n\nAlso on today's desk:\nHilding Anders has put its Danish subsidiary into bankruptcy, the third country after Italy and Belgium, and the factory will close.\nARC Advisory: AI's 2026 operational gains didn't all turn into financial returns.\n\nIf your network ran through one warehouse, what would you ship from on the first day its systems went down?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #networkdesign #warehouseautomation",
+    "tags": [
+      "Ahlsell",
+      "SCM.dk",
+      "ARC Advisory"
+    ]
+  },
+  "show_notes": {
+    "summary": "Network design at Ahlsell: the distributor consolidates its Norwegian stock in one automated Eidsvoll site, with almost 56,000 pallet places. Also: Hilding Anders closes its Danish factory, ARC and SCMR on what AI is worth, China's unpublished trade probe findings, and the Rhine at Kaub.",
+    "sources": [
+      {
+        "title": "SCM.dk: Ahlsell øger lagerkapaciteten med nyt automatiseret lager",
+        "url": "https://www.scm.dk/ahlsell-oger-lagerkapaciteten-med-nyt-automatiseret-lager"
+      },
+      {
+        "title": "Dagens Industri: Ny konkurs i Hilding Anders, dansk fabrik läggs ned",
+        "url": "https://www.di.se/nyheter/ny-konkurs-i-hilding-anders-dansk-fabrik-laggs-ned/"
+      },
+      {
+        "title": "Logistics Viewpoints: AI in the supply chain in 2026 and measurable economic value",
+        "url": "https://logisticsviewpoints.com/2026/12/28/ai-supply-chain-2026-measurable-economic-value/"
+      },
+      {
+        "title": "SCMR: Agentic AI supply chain ROI in 2027",
+        "url": "https://www.scmr.com/article/agentic-ai-supply-chain-roi-2027"
+      },
+      {
+        "title": "SupplyChainBrain: China completes US trade barrier probes, holds back findings",
+        "url": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16583574/china-completes-us-trade-barrier-probes-holds-back-findings"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "SupplyChainBrain: CMA CGM, Los Angeles port to invest $1B to expand container terminal",
+        "url": "https://www.supplychainbrain.com/logistics/global-gateways/article/16614403/cma-cgm-los-angeles-port-to-invest-1b-to-expand-container-terminal"
+      }
+    ]
+  }
+}

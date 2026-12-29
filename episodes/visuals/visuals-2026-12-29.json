@@ -1,0 +1,138 @@
+{
+  "stem": "2026-12-29",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Ahlsell, Norway",
+        "title": "One building replaces Ahlsell's Norway warehouses"
+      }
+    },
+    {
+      "line": 1,
+      "template": "route",
+      "props": {
+        "kicker": "Eidsvoll, Norway",
+        "title": "Ahlsell's new national warehouse",
+        "points": [
+          {
+            "name": "Oslo",
+            "lat": 59.91,
+            "lon": 10.75,
+            "muted": true
+          },
+          {
+            "name": "Eidsvoll",
+            "lat": 60.33,
+            "lon": 11.26,
+            "alert": true
+          }
+        ],
+        "pad": 3
+      }
+    },
+    {
+      "line": 1,
+      "at": "bringing its Norwegian stock together",
+      "template": "headline",
+      "props": {
+        "kicker": "Consolidation",
+        "title": "All Norwegian stock in one site",
+        "detail": "North of Oslo, SCM.dk reports"
+      }
+    },
+    {
+      "line": 2,
+      "template": "bars",
+      "props": {
+        "title": "Pallet places",
+        "items": [
+          {
+            "label": "Before",
+            "value": 34000
+          },
+          {
+            "label": "Eidsvoll",
+            "value": 56000,
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "at": "about sixty percent more",
+      "template": "stat",
+      "props": {
+        "kicker": "Extra capacity",
+        "value": 60,
+        "label": "percent more pallet space",
+        "source": "SCM.dk"
+      }
+    },
+    {
+      "line": 2,
+      "at": "more than three quarters",
+      "template": "stat",
+      "props": {
+        "kicker": "Automated, more than",
+        "value": 75,
+        "label": "percent of the site",
+        "source": "SCM.dk"
+      }
+    },
+    {
+      "line": 3,
+      "template": "takeaway",
+      "props": {
+        "kicker": "The catch",
+        "text": "The whole country now runs through one node"
+      }
+    },
+    {
+      "line": 3,
+      "at": "If the automation or the systems go down",
+      "template": "headline",
+      "props": {
+        "kicker": "Single point of failure",
+        "title": "No second warehouse to ship from"
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Design replenishment and the outage fallback together"
+      }
+    },
+    {
+      "line": 4,
+      "at": "before the first bad day",
+      "template": "list",
+      "props": {
+        "title": "Plan together",
+        "items": [
+          {
+            "label": "Replenishment",
+            "say": "replenishment plan"
+          },
+          {
+            "label": "Outage fallback",
+            "say": "outage fallback"
+          }
+        ]
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
