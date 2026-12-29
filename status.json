@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T03:13:32.925496+00:00",
+ "fetched_at": "2026-12-29T09:58:42.319129+00:00",
  "window_days": 8,
  "sources_ok": 75,
  "sources_total": 75,
@@ -11,7 +11,7 @@
    "method": "feed https://www.supplychainbrain.com/rss/articles",
    "items": 20,
    "error": null,
-   "raw_items": 35,
+   "raw_items": 38,
    "lane": "planning"
   },
   {
@@ -119,9 +119,9 @@
    "url": "https://www.bvl.de/",
    "ok": true,
    "method": "feed https://www.bvl.de/presse/rss/bvl-news",
-   "items": 1,
+   "items": 0,
    "error": null,
-   "raw_items": 1,
+   "raw_items": 0,
    "lane": "planning"
   },
   {
@@ -149,8 +149,8 @@
    "url": "https://www.di.se/rss",
    "ok": true,
    "method": "feed https://www.di.se/rss",
-   "items": 1,
-   "error": null,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
    "raw_items": 20,
    "lane": "planning"
   },
@@ -169,9 +169,9 @@
    "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22supply%20chain%22%20OR%20ti%3Ainventory%20OR%20ti%3A%22lot%20sizing%22%20OR%20ti%3A%22production%20planning%22%20OR%20ti%3A%22production%20scheduling%22%20OR%20ti%3A%22demand%20forecasting%22%20OR%20ti%3A%22sales%20and%20operations%22%20OR%20ti%3A%22job%20shop%22%20OR%20ti%3A%22network%20design%22%20OR%20ti%3A%22facility%20location%22%20OR%20ti%3Areplenishment%20OR%20ti%3Anewsvendor%20OR%20ti%3A%22safety%20stock%22%20OR%20ti%3A%22capacity%20planning%22%20OR%20ti%3A%22multi-echelon%22%20OR%20ti%3Aprocurement%29%20AND%20%28cat%3Amath.OC%20OR%20cat%3Acs.AI%20OR%20cat%3Acs.LG%20OR%20cat%3Acs.MA%20OR%20cat%3Astat.ML%20OR%20cat%3Astat.AP%20OR%20cat%3Aecon.GN%20OR%20cat%3Aecon.EM%20OR%20cat%3Aeess.SY%20OR%20cat%3Aq-fin.RM%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
    "ok": true,
    "method": "feed https://export.arxiv.org/api/query?search_query=%28ti%3A%22supply%20chain%22%20OR%20ti%3Ainventory%20OR%20ti%3A%22lot%20sizing%22%20OR%20ti%3A%22production%20planning%22%20OR%20ti%3A%22production%20scheduling%22%20OR%20ti%3A%22demand%20forecasting%22%20OR%20ti%3A%22sales%20and%20operations%22%20OR%20ti%3A%22job%20shop%22%20OR%20ti%3A%22network%20design%22%20OR%20ti%3A%22facility%20location%22%20OR%20ti%3Areplenishment%20OR%20ti%3Anewsvendor%20OR%20ti%3A%22safety%20stock%22%20OR%20ti%3A%22capacity%20planning%22%20OR%20ti%3A%22multi-echelon%22%20OR%20ti%3Aprocurement%29%20AND%20%28cat%3Amath.OC%20OR%20cat%3Acs.AI%20OR%20cat%3Acs.LG%20OR%20cat%3Acs.MA%20OR%20cat%3Astat.ML%20OR%20cat%3Astat.AP%20OR%20cat%3Aecon.GN%20OR%20cat%3Aecon.EM%20OR%20cat%3Aeess.SY%20OR%20cat%3Aq-fin.RM%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
-   "items": 5,
+   "items": 6,
    "error": null,
-   "raw_items": 5,
+   "raw_items": 6,
    "lane": "planning"
   },
   {
@@ -221,7 +221,7 @@
    "method": "feed https://techxplore.com/rss-feed/business-tech-news/",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 3,
+   "raw_items": 2,
    "lane": "management"
   },
   {
@@ -251,7 +251,7 @@
    "method": "feed https://idw-online.de/de/pressreleasesrss",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 70,
+   "raw_items": 56,
    "lane": "management"
   },
   {
@@ -301,7 +301,7 @@
    "method": "feed https://industriemagazin.at/rss.xml",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 7,
+   "raw_items": 6,
    "lane": "management"
   },
   {
@@ -319,9 +319,9 @@
    "url": "https://via.tt.se/rss/releases/latest?publisherId=2732851",
    "ok": true,
    "method": "feed https://via.tt.se/rss/releases/latest?publisherId=2732851",
-   "items": 1,
-   "error": null,
-   "raw_items": 1,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
+   "raw_items": 0,
    "lane": "management"
   },
   {
@@ -451,7 +451,7 @@
    "method": "feed https://mfn.se/all/a/essity.rss",
    "items": 0,
    "error": "no releases in the window (normal off-season)",
-   "raw_items": 4,
+   "raw_items": 2,
    "lane": "companies"
   },
   {
@@ -459,9 +459,9 @@
    "url": "https://mfn.se/all/a/getinge.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/getinge.rss",
-   "items": 1,
-   "error": null,
-   "raw_items": 1,
+   "items": 0,
+   "error": "no releases in the window (normal off-season)",
+   "raw_items": 0,
    "lane": "companies"
   },
   {

@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-29 03:13 UTC
+# Source digest, fetched 2026-12-29 09:58 UTC
 75 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 98, freight 46, management 6, companies 10
+Items per lane: planning 97, freight 46, management 5, companies 9
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -12,6 +12,14 @@ Items per lane: planning 98, freight 46, management 6, companies 10
   An AI agent that can act on behalf of procurement executives now needs an additional acceptance test.
 - 2026-12-21 10:57 | Building a More Resilient Supply Chain by Eliminating Inventory Blind Spots | https://www.supplychainbrain.com/blogs/think-tank/blog/16582496/building-a-more-resilient-supply-chain-by-eliminating-inventory-blind-spots [planning terms]
   The future of supply chain management and resilience depends on connecting accurate inventory data across systems and locations...
+- 2026-12-29 08:31 | UniUni Shuts up Shop | https://www.supplychainbrain.com/logistics/last-mile-delivery/article/16614402/uniuni-shuts-up-shop
+  Just seven months ago the company was valued at $1 billion in a proposed transaction to take it public.
+- 2026-12-29 08:09 | U.S. Removes CXMT from Pentagon's List of Chinese Military Companies, Notice Shows | https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614401/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows
+  A U.S. appeals court had found that the Pentagon had violated Chinese lidar maker Hesai's rights by blacklisting it without giving...
+- 2026-12-29 08:01 | A Blueprint for Client-Architect Collaboration for Warehouse Sustainability | https://www.supplychainbrain.com/blogs/think-tank/blog/16614395/a-blueprint-for-clientarchitect-collaboration-for-warehouse-sustainability
+  Sustainable building strategies increasingly consider flexibility for automation, robotics and evolving logistics systems while...
+- 2026-12-29 07:45 | AI-Native or AI-Added? How to Tell the Difference in Warehouse Software | https://www.supplychainbrain.com/blogs/think-tank/blog/16614388/ainative-or-aiadded-how-to-tell-the-difference-in-warehouse-software
+  AI can help write, monitor and update the deterministic logic that runs an operation, but it should work within limits established...
 - 2026-12-28 20:41 | CMA CGM, Los Angeles Port to Invest $1B to Expand Container Terminal | https://www.supplychainbrain.com/logistics/global-gateways/article/16614403/cma-cgm-los-angeles-port-to-invest-1b-to-expand-container-terminal
   Construction work is expected to begin in 2028, with extra cargo operations to commence when a new berth is completed in early...
 - 2026-12-28 17:54 | SignalHire Releases SC Search Activity Data for First Half of 2026 | https://www.supplychainbrain.com/general-scm/article/16614370/signalhire-releases-sc-search-activity-data-for-first-half-of-2026
@@ -38,14 +46,6 @@ Items per lane: planning 98, freight 46, management 6, companies 10
   The judge ruled the law, requiring app-based delivery services to have just cause to deactivate drivers, would interfere with...
 - 2026-12-24 07:15 | Turning Peak-Season Lessons into a Year-Round Operating Strategy | https://www.supplychainbrain.com/blogs/think-tank/blog/16582729/turning-peakseason-lessons-into-a-yearround-operating-strategy
   The brands that build a real competitive advantage treat each high-volume period as an input into a standing operating plan, not...
-- 2026-12-23 20:40 | U.S. Announces $5.9B in Deals and Commitments at the U.S.-Africa Business Summit | https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582844/us-announces-59b-in-deals-and-commitments-at-the-usafrica-business-summit
-  The U.S. is in a battle with China for commercial dominance in Africa.
-- 2026-12-23 15:01 | Canada Diversifies Trade in Tariff-Free Sectors, While Manufacturers Struggle | https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582778/canada-diversifies-trade-in-tarifffree-sectors-while-manufacturers-struggle
-  A Reuters analysis highlights the limits of trade diplomacy in reducing Canada's economic dependence on the U.S.
-- 2026-12-23 08:24 | Holiday Hiring and Long Weekends Give Cargo Thieves Access and Time | https://www.supplychainbrain.com/blogs/think-tank/blog/16582682/holiday-hiring-and-long-weekends-give-cargo-thieves-access-and-time
-  This season, the security plan has to protect information as carefully as it protects the cargo.
-- 2026-12-23 08:00 | Ford Faces Wrongful Death Lawsuit Over Vehicle Carbon Monoxide Leak | https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16582722/ford-faces-wrongful-death-lawsuit-over-vehicle-carbon-monoxide-leak
-  The lawsuit alleges that Ford was aware of the potentially deadly defect for years before it issued a recall notice for more than...
 
 ## SCMR
 - 2026-12-28 14:03 | First Shift: Hazmat and sourcing rules put shipping paperwork in focus | https://www.scmr.com/article/first-shift-hazmat-and-sourcing-rules-put-shipping-paperwork-in-focus [planning terms]
@@ -153,6 +153,8 @@ Items per lane: planning 98, freight 46, management 6, companies 10
 ## SCM.dk
 - 2026-12-21 11:00 | IKEA vil styrke cybersikkerheden på tværs af forsyningskæden | https://www.scm.dk/ikea-vil-styrke-cybersikkerheden-pa-tvaers-af-forsyningskaeden [planning terms]
   IKEA har gennemført et pilotprojekt med ti leverandører og fem cybersikkerhedspartnere. I 2027 skal initiativet udvides for at styrke den digitale resiliens i forsyningskæden.
+- 2026-12-29 07:00 | AI øger produktiviteten, men få virksomheder sparer penge | https://www.scm.dk/ai-oger-produktiviteten-men-fa-virksomheder-sparer-penge
+  86 procent af de danske ledere i en ny undersøgelse fra Deloitte oplever effektivitetsgevinster ved brug af AI, mens kun 12 procent har reduceret omkostningerne.
 - 2026-12-28 07:00 | Ahlsell øger lagerkapaciteten med nyt automatiseret lager | https://www.scm.dk/ahlsell-oger-lagerkapaciteten-med-nyt-automatiseret-lager
   Ahlsell samler sine norske lageraktiviteter i Eidsvoll, hvor automatiseringsgraden overstiger 75 procent, og kapaciteten øges fra 34.000 til næsten 56.000 pallepladser.
 - 2026-12-23 11:13 | Maersk containerskib ramt ud for De Forenede Arabiske Emirater | https://www.scm.dk/maersk-containerskib-ramt-ud-for-de-forenede-arabiske-emirater
@@ -171,8 +173,6 @@ Items per lane: planning 98, freight 46, management 6, companies 10
   Fire elektriske lastbiler skal betjene Castrols lagre i Belgien og Tyskland. Projektet skal give erfaringer med elektrificering af tung transport og optimering af opladning og ruteplanlægning.
 - 2026-12-22 04:00 | Der er brug for at sprede viden om SCM til alle i din virksomhed | https://www.scm.dk/der-er-brug-for-at-sprede-viden-om-scm-til-alle-i-din-virksomhed
   Supply chain management bliver reelt styret af alle andre end supply chain-afdelingen. Det vil derfor give stor forretningsværdi, at kollegaer i finans, salg, R&D og så videre får basal indsigt i ledelse af forsyningskæden. Det argumenterer to forskere for, og de introducerer fire ’mikrofundamenter’.
-- 2026-12-21 07:00 | Spraylim kan reducere forbruget af plastfolie ved transport | https://www.scm.dk/spraylim-kan-reducere-forbruget-af-plastfolie-ved-transport
-  Med skærpede EU-krav til emballage fra 2030 peger Dana Lim på spraylim som en mulighed for at reducere materialeforbruget ved pallesikring.
 
 ## SC Effect
 - no date | Merry Christmas & Happy New Year! | https://sceffect.se/en/god-jul-gott-nytt-ar-3-2026/
@@ -204,8 +204,7 @@ Items per lane: planning 98, freight 46, management 6, companies 10
   Der Einkäuferverband bietet seiner Community auch kommendes Jahr im Rahmen zahlreicher Fachmessen ein breitaufgestelltes Angebot an Vorträgen und Podiumsdiskussionen zu topaktuellen Beschaffungsthemen. Der BME informiert auch im Kalenderjahr 2027 auf Fachmessen unterschiedlicher Größen und Ausrichtungen über aktuelle Trends und Innovationen in der Beschaffung. Im Rahmen der Messen kann die BME-Community an hochkarätigen BME-Einkäufertagen teilnehmen. Renommierte Experten werden in Vorträgen…
 
 ## BVL
-- 2026-12-21 09:55 | Geschäftsstelle schließt vom 24. Dezember bis zum 1. Januar | http://www.bvl.de/veranstaltungen
-  Die Geschäftsstelle der BVL ist aufgrund der Weihnachtspause vom 24. Dezember bis einschließlich 1. Januar nicht erreichbar. Die Mitarbeiterinnen und Mitarbeiter freuen sich ab Montag, 4. Januar wieder auf Ihre Anrufe und Nachrichten. Anmeldungen zu den Veranstaltungen sind natürlich jederzeit online möglich.
+(nothing in the window)
 
 ## produktion.de
 (nothing in the window)
@@ -217,13 +216,14 @@ Items per lane: planning 98, freight 46, management 6, companies 10
   Den stora fordonskoncernen drar ned på produktionen för att hantera låg efterfrågan på nya bilar. Fordonskoncernen Stellantis stoppar produktionen vid fabriken i Rennes i västra Frankrike under hela februari till följd av svag efterfrågan och höga lager. Fabriken, som tillverkar Citroën C5 Aircross, har omkring 2 000 anställda och ska även hålla stängt i två veckor i januari. Även fabriken i Sochaux får ytterligare 7,5 produktionsdagars stopp under februari. Beskedet följer tidigare aviserade…
 
 ## Dagens Industri
-- 2026-12-28 18:24 | Ny konkurs i Hilding Anders: Dansk fabrik läggs ned | https://www.di.se/nyheter/ny-konkurs-i-hilding-anders-dansk-fabrik-laggs-ned/ [planning terms]
-  Hilding Anders har ansökt om konkurs för sitt danska dotterbolag. Danmark är det tredje landet där verksamhet har försatts i konkurs, efter Italien och Belgien, medan den svenska sängtillverkaren är under rekonstruktion.
+(nothing in the window)
 
 ## MIT Sloan Management Review
 (nothing in the window)
 
 ## arXiv (planning and OR preprints)
+- 2026-12-27 14:00 | Agentic Program Discovery with Local LLMs for Intermittent Spare-Part Demand Forecasting | https://arxiv.org/abs/2612.43594v1 [planning terms]
+  We investigate whether an LLM agent, running on local hardware, can write the forecasting rule for intermittent spare-part demand, where most items record no demand in most months. On three real-world collections, covering spare parts for Royal Air Force aircraft and two collections of automotive parts, the agent finds short, readable programs that are competitive with Croston-type smoothing, an intermittent state-space model, a Tweedie Gaussian process and a global neural forecaster, at a fraction of their computational cost. We also find a problem with the way forecasters are commonly compared on these collections. Recent work averages a root scaled error item by item and under that average the in-sample median, which has no fitted parameter, beats every fitted forecaster we ran, including our programs. We therefore report two alternative aggregations of the same error that avoid this problem.
 - 2026-12-23 14:50 | New Approximation Guarantees and Integrality Gaps for Discrete-Time Joint Replenishment | https://arxiv.org/abs/2612.39243v1 [planning terms]
   The joint replenishment problem is one of the most fundamental models in deterministic inventory theory. Its discrete-time formulation has attracted sustained interest since the 1960s, accumulating extensive literature on mixed-integer programming solutions, tailor-made algorithms for structured instances, practical heuristics, complexity results, and rigorous approximation guarantees. In the latter context, following a burst of exciting advances by Levi et al.~(MOR~2006), Levi et al.~(MS~2008), and Bie{ń}kowski et al.~(SODA~2014), culminating in a polynomial-time $1.791$-approximation, further progress has not been witnessed. In this paper, we propose a new approach for lifting probabilistic LP-rounding ideas, originally developed in relation to the stylized ``deadline'' setting, to address arbitrary monotone holding costs. Our approach leads to a substantial improvement on state-of-the-art guarantees, approximating the general joint replenishment problem within a factor of \(\frac{e}{e-1} \approx 1.582\) of optimal, while providing the same upper bound on the integrality gap of its classical relaxation. In the opposite direction, we raise the currently best known lower bound on this gap from a computer-assisted \(1.245\) to a paper-verifiable \( \frac{ 4 }{ 3 }\). Our construction is inspired by sampling techniques for constraint satisfaction problems, allowing us to generate problem instances that exhibit useful pseudorandom properties.
 - 2026-12-23 07:22 | SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents | https://arxiv.org/abs/2612.38480v1 [planning terms]
@@ -285,8 +285,7 @@ Items per lane: planning 98, freight 46, management 6, companies 10
 (nothing in the window)
 
 ## Teknikföretagen
-- 2026-12-21 09:39 | Teknikföretagens krav in för avtalsrörelsen 2027 | https://via.tt.se/pressmeddelande/4699462/teknikforetagens-krav-in-for-avtalsrorelsen-2027?lang=sv
-  Idag växlade industrins parter krav med varandra. Det är startskottet på den avtalsrörelse som har som mål att underteckna nya avtal mellan parterna senast den 31 mars nästa år. Här sammanfattas Teknikföretagens krav.
+(nothing in the window)
 
 ## Swedbank PMI
 (nothing in the window)
@@ -336,8 +335,7 @@ Items per lane: planning 98, freight 46, management 6, companies 10
 (nothing in the window)
 
 ## Getinge
-- 2026-12-21 08:30 | Getinge supports CCRM Nordic's work to bring advanced therapies to patients faster | https://mfn.se/cis/a/getinge/getinge-supports-ccrm-nordics-work-to-bring-advanced-therapies-to-patients-faster-fde35cec
-  Getinge is contributing with bioreactor technology and life science expertise to CCRM Nordic, supporting the organization's work to help developers turn promising cell and gene therapy research into medicines for patients. CCRM Nordic is a not-for-profit organization that supports academic, small, and large industrial advanced therapy developers with specialist expertise, infrastructure and…
+(nothing in the window)
 
 ## Boliden
 (nothing in the window)
@@ -407,6 +405,8 @@ Items per lane: planning 98, freight 46, management 6, companies 10
 # Freight desk (capped: for the Freight dashboard and genuine score-5 events, not routine items)
 
 ## The Loadstar
+- 2026-12-29 09:00 | How shipping lines turned global disruption into pricing power | https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power/
+  In the second of our three-part review of the container shipping market in 2026, we examine how carriers translated global disruption into pricing power, following our analysis of individual shipping lines’ pricing strategies in part one. Perhaps one of the more remarkable achievements of the container shipping industry in 2026 was its ability to turn a regional conflict into a global freight…
 - 2026-12-25 08:55 | NYK Line: new CEO named | https://theloadstar.com/nyk-line-new-ceo-named/
   Takuji Banno takes over as president and CEO of Japan’s NYK Line from 1 April 2027. Other changes disclosed here y’day were announced: “To further promote the NYK Group’s sustainable growth and enhance its corporate value through the steady execution of the next Medium-Term Management Plan, which will commence in April 2027, under a new executive management structure.” The post NYK Line: new CEO…
 - 2026-12-25 08:20 | Scan Global: The freight market paradox heading into 2027 | https://theloadstar.com/scan-global-the-freight-market-paradox-heading-into-2027/
@@ -415,8 +415,6 @@ Items per lane: planning 98, freight 46, management 6, companies 10
   https://www.youtube.com/watch?v=Mij1MccIoGs&feature=youtu.be Join The Loadstar team as they round up the hot topics of 2026 and look forward to what might be coming up in 2027. They detail what one word and song they would use to summarise this year’s antics, plus their winners and losers of all that has transpired in the last 12 months. This podcast recaps forwarding woes and wins, carrier…
 - 2026-12-24 09:30 | How to keep freight moving in an outage: lessons from Expeditors | https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors/
   On Sunday 20 February 2022, Susan Kargel was learning to ice a digital birthday cake in PowerPoint for a presentation when her husband called her to lunch. She took three steps away from her desk, went back to switch off her computer, and sat down to eat. Shortly after lunch, a message came through asking her to join a call. Expeditors had discovered a cyberattack. When the company checked which…
-- 2026-12-24 09:30 | The Loadstar Christmas Quiz 2026 | https://theloadstar.com/the-loadstar-christmas-quiz-2026/
-  As is traditional, The Loadstar is now on a skeleton crew until 4 January, and we will only be publishing once or twice a day until then. But, as is also traditional this time of year, we’ve condensed 2026’s year of supply chain news into 12 quick quiz questions to test you on the goings on in each month. Did you manage stay on top of things amid the chaos? Find out ... The post The Loadstar…
 
 ## FreightWaves
 - 2026-12-23 14:25 | WiseTech says Asia-North America ocean schedule reliability forecast plunges on capacity cuts | https://www.freightwaves.com/news/wisetech-says-asia-north-america-ocean-schedule-reliability-forecast-plunges-on-capacity-cuts [planning terms]
@@ -495,20 +493,20 @@ Items per lane: planning 98, freight 46, management 6, companies 10
   Für einen Umzug von Deutschland nach Frankreich reicht meist ein Möbelwagen. Geht es dagegen nach Kanada, Australien oder Singapur, stellt sich die Frage, ob der Hausrat per Schiff oder Flugzeug transportiert werden soll. Bei kleineren Sendungen kann es sinnvoll sein, sich einen Seecontainer mit anderen Haushalten zu teilen. Auch eine Kombination verschiedener Transportwege ist möglich. [...]
 
 ## Dagens Logistik
+- 2026-12-29 09:00 | Stor paketökning till Iboxen | https://dagenslogistik.se/stor-paketokning-till-iboxen/
+  Mellan den 1 november och den 28 december levererades 27 procent fler paket till Iboxen än under motsvarande period i fjol.
+- 2026-12-29 07:39 | Trafikanalys i ny myndighet | https://dagenslogistik.se/trafikanalys-i-ny-myndighet/
+  Den 1 januari 2027 går Trafikanalys och Tillväxtanalys samman och bildar Myndigheten för tillväxt- och transportanalys.
+- 2026-12-29 07:00 | Nya kranar ska lyfta Umeå Hamn | https://dagenslogistik.se/nya-kranar-ska-lyfta-umea-hamn/
+  Umeå hamn investerar i två nya kranar, varav den större är tänkt att gå mestadels på el. – Det ger oss en mer driftsäker verksamhet, vilket skapar bättre förutsättningar för en effektiv och tillförlitlig godshantering, kommenterar Marcus Wincent, trafik- och arbetsledare vid Umeå Hamn och dotterbolaget Kvarken Ports Umeå.
 - 2026-12-28 12:00 | Areim och VGP fyller på sin europeiska logistikportölj | https://dagenslogistik.se/areim-och-vgp-fyller-pa-sin-europeiska-logistikportolj/
   Areim och VGP har genom sitt jv-bolag förvärvat tio nybyggda logistikfastigheter fördelade på sex logistikparker i Tyskland, Slovakien, Spanien och Portugal. Det blir satsningens fjärde förvärv som nu har 48 byggnader i Europa.
 - 2026-12-28 10:00 | Dalshult köper gamla Nederman-fastigheten | https://dagenslogistik.se/dalshult-koper-gamla-nederman-fastigheten/
   Industri- och entreprenadföretaget Dalshult förvärvar Nedermans tidigare fastighet i Helsingborgs hamn, sedan miljöteknikföretaget flyttat till nya lokaler.
-- 2026-12-28 09:00 | Nowaste gör WMS till nytt affärsområde | https://dagenslogistik.se/nowaste-gor-wms-till-nytt-affarsomrade/
-  Nowaste har för första gången sålt sitt lagersystem till en extern kund. Företaget bygger dessutom upp ett nytt affärsområde för WMS.
-- 2026-12-28 07:03 | Ny hyresgäst för SLP i Torsvik | https://dagenslogistik.se/ny-hyresgast-for-slp/
-  Rosenlunds Logistic hyr 13 500 kvadratmeter i SLP:s logistikfastighet i Torsvik utanför Jönköping. Fastigheten förvärvades i mars från Ikea, som är den största hyresgästen.
-- 2026-12-23 07:00 | Industriell AI på frammarsch | https://dagenslogistik.se/industriell-ai-pa-frammarsch/
-  Industriell AI ger allt större avtryck i företagens verksamhet. Få har dock infört formella kontroller för hur AI används i verksamheten. Det uppger AI- och mjukvaruleverantören IFS som undersökt frågan. – Svenska industriföretag har mycket att vinna på att använda AI närmare den dagliga driften, kommenterar Mattias Bolander, Nordenchef på IFS.
 
 ## MT Logistikk
-- 2026-12-28 09:10 | NTEX vokser på gods som krever litt ekstra | https://www.mtlogistikk.no/andreas-hoel-nikolic-kaffepraten-kristin-johansen-furuseth/ntex-vokser-pa-gods-som-krever-litt-ekstra/1380130
-  VESTBY: Bildeler, varmepumper og vin stiller ulike krav til speditøren. NTEX har gjort skreddersøm til en del av vekststrategien, og nye avtaler er en viktig grunn til en omsetningsvekst på rundt 30 prosent i Norge i år. I løpet av 2026 har vi i Logistikk Inside publisert rundt 1500 artikler. Selv den mest trofaste leser har nok gått glipp av en og annen godbit på veien. På tampen av året har vi derfor tatt en tur i arkivet og plukket frem et knippe saker vi mener fortjener en ny runde i…
+- 2026-12-29 09:04 | Det er her det skjer i 2027 | https://www.mtlogistikk.no/arangementer-konferanse-logistikk-25/det-er-her-det-skjer-i-2027/1380112
+  Hold av datoen 27. mai. Da arrangeres Logistikk Insides årlige konferanse i Oslo. Kalenderen er også stappfull av andre arrangementer. Se vår oversikt over bekreftede konferanser og messer i inn- og utland neste år.
 - 2026-12-28 08:03 | Over dobbelt så mange uavhentede pakker som for tre år siden | https://www.mtlogistikk.no/hentesteder-netthandel-pakkevolumer/over-dobbelt-sa-mange-uavhentede-pakker-som-for-tre-ar-siden/1386817
   Etter en rekordtravel førjulstid ligger fortsatt 144.299 pakker og venter på mottakerne hos Posten. Det er nærmere 30 prosent flere enn på samme tid i fjor. Aldri tidligere har Posten Bring håndtert så mange pakker i førjulstiden som i år. Hver uke ble mer enn 2,5 millioner pakker sortert og distribuert over hele landet, opplyser konsernet i en pressemelding mandag. Veksten i netthandelen trekkes frem som den viktigste driveren bak de økte pakkevolumene. Det gjenspeiles også i antallet…
 - 2026-12-28 07:34 | Tror åtte av ti nye varebiler blir elektriske i 2027 | https://www.mtlogistikk.no/elektrifisering-elektriske-varebiler-engangsavgift/tror-atte-av-ti-nye-varebiler-blir-elektriske-i-2027/1386769
@@ -520,8 +518,8 @@ Items per lane: planning 98, freight 46, management 6, companies 10
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 414.0 cm, measured 2026-12-29T04:00:00+01:00
-- KAUB (Rhine km 546.23): 161.0 cm, measured 2026-12-29T04:00:00+01:00
-- KÖLN (Rhine km 688.0): 252.0 cm, measured 2026-12-29T04:00:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 357.0 cm, measured 2026-12-29T04:00:00+01:00
-- EMMERICH (Rhine km 851.9): 197.0 cm, measured 2026-12-29T04:00:00+01:00
+- MAXAU (Rhine km 362.327): 416.0 cm, measured 2026-12-29T10:45:00+01:00
+- KAUB (Rhine km 546.23): 159.0 cm, measured 2026-12-29T10:45:00+01:00
+- KÖLN (Rhine km 688.0): 255.0 cm, measured 2026-12-29T10:45:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 359.0 cm, measured 2026-12-29T10:45:00+01:00
+- EMMERICH (Rhine km 851.9): 198.0 cm, measured 2026-12-29T10:45:00+01:00
