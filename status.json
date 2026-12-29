@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T10:20:09.301748+00:00",
+ "fetched_at": "2026-12-29T03:13:32.925496+00:00",
  "window_days": 8,
  "sources_ok": 75,
  "sources_total": 75,
@@ -11,7 +11,7 @@
    "method": "feed https://www.supplychainbrain.com/rss/articles",
    "items": 20,
    "error": null,
-   "raw_items": 32,
+   "raw_items": 35,
    "lane": "planning"
   },
   {
@@ -19,9 +19,9 @@
    "url": "https://feeds.feedburner.com/scmr/latest",
    "ok": true,
    "method": "feed https://feeds.feedburner.com/scmr/latest",
-   "items": 8,
+   "items": 10,
    "error": null,
-   "raw_items": 8,
+   "raw_items": 10,
    "lane": "planning"
   },
   {
@@ -39,9 +39,9 @@
    "url": "https://www.sdcexec.com/rss",
    "ok": true,
    "method": "feed https://www.sdcexec.com/rss",
-   "items": 8,
+   "items": 9,
    "error": null,
-   "raw_items": 8,
+   "raw_items": 9,
    "lane": "planning"
   },
   {
@@ -109,7 +109,7 @@
    "url": "https://www.bme.de/news/",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 2,
+   "items": 1,
    "error": null,
    "raw_items": 24,
    "lane": "planning"
@@ -249,9 +249,9 @@
    "url": "https://idw-online.de/de/pressreleasesrss",
    "ok": true,
    "method": "feed https://idw-online.de/de/pressreleasesrss",
-   "items": 1,
-   "error": null,
-   "raw_items": 95,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
+   "raw_items": 70,
    "lane": "management"
   },
   {
@@ -301,7 +301,7 @@
    "method": "feed https://industriemagazin.at/rss.xml",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 6,
+   "raw_items": 7,
    "lane": "management"
   },
   {
@@ -339,8 +339,8 @@
    "url": "https://www.sttinfo.fi/rss/releases/latest",
    "ok": true,
    "method": "feed https://www.sttinfo.fi/rss/releases/latest",
-   "items": 1,
-   "error": null,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
    "raw_items": 25,
    "lane": "management"
   },
@@ -501,7 +501,7 @@
    "method": "feed https://mfn.se/all/a/trelleborg.rss",
    "items": 0,
    "error": "no releases in the window (normal off-season)",
-   "raw_items": 2,
+   "raw_items": 4,
    "lane": "companies"
   },
   {
@@ -681,7 +681,7 @@
    "method": "feed https://www.dcvelocity.com/feeds/feed.rss",
    "items": 6,
    "error": null,
-   "raw_items": 11,
+   "raw_items": 13,
    "lane": "freight"
   },
   {
@@ -731,7 +731,7 @@
    "method": "feed https://dagenslogistik.se/feed/",
    "items": 5,
    "error": null,
-   "raw_items": 9,
+   "raw_items": 10,
    "lane": "freight"
   },
   {

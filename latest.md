@@ -1,7 +1,7 @@
-# Source digest, fetched 2026-12-28 10:20 UTC
+# Source digest, fetched 2026-12-29 03:13 UTC
 75 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 96, freight 46, management 8, companies 10
+Items per lane: planning 98, freight 46, management 6, companies 10
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
@@ -12,6 +12,12 @@ Items per lane: planning 96, freight 46, management 8, companies 10
   An AI agent that can act on behalf of procurement executives now needs an additional acceptance test.
 - 2026-12-21 10:57 | Building a More Resilient Supply Chain by Eliminating Inventory Blind Spots | https://www.supplychainbrain.com/blogs/think-tank/blog/16582496/building-a-more-resilient-supply-chain-by-eliminating-inventory-blind-spots [planning terms]
   The future of supply chain management and resilience depends on connecting accurate inventory data across systems and locations...
+- 2026-12-28 20:41 | CMA CGM, Los Angeles Port to Invest $1B to Expand Container Terminal | https://www.supplychainbrain.com/logistics/global-gateways/article/16614403/cma-cgm-los-angeles-port-to-invest-1b-to-expand-container-terminal
+  Construction work is expected to begin in 2028, with extra cargo operations to commence when a new berth is completed in early...
+- 2026-12-28 17:54 | SignalHire Releases SC Search Activity Data for First Half of 2026 | https://www.supplychainbrain.com/general-scm/article/16614370/signalhire-releases-sc-search-activity-data-for-first-half-of-2026
+  The recruiting, sales, and lead-generation online platform compared searches from January through June 2025 with the same months...
+- 2026-12-28 15:24 | Trump Will Not Sign China AI Chip Bill but Will Let It Become Law | https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614349/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law
+  Legislation passed by Congress can become law without a presidential signature if the president neither signs nor vetoes it within...
 - 2026-12-28 08:40 | Can AI Live Up to Its Promises for Supply Chains in 2027? | https://www.supplychainbrain.com/technology/artificial-intelligence/article/16582819/can-ai-live-up-to-its-promises-for-supply-chains-in-2027
   If the potential of AI is to be fully realized in 2027, businesses will first have to start strengthening the foundations it's...
 - 2026-12-28 08:34 | China Completes U.S. Trade Barrier Probes, Holds Back Findings | https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16583574/china-completes-us-trade-barrier-probes-holds-back-findings
@@ -40,14 +46,12 @@ Items per lane: planning 96, freight 46, management 8, companies 10
   This season, the security plan has to protect information as carefully as it protects the cargo.
 - 2026-12-23 08:00 | Ford Faces Wrongful Death Lawsuit Over Vehicle Carbon Monoxide Leak | https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16582722/ford-faces-wrongful-death-lawsuit-over-vehicle-carbon-monoxide-leak
   The lawsuit alleges that Ford was aware of the potentially deadly defect for years before it issued a recall notice for more than...
-- 2026-12-23 08:00 | FAA to Cut Flights at San Diego Airport in 2027 | https://www.supplychainbrain.com/industries/aerospace-defense/article/16582715/faa-to-cut-flights-at-san-diego-airport-in-2027
-  The FAA cited ongoing congestion issues as the main reason for the cuts, with the agency calling San Diego 'consistently one of...
-- 2026-12-23 08:00 | Four Customs Valuation and Tariff Gaps Hiding Between Your ERP Ledger and CBP Form 7501 | https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16581103/four-customs-valuation-and-tariff-gaps-hiding-between-your-erp-ledger-and-cbp-form-7501
-  Supply chain and finance leaders can close four common audit triggers before a CBP Form 28 Request for Information arrives.
-- 2026-12-22 18:12 | China and EU Threaten Retaliation Over U.S. Chip Export Controls | https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582703/china-and-eu-threaten-retaliation-over-us-chip-export-controls
-  One EU leader accused the U.S. of 'crossing a red line' in its attempt to dictate how other nations should approach trade with...
 
 ## SCMR
+- 2026-12-28 14:03 | First Shift: Hazmat and sourcing rules put shipping paperwork in focus | https://www.scmr.com/article/first-shift-hazmat-and-sourcing-rules-put-shipping-paperwork-in-focus [planning terms]
+  U.S. hazmat changes and a looming EU sourcing deadline lead a briefing on parcel disruption, trade investigations and freight bottlenecks.
+- 2026-12-28 13:19 | The agentic AI boom will force a supply chain value reckoning in 2027 | https://www.scmr.com/article/agentic-ai-supply-chain-roi-2027 [planning terms]
+  As agentic AI adoption accelerates, supply chain leaders will face growing pressure to demonstrate measurable business returns while managing increasingly unpredictable software costs, overlapping applications and governance risks.
 - 2026-12-23 14:44 | First Shift: War risk and trade volatility reshape 2027 planning | https://www.scmr.com/article/first-shift-war-risk-and-trade-volatility-reshape-2027-planning [planning terms]
   Black Sea attacks and elevated tanker costs lead a briefing on trade diversification, manufacturing tariffs, cross-border rail, and supplier compliance.
 - 2026-12-21 15:05 | The execution imperative: Six supply chain shifts for 2027 | https://www.scmr.com/article/supply-chain-trends-2027-execution [planning terms]
@@ -92,6 +96,8 @@ Items per lane: planning 96, freight 46, management 8, companies 10
   True supply chain diversification must extend beyond procurement to encompass how inventory is positioned, managed and delivered...
 - 2026-12-22 20:00 | Industry 4.0 to 5.0: Why Factories of the Future Start with Real-Time Data | https://www.sdcexec.com/software-technology/emerging-technologies/article/22979267/rain-alliance-industry-50-realtime-data-powers-factory-success [planning terms]
   The digitalization of Industry 4.0 has unlocked a myriad of benefits for both businesses and end users alike.
+- 2026-12-28 17:30 | Beyond Industry 4.0: Why Manufacturing’s Next Leap is About Intelligence, Not Labels | https://www.sdcexec.com/sourcing-procurement/manufacturing/article/22979108/lenovo-manufacturing-ai-beyond-labels-to-real-value
+  Industry 5.0 may offer a broad directional label, but manufacturers face a much more tangible reality. Here's why.
 - 2026-12-27 17:30 | Immigration Policy Impact on Manufacturing Workforce 2027 | https://www.sdcexec.com/professional-development/hiring/article/22979186/equifax-workforce-solutions-immigration-policy-impact-on-manufacturing-workforce-2027
   As 2027 approaches, manufacturers may need to look beyond recorded expiration dates, monitor developments that may affect their...
 - 2026-12-26 17:30 | Industry 4.0 Supply Chain: Beyond Cost to Resilience | https://www.sdcexec.com/software-technology/emerging-technologies/article/22979183/protolabs-digital-transformation-reshapes-modern-supply-chain-strategy
@@ -123,6 +129,10 @@ Items per lane: planning 96, freight 46, management 8, companies 10
 (nothing in the window)
 
 ## Logistics Viewpoints
+- 2026-12-28 18:00 | Beyond the Hype: What Artificial Intelligence Actually Delivered for Supply Chains in 2026 | https://logisticsviewpoints.com/2026/12/28/ai-supply-chain-2026-measurable-economic-value/
+  AI adoption is advancing, but operational improvement and realized financial returns are different measures. A five-gate framework connects intelligence to economic value. The post Beyond the Hype: What Artificial Intelligence Actually Delivered for Supply Chains in 2026 appeared first on Logistics Viewpoints .
+- 2026-12-28 15:34 | A Global TMS Is Not Necessarily a Global Transportation Solution | https://logisticsviewpoints.com/2026/12/28/a-global-tms-is-not-necessarily-a-global-transportation-solution/
+  A transportation platform may be available worldwide without supporting every regional operating requirement. Jim Frazer examines why geographic coverage, carrier connectivity, regional processes, and implementation capabilities deserve careful examination. The post A Global TMS Is Not Necessarily a Global Transportation Solution appeared first on Logistics Viewpoints .
 - 2026-12-27 13:00 | What Supply Chain Technology Buyers Got Right—and Wrong—in 2026 | https://logisticsviewpoints.com/2026/12/27/supply-chain-technology-buyers-right-wrong-2026/
   The most valuable supply chain technology investments connect measurable business outcomes with operational feasibility, architectural flexibility and disciplined governance. The post What Supply Chain Technology Buyers Got Right—and Wrong—in 2026 appeared first on Logistics Viewpoints .
 - 2026-12-26 13:00 | The Ten Developments That Reshaped Supply Chain Management in 2026 | https://logisticsviewpoints.com/2026/12/26/ten-developments-reshaped-supply-chain-management-2026/
@@ -139,10 +149,6 @@ Items per lane: planning 96, freight 46, management 8, companies 10
   Institutional knowledge is an operational asset. Preserving it requires supervised practice, contextual decision records and disciplined knowledge management, not simply a repository of documents. The post When Experienced Supply Chain Professionals Retire, Where Does Their Knowledge Go? appeared first on Logistics Viewpoints .
 - 2026-12-22 19:13 | Made4net Rethinks the Warehouse Management System: Can Better UX and AI Unlock the Next Wave of Warehouse Productivity? | https://logisticsviewpoints.com/2026/12/22/made4net-rethinks-the-warehouse-management-system-can-better-ux-and-ai-unlock-the-next-wave-of-warehouse-productivity/
   As warehouses become more automated and operationally complex, Made4net’s latest SCExpert release raises an important question: Could the next major improvement in warehouse productivity come not from more automation but from making existing technology easier to use? The Warehouse Technology Problem Nobody Talks About Enough Walk into a modern distribution center, and the technology…
-- 2026-12-22 19:07 | Deep Insights Named a Rising Star in ARC’s 2026 TMS MarketMap: Is AI Redefining Transportation Management? | https://logisticsviewpoints.com/2026/12/22/deep-insights-named-a-rising-star-in-arcs-2026-tms-marketmap-is-ai-redefining-transportation-management/
-  As transportation management systems evolve from freight execution tools into intelligent logistics platforms, emerging providers are challenging traditional approaches. Deep Insights’ recognition in ARC Advisory Group’s 2026 TMS MarketMap raises an important question: Is the next competitive advantage in transportation management about better visibility or the ability to act on it? The Next…
-- 2026-12-22 18:00 | The Hidden Economics of Logistics Paperwork | https://logisticsviewpoints.com/2026/12/22/the-hidden-economics-of-logistics-paperwork/
-  A documentation defect is not merely an administrative inconvenience. It can immobilize inventory, consume transportation capacity and delay the realization of revenue. The post The Hidden Economics of Logistics Paperwork appeared first on Logistics Viewpoints .
 
 ## SCM.dk
 - 2026-12-21 11:00 | IKEA vil styrke cybersikkerheden på tværs af forsyningskæden | https://www.scm.dk/ikea-vil-styrke-cybersikkerheden-pa-tvaers-af-forsyningskaeden [planning terms]
@@ -196,8 +202,6 @@ Items per lane: planning 96, freight 46, management 8, companies 10
 ## BME
 - 2026-12-23 00:00 | 23.12.2026 Fachmessen 2027: BME zeigt erneut Flagge Der Einkäuferverband bietet seiner Community auch kommendes Jahr im Rahmen zahlreicher Fachmessen ein breitaufgestelltes Angebot an Vorträgen und Podiumsdiskussionen zu topaktuellen Beschaffungsthemen. | https://www.bme.de/news/fachmessen-2027-bme-zeigt-erneut-flagge/ [planning terms]
   Der Einkäuferverband bietet seiner Community auch kommendes Jahr im Rahmen zahlreicher Fachmessen ein breitaufgestelltes Angebot an Vorträgen und Podiumsdiskussionen zu topaktuellen Beschaffungsthemen. Der BME informiert auch im Kalenderjahr 2027 auf Fachmessen unterschiedlicher Größen und Ausrichtungen über aktuelle Trends und Innovationen in der Beschaffung. Im Rahmen der Messen kann die BME-Community an hochkarätigen BME-Einkäufertagen teilnehmen. Renommierte Experten werden in Vorträgen…
-- 2026-12-21 00:00 | 21.12.2026 Deutscher Außenhandel mit Kanada wächst zweistellig Der Warenhandel zwischen Deutschland und Kanada legte von Januar bis Oktober 2026 um 12,6 Prozent zu. Besonders stark stiegen die Maschinenexporte und die Energieimporte. | https://www.bme.de/news/deutscher-aussenhandel-mit-kanada-waechst-zweistellig/
-  Der Warenhandel zwischen Deutschland und Kanada legte von Januar bis Oktober 2026 um 12,6 Prozent zu. Besonders stark stiegen die Maschinenexporte und die Energieimporte. Nach aktuellen Daten des Statistischen Bundesamtes (Destatis) erreichte der deutsch-kanadische Außenhandelsumsatz in den ersten zehn Monaten des Jahres 2026 insgesamt 20,2 Milliarden Euro. Damit war Kanada nach den USA und Mexiko Deutschlands drittwichtigster Handelspartner auf dem amerikanischen Doppelkontinent. Weltweit…
 
 ## BVL
 - 2026-12-21 09:55 | Geschäftsstelle schließt vom 24. Dezember bis zum 1. Januar | http://www.bvl.de/veranstaltungen
@@ -213,8 +217,8 @@ Items per lane: planning 96, freight 46, management 8, companies 10
   Den stora fordonskoncernen drar ned på produktionen för att hantera låg efterfrågan på nya bilar. Fordonskoncernen Stellantis stoppar produktionen vid fabriken i Rennes i västra Frankrike under hela februari till följd av svag efterfrågan och höga lager. Fabriken, som tillverkar Citroën C5 Aircross, har omkring 2 000 anställda och ska även hålla stängt i två veckor i januari. Även fabriken i Sochaux får ytterligare 7,5 produktionsdagars stopp under februari. Beskedet följer tidigare aviserade…
 
 ## Dagens Industri
-- 2026-12-28 08:36 | AI-utmanaren bygger Nordenkontor i Stockholm: ”Går hem här” | https://www.di.se/nyheter/ai-utmanaren-bygger-nordenkontor-i-stockholm-gar-hem-har/
-  Mistrals budskap om suverän AI-kapacitet, byggd på Europas enda stora språkmodell, tas emot väl i Sverige. Bolaget bygger nu upp en organisation i Stockholm som ska fungera som ett nordiskt nav. ”Suveränitetsbudskapet går hem bättre här än i Storbritannien, särskilt inom försvar, kritisk infrastruktur och tung tillverkningsindustri”, säger Jon Nicholson, Mistrals kommersiella chef för norra…
+- 2026-12-28 18:24 | Ny konkurs i Hilding Anders: Dansk fabrik läggs ned | https://www.di.se/nyheter/ny-konkurs-i-hilding-anders-dansk-fabrik-laggs-ned/ [planning terms]
+  Hilding Anders har ansökt om konkurs för sitt danska dotterbolag. Danmark är det tredje landet där verksamhet har försatts i konkurs, efter Italien och Belgien, medan den svenska sängtillverkaren är under rekonstruktion.
 
 ## MIT Sloan Management Review
 (nothing in the window)
@@ -258,8 +262,7 @@ Items per lane: planning 96, freight 46, management 8, companies 10
 (nothing in the window)
 
 ## idw-online (DACH research)
-- 2026-12-21 12:36 | DHBW Mannheim forscht für nachhaltige Olympische Spiele 2032 in Brisbane | http://idw-online.de/de/news883109
-  Gemeinsamer Forschungsbeitrag mit der QUT auf ICIS 2026 angenommen Großer Erfolg für die internationale Forschungsarbeit der Dualen Hochschule Baden-Württemberg (DHBW) Mannheim: Eine gemeinsame wissenschaftliche Studie von Prof. Dr. Ole Hohenstein (Studiengang BWL – Spedition, Transport und Logistik) und Forschungspartnern unter Federführung der Queensland University of Technology (QUT) in…
+(nothing in the window)
 
 ## KLU newsroom
 - 2026-12-21 10:32 | KLU Americas Strengthens Strategic Partnerships | https://www.klu.org/article/klu-americas-strengthens-strategic-partnerships
@@ -289,8 +292,7 @@ Items per lane: planning 96, freight 46, management 8, companies 10
 (nothing in the window)
 
 ## STT Info (Finnish releases)
-- 2026-12-28 06:00 | Luottamusindikaattorit nousivat palveluja lukuun ottamatta | https://www.sttinfo.fi/tiedote/72616079/luottamusindikaattorit-nousivat-palveluja-lukuun-ottamatta?lang=fi
-  Suomen elinkeinoelämän luottamus pysyi joulukuussa 2026 keskimäärin edelliskuun tasolla. Teollisuuden luottamusindikaattori kohentui hieman – rakentamisessa ja vähittäiskaupassa luottamus parani selvemmin. Palveluyritysten luottamus sen sijaan heikkeni.
+(nothing in the window)
 
 ## DACH ad hoc releases (finanznachrichten)
 - 2026-12-23 19:21 | EQS-Adhoc: JENOPTIK Aktiengesellschaft: Jenoptik schließt Vertrag über die Veräußerung von HOMMEL ETAMIC an Hypax und passt Prognose für fortgeführte Geschäftsbereiche an | https://www.finanznachrichten.de/nachrichten-2026-12/70461641-eqs-adhoc-jenoptik-aktiengesellschaft-jenoptik-schliesst-vertrag-ueber-die-veraeusserung-von-hommel-etamic-an-hypax-und-passt-prognose-fuer-fortgefuehrte-022.htm [planning terms]
@@ -421,42 +423,42 @@ Items per lane: planning 96, freight 46, management 8, companies 10
   Asia–North America is now rated high risk on capacity, on-time performance and transit time in the four-week outlook. The post WiseTech says Asia-North America ocean schedule reliability forecast plunges on capacity cuts appeared first on FreightWaves .
 - 2026-12-21 20:32 | Freightos 2027 forecast: Ocean rates likely to ease as overcapacity looms, air cargo holds steady | https://www.freightwaves.com/news/freightos-2027-forecast-ocean-rates-likely-to-ease-as-overcapacity-looms-air-cargo-holds-steady [planning terms]
   Freightos expects ocean rates to trend lower in 2027 as new capacity arrives, while air cargo prices should stay near 2026 levels The post Freightos 2027 forecast: Ocean rates likely to ease as overcapacity looms, air cargo holds steady appeared first on FreightWaves .
-- 2026-12-27 12:00 | Borderlands Mexico: US risks alienating key trade partners | https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners
-  Former U.S. Ambassador Ken Salazar warned that Washington's trade policies are potentially weakening North America's competitive position in the global supply chain. The post Borderlands Mexico: US risks alienating key trade partners appeared first on FreightWaves .
-- 2026-12-26 18:37 | Parcel carrier UniUni ceases Canada operations, completing collapse | https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse
-  UniUni has closed its doors and stopped delivering packages in Canada, completing the company’s swift failure after exiting the U.S. market before Christmas. The post Parcel carrier UniUni ceases Canada operations, completing collapse appeared first on FreightWaves .
-- 2026-12-24 12:00 | Anti-trafficking push by CVSA on passengers open for FMCSA comments | https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments
-  An initiative by the Commercial Vehicle Safety Alliance to require proof of authorization to ride as a passenger in a commercial motor vehicle has led the Federal Motor Carrier Safety Administration to open the issue for comments. At the heart of the request is the issue of trafficking. According to FMCSA’s request for comments, a […] The post Anti-trafficking push by CVSA on passengers open for…
-- 2026-12-24 00:42 | CloudTrucks shifts to software as ex-drivers face uncertainty | https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty
-  CloudTrucks is repositioning itself as a trucking software provider following weeks of uncertainty surrounding its motor carrier operations. The post CloudTrucks shifts to software as ex-drivers face uncertainty appeared first on FreightWaves .
-- 2026-12-23 22:52 | US Rail Traffic Up 11.3%: Coal and Intermodal Surprises | https://www.freightwaves.com/news/us-rail-traffic-up-11-3-coal-and-intermodal-surprises
-  Rail traffic volumes just jumped 11.4% overall, with carloads and intermodal units showing major gains across North America. Trains Magazine editor Bill Stephens breaks down the latest Association of American Railroads weekly rail traffic numbers, coal volume shifts in Wyoming’s Powder River Basin, intermodal container milestones, and the ongoing STB merger reviews for Class I […] The post US…
+- 2026-12-28 23:00 | TIA asks for more time on broker transparency comments | https://www.freightwaves.com/news/tia-asks-for-more-time-on-broker-transparency-comments
+  The comment period for the proposed rule on broker transparency runs through February 8, but the Transportation Intermediaries Association wants more time to respond. The leading trade group for the brokerage community sent a letter last week to Derek Barrs, the administrator of the Federal Motor Carrier Safety Administration (FMCSA), asking for a 30-day extension […] The post TIA asks for more…
+- 2026-12-28 19:42 | Police link truck driver to $1.27M in cargo theft reports across six states | https://www.freightwaves.com/news/police-link-truck-driver-to-1-27m-in-cargo-theft-reports-across-six-states
+  A driver presented his California CDL at pickup, but investigators later connected his truck to multiple carrier identities. The post Police link truck driver to $1.27M in cargo theft reports across six states appeared first on FreightWaves .
+- 2026-12-28 19:37 | Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027 | https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027
+  Surveys of finance chiefs show freight and logistics costs moving to the center of 2027 budgeting. Tariff worries are fading as shipping and fuel costs rise. The post Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027 appeared first on FreightWaves .
+- 2026-12-28 19:00 | Wisconsin 3PL’s Mexico revenue surges 837% on manufacturing boom | https://www.freightwaves.com/news/wisconsin-3pls-mexico-revenue-surges-837-on-manufacturing-boom
+  Wisconsin-based Evans Transportation is strengthening its presence in Mexico with a new location in Querétaro. The post Wisconsin 3PL’s Mexico revenue surges 837% on manufacturing boom appeared first on FreightWaves .
+- 2026-12-28 17:31 | DHL forwarder adds dedicated Africa-Europe air freight connection | https://www.freightwaves.com/news/dhl-forwarder-adds-dedicated-africa-europe-air-freight-connection
+  DHL Global Forwarding is leaning on a sister company to provide dedicated cargo jets for a new service between Kenya and Europe. The post DHL forwarder adds dedicated Africa-Europe air freight connection appeared first on FreightWaves .
 
 ## Splash247
-- 2026-12-28 08:14 | South Korea sweetens newbuild financing for smaller shipowners | https://splash247.com/south-korea-sweetens-newbuild-financing-for-smaller-shipowners/
-  South Korea is stepping up financial incentives for smaller domestic shipowners to order vessels at home, offering preferential borrowing terms alongside an expansion of state-backed shipbuilding guarantees. The Korea Ocean Business Corporation (KOBC) unveiled measures on Monday under which smaller shipping companies contracting vessels at domestic small and midsized yards could qualify for…
-- 2026-12-28 08:07 | Wilson goes bigger with Indian newbuild quartet | https://splash247.com/wilson-goes-bigger-with-indian-newbuild-quartet/
-  Norwegian shortsea shipping heavyweight Wilson has extended its newbuilding drive in India, turning to Swan Defence and Heavy Industries for four ships that will become the largest in its fleet. The Bergen-based owner has contracted four 9,000 dwt methanol-ready dry cargo vessels at the Pipavav shipyard, with the first ship due within 27 months and …
-- 2026-12-28 08:01 | ADNOC L&S splashes $525m on VLGC quartet | https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet/
-  Abu Dhabi-listed ADNOC Logistics & Services has returned to the secondhand market with a $525m deal for four very large gas carriers, extending one of the biggest fleet expansion drives in energy shipping. The company said that all four ships, equivalent to an average investment of around $131m per unit, are earmarked for immediate employment …
-- 2026-12-24 15:44 | Yinson adds fourth Brazilian FPSO project with $3.6bn win | https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/
-  Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras. The P-88 FPSO will replace two ageing production units at the Albacora field in the Campos basin, some 110 km off Rio de Janeiro, with first …
-- 2026-12-24 15:40 | Eldorado Drilling strikes deal for SFL semisub | https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/
-  John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig. SFL did not disclose the price. The deal is subject to customary closing conditions, with SFL expecting to wrap up the sale by the end …
+- 2026-12-28 17:57 | Norway’s Eitzen hands shipping reins to next generation | https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation/
+  Norwegian shipping dynasty Eitzen has unveiled a management reshuffle that will see the fifth generation of the founding family take on separate leadership roles across its shipping, investment and maritime technology businesses. Nicolai Eitzen has been appointed chief executive of Oslo-based parent company Eitzen AS, tasked with developing the family’s investment activities, while Christopher…
+- 2026-12-28 17:15 | Top Ships cashes in on sole suezmax | https://splash247.com/top-ships-cashes-in-on-sole-suezmax/
+  Evangelos Pistiolis-led Top Ships is set to pocket around $31m from the sale of its sole suezmax tanker in a $70m related-party transaction. The US-listed Greek owner revealed on Monday that Central Tankers Chartering had exercised its purchase option on the 2022-built, 157,000 dwt Eco Oceano CA. The Hyundai Samho-built tanker is scheduled to change …
+- 2026-12-28 17:05 | Cyan Sentinel takes offshore orderbook to seven | https://splash247.com/cyan-sentinel-takes-offshore-orderbook-to-seven/
+  Aberdeen-based offshore vessel owner Cyan Sentinel has more than doubled its newbuilding programme with an order for four multipurpose support vessels in China. The Singapore-backed company has signed up for a quartet of 65 m DP2 multirole vessels at Yuexin Shipbuilding, taking its orderbook to seven units. The contracts were signed this month, with deliveries …
+- 2026-12-28 16:56 | Cadeler lines up two vessels for European foundation job | https://splash247.com/cadeler-lines-up-two-vessels-for-european-foundation-job/
+  BW Group and Scorpio-backed offshore wind vessel heavyweight Cadeler has secured a contract worth between €200m and €300m ($214m and $321m) to transport and install foundations at an undisclosed European wind farm. The Oslo- and New York-listed contractor will deploy two vessels, including one of its newbuild A-class units, for the installation of large monopiles …
+- 2026-12-28 16:53 | Seagems builds on Brazilian contract haul | https://splash247.com/seagems-builds-on-brazilian-contract-haul/
+  Brazilian subsea contractor Seagems has lined up additional work for its pipelay support vessel Jade ahead of the vessel’s four-year charter with Petrobras. The joint venture between Oslo-listed Paratus Energy Services and Malaysia’s Vantris Energy has received a conditional award worth around $30m from an unnamed international energy company. The subsea installation campaign offshore Brazil …
 
 ## DC Velocity
 - 2026-12-22 18:14 | GE Aerospace to build $350 million engine factory in Ohio | https://www.dcvelocity.com/logistics/manufacturing/ge-aerospace-to-build-350-million-engine-factory-in-ohio [planning terms]
   Defense contractor GE Aerospace has announced plans to invest nearly $350 million to build and equip a new manufacturing facility in southwest Ohio , expanding capacity to support advanced engine production for the U.S. military. The new facility, which will be operated by GE Aerospace's Edison Works business, is expected to create approximately 250 new jobs and add about 442,000 square feet of…
-- 2026-12-23 16:45 | Container rates could fall 25% in 2027 | https://www.dcvelocity.com/transportation/ocean/container-rates-could-fall-25-in-2027
+- 2026-12-28 17:44 | Delivery driver ranks No. 1 in Monster’s "Top Jobs to Watch in 2027" list | https://www.dcvelocity.com/supply-chain/other-services/training-professional-development-labor-issues/delivery-driver-ranks-no-1-in-monsters-top-jobs-to-watch-in-2027-list
+  The most in-demand job heading into 2027 is delivery driver, according to the online employment and career-technology company Monster. Other logistics and warehouse jobs that claimed spots in Monster’s top 20 high-growth jobs to watch in 2027 included: Class A commercial driver’s license (CDL) truck driver (No. 5), warehouse associate and worker (No. 7); material handler (No. 15); and forklift…
+- 2026-12-23 16:48 | Truckload profit margins fell 24% from 2023 to 2025 | https://www.dcvelocity.com/transportation/trucking/truckload-profit-margins-fell-24-from-2023-to-2025
+  Gross profit margins among truckload carriers declined approximately 24% between 2023 and 2025, underscoring the importance of identifying performance gaps and controlling operating costs, according to an analysis from the Truckload Carriers Association (TCA). To help its members address that challenge, TCA has announced a partnership with KSM Transport Advisors (KSMTA) to modernize the…
+- 2026-12-23 16:43 | Container rates could fall 25% in 2027 | https://www.dcvelocity.com/transportation/ocean/container-rates-could-fall-25-in-2027
   Container spot rates are expected to fall about 25% in 2027 as capacity grows faster than cargo volumes, but arrival times will remain hard to predict, leading to “a year of lower freight rates but no less uncertainty,” according to a report from Tradlinx. That trend will occur due to new ship deliveries and to the return of Asia-Europe services to the Suez Canal, Seoul, South Korea-based supply…
 - 2026-12-22 18:15 | Port of Los Angeles logs busiest November in its history | https://www.dcvelocity.com/transportation/maritime-ocean/ports/port-of-los-angeles-logs-busiest-november-in-its-history
   The Port of Los Angeles handled 974,089 twenty-foot equivalent units (TEUs) in November, 25% more than a year ago and the busiest November in the Port’s history, the group said Thursday. “The American consumer and strong demand from U.S. manufacturers continue to drive our cargo volume,” said Port of Los Angeles Executive Director Gene Seroka. “Shifts in trade policy and global shipping routes…
 - 2026-12-21 21:39 | Kearney: Supply chain businesses should see their business partners as “co-architects” | https://www.dcvelocity.com/supply-chain/other-services/supply-chain-strategy/kearney-supply-chain-businesses-should-see-their-business-partners-as-co-architects
   As supply chain risk is increasingly external in origin, success depends on making a strategic shift from working with business "partners" to "co-architects," according to a report from The Kearney Supply Chain Institute, an internal think tank within the global strategy and management consulting firm Kearney. The report, titled “The externalized enterprise: why influence, not control,…
-- 2026-12-21 21:39 | Colliers: U.S. commercial real estate market improves, but AI is a wild card | https://www.dcvelocity.com/logistics/warehousing/colliers-u-s-commercial-real-estate-market-improves-but-ai-is-a-wild-card
-  The U.S. commercial real estate market continued to improve in 2026 despite trade uncertainty, geopolitical turmoil, continued inflation, and elevated borrowing costs, according to a report from real estate firm Colliers. As we head into 2027 and the next phase of the recovery, a healthier operating environment is taking shape, fueled by stronger tenant demand and a pullback in new construction,…
-- 2026-12-21 21:35 | Manhattan Assocs: Fragmented supply chains are capping what AI can deliver | https://www.dcvelocity.com/technology/artificial-intelligence/manhattan-assocs-fragmented-supply-chains-are-capping-what-ai-can-deliver
-  Fragmented supply chains are quietly capping what AI can deliver, due to siloed data and divided decision-making, according to a report from software vendor Manhattan Associates. The firm’s research shows that over the next five years, supply chain leaders expect to be measured on business outcomes, even as fragmented organizations make those outcomes increasingly harder to achieve. That was the…
 
 ## Sea-Intelligence
 - 2026-12-22 13:47 | Asia-ISC Capacity Shows No Signs of Slowing | https://www.sea-intelligence.com/press-room/431-asia-isc-capacity-shows-no-signs-of-slowing
@@ -493,6 +495,8 @@ Items per lane: planning 96, freight 46, management 8, companies 10
   Für einen Umzug von Deutschland nach Frankreich reicht meist ein Möbelwagen. Geht es dagegen nach Kanada, Australien oder Singapur, stellt sich die Frage, ob der Hausrat per Schiff oder Flugzeug transportiert werden soll. Bei kleineren Sendungen kann es sinnvoll sein, sich einen Seecontainer mit anderen Haushalten zu teilen. Auch eine Kombination verschiedener Transportwege ist möglich. [...]
 
 ## Dagens Logistik
+- 2026-12-28 12:00 | Areim och VGP fyller på sin europeiska logistikportölj | https://dagenslogistik.se/areim-och-vgp-fyller-pa-sin-europeiska-logistikportolj/
+  Areim och VGP har genom sitt jv-bolag förvärvat tio nybyggda logistikfastigheter fördelade på sex logistikparker i Tyskland, Slovakien, Spanien och Portugal. Det blir satsningens fjärde förvärv som nu har 48 byggnader i Europa.
 - 2026-12-28 10:00 | Dalshult köper gamla Nederman-fastigheten | https://dagenslogistik.se/dalshult-koper-gamla-nederman-fastigheten/
   Industri- och entreprenadföretaget Dalshult förvärvar Nedermans tidigare fastighet i Helsingborgs hamn, sedan miljöteknikföretaget flyttat till nya lokaler.
 - 2026-12-28 09:00 | Nowaste gör WMS till nytt affärsområde | https://dagenslogistik.se/nowaste-gor-wms-till-nytt-affarsomrade/
@@ -501,8 +505,6 @@ Items per lane: planning 96, freight 46, management 8, companies 10
   Rosenlunds Logistic hyr 13 500 kvadratmeter i SLP:s logistikfastighet i Torsvik utanför Jönköping. Fastigheten förvärvades i mars från Ikea, som är den största hyresgästen.
 - 2026-12-23 07:00 | Industriell AI på frammarsch | https://dagenslogistik.se/industriell-ai-pa-frammarsch/
   Industriell AI ger allt större avtryck i företagens verksamhet. Få har dock infört formella kontroller för hur AI används i verksamheten. Det uppger AI- och mjukvaruleverantören IFS som undersökt frågan. – Svenska industriföretag har mycket att vinna på att använda AI närmare den dagliga driften, kommenterar Mattias Bolander, Nordenchef på IFS.
-- 2026-12-22 07:00 | Nya tullregler vid årsskiftet | https://dagenslogistik.se/nya-tullregler-vid-arsskiftet/
-  Vid årsskiftet byter EU tulltaxans varukoder och Indonesien förlorar sina tullförmåner och flera frihandelsavtal sänker tullen ytterligare. Under 2027 följer krav på koldioxid, avskogning och stål. Det visar Tullklars Tullkalendern 2027 som listar de kommande förändringarna för importörer.
 
 ## MT Logistikk
 - 2026-12-28 09:10 | NTEX vokser på gods som krever litt ekstra | https://www.mtlogistikk.no/andreas-hoel-nikolic-kaffepraten-kristin-johansen-furuseth/ntex-vokser-pa-gods-som-krever-litt-ekstra/1380130
@@ -518,8 +520,8 @@ Items per lane: planning 96, freight 46, management 8, companies 10
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 410.0 cm, measured 2026-12-28T11:15:00+01:00
-- KAUB (Rhine km 546.23): 159.0 cm, measured 2026-12-28T11:15:00+01:00
-- KÖLN (Rhine km 688.0): 244.0 cm, measured 2026-12-28T11:15:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 349.0 cm, measured 2026-12-28T11:15:00+01:00
-- EMMERICH (Rhine km 851.9): 195.0 cm, measured 2026-12-28T11:15:00+01:00
+- MAXAU (Rhine km 362.327): 414.0 cm, measured 2026-12-29T04:00:00+01:00
+- KAUB (Rhine km 546.23): 161.0 cm, measured 2026-12-29T04:00:00+01:00
+- KÖLN (Rhine km 688.0): 252.0 cm, measured 2026-12-29T04:00:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 357.0 cm, measured 2026-12-29T04:00:00+01:00
+- EMMERICH (Rhine km 851.9): 197.0 cm, measured 2026-12-29T04:00:00+01:00
