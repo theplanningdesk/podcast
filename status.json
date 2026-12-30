@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-30T03:12:56.492544+00:00",
+ "fetched_at": "2026-12-30T09:50:53.888989+00:00",
  "window_days": 8,
- "sources_ok": 68,
+ "sources_ok": 75,
  "sources_total": 75,
  "sources": [
   {
@@ -39,9 +39,9 @@
    "url": "https://www.sdcexec.com/rss",
    "ok": true,
    "method": "feed https://www.sdcexec.com/rss",
-   "items": 9,
+   "items": 8,
    "error": null,
-   "raw_items": 9,
+   "raw_items": 8,
    "lane": "planning"
   },
   {
@@ -57,10 +57,11 @@
   {
    "source": "demand-planning.com (IBF)",
    "url": "https://demand-planning.com/feed/",
-   "ok": false,
-   "method": null,
+   "ok": true,
+   "method": "feed https://demand-planning.com/feed/",
    "items": 0,
-   "error": "https://demand-planning.com/feed/: no feed and no article links; https://demand-planning.com/: no feed and no article links",
+   "error": null,
+   "raw_items": 0,
    "lane": "planning"
   },
   {
@@ -128,18 +129,19 @@
    "url": "https://www.produktion.de/",
    "ok": true,
    "method": "page links (articles opened for dates)",
-   "items": 9,
+   "items": 0,
    "error": null,
    "raw_items": 31,
    "lane": "planning"
   },
   {
    "source": "Ny Teknik",
-   "url": "https://www.nyteknik.se/rss",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://www.nyteknik.se/rss: HTTPError: 404 Client Error: Not Found for url: https://www.nyteknik.se/rss; https://www.nyteknik.se/feed/: HTTPError; https://www.nyteknik.se/rss: HTTPError; https://www.nyteknik.se/: no feed and no article links",
+   "url": "https://www.nyteknik.se/",
+   "ok": true,
+   "method": "page links (articles opened for dates)",
+   "items": 3,
+   "error": null,
+   "raw_items": 40,
    "lane": "planning"
   },
   {
@@ -147,8 +149,8 @@
    "url": "https://www.di.se/rss",
    "ok": true,
    "method": "feed https://www.di.se/rss",
-   "items": 3,
-   "error": null,
+   "items": 0,
+   "error": "no matching posts in the window (normal for this source)",
    "raw_items": 20,
    "lane": "planning"
   },
@@ -207,9 +209,9 @@
    "url": "https://news.sap.com/",
    "ok": true,
    "method": "feed https://news.sap.com/feed/",
-   "items": 1,
+   "items": 0,
    "error": null,
-   "raw_items": 1,
+   "raw_items": 0,
    "lane": "planning"
   },
   {
@@ -219,7 +221,7 @@
    "method": "feed https://techxplore.com/rss-feed/business-tech-news/",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 1,
+   "raw_items": 0,
    "lane": "management"
   },
   {
@@ -245,10 +247,11 @@
   {
    "source": "idw-online (DACH research)",
    "url": "https://idw-online.de/de/pressreleasesrss",
-   "ok": false,
-   "method": null,
+   "ok": true,
+   "method": "feed https://idw-online.de/de/pressreleasesrss",
    "items": 0,
-   "error": "https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP",
+   "error": "no matching posts in the window (normal for this source)",
+   "raw_items": 24,
    "lane": "management"
   },
   {
@@ -298,7 +301,7 @@
    "method": "feed https://industriemagazin.at/rss.xml",
    "items": 2,
    "error": null,
-   "raw_items": 6,
+   "raw_items": 5,
    "lane": "management"
   },
   {
@@ -328,7 +331,7 @@
    "method": "feed https://mfn.se/all/a/swedbank.rss",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 2,
+   "raw_items": 1,
    "lane": "management"
   },
   {
@@ -366,9 +369,9 @@
    "url": "https://mfn.se/all/a/skf.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/skf.rss",
-   "items": 1,
-   "error": null,
-   "raw_items": 2,
+   "items": 0,
+   "error": "no releases in the window (normal off-season)",
+   "raw_items": 0,
    "lane": "companies"
   },
   {
@@ -446,9 +449,9 @@
    "url": "https://mfn.se/all/a/essity.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/essity.rss",
-   "items": 0,
-   "error": "no releases in the window (normal off-season)",
-   "raw_items": 2,
+   "items": 1,
+   "error": null,
+   "raw_items": 4,
    "lane": "companies"
   },
   {
@@ -506,9 +509,9 @@
    "url": "https://mfn.se/all/a/sca.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/sca.rss",
-   "items": 1,
+   "items": 2,
    "error": null,
-   "raw_items": 2,
+   "raw_items": 4,
    "lane": "companies"
   },
   {
@@ -586,9 +589,9 @@
    "url": "https://mfn.se/all/a/valmet.rss",
    "ok": true,
    "method": "feed https://mfn.se/all/a/valmet.rss",
-   "items": 1,
-   "error": null,
-   "raw_items": 2,
+   "items": 0,
+   "error": "no releases in the window (normal off-season)",
+   "raw_items": 0,
    "lane": "companies"
   },
   {
@@ -664,10 +667,11 @@
   {
    "source": "Splash247",
    "url": "https://splash247.com/",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://splash247.com/rss: HTTPError; https://splash247.com/: no feed and no article links",
+   "ok": true,
+   "method": "feed https://splash247.com/feed/",
+   "items": 5,
+   "error": null,
+   "raw_items": 10,
    "lane": "freight"
   },
   {
@@ -713,28 +717,31 @@
   {
    "source": "Logistik Journal",
    "url": "https://www.logistik-journal.de/",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://www.logistik-journal.de/: ConnectTimeout: HTTPSConnectionPool(host='www.logistik-journal.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='",
+   "ok": true,
+   "method": "feed https://www.logistik-journal.de/feed/",
+   "items": 2,
+   "error": null,
+   "raw_items": 2,
    "lane": "freight"
   },
   {
    "source": "Dagens Logistik",
    "url": "https://dagenslogistik.se/nyheter/",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://dagenslogistik.se/nyheter/: no feed and no article links",
+   "ok": true,
+   "method": "feed https://dagenslogistik.se/feed/",
+   "items": 5,
+   "error": null,
+   "raw_items": 10,
    "lane": "freight"
   },
   {
    "source": "MT Logistikk",
    "url": "https://www.mtlogistikk.no/",
-   "ok": false,
-   "method": null,
-   "items": 0,
-   "error": "https://www.mtlogistikk.no/feed/: HTTPError; https://www.mtlogistikk.no/: no feed and no article links",
+   "ok": true,
+   "method": "page links (articles opened for dates)",
+   "items": 5,
+   "error": null,
+   "raw_items": 40,
    "lane": "freight"
   },
   {
