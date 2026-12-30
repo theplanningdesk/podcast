@@ -1,0 +1,114 @@
+{
+  "stem": "2026-12-30",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Russian LNG ban",
+        "title": "Europe cuts its No. 2 LNG supplier on Friday"
+      }
+    },
+    {
+      "line": 1,
+      "template": "headline",
+      "props": {
+        "kicker": "From 1 January",
+        "title": "EU bans all Russian LNG",
+        "detail": "gCaptain, citing Bloomberg"
+      }
+    },
+    {
+      "line": 1,
+      "at": "including long-term contract cargoes",
+      "template": "list",
+      "props": {
+        "title": "What the ban covers",
+        "items": [
+          {
+            "label": "All Russian LNG",
+            "say": "all Russian liquefied natural gas"
+          },
+          {
+            "label": "Long-term contracts",
+            "say": "long-term contract cargoes"
+          }
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "template": "stat",
+      "props": {
+        "kicker": "Russian LNG to the EU",
+        "value": 1,
+        "label": "cargo every other day",
+        "source": "gCaptain/Bloomberg"
+      }
+    },
+    {
+      "line": 2,
+      "at": "roughly seven percent",
+      "template": "stat",
+      "props": {
+        "kicker": "Share of EU gas needs",
+        "value": 7,
+        "label": "percent, roughly",
+        "source": "gCaptain/Bloomberg"
+      }
+    },
+    {
+      "line": 2,
+      "at": "rose about eighty percent",
+      "template": "headline",
+      "props": {
+        "kicker": "November",
+        "title": "Russian LNG flows to the EU up about 80%",
+        "detail": "Month on month, gCaptain reports"
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "Dagens Industri",
+        "title": "Buyers stocked up before the cut"
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Less gas in the coldest quarter means upward price risk"
+      }
+    },
+    {
+      "line": 4,
+      "at": "Check how much",
+      "template": "list",
+      "props": {
+        "title": "Check now",
+        "items": [
+          {
+            "label": "Q1 cost plan",
+            "say": "first quarter cost plan"
+          },
+          {
+            "label": "Forward prices",
+            "say": "forward prices"
+          }
+        ]
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
