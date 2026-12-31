@@ -1,0 +1,117 @@
+{
+  "stem": "2026-12-31",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Spare parts forecasting",
+        "title": "A flat median beat every fitted model"
+      }
+    },
+    {
+      "line": 1,
+      "template": "headline",
+      "props": {
+        "kicker": "arXiv preprint",
+        "title": "Not yet peer-reviewed",
+        "detail": "Posted 27 December 2026"
+      }
+    },
+    {
+      "line": 1,
+      "at": "A local A I agent",
+      "template": "list",
+      "props": {
+        "title": "What the agent did",
+        "items": [
+          {
+            "label": "Runs locally",
+            "say": "local A I agent"
+          },
+          {
+            "label": "Writes the rule",
+            "say": "wrote short forecasting rules"
+          },
+          {
+            "label": "Intermittent demand",
+            "say": "intermittent demand"
+          }
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "template": "list",
+      "props": {
+        "title": "Test data",
+        "items": [
+          {
+            "label": "RAF aircraft parts",
+            "say": "Royal Air Force aircraft parts"
+          },
+          {
+            "label": "2 auto parts sets",
+            "say": "two automotive parts collections"
+          }
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "at": "kept up with neural nets",
+      "template": "headline",
+      "props": {
+        "kicker": "Result",
+        "title": "Readable rules kept up with neural nets",
+        "detail": "At a fraction of the computing cost"
+      }
+    },
+    {
+      "line": 3,
+      "template": "headline",
+      "props": {
+        "kicker": "The catch",
+        "title": "Error averaged item by item",
+        "detail": "A scaled error, the common practice"
+      }
+    },
+    {
+      "line": 3,
+      "at": "the in-sample median",
+      "template": "stat",
+      "props": {
+        "kicker": "In-sample median",
+        "value": 0,
+        "label": "parameters fitted, and it won",
+        "source": "arXiv 2612.43594"
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "Check how your accuracy KPI is averaged"
+      }
+    },
+    {
+      "line": 4,
+      "at": "If a flat median wins it",
+      "template": "headline",
+      "props": {
+        "kicker": "Ask",
+        "title": "Does your KPI pick the model that saves stock?"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}

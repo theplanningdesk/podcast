@@ -1,0 +1,264 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "Spare Parts Forecasting: When a Median Beats the Models",
+  "week": "2026-W53",
+  "run_date": "2026-12-31",
+  "brief_file": "news-brief-daily-2026-12-31.md",
+  "target_runtime_sec": 219,
+  "word_count": 656,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2026-12-31-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Under one common way of scoring spare-parts forecasts, a plain median that fits nothing beats every fitted model in the test."
+        },
+        {
+          "speaker": "M",
+          "text": "Which says more about the scoring than about the models. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2026-12-31-01",
+        "2026-12-31-02",
+        "2026-12-31-F2"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Good morning, it's Thursday the thirty-first of December, New Year's Eve, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "On the last, quiet desk of the year, an A I agent that writes its own spare-parts forecasts, two-layer replenishment for perishable stock, and container rates ending the year at their high."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2026-12-31-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Our top story is a research preprint on arXiv, posted on the twenty-seventh of December and not yet peer-reviewed. It tests whether a large language model agent, running on local hardware, can write the forecasting rule for spare parts."
+        },
+        {
+          "speaker": "M",
+          "text": "Spare parts are the hard case, because demand is intermittent. Most items show no demand at all in most months, and then a few units turn up."
+        },
+        {
+          "speaker": "F",
+          "text": "The authors ran it on three real data sets, spare parts for Royal Air Force aircraft and two collections of automotive parts. The agent came back with short programs that a planner can actually read."
+        },
+        {
+          "speaker": "M",
+          "text": "And those programs held their own against much heavier methods, Croston-type smoothing, an intermittent state-space model, a Tweedie Gaussian process and a global neural forecaster. They did it at a fraction of the computing cost, the authors say."
+        },
+        {
+          "speaker": "F",
+          "text": "Then comes the finding for anyone with an accuracy dashboard. A common practice is to average a root scaled error item by item, across the whole range."
+        },
+        {
+          "speaker": "M",
+          "text": "Under that scoring, the in-sample median, which fits no parameters at all, beat every fitted forecaster they ran. So the authors also report two other ways to add up the same error."
+        },
+        {
+          "speaker": "F",
+          "text": "If a flat median can win your accuracy K P I, that K P I can't tell you which model saves stock."
+        },
+        {
+          "speaker": "M",
+          "text": "So before you buy a smarter spare-parts forecast, check how your accuracy number is averaged, and whether it rewards a model for forecasting almost nothing. The authors and their affiliations aren't confirmed on our side yet, so read it as an early result."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2026-12-31-02",
+        "2026-12-31-F1",
+        "2026-12-31-F2"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "On the planning desk, Supply Chain Management Review has an article on restaurant supply chains. Its argument is that keeping menu items available takes more than deliveries that arrive on time."
+        },
+        {
+          "speaker": "M",
+          "text": "It proposes a two-layer replenishment strategy. One layer runs on real-time demand signals, the other adds controls for perishable food."
+        },
+        {
+          "speaker": "F",
+          "text": "The aim is fewer ingredient shortages, less waste and faster response from suppliers. The summary we have names no companies and gives no figures, so treat it as a design idea rather than a result."
+        },
+        {
+          "speaker": "M",
+          "text": "The same trade-off sits in any range with a short shelf life, fresh food, chemicals with an expiry date, or pharma, wherever stock can age out before it sells."
+        },
+        {
+          "speaker": "F",
+          "text": "So the replenishment rule should carry a shelf-life constraint, not only a service-level target. A rule that only chases fill rate will happily order stock that expires on the shelf."
+        },
+        {
+          "speaker": "M",
+          "text": "On the freight desk, the Rhine at Kaub is at a hundred and sixty centimetres, about double what full channel depth needs."
+        },
+        {
+          "speaker": "F",
+          "text": "And container rates end twenty twenty-six at their highest level of the year, Linerlytica says, with the Asia to US West Coast rate up eleven percent in two weeks, ahead of Lunar New Year and a tariff deadline."
+        }
+      ]
+    },
+    {
+      "id": "quick_hits",
+      "type": "speech",
+      "items": [
+        "2026-12-31-F3"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "In the Red Sea, the Houthis told shipowners on Wednesday to evacuate seven Saudi ports or risk being targeted, Splash247 reports, and no closure has been reported."
+        },
+        {
+          "speaker": "F",
+          "text": "New tanker attacks in the Strait of Hormuz pushed Brent crude to about ninety-one dollars a barrel on Tuesday, according to S C M dot D K."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2026-12-31-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Thursday, and the last one of twenty twenty-six. Happy New Year from both of us."
+        },
+        {
+          "speaker": "M",
+          "text": "Back tomorrow morning, on the first day of twenty twenty-seven."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "Spare Parts Forecasting: A Flat Median Beat Every Model",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "A plain median beat every fitted spare-parts forecast, under common scoring."
+      },
+      {
+        "speaker": "M",
+        "text": "That's from a new arXiv preprint, not yet peer-reviewed. A local A I agent wrote short forecasting rules for spare parts with intermittent demand."
+      },
+      {
+        "speaker": "F",
+        "text": "Tested on Royal Air Force aircraft parts and two automotive parts collections, its rules kept up with neural nets, at a fraction of the computing cost."
+      },
+      {
+        "speaker": "M",
+        "text": "But when the error is averaged item by item, the common practice, the in-sample median beat every fitted model the authors ran."
+      },
+      {
+        "speaker": "F",
+        "text": "For planners, check how your accuracy K P I is averaged. If a flat median wins it, it can't tell you which model saves stock."
+      },
+      {
+        "speaker": "M",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "Spare parts forecasting: an arXiv preprint reports that an LLM agent on local hardware wrote readable rules for intermittent demand that kept up with neural and Croston-type models at a fraction of the compute. Under the common item-by-item average of a scaled error, a parameter-free median beat every fitted model, so check how your forecast KPI is averaged. Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "demandplanning",
+      "spareparts",
+      "forecasting"
+    ]
+  },
+  "linkedin": {
+    "page_post": "Under a common accuracy score, a median that fits nothing beat every spare-parts forecasting model in a new test.\n\nA preprint on arXiv, not yet peer-reviewed, had an LLM agent on local hardware write forecasting rules for intermittent spare-part demand. On Royal Air Force and automotive parts data, its short rules kept up with neural and Croston-type forecasters at a fraction of the compute, the authors say.\n\nBefore you buy a smarter spare-parts forecast, check how your accuracy KPI is averaged. If error is averaged item by item and a flat median wins, the KPI can't tell you which model saves stock.\n\nAlso on today's desk:\nSupply Chain Management Review on two-layer replenishment for perishable stock.\nContainer rates end 2026 at their highest level of the year, Linerlytica says.\n\nWhich number picks your spare-parts forecast model, the accuracy KPI or stock and service?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #demandplanning #spareparts",
+    "tags": [
+      "Supply Chain Management Review",
+      "Linerlytica"
+    ]
+  },
+  "show_notes": {
+    "summary": "Spare parts forecasting: an arXiv preprint finds a local AI agent's rules match heavier models, and a flat median wins a common accuracy score. Also: SCMR on two-layer replenishment for perishable stock, container rates at their 2026 high, the Rhine at Kaub, and new Red Sea and Hormuz risks.",
+    "sources": [
+      {
+        "title": "arXiv preprint 2612.43594: Agentic program discovery for intermittent spare-part demand",
+        "url": "https://arxiv.org/abs/2612.43594"
+      },
+      {
+        "title": "SCMR: Beyond traditional JIT, restaurant supply chain replenishment",
+        "url": "https://www.scmr.com/article/just-in-time-inventory-restaurant-supply-chain"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      },
+      {
+        "title": "SCM.dk: Containerraterne slutter 2026 på årets højeste niveau",
+        "url": "https://www.scm.dk/containerraterne-slutter-2026-pa-arets-hojeste-niveau"
+      },
+      {
+        "title": "SupplyChainBrain: Ocean freight rates rise ahead of Lunar New Year, tariff deadline",
+        "url": "https://www.supplychainbrain.com/logistics/ocean-transportation/article/16614435/ocean-freight-rates-rise-ahead-of-lunar-new-year-tariff-deadline"
+      },
+      {
+        "title": "Splash247: Houthis demand evacuation of Saudi Red Sea ports",
+        "url": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/"
+      },
+      {
+        "title": "SCM.dk: Nye tankskibsangreb sender olieprisen i vejret",
+        "url": "https://www.scm.dk/nye-tankskibsangreb-sender-olieprisen-i-vejret"
+      }
+    ]
+  }
+}
