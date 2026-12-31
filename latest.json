@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T03:12:39.798504+00:00",
+ "fetched_at": "2026-12-31T09:50:10.270248+00:00",
  "window_days": 8,
  "sources_ok": 75,
  "sources_total": 75,
@@ -10,16 +10,6 @@
    "link": "https://www.supplychainbrain.com/warehousing/warehouse-automation/article/16582839/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china",
    "published": "2026-12-23T19:11:21+00:00",
    "summary": "Europe's factories are among the most automated in the world, offering a wealth of know-how, real-world data and a dense network...",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": true
-  },
-  {
-   "source": "SupplyChainBrain",
-   "title": "Procurement’s AI Agents Need a Stop Drill Before Touching a Purchase Order",
-   "link": "https://www.supplychainbrain.com/technology/artificial-intelligence/article/16582735/procurements-ai-agents-need-a-stop-drill-before-touching-a-purchase-order",
-   "published": "2026-12-23T08:00:00+00:00",
-   "summary": "An AI agent that can act on behalf of procurement executives now needs an additional acceptance test.",
    "via": "feed",
    "lane": "planning",
    "planning_terms": true
@@ -200,6 +190,16 @@
    "link": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16583574/china-completes-us-trade-barrier-probes-holds-back-findings",
    "published": "2026-12-28T08:34:00+00:00",
    "summary": "The announcement comes at a delicate moment for the world's two largest economies.",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": false
+  },
+  {
+   "source": "SupplyChainBrain",
+   "title": "The Hidden Cost of Technology Investments",
+   "link": "https://www.supplychainbrain.com/blogs/think-tank/article/16581112/the-hidden-cost-of-technology-investments",
+   "published": "2026-12-28T08:27:00+00:00",
+   "summary": "A company can succeed in every major technology investment it undertakes and still fail to allocate its resources effectively...",
    "via": "feed",
    "lane": "planning",
    "planning_terms": false
@@ -665,16 +665,6 @@
    "planning_terms": false
   },
   {
-   "source": "SCM.dk",
-   "title": "Grundlægger køber Parcel4you tilbage fra Link Logistics",
-   "link": "https://www.scm.dk/grundlaegger-kober-parcel4you-tilbage-fra-link-logistics",
-   "published": "2026-12-23T07:00:00+00:00",
-   "summary": "Thomas Bloch har købt Parcel4you tilbage med ambitioner om international vækst og investeringer i logistikteknologi. Det strategiske samarbejde med Link Logistics fortsætter.",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": false
-  },
-  {
    "source": "SC Effect",
    "title": "Merry Christmas & Happy New Year!",
    "link": "https://sceffect.se/en/god-jul-gott-nytt-ar-3-2026/",
@@ -776,16 +766,6 @@
   },
   {
    "source": "Ny Teknik",
-   "title": "TECH Från papper till tokens – nu ska Kvarnsveden bli en ai-fabrik Papperseran är över och några batterier blev det aldrig. I stället ska ett ai-datacenter byggas: ”Självklar del av vanlig industriutveckling”, säger John Wernvik på Ecodatacenter.",
-   "link": "https://www.nyteknik.se/tech/haer-tillverkades-papper-nu-ska-de-oeppna-en-ai-fabrik-i-kvarnsveden/4524553",
-   "published": "2026-12-28T05:00:00+00:00",
-   "summary": "Papperseran är över och några batterier blev det aldrig. I stället ska ett ai-datacenter byggas: ”Självklar del av vanlig industriutveckling”, säger John Wernvik på Ecodatacenter. På anrik industrimark i Kvarnsveden växer en av Sveriges framtida ai-fabriker fram. ”Datacenter och beräkningskraft kommer att bli en självklar del av vanlig industriutveckling”, säger John Wernvik på Ecodatacenter – som planerar att ta den nya anläggningen i drift 2027. Prova Ny Teknik – 149 kr 3 månader Tillgång…",
-   "via": "page links, article read",
-   "lane": "planning",
-   "planning_terms": true
-  },
-  {
-   "source": "Ny Teknik",
    "title": "Bristande elnätskapacitet bromsar elektrifieringen av brittiska transporter",
    "link": "https://www.nyteknik.se/energi/bristande-elnaetskapacitet-bromsar-elektrifieringen-av-brittiska-transporter/4526555",
    "published": "2026-12-29T12:29:00+00:00",
@@ -813,26 +793,6 @@
    "via": "feed",
    "lane": "planning",
    "planning_terms": true
-  },
-  {
-   "source": "arXiv (planning and OR preprints)",
-   "title": "SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents",
-   "link": "https://arxiv.org/abs/2612.38480v1",
-   "published": "2026-12-23T07:22:09+00:00",
-   "summary": "Job shop and flexible job shop scheduling underlie production planning in discrete manufacturing, yet even extensively studied benchmarks retain long-standing gaps between the best known schedules and proven lower bounds. These gaps limit how precisely industrial scheduling software can be assessed. Large language model agents can write and run programs to narrow them, but many runs fail, and the failures differ in what they rule out. This article presents SchedAgent, an industrial informatics workflow in which agents develop programs for better schedules and stronger lower bounds under human-defined objectives and computing budgets. Each run is recorded with its outcome and the decisions that it held fixed, which together determine what the next experiment must reopen and whether a bound may change. An independent certification layer checks every schedule and proof before it enters the record. Starting from a frozen snapshot of 150 open benchmark instances, SchedAgent produced 70 strictly better schedules and 25 strictly stronger lower bounds and closed 10 flexible job shop instances, whose schedules now match a valid lower bound. On all 10 Taillard instances with one million operations, it improved both bounds and reduced the optimality gap by 10.3\\% to 13.0\\%. The workflow also carried over to sequence-dependent setup times, where two agents closed all 9 open instances of the SDST-HUdata benchmark.",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": true
-  },
-  {
-   "source": "arXiv (planning and OR preprints)",
-   "title": "Disruptions in Supply Chains: Definition, Origins, and Assessment Measures",
-   "link": "https://arxiv.org/abs/2612.38529v1",
-   "published": "2026-12-23T08:02:54+00:00",
-   "summary": "Supply chain disruptions have evolved from an occasional phenomenon to an inherent feature of international business operations; however, research on this topic is marked by a lack of conceptual clarity. This chapter develops a unified perspective of supply chain disruptions, which is organized around four perspectives. First, it defines what a disruption is and discusses why disruption deserves special attention by managers, differentiating this concept from that of supply chain uncertainty. Second, it classifies disruptions by origin, spanning natural disasters, geopolitical and regulatory shocks, technological failures, supplier-side vulnerabilities, and demand-side volatility, using the COVID-19 pandemic, the 2021 Suez Canal blockage, and recent trade tensions as recurring illustrations. Third, it analyzes disruption consequences, differentiating the vertical depth of impact at a disrupted node from the horizontal propagation of impact across the network, the ripple effect. Fourth, and as its central contribution, the chapter critically reviews the metrics used to assess supply chain resilience against disruptions, presenting formal operations research formulations of time-to-recovery, performance loss, and resilience indices, and addressing whether disruption measurement and resilience assessment constitute analytically distinct exercises. The chapter closes by identifying implications for how performance benchmarks and recovery targets should be defined in practice.",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": false
   },
   {
    "source": "Consultancy.eu",
@@ -973,17 +933,6 @@
    "lane": "companies"
   },
   {
-   "source": "SCA",
-   "title": "SCA to increase NBSK price",
-   "link": "https://mfn.se/cis/a/sca/sca-to-increase-nbsk-price-5bc20f8e",
-   "published": "2026-12-23T07:00:00+00:00",
-   "summary": "SCA will increase the price on NBSK pulp (Northern Bleached Softwood Kraft) in Europe with 100 USD per tonne. The new price will be 1,710 USD (+100), effective for January deliveries and invoice. For further information, please contact: SCA Press Office, +46 70 19 33 01 Klas Nilsson, Vice President Group Communication, +46 70 453 65 88",
-   "via": "feed",
-   "company": "SCA",
-   "highlights": "",
-   "lane": "companies"
-  },
-  {
    "source": "Stora Enso",
    "title": "Stora Enso Oyj: Arvopaperimarkkinalain 9. luvun 10. pykälän mukainen ilmoitus omistusosuuden muutoksesta (21.12.2026)",
    "link": "https://mfn.se/cis/a/stora-enso/stora-enso-oyj-arvopaperimarkkinalain-9-luvun-10-pykalan-mukainen-ilmoitus-omistusosuuden-muutoksesta-21-12-2026-1da4a55c",
@@ -1004,6 +953,16 @@
    "company": "Stora Enso",
    "highlights": "",
    "lane": "companies"
+  },
+  {
+   "source": "The Loadstar",
+   "title": "Forwarders warned over customs liability as US enforcement bites",
+   "link": "https://theloadstar.com/forwarders-warned-over-customs-liability-as-us-enforcement-bites/",
+   "published": "2026-12-31T09:00:37+00:00",
+   "summary": "Amid intensifying customs enforcement, which has seen BMW hit with a $24m settlement, lawyers have warned forwarders and customs brokers to independently verify information supplied by importers and overseas manufacturers, rather than rely on customer assurances. Senior associate at law firm ArentFox Schiff, Lucas Rock told The Loadstar intermediaries needed to establish the accuracy of…",
+   "via": "feed",
+   "lane": "freight",
+   "planning_terms": false
   },
   {
    "source": "The Loadstar",
@@ -1041,16 +1000,6 @@
    "link": "https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power/",
    "published": "2026-12-29T09:00:38+00:00",
    "summary": "In the second of our three-part review of the container shipping market in 2026, we examine how carriers translated global disruption into pricing power, following our analysis of individual shipping lines’ pricing strategies in part one. Perhaps one of the more remarkable achievements of the container shipping industry in 2026 was its ability to turn a regional conflict into a global freight…",
-   "via": "feed",
-   "lane": "freight",
-   "planning_terms": false
-  },
-  {
-   "source": "The Loadstar",
-   "title": "NYK Line: new CEO named",
-   "link": "https://theloadstar.com/nyk-line-new-ceo-named/",
-   "published": "2026-12-25T08:55:00+00:00",
-   "summary": "Takuji Banno takes over as president and CEO of Japan’s NYK Line from 1 April 2027. Other changes disclosed here y’day were announced: “To further promote the NYK Group’s sustainable growth and enhance its corporate value through the steady execution of the next Medium-Term Management Plan, which will commence in April 2027, under a new executive management structure.” The post NYK Line: new CEO…",
    "via": "feed",
    "lane": "freight",
    "planning_terms": false
@@ -1367,10 +1316,10 @@
   },
   {
    "source": "MT Logistikk",
-   "title": "Én bil hvert tredje minutt",
-   "link": "https://www.mtlogistikk.no/bilimport-biltransport-drammen-havn/en-bil-hvert-tredje-minutt/1387303",
-   "published": "2026-12-30T09:36:00+00:00",
-   "summary": "Aldri før er det registrert flere nye personbiler i Norge enn i 2026. Også Drammen havn setter solid rekord, med 171.774 importerte biler og en vekst på nær 16 prosent fra fjoråret. For andre år på rad har varslede endringer i elbilavgiftene bidratt til rekordhøye volumer gjennom Norges største bilimporthavn. I 2026 tok Drammen havn imot 171.774 person- og varebiler, drøyt 23.400 flere enn i rekordåret 2025, opplyser havna i en pressemelding.",
+   "title": "19 år med politisk velvilje – og mindre gods på bane",
+   "link": "https://www.mtlogistikk.no/jernbanefrakt-nho-logistikk-og-transport-ole-andreas-hagen/19-ar-med-politisk-velvilje-og-mindre-gods-pa-bane/1379987",
+   "published": "2026-12-31T06:42:00+00:00",
+   "summary": "Det har aldri skortet på politiske ambisjoner om å flytte gods fra vei til bane. Gjennomføringsevnen har det vært så som så med. I løpet av 2026 har vi i Logistikk Inside publisert rundt 1500 artikler. Selv den mest trofaste leser har nok gått glipp av en og annen godbit på veien. På tampen av året har vi derfor tatt en tur i arkivet og plukket frem et knippe saker vi mener fortjener en ny runde i rampelyset.",
    "via": "page links, article read",
    "lane": "freight",
    "planning_terms": false
@@ -1420,41 +1369,41 @@
   {
    "gauge": "MAXAU",
    "km": 362.327,
-   "level_cm": 411.0,
+   "level_cm": 405.0,
    "trend": null,
-   "measured_at": "2026-12-31T04:00:00+01:00",
+   "measured_at": "2026-12-31T10:45:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "KAUB",
    "km": 546.23,
-   "level_cm": 160.0,
+   "level_cm": 159.0,
    "trend": null,
-   "measured_at": "2026-12-31T04:00:00+01:00",
+   "measured_at": "2026-12-31T10:45:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "KÖLN",
    "km": 688.0,
-   "level_cm": 260.0,
+   "level_cm": 262.0,
    "trend": null,
-   "measured_at": "2026-12-31T04:00:00+01:00",
+   "measured_at": "2026-12-31T10:45:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "DUISBURG-RUHRORT",
    "km": 780.8,
-   "level_cm": 377.0,
+   "level_cm": 383.0,
    "trend": null,
-   "measured_at": "2026-12-31T04:00:00+01:00",
+   "measured_at": "2026-12-31T10:45:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "EMMERICH",
    "km": 851.9,
-   "level_cm": 215.0,
+   "level_cm": 221.0,
    "trend": null,
-   "measured_at": "2026-12-31T04:00:00+01:00",
+   "measured_at": "2026-12-31T10:45:00+01:00",
    "unit": "cm"
   }
  ]

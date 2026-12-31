@@ -1,15 +1,13 @@
-# Source digest, fetched 2026-12-31 03:12 UTC
+# Source digest, fetched 2026-12-31 09:50 UTC
 75 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 83, freight 41, management 8, companies 8
+Items per lane: planning 79, freight 41, management 8, companies 7
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
 ## SupplyChainBrain
 - 2026-12-23 19:11 | Europe Bets on Factory Know-How in AI Robot Race Against U.S., China | https://www.supplychainbrain.com/warehousing/warehouse-automation/article/16582839/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china [planning terms]
   Europe's factories are among the most automated in the world, offering a wealth of know-how, real-world data and a dense network...
-- 2026-12-23 08:00 | Procurement’s AI Agents Need a Stop Drill Before Touching a Purchase Order | https://www.supplychainbrain.com/technology/artificial-intelligence/article/16582735/procurements-ai-agents-need-a-stop-drill-before-touching-a-purchase-order [planning terms]
-  An AI agent that can act on behalf of procurement executives now needs an additional acceptance test.
 - 2026-12-30 19:26 | FMC Opens Probe into Truck Fees at Los Angeles, Long Beach Ports | https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614498/fmc-opens-probe-into-truck-fees-at-los-angeles-long-beach-ports
   The two ports introduced a mandatory appointment system in 2018 to address congestion, which the FMC alleges has been less effective...
 - 2026-12-30 17:52 | Kia, Hyundai Reach $80M Settlement Over Engine Fire Defect | https://www.supplychainbrain.com/industries/automotive/article/16614494/kia-hyundai-reach-80m-settlement-over-engine-fire-defect
@@ -46,6 +44,8 @@ Items per lane: planning 83, freight 41, management 8, companies 8
   If the potential of AI is to be fully realized in 2027, businesses will first have to start strengthening the foundations it's...
 - 2026-12-28 08:34 | China Completes U.S. Trade Barrier Probes, Holds Back Findings | https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16583574/china-completes-us-trade-barrier-probes-holds-back-findings
   The announcement comes at a delicate moment for the world's two largest economies.
+- 2026-12-28 08:27 | The Hidden Cost of Technology Investments | https://www.supplychainbrain.com/blogs/think-tank/article/16581112/the-hidden-cost-of-technology-investments
+  A company can succeed in every major technology investment it undertakes and still fail to allocate its resources effectively...
 
 ## SCMR
 - 2026-12-30 13:45 | Beyond traditional JIT: A restaurant-centered framework for rapid replenishment and perishable food control | https://www.scmr.com/article/just-in-time-inventory-restaurant-supply-chain [planning terms]
@@ -153,8 +153,6 @@ Items per lane: planning 83, freight 41, management 8, companies 8
   Skibstrafikken gennem Hormuzstrædet faldt markant i weekenden efter nye angreb. Ifølge Kpler passerede kun fem større skibe strædet lørdag, mens der ikke blev registreret nogen passager søndag.
 - 2026-12-23 11:00 | Lastbilsalget stiger, men elektrificeringen står stille | https://www.scm.dk/lastbilsalget-stiger-men-elektrificeringen-star-stille
   Salget af nye lastbiler steg med 57,9 procent i november, men kun syv procent var eldrevne. Mobility Denmark efterlyser bedre rammevilkår for elektrificering af den tunge transport.
-- 2026-12-23 07:00 | Grundlægger køber Parcel4you tilbage fra Link Logistics | https://www.scm.dk/grundlaegger-kober-parcel4you-tilbage-fra-link-logistics
-  Thomas Bloch har købt Parcel4you tilbage med ambitioner om international vækst og investeringer i logistikteknologi. Det strategiske samarbejde med Link Logistics fortsætter.
 
 ## SC Effect
 - no date | Merry Christmas & Happy New Year! | https://sceffect.se/en/god-jul-gott-nytt-ar-3-2026/
@@ -191,8 +189,6 @@ Items per lane: planning 83, freight 41, management 8, companies 8
 (nothing in the window)
 
 ## Ny Teknik
-- 2026-12-28 05:00 | TECH Från papper till tokens – nu ska Kvarnsveden bli en ai-fabrik Papperseran är över och några batterier blev det aldrig. I stället ska ett ai-datacenter byggas: ”Självklar del av vanlig industriutveckling”, säger John Wernvik på Ecodatacenter. | https://www.nyteknik.se/tech/haer-tillverkades-papper-nu-ska-de-oeppna-en-ai-fabrik-i-kvarnsveden/4524553 [planning terms]
-  Papperseran är över och några batterier blev det aldrig. I stället ska ett ai-datacenter byggas: ”Självklar del av vanlig industriutveckling”, säger John Wernvik på Ecodatacenter. På anrik industrimark i Kvarnsveden växer en av Sveriges framtida ai-fabriker fram. ”Datacenter och beräkningskraft kommer att bli en självklar del av vanlig industriutveckling”, säger John Wernvik på Ecodatacenter – som planerar att ta den nya anläggningen i drift 2027. Prova Ny Teknik – 149 kr 3 månader Tillgång…
 - 2026-12-29 12:29 | Bristande elnätskapacitet bromsar elektrifieringen av brittiska transporter | https://www.nyteknik.se/energi/bristande-elnaetskapacitet-bromsar-elektrifieringen-av-brittiska-transporter/4526555
   Långa väntetider för anslutning till elnätet bromsar elektrifieringen av bussar och lastbilar i Storbritannien, vilket riskerar att äventyra landets klimatmål. Det rapporterar Financial Times. Landets största bussoperatör Stagecoach planerar att investera 1,2 miljarder pund i elektrifieringen av sin fordonsflotta. Vid en av bolagets depåer dröjer det dock till 2029 innan tillräcklig elnätskapacitet finns för att ladda 110 bussar. I dag kan endast elva bussar laddas där. Den ökade efterfrågan…
 
@@ -207,10 +203,6 @@ Items per lane: planning 83, freight 41, management 8, companies 8
   We investigate whether an LLM agent, running on local hardware, can write the forecasting rule for intermittent spare-part demand, where most items record no demand in most months. On three real-world collections, covering spare parts for Royal Air Force aircraft and two collections of automotive parts, the agent finds short, readable programs that are competitive with Croston-type smoothing, an intermittent state-space model, a Tweedie Gaussian process and a global neural forecaster, at a fraction of their computational cost. We also find a problem with the way forecasters are commonly compared on these collections. Recent work averages a root scaled error item by item and under that average the in-sample median, which has no fitted parameter, beats every fitted forecaster we ran, including our programs. We therefore report two alternative aggregations of the same error that avoid this problem.
 - 2026-12-23 14:50 | New Approximation Guarantees and Integrality Gaps for Discrete-Time Joint Replenishment | https://arxiv.org/abs/2612.39243v1 [planning terms]
   The joint replenishment problem is one of the most fundamental models in deterministic inventory theory. Its discrete-time formulation has attracted sustained interest since the 1960s, accumulating extensive literature on mixed-integer programming solutions, tailor-made algorithms for structured instances, practical heuristics, complexity results, and rigorous approximation guarantees. In the latter context, following a burst of exciting advances by Levi et al.~(MOR~2006), Levi et al.~(MS~2008), and Bie{ń}kowski et al.~(SODA~2014), culminating in a polynomial-time $1.791$-approximation, further progress has not been witnessed. In this paper, we propose a new approach for lifting probabilistic LP-rounding ideas, originally developed in relation to the stylized ``deadline'' setting, to address arbitrary monotone holding costs. Our approach leads to a substantial improvement on state-of-the-art guarantees, approximating the general joint replenishment problem within a factor of \(\frac{e}{e-1} \approx 1.582\) of optimal, while providing the same upper bound on the integrality gap of its classical relaxation. In the opposite direction, we raise the currently best known lower bound on this gap from a computer-assisted \(1.245\) to a paper-verifiable \( \frac{ 4 }{ 3 }\). Our construction is inspired by sampling techniques for constraint satisfaction problems, allowing us to generate problem instances that exhibit useful pseudorandom properties.
-- 2026-12-23 07:22 | SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents | https://arxiv.org/abs/2612.38480v1 [planning terms]
-  Job shop and flexible job shop scheduling underlie production planning in discrete manufacturing, yet even extensively studied benchmarks retain long-standing gaps between the best known schedules and proven lower bounds. These gaps limit how precisely industrial scheduling software can be assessed. Large language model agents can write and run programs to narrow them, but many runs fail, and the failures differ in what they rule out. This article presents SchedAgent, an industrial informatics workflow in which agents develop programs for better schedules and stronger lower bounds under human-defined objectives and computing budgets. Each run is recorded with its outcome and the decisions that it held fixed, which together determine what the next experiment must reopen and whether a bound may change. An independent certification layer checks every schedule and proof before it enters the record. Starting from a frozen snapshot of 150 open benchmark instances, SchedAgent produced 70 strictly better schedules and 25 strictly stronger lower bounds and closed 10 flexible job shop instances, whose schedules now match a valid lower bound. On all 10 Taillard instances with one million operations, it improved both bounds and reduced the optimality gap by 10.3\% to 13.0\%. The workflow also carried over to sequence-dependent setup times, where two agents closed all 9 open instances of the SDST-HUdata benchmark.
-- 2026-12-23 08:02 | Disruptions in Supply Chains: Definition, Origins, and Assessment Measures | https://arxiv.org/abs/2612.38529v1
-  Supply chain disruptions have evolved from an occasional phenomenon to an inherent feature of international business operations; however, research on this topic is marked by a lack of conceptual clarity. This chapter develops a unified perspective of supply chain disruptions, which is organized around four perspectives. First, it defines what a disruption is and discusses why disruption deserves special attention by managers, differentiating this concept from that of supply chain uncertainty. Second, it classifies disruptions by origin, spanning natural disasters, geopolitical and regulatory shocks, technological failures, supplier-side vulnerabilities, and demand-side volatility, using the COVID-19 pandemic, the 2021 Suez Canal blockage, and recent trade tensions as recurring illustrations. Third, it analyzes disruption consequences, differentiating the vertical depth of impact at a disrupted node from the horizontal propagation of impact across the network, the ripple effect. Fourth, and as its central contribution, the chapter critically reviews the metrics used to assess supply chain resilience against disruptions, presenting formal operations research formulations of time-to-recovery, performance loss, and resilience indices, and addressing whether disruption measurement and resilience assessment constitute analytically distinct exercises. The chapter closes by identifying implications for how performance benchmarks and recovery targets should be defined in practice.
 
 ## NVIDIA Technical Blog (optimisation)
 (nothing in the window)
@@ -334,8 +326,6 @@ Items per lane: planning 83, freight 41, management 8, companies 8
 ## SCA
 - 2026-12-30 07:00 | SCA: Conversion of shares | https://mfn.se/cis/a/sca/sca-conversion-of-shares-5c5af2f4
   In December, at the request of shareholders 260,000 Class A shares were converted to Class B shares. The total number of votes in the company thereafter amounts to 1,242,598,458. The total number of registered shares in the company amounts to 702,342,489 of which 60,028,441 are Class A shares and 642,314,048 are Class B shares. For further information, please contact: Klas Nilsson, Vice…
-- 2026-12-23 07:00 | SCA to increase NBSK price | https://mfn.se/cis/a/sca/sca-to-increase-nbsk-price-5bc20f8e
-  SCA will increase the price on NBSK pulp (Northern Bleached Softwood Kraft) in Europe with 100 USD per tonne. The new price will be 1,710 USD (+100), effective for January deliveries and invoice. For further information, please contact: SCA Press Office, +46 70 19 33 01 Klas Nilsson, Vice President Group Communication, +46 70 453 65 88
 
 ## Holmen
 (nothing in the window)
@@ -382,6 +372,8 @@ Items per lane: planning 83, freight 41, management 8, companies 8
 # Freight desk (capped: for the Freight dashboard and genuine score-5 events, not routine items)
 
 ## The Loadstar
+- 2026-12-31 09:00 | Forwarders warned over customs liability as US enforcement bites | https://theloadstar.com/forwarders-warned-over-customs-liability-as-us-enforcement-bites/
+  Amid intensifying customs enforcement, which has seen BMW hit with a $24m settlement, lawyers have warned forwarders and customs brokers to independently verify information supplied by importers and overseas manufacturers, rather than rely on customer assurances. Senior associate at law firm ArentFox Schiff, Lucas Rock told The Loadstar intermediaries needed to establish the accuracy of…
 - 2026-12-30 09:00 | New US importer rules heap more liability on customs brokers | https://theloadstar.com/new-us-importer-rules-heap-more-liability-on-customs-brokers/
   US customs brokers face additional verification duties under new rules for foreign importers of record, as US Customs and Border Protection (CBP) moves to tighten oversight of companies bringing goods into the country. Senior associate at law firm ArentFox Schiff, Lucas Rock, said brokers would have to establish whether clients qualify as US or foreign importers of record, creating a new…
 - 2026-12-30 09:00 | The Gemini paradox: the premium network that became a price disruptor | https://theloadstar.com/the-gemini-paradox-the-premium-network-that-became-a-price-disruptor/
@@ -390,8 +382,6 @@ Items per lane: planning 83, freight 41, management 8, companies 8
   Parcel shippers and the integrated express carriers are on diametrically opposed courses, but it remains unclear how far the carriers’ strategy will remove them from the B2C market. You could almost hear a collective groan from US parcel shippers on 29 August, when FedEx announced a general rate increase (GRI) of 5.9% for 2027. It was the same rate FedEx had implemented for three years in a row,…
 - 2026-12-29 09:00 | How shipping lines turned global disruption into pricing power | https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power/
   In the second of our three-part review of the container shipping market in 2026, we examine how carriers translated global disruption into pricing power, following our analysis of individual shipping lines’ pricing strategies in part one. Perhaps one of the more remarkable achievements of the container shipping industry in 2026 was its ability to turn a regional conflict into a global freight…
-- 2026-12-25 08:55 | NYK Line: new CEO named | https://theloadstar.com/nyk-line-new-ceo-named/
-  Takuji Banno takes over as president and CEO of Japan’s NYK Line from 1 April 2027. Other changes disclosed here y’day were announced: “To further promote the NYK Group’s sustainable growth and enhance its corporate value through the steady execution of the next Medium-Term Management Plan, which will commence in April 2027, under a new executive management structure.” The post NYK Line: new CEO…
 
 ## FreightWaves
 - 2026-12-23 14:25 | WiseTech says Asia-North America ocean schedule reliability forecast plunges on capacity cuts | https://www.freightwaves.com/news/wisetech-says-asia-north-america-ocean-schedule-reliability-forecast-plunges-on-capacity-cuts [planning terms]
@@ -472,8 +462,8 @@ Items per lane: planning 83, freight 41, management 8, companies 8
   Umeå hamn investerar i två nya kranar, varav den större är tänkt att gå mestadels på el. – Det ger oss en mer driftsäker verksamhet, vilket skapar bättre förutsättningar för en effektiv och tillförlitlig godshantering, kommenterar Marcus Wincent, trafik- och arbetsledare vid Umeå Hamn och dotterbolaget Kvarken Ports Umeå.
 
 ## MT Logistikk
-- 2026-12-30 09:36 | Én bil hvert tredje minutt | https://www.mtlogistikk.no/bilimport-biltransport-drammen-havn/en-bil-hvert-tredje-minutt/1387303
-  Aldri før er det registrert flere nye personbiler i Norge enn i 2026. Også Drammen havn setter solid rekord, med 171.774 importerte biler og en vekst på nær 16 prosent fra fjoråret. For andre år på rad har varslede endringer i elbilavgiftene bidratt til rekordhøye volumer gjennom Norges største bilimporthavn. I 2026 tok Drammen havn imot 171.774 person- og varebiler, drøyt 23.400 flere enn i rekordåret 2025, opplyser havna i en pressemelding.
+- 2026-12-31 06:42 | 19 år med politisk velvilje – og mindre gods på bane | https://www.mtlogistikk.no/jernbanefrakt-nho-logistikk-og-transport-ole-andreas-hagen/19-ar-med-politisk-velvilje-og-mindre-gods-pa-bane/1379987
+  Det har aldri skortet på politiske ambisjoner om å flytte gods fra vei til bane. Gjennomføringsevnen har det vært så som så med. I løpet av 2026 har vi i Logistikk Inside publisert rundt 1500 artikler. Selv den mest trofaste leser har nok gått glipp av en og annen godbit på veien. På tampen av året har vi derfor tatt en tur i arkivet og plukket frem et knippe saker vi mener fortjener en ny runde i rampelyset.
 - 2026-12-29 10:58 | Frigjør 28 500 reolplasser med nytt robotlager | https://www.mtlogistikk.no/autostore-geis-group-lagerautomatisering/frigjor-28-500-reolplasser-med-nytt-robotlager/1387091
   Geis-gruppen har satt i drift et nytt AutoStore-anlegg for å håndtere logistikken i Neu-Isenburg. Målet er å plukke 70 prosent av alle ordrer med roboter. I midten av desember åpnet Geis Group sitt nye AutoStore-anlegg ved logistikkterminalen i Neu Isenburg, like sør for Frankfurt i Tyskland. Ifølge en pressemelding fra Geis Group er prosjektet den hittil største investeringen i automatisering ved selskapets lokasjon i Neu-Isenburg.
 - 2026-12-28 08:03 | Over dobbelt så mange uavhentede pakker som for tre år siden | https://www.mtlogistikk.no/hentesteder-netthandel-pakkevolumer/over-dobbelt-sa-mange-uavhentede-pakker-som-for-tre-ar-siden/1386817
@@ -485,8 +475,8 @@ Items per lane: planning 83, freight 41, management 8, companies 8
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 411.0 cm, measured 2026-12-31T04:00:00+01:00
-- KAUB (Rhine km 546.23): 160.0 cm, measured 2026-12-31T04:00:00+01:00
-- KÖLN (Rhine km 688.0): 260.0 cm, measured 2026-12-31T04:00:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 377.0 cm, measured 2026-12-31T04:00:00+01:00
-- EMMERICH (Rhine km 851.9): 215.0 cm, measured 2026-12-31T04:00:00+01:00
+- MAXAU (Rhine km 362.327): 405.0 cm, measured 2026-12-31T10:45:00+01:00
+- KAUB (Rhine km 546.23): 159.0 cm, measured 2026-12-31T10:45:00+01:00
+- KÖLN (Rhine km 688.0): 262.0 cm, measured 2026-12-31T10:45:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 383.0 cm, measured 2026-12-31T10:45:00+01:00
+- EMMERICH (Rhine km 851.9): 221.0 cm, measured 2026-12-31T10:45:00+01:00
