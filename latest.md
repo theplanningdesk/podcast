@@ -1,4 +1,4 @@
-# Source digest, fetched 2027-01-01 03:12 UTC
+# Source digest, fetched 2027-01-01 10:11 UTC
 74 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
 Items per lane: planning 70, freight 38, management 4, companies 5
@@ -443,8 +443,8 @@ Items per lane: planning 70, freight 38, management 4, companies 5
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 419.0 cm, measured 2027-01-01T04:00:00+01:00
-- KAUB (Rhine km 546.23): 163.0 cm, measured 2027-01-01T04:00:00+01:00
-- KÖLN (Rhine km 688.0): 281.0 cm, measured 2027-01-01T04:00:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 393.0 cm, measured 2027-01-01T04:00:00+01:00
-- EMMERICH (Rhine km 851.9): 234.0 cm, measured 2027-01-01T04:00:00+01:00
+- MAXAU (Rhine km 362.327): 423.0 cm, measured 2027-01-01T11:00:00+01:00
+- KAUB (Rhine km 546.23): 162.0 cm, measured 2027-01-01T11:00:00+01:00
+- KÖLN (Rhine km 688.0): 292.0 cm, measured 2027-01-01T11:00:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 398.0 cm, measured 2027-01-01T11:00:00+01:00
+- EMMERICH (Rhine km 851.9): 236.0 cm, measured 2027-01-01T11:00:00+01:00

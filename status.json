@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T03:12:45.010590+00:00",
+ "fetched_at": "2027-01-01T10:11:17.283836+00:00",
  "window_days": 8,
  "sources_ok": 74,
  "sources_total": 75,
@@ -11,7 +11,7 @@
    "method": "feed https://www.supplychainbrain.com/rss/articles",
    "items": 20,
    "error": null,
-   "raw_items": 26,
+   "raw_items": 22,
    "lane": "planning"
   },
   {
@@ -251,7 +251,7 @@
    "method": "feed https://idw-online.de/de/pressreleasesrss",
    "items": 0,
    "error": "no matching posts in the window (normal for this source)",
-   "raw_items": 22,
+   "raw_items": 24,
    "lane": "management"
   },
   {
@@ -651,7 +651,7 @@
    "method": "feed https://theloadstar.com/feed/",
    "items": 5,
    "error": null,
-   "raw_items": 10,
+   "raw_items": 8,
    "lane": "freight"
   },
   {
