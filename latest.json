@@ -1,19 +1,9 @@
 {
- "fetched_at": "2026-12-31T09:50:10.270248+00:00",
+ "fetched_at": "2027-01-01T03:12:45.010590+00:00",
  "window_days": 8,
- "sources_ok": 75,
+ "sources_ok": 74,
  "sources_total": 75,
  "items": [
-  {
-   "source": "SupplyChainBrain",
-   "title": "Europe Bets on Factory Know-How in AI Robot Race Against U.S., China",
-   "link": "https://www.supplychainbrain.com/warehousing/warehouse-automation/article/16582839/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china",
-   "published": "2026-12-23T19:11:21+00:00",
-   "summary": "Europe's factories are among the most automated in the world, offering a wealth of know-how, real-world data and a dense network...",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": true
-  },
   {
    "source": "SupplyChainBrain",
    "title": "FMC Opens Probe into Truck Fees at Los Angeles, Long Beach Ports",
@@ -205,6 +195,26 @@
    "planning_terms": false
   },
   {
+   "source": "SupplyChainBrain",
+   "title": "Gina Hinojosa Responds to Deadly Warehouse Collapse in South Texas",
+   "link": "https://www.supplychainbrain.com/warehousing/article/16583014/gina-hinojosa-responds-to-deadly-warehouse-collapse-in-south-texas",
+   "published": "2026-12-25T08:49:00+00:00",
+   "summary": "The cause of the collapse remains unknown, but the Governor-Elect said local authorities are investigating.",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": false
+  },
+  {
+   "source": "SCMR",
+   "title": "Fixing the disconnect in production planning",
+   "link": "https://www.scmr.com/article/fixing-the-disconnect-in-production-planning-open",
+   "published": "2026-12-31T13:23:00+00:00",
+   "summary": "A closer look at how manufacturers can avoid costly planning gaps by aligning long-run product family strategies with short-run, end-item scheduling through hierarchical production planning.",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": true
+  },
+  {
    "source": "SCMR",
    "title": "Beyond traditional JIT: A restaurant-centered framework for rapid replenishment and perishable food control",
    "link": "https://www.scmr.com/article/just-in-time-inventory-restaurant-supply-chain",
@@ -230,16 +240,6 @@
    "link": "https://www.scmr.com/article/agentic-ai-supply-chain-roi-2027",
    "published": "2026-12-28T13:19:00+00:00",
    "summary": "As agentic AI adoption accelerates, supply chain leaders will face growing pressure to demonstrate measurable business returns while managing increasingly unpredictable software costs, overlapping applications and governance risks.",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": true
-  },
-  {
-   "source": "SCMR",
-   "title": "First Shift: War risk and trade volatility reshape 2027 planning",
-   "link": "https://www.scmr.com/article/first-shift-war-risk-and-trade-volatility-reshape-2027-planning",
-   "published": "2026-12-23T14:44:00+00:00",
-   "summary": "Black Sea attacks and elevated tanker costs lead a briefing on trade diversification, manufacturing tariffs, cross-border rail, and supplier compliance.",
    "via": "feed",
    "lane": "planning",
    "planning_terms": true
@@ -295,11 +295,21 @@
    "planning_terms": false
   },
   {
-   "source": "SCMR",
-   "title": "Why do companies struggle with good data?",
-   "link": "https://www.scmr.com/article/why-supply-chains-struggle-with-data-quality",
-   "published": "2026-12-23T15:23:00+00:00",
-   "summary": "Disconnected systems, inadequate training, spreadsheet dependency and unclear ownership continue to undermine supply chain data quality, putting companies’ AI investments at risk.",
+   "source": "Supply Chain Dive",
+   "title": "US to install 15% tariff on refined copper starting Jan. 1",
+   "link": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+   "published": "2027-01-01T00:43:00+00:00",
+   "summary": "The levy, which will increase to 30% in 2028, is the latest step the White House is taking to address overreliance on imports of the metal, per a proclamation signed Wednesday.",
+   "via": "feed",
+   "lane": "planning",
+   "planning_terms": false
+  },
+  {
+   "source": "Supply Chain Dive",
+   "title": "Trump hikes tariffs on cars, auto parts from Canada",
+   "link": "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/",
+   "published": "2026-12-31T23:24:49+00:00",
+   "summary": "The president said he would increase levies to 35% on passenger vehicles and auto parts from the U.S.’ northern neighbor in a proclamation signed Thursday.",
    "via": "feed",
    "lane": "planning",
    "planning_terms": false
@@ -315,54 +325,14 @@
    "planning_terms": false
   },
   {
-   "source": "Supply Chain Dive",
-   "title": "US, China extend trade truce by six months as talks continue",
-   "link": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
-   "published": "2026-12-23T21:19:00+00:00",
-   "summary": "The two countries will extend the current trade truce to July 10, 2027, U.S. Treasury Secretary Scott Bessent said in a social media post.",
+   "source": "SDCExec",
+   "title": "Smart Factory Supply Chain Gap: Why Parts Matter",
+   "link": "https://www.sdcexec.com/software-technology/emerging-technologies/article/22979118/leandna-smart-factory-supply-chain-gap-why-parts-matter",
+   "published": "2026-12-31T17:30:00+00:00",
+   "summary": "Industry 4.0 made the factory run much better. It did much less for the decisions that determine what parts the factory has to...",
    "via": "feed",
    "lane": "planning",
-   "planning_terms": false
-  },
-  {
-   "source": "Supply Chain Dive",
-   "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
-   "link": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
-   "published": "2026-12-23T18:56:00+00:00",
-   "summary": "Fuel volatility, changes to U.S. trade policy and inventory management tactics were among the topics dominating headlines this year.",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": false
-  },
-  {
-   "source": "Supply Chain Dive",
-   "title": "Union Pacific fumbles latest STB directives for Norfolk Southern merger",
-   "link": "https://www.supplychaindive.com/news/union-pacific-fumbles-latest-stb-directives-for-norfolk-southern-merger/886639/",
-   "published": "2026-12-23T18:02:00+00:00",
-   "summary": "Union Pacific did not fully abide by an order to look into comments made by its CEO regarding rate increases, according to the Surface Transportation Board.",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": false
-  },
-  {
-   "source": "Supply Chain Dive",
-   "title": "Court paves path for $30B of additional tariff refunds",
-   "link": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
-   "published": "2026-12-23T15:29:00+00:00",
-   "summary": "The Court of International Trade tasked Customs and Border Protection with returning funds to importers that are covered under a class-action lawsuit over unlawful tariffs.",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": false
-  },
-  {
-   "source": "Supply Chain Dive",
-   "title": "Walmart touts last-minute holiday delivery options",
-   "link": "https://www.supplychaindive.com/news/walmart-touts-last-minute-holiday-delivery-options/886548/",
-   "published": "2026-12-23T15:05:41+00:00",
-   "summary": "The retailer has beefed up its offerings for shoppers with items left on their holiday shopping lists as Christmas fast approaches.",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": false
+   "planning_terms": true
   },
   {
    "source": "SDCExec",
@@ -435,31 +405,11 @@
    "planning_terms": false
   },
   {
-   "source": "SDCExec",
-   "title": "Supply Chain Liability: Strategic Shifts Beyond Joint Employment",
-   "link": "https://www.sdcexec.com/safety-security/regulations/article/22977632/hunton-andrews-kurth-llp-supply-chain-liability-beyond-joint-employer",
-   "published": "2026-12-23T17:30:00+00:00",
-   "summary": "The approach a company adopts should not abandon ethical sourcing. Rather, it should evaluate how to act consistently with its...",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": false
-  },
-  {
-   "source": "Manufacturing Dive",
-   "title": "USW, Cleveland-Cliffs ratify contract with $4B facility investment plans",
-   "link": "https://www.manufacturingdive.com/news/united-steelworkers-cleveland-cliffs-ratify-4-year-labor-agreement/886742/",
-   "published": "2026-12-23T17:29:00+00:00",
-   "summary": "The four-year agreements also guarantee wage increases, pension improvements and affordable healthcare through August 2030.",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": false
-  },
-  {
-   "source": "Manufacturing Dive",
-   "title": "By the numbers: 2026 manufacturing trends",
-   "link": "https://www.manufacturingdive.com/news/by-the-numbers-2026-manufacturing-trends/886678/",
-   "published": "2026-12-23T15:45:00+00:00",
-   "summary": "Look back on the year via key data points about domestic investments, the manufacturing workforce, AI, defense, semiconductors, steel and more.",
+   "source": "Logistics Viewpoints",
+   "title": "Ten Predictions for Supply Chain Management in 2027",
+   "link": "https://logisticsviewpoints.com/2026/12/31/ten-predictions-for-supply-chain-management-in-2027/",
+   "published": "2026-12-31T13:00:00+00:00",
+   "summary": "Ten testable predictions for 2027 examine decision authority, operational economics, enterprise knowledge, resilience and the changing basis of technology competition. The post Ten Predictions for Supply Chain Management in 2027 appeared first on Logistics Viewpoints .",
    "via": "feed",
    "lane": "planning",
    "planning_terms": false
@@ -555,16 +505,6 @@
    "planning_terms": false
   },
   {
-   "source": "Logistics Viewpoints",
-   "title": "The Economics of Warehouse Automation: Measuring the Entire System, Not the Robot",
-   "link": "https://logisticsviewpoints.com/2026/12/23/the-economics-of-warehouse-automation-measuring-the-entire-system-not-the-robot/",
-   "published": "2026-12-23T18:00:00+00:00",
-   "summary": "Warehouse automation investments should be evaluated through incremental system throughput, realized operating benefits, lifecycle costs and risk-adjusted cash flows. The post The Economics of Warehouse Automation: Measuring the Entire System, Not the Robot appeared first on Logistics Viewpoints .",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": false
-  },
-  {
    "source": "SCM.dk",
    "title": "Syv tendenser, der kan præge indkøb og forsyningskæder i 2027",
    "link": "https://www.scm.dk/syv-tendenser-der-kan-praege-indkob-og-forsyningskaeder-i-2027",
@@ -630,36 +570,6 @@
    "link": "https://www.scm.dk/ahlsell-oger-lagerkapaciteten-med-nyt-automatiseret-lager",
    "published": "2026-12-28T07:00:00+00:00",
    "summary": "Ahlsell samler sine norske lageraktiviteter i Eidsvoll, hvor automatiseringsgraden overstiger 75 procent, og kapaciteten øges fra 34.000 til næsten 56.000 pallepladser.",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": false
-  },
-  {
-   "source": "SCM.dk",
-   "title": "Maersk containerskib ramt ud for De Forenede Arabiske Emirater",
-   "link": "https://www.scm.dk/maersk-containerskib-ramt-ud-for-de-forenede-arabiske-emirater",
-   "published": "2026-12-23T11:13:00+00:00",
-   "summary": "Det dansk flagede containerskib Charlotte Maersk blev tirsdag ramt af \"flydende genstande\" ud for havnebyen Khor Fakkan i De Forenede Arabiske Emirater. Ingen personer kom til skade og skibet fik kun overfladiske skader.",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": false
-  },
-  {
-   "source": "SCM.dk",
-   "title": "Sejlads gennem Hormuzstrædet næsten gået i stå",
-   "link": "https://www.scm.dk/sejlads-gennem-hormuzstraedet-naesten-gaet-i-sta",
-   "published": "2026-12-23T11:12:00+00:00",
-   "summary": "Skibstrafikken gennem Hormuzstrædet faldt markant i weekenden efter nye angreb. Ifølge Kpler passerede kun fem større skibe strædet lørdag, mens der ikke blev registreret nogen passager søndag.",
-   "via": "feed",
-   "lane": "planning",
-   "planning_terms": false
-  },
-  {
-   "source": "SCM.dk",
-   "title": "Lastbilsalget stiger, men elektrificeringen står stille",
-   "link": "https://www.scm.dk/lastbilsalget-stiger-men-elektrificeringen-star-stille",
-   "published": "2026-12-23T11:00:00+00:00",
-   "summary": "Salget af nye lastbiler steg med 57,9 procent i november, men kun syv procent var eldrevne. Mobility Denmark efterlyser bedre rammevilkår for elektrificering af den tunge transport.",
    "via": "feed",
    "lane": "planning",
    "planning_terms": false
@@ -776,32 +686,22 @@
   },
   {
    "source": "arXiv (planning and OR preprints)",
-   "title": "Agentic Program Discovery with Local LLMs for Intermittent Spare-Part Demand Forecasting",
-   "link": "https://arxiv.org/abs/2612.43594v1",
-   "published": "2026-12-27T14:00:30+00:00",
-   "summary": "We investigate whether an LLM agent, running on local hardware, can write the forecasting rule for intermittent spare-part demand, where most items record no demand in most months. On three real-world collections, covering spare parts for Royal Air Force aircraft and two collections of automotive parts, the agent finds short, readable programs that are competitive with Croston-type smoothing, an intermittent state-space model, a Tweedie Gaussian process and a global neural forecaster, at a fraction of their computational cost. We also find a problem with the way forecasters are commonly compared on these collections. Recent work averages a root scaled error item by item and under that average the in-sample median, which has no fitted parameter, beats every fitted forecaster we ran, including our programs. We therefore report two alternative aggregations of the same error that avoid this problem.",
+   "title": "Replenishment Timing and the Value of Information Sharing",
+   "link": "https://arxiv.org/abs/2612.49223v1",
+   "published": "2026-12-30T19:10:20+00:00",
+   "summary": "A retailer's replenishment rule determines both when goods arrive and what the supplier can learn from orders. We study how the timing of replenishment responses to demand shapes retailer inventory performance, supplier forecast accuracy, and the value of information sharing in a coordinated supply chain. For stationary MA(1) and AR(1) demand, we characterize the exact trade-offs between retailer inventory variability and supplier forecast accuracy, with and without demand sharing. Our analysis distinguishes two complementary mechanisms: selective smoothing, which shapes how strongly demand fluctuations at different time scales are transmitted into orders and determines the associated replenishment timing, and Blaschke timing, which enables further timing adjustments without changing the magnitude of order fluctuations at any time scale. We show that Blaschke timing can improve delivery alignment without compromising the supplier's order-only forecast accuracy, and that the resulting inventory benefits can change the optimal selective smoothing strategy. While prior research links the value of information sharing to whether demand history can be recovered from orders, we show that preserving this ability can conflict with optimal replenishment design. Information loss can therefore arise as an optimal consequence of coordinated replenishment design. We establish operating cost lower bounds for conventional smoothing rules and show that parameter tuning alone cannot…",
    "via": "feed",
    "lane": "planning",
    "planning_terms": true
   },
   {
    "source": "arXiv (planning and OR preprints)",
-   "title": "New Approximation Guarantees and Integrality Gaps for Discrete-Time Joint Replenishment",
-   "link": "https://arxiv.org/abs/2612.39243v1",
-   "published": "2026-12-23T14:50:54+00:00",
-   "summary": "The joint replenishment problem is one of the most fundamental models in deterministic inventory theory. Its discrete-time formulation has attracted sustained interest since the 1960s, accumulating extensive literature on mixed-integer programming solutions, tailor-made algorithms for structured instances, practical heuristics, complexity results, and rigorous approximation guarantees. In the latter context, following a burst of exciting advances by Levi et al.~(MOR~2006), Levi et al.~(MS~2008), and Bie{ń}kowski et al.~(SODA~2014), culminating in a polynomial-time $1.791$-approximation, further progress has not been witnessed. In this paper, we propose a new approach for lifting probabilistic LP-rounding ideas, originally developed in relation to the stylized ``deadline'' setting, to address arbitrary monotone holding costs. Our approach leads to a substantial improvement on state-of-the-art guarantees, approximating the general joint replenishment problem within a factor of \\(\\frac{e}{e-1} \\approx 1.582\\) of optimal, while providing the same upper bound on the integrality gap of its classical relaxation. In the opposite direction, we raise the currently best known lower bound on this gap from a computer-assisted \\(1.245\\) to a paper-verifiable \\( \\frac{ 4 }{ 3 }\\). Our construction is inspired by sampling techniques for constraint satisfaction problems, allowing us to generate problem instances that exhibit useful pseudorandom properties.",
+   "title": "Agentic Program Discovery with Local LLMs for Intermittent Spare-Part Demand Forecasting",
+   "link": "https://arxiv.org/abs/2612.43594v1",
+   "published": "2026-12-27T14:00:30+00:00",
+   "summary": "We investigate whether an LLM agent, running on local hardware, can write the forecasting rule for intermittent spare-part demand, where most items record no demand in most months. On three real-world collections, covering spare parts for Royal Air Force aircraft and two collections of automotive parts, the agent finds short, readable programs that are competitive with Croston-type smoothing, an intermittent state-space model, a Tweedie Gaussian process and a global neural forecaster, at a fraction of their computational cost. We also find a problem with the way forecasters are commonly compared on these collections. Recent work averages a root scaled error item by item and under that average the in-sample median, which has no fitted parameter, beats every fitted forecaster we ran, including our programs. We therefore report two alternative aggregations of the same error that avoid this problem.",
    "via": "feed",
    "lane": "planning",
-   "planning_terms": true
-  },
-  {
-   "source": "Consultancy.eu",
-   "title": "Sourcing Champions and Mithra launch cost-down program to unlock savings",
-   "link": "https://www.consultancy.eu/news/14893/sourcing-champions-and-mithra-launch-cost-down-program-to-unlock-savings",
-   "published": "2026-12-23T14:32:00+00:00",
-   "summary": "Boutique procurement consultancy Sourcing Champions and procurement intelligence platform Mithra have launched a joint ‘no cure, no pay’ program that helps organizations identify and realize cost savings.",
-   "via": "feed",
-   "lane": "management",
    "planning_terms": true
   },
   {
@@ -835,16 +735,6 @@
    "planning_terms": false
   },
   {
-   "source": "STT Info (Finnish releases)",
-   "title": "Eurooppa tarvitsee tuotteita puurakentamiseen – Vastaako Suomi kysyntään?",
-   "link": "https://www.sttinfo.fi/tiedote/72622037/eurooppa-tarvitsee-tuotteita-puurakentamiseen-vastaako-suomi-kysyntaan?lang=fi",
-   "published": "2026-12-30T11:00:12+00:00",
-   "summary": "Puurakentamisen kasvu, Keski-Euroopan heikkenevä raaka-ainetilanne ja rakentamisen vähähiilisyystavoitteet tarjoavat suomalaiselle puutuoteteollisuudelle merkittäviä vientimahdollisuuksia. Niiden hyödyntäminen edellyttää kuitenkin asiakaslähtöisempää markkina-ajattelua, yritysten välistä yhteistyötä ja pitkäjänteistä panostamista kansainväliseen myyntiin. Puutuotealan suomalaisyrityksiä oli…",
-   "via": "feed",
-   "lane": "management",
-   "planning_terms": false
-  },
-  {
    "source": "DACH ad hoc releases (finanznachrichten)",
    "title": "PTA-Adhoc: Jost AG: Prognose 2026 angehoben - Jahresüberschuss über 550 TEUR; Stefan Heinicke scheidet zum 31.12.2026 aus",
    "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70484491-pta-adhoc-jost-ag-prognose-2026-angehoben-jahresueberschuss-ueber-550-teur-stefan-heinicke-scheidet-zum-31-12-2026-aus-015.htm",
@@ -853,28 +743,6 @@
    "via": "feed, article read",
    "lane": "management",
    "highlights": "",
-   "planning_terms": true
-  },
-  {
-   "source": "DACH ad hoc releases (finanznachrichten)",
-   "title": "EQS-Adhoc: JENOPTIK Aktiengesellschaft: Jenoptik schließt Vertrag über die Veräußerung von HOMMEL ETAMIC an Hypax und passt Prognose für fortgeführte Geschäftsbereiche an",
-   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70461641-eqs-adhoc-jenoptik-aktiengesellschaft-jenoptik-schliesst-vertrag-ueber-die-veraeusserung-von-hommel-etamic-an-hypax-und-passt-prognose-fuer-fortgefuehrte-022.htm",
-   "published": "2026-12-23T19:21:00+00:00",
-   "summary": "EQS-Ad-hoc: JENOPTIK Aktiengesellschaft / Schlagwort(e): Mergers und Acquisitions / Verkauf von Unternehmensteilen JENOPTIK Aktiengesellschaft: Jenoptik schließt Vertrag über die Veräußerung von HOMMEL ETAMIC an Hypax und passt Prognose für fortgeführte Geschäftsbereiche an 23.12.2026 / 20:19 CET/CEST Veröffentlichung einer Insiderinformation nach Artikel 17 der Verordnung (EU) Nr. 596/2014, übermittelt durch EQS News - ein Service der EQS Group . Für den Inhalt der Mitteilung ist der Emittent…",
-   "via": "feed, article read",
-   "lane": "management",
-   "highlights": "",
-   "planning_terms": true
-  },
-  {
-   "source": "DACH ad hoc releases (finanznachrichten)",
-   "title": "EQS-Adhoc: audius SE: Anpassung der Ergebnisprognose / Gesamtleistung bestätigt",
-   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70458675-eqs-adhoc-audius-se-anpassung-der-ergebnisprognose-gesamtleistung-bestaetigt-022.htm",
-   "published": "2026-12-23T12:39:00+00:00",
-   "summary": "EQS-Ad-hoc: audius SE / Schlagwort(e): Prognose / Gesamtjahr audius SE: Anpassung der Ergebnisprognose / Gesamtleistung bestätigt 23.12.2026 / 13:36 CET/CEST Veröffentlichung einer Insiderinformation nach Artikel 17 der Verordnung (EU) Nr. 596/2014, übermittelt durch EQS News - ein Service der EQS Group . Für den Inhalt der Mitteilung ist der Emittent / Herausgeber verantwortlich. Im laufenden vierten Quartal kam es aufgrund der gesamtwirtschaftlichen Lage und verzögerter Entscheidungsprozesse…",
-   "via": "feed, article read",
-   "lane": "management",
-   "highlights": "Zusätzlich hat der Vorstand beschlossen die bereits laufenden Restrukturierungsmaßnahmen zu erweitern, um im Folgejahr größere und zukunftsgerichtete Kostenreduktionen zu erreichen. Beide Effekte wie auch die laufenden Entwicklungskosten in den KI-Stack des eigenen Rechenzentrums führen zu einer Verringerung des Unternehmensergebnisses. Aufgrund der wirtschaftlichen Lage, verzögerter Kundenentscheidungen sowie Erweiterungen von Restrukturierungsmaßnahmen und KI-Investitionen sinkt das erwartete EBITDA auf eine Bandbreite von 7,1 bis 7,4 Mio.",
    "planning_terms": true
   },
   {
@@ -933,26 +801,14 @@
    "lane": "companies"
   },
   {
-   "source": "Stora Enso",
-   "title": "Stora Enso Oyj: Arvopaperimarkkinalain 9. luvun 10. pykälän mukainen ilmoitus omistusosuuden muutoksesta (21.12.2026)",
-   "link": "https://mfn.se/cis/a/stora-enso/stora-enso-oyj-arvopaperimarkkinalain-9-luvun-10-pykalan-mukainen-ilmoitus-omistusosuuden-muutoksesta-21-12-2026-1da4a55c",
-   "published": "2026-12-23T11:00:00+00:00",
-   "summary": "STORA ENSO OYJ PÖRSSITIEDOTE 23.12.2026 klo 13.00 Stora Enso Oyj on vastaanottanut Silchester International Investors LLP:lta 23.12.2026 arvopaperimarkkinalain 9. luvun 5. pykälän mukaisen ilmoituksen. Silchester International Investors LLP:n omistus Stora Enso Oyj:n osakkeista nousi 21.12.2026 yli 5 %:n rajan. ─────────────────────────┬──────────────┬────────────────────────┬────────────── │%…",
+   "source": "The Loadstar",
+   "title": "CH Robinson provides update on 2027 insurance renewal",
+   "link": "https://theloadstar.com/ch-robinson-provides-update-on-2027-insurance-renewal/",
+   "published": "2026-12-31T16:18:46+00:00",
+   "summary": "PRESS RELEASE C.H. Robinson Provides Update on 2027 Insurance Renewal Dec 31, 2026 9:00 AM Eastern Standard Time EDEN PRAIRIE, Minn.–(BUSINESS WIRE)–C.H. Robinson Worldwide, Inc. (“C.H. Robinson”) (Nasdaq: CHRW), the global leader in Lean AI supply chains, today provided an update on its 2027 contingent automobile liability and excess casualty insurance renewal, which included no materialchanges…",
    "via": "feed",
-   "company": "Stora Enso",
-   "highlights": "",
-   "lane": "companies"
-  },
-  {
-   "source": "Stora Enso",
-   "title": "Osakkeenomistajien nimitystoimikunnan ehdotukset Stora Enso Oyj:n varsinaiselle yhtiökokoukselle 2027",
-   "link": "https://mfn.se/cis/a/stora-enso/osakkeenomistajien-nimitystoimikunnan-ehdotukset-stora-enso-oyj-n-varsinaiselle-yhtiokokoukselle-2027-3e27f66a",
-   "published": "2026-12-23T10:00:00+00:00",
-   "summary": "STORA ENSO OYJ PÖRSSITIEDOTE 23.12.2026 klo 12.00 Stora Enson varsinaisen yhtiökokouksen päätöksen mukaan asetettu osakkeenomistajien nimitystoimikunta esittää 24.3.2027 pidettäväksi suunnitellulle yhtiökokoukselle, että yhtiön hallitukseen valitaan yhdeksän (9) jäsentä. Osakkeenomistajien nimitystoimikunta esittää yhtiökokoukselle, että yhtiön hallitukseen valitaan uudelleen seuraavan…",
-   "via": "feed",
-   "company": "Stora Enso",
-   "highlights": "",
-   "lane": "companies"
+   "lane": "freight",
+   "planning_terms": false
   },
   {
    "source": "The Loadstar",
@@ -995,71 +851,71 @@
    "planning_terms": false
   },
   {
-   "source": "The Loadstar",
-   "title": "How shipping lines turned global disruption into pricing power",
-   "link": "https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power/",
-   "published": "2026-12-29T09:00:38+00:00",
-   "summary": "In the second of our three-part review of the container shipping market in 2026, we examine how carriers translated global disruption into pricing power, following our analysis of individual shipping lines’ pricing strategies in part one. Perhaps one of the more remarkable achievements of the container shipping industry in 2026 was its ability to turn a regional conflict into a global freight…",
+   "source": "FreightWaves",
+   "title": "C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks",
+   "link": "https://www.freightwaves.com/news/c-h-robinson-2027-insurance-increases-limited-despite-courtroom-setbacks",
+   "published": "2026-12-31T21:21:23+00:00",
+   "summary": "True to what C.H. Robinson executives have been saying for months–that the double whammy of Montgomery vs. Caribe Transport II and the Lipe vs. Lupus Superior verdict was not going to have a major impact on the company’s insurance rates–the 3PL has publicly announced that it is satisfied with the way its negotiations with its […] The post C.H. Robinson: 2027 insurance increases limited despite…",
    "via": "feed",
    "lane": "freight",
    "planning_terms": false
   },
   {
    "source": "FreightWaves",
-   "title": "WiseTech says Asia-North America ocean schedule reliability forecast plunges on capacity cuts",
-   "link": "https://www.freightwaves.com/news/wisetech-says-asia-north-america-ocean-schedule-reliability-forecast-plunges-on-capacity-cuts",
-   "published": "2026-12-23T14:25:00+00:00",
-   "summary": "Asia–North America is now rated high risk on capacity, on-time performance and transit time in the four-week outlook. The post WiseTech says Asia-North America ocean schedule reliability forecast plunges on capacity cuts appeared first on FreightWaves .",
-   "via": "feed",
-   "lane": "freight",
-   "planning_terms": true
-  },
-  {
-   "source": "FreightWaves",
-   "title": "Weekly rail traffic climbs 6.1%, led by intermodal and metals",
-   "link": "https://www.freightwaves.com/news/weekly-rail-traffic-climbs-6-1-led-by-intermodal-and-metals",
-   "published": "2026-12-30T19:13:26+00:00",
-   "summary": "U.S. rail traffic rose 6.1% year over year in the latest week, driven by double-digit intermodal gains. The post Weekly rail traffic climbs 6.1%, led by intermodal and metals appeared first on FreightWaves .",
+   "title": "Gofo redelivers 50% of abandoned UniUni packages requested by retailers",
+   "link": "https://www.freightwaves.com/news/gofo-redelivers-50-of-abandoned-uniuni-packages-requested-by-retailers",
+   "published": "2026-12-31T20:01:59+00:00",
+   "summary": "Gofo says it is doing a good job clearing out undelivered packages on behalf of bankrupt UniUni and restoring its own network performance. The post Gofo redelivers 50% of abandoned UniUni packages requested by retailers appeared first on FreightWaves .",
    "via": "feed",
    "lane": "freight",
    "planning_terms": false
   },
   {
    "source": "FreightWaves",
-   "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
-   "link": "https://www.freightwaves.com/news/over-1700-transportation-logistics-related-workers-laid-off-as-2027-looms",
-   "published": "2026-12-30T19:01:11+00:00",
-   "summary": "Distribution center closures, acquisitions and corporate restructuring are putting 1,750 on the chopping block across the U.S. The post Over 1,700 transportation, logistics-related workers laid off as 2027 looms appeared first on FreightWaves .",
+   "title": "FMCSA loses key figure in fight against trucking fraud",
+   "link": "https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud",
+   "published": "2026-12-31T15:23:40+00:00",
+   "summary": "Ken Riddle, who spearheaded FMCSA’s registration modernization and worked closely with carrier vetting companies to combat freight fraud, is reportedly stepping down. The post FMCSA loses key figure in fight against trucking fraud appeared first on FreightWaves .",
    "via": "feed",
    "lane": "freight",
    "planning_terms": false
   },
   {
    "source": "FreightWaves",
-   "title": "Small brands, individuals fear shipping losses as UniUni liquidation proceeds",
-   "link": "https://www.freightwaves.com/news/small-brands-individuals-fear-shipping-losses-as-uniuni-liquidation-proceeds",
-   "published": "2026-12-30T18:13:37+00:00",
-   "summary": "As the UniUni bankruptcy process unfolds in the U.S. and Canada, small businesses are worried they could be big losers unless they can quickly retrieve e-commerce orders. The post Small brands, individuals fear shipping losses as UniUni liquidation proceeds appeared first on FreightWaves .",
+   "title": "TQL backed by appellate court in transparency fight with Pink Cheetah",
+   "link": "https://www.freightwaves.com/news/tql-backed-by-appellate-court-in-transparency-fight-with-pink-cheetah",
+   "published": "2026-12-31T14:56:37+00:00",
+   "summary": "Not even a week after the Federal Motor Carrier Safety Administration revealed its proposed rule on broker transparency, Total Quality Logistics (TQL) won another victory over the issue of whether it was required to disclose a raft of data to a carrier it hired. The U.S. Court of Appeals for the District of Columbia on […] The post TQL backed by appellate court in transparency fight with Pink…",
    "via": "feed",
    "lane": "freight",
    "planning_terms": false
   },
   {
    "source": "FreightWaves",
-   "title": "Police recover $400K in New Balance shoes near California railroad tracks",
-   "link": "https://www.freightwaves.com/news/police-recover-400k-in-new-balance-shoes-near-california-railroad-tracks",
-   "published": "2026-12-30T16:09:15+00:00",
-   "summary": "Investigators believe someone offloaded the merchandise from a passing freight train. Two men face accusations of possessing stolen property and conspiracy. The post Police recover $400K in New Balance shoes near California railroad tracks appeared first on FreightWaves .",
+   "title": "Nasdaq grants Hub Group conditional extension on overdue filings",
+   "link": "https://www.freightwaves.com/news/nasdaq-grants-hub-group-conditional-extension-on-overdue-filings",
+   "published": "2026-12-31T13:27:13+00:00",
+   "summary": "Hub Group announced it received an extension from Nasdaq to complete its delayed financial filings and keep its shares listed on the exchange as it works to correct an accounting error. The post Nasdaq grants Hub Group conditional extension on overdue filings appeared first on FreightWaves .",
    "via": "feed",
    "lane": "freight",
    "planning_terms": false
   },
   {
-   "source": "FreightWaves",
-   "title": "Reefer Capacity Is Breaking Away From Van, and Higher Rates Aren’t Bringing Trucks Back",
-   "link": "https://www.freightwaves.com/news/reefer-capacity-is-breaking-away-from-van-and-higher-rates-arent-bringing-trucks-back",
-   "published": "2026-12-30T14:58:24+00:00",
-   "summary": "Carriers are rejecting nearly one in four contracted refrigerated loads heading into the new year, and while dry van tightened too in 2026, the two markets have been moving on very different tracks since spring, with reefer holding near or above 20% through the fall while van slipped back, a split that has been building […] The post Reefer Capacity Is Breaking Away From Van, and Higher Rates…",
+   "source": "Splash247",
+   "title": "COSCO rounds off year with $1bn boxship order",
+   "link": "https://splash247.com/cosco-rounds-off-year-with-1bn-boxship-order/",
+   "published": "2026-12-31T10:07:46+00:00",
+   "summary": "China’s COSCO Shipping is closing out a bumper year of containership contracting with a $1bn order for 12 newbuilds at compatriot Huangpu Wenchong Shipbuilding. The Shanghai- and Hong Kong-listed liner heavyweight has approved the construction of a dozen 6,000 teu vessels through wholly owned subsidiary COSCO Asset Management. The contracts, signed with the CSSC-controlled shipyard …",
+   "via": "feed",
+   "lane": "freight",
+   "planning_terms": false
+  },
+  {
+   "source": "Splash247",
+   "title": "Saipem lands $3bn offshore deal in Africa",
+   "link": "https://splash247.com/saipem-lands-3bn-offshore-deal-in-africa/",
+   "published": "2026-12-31T10:00:00+00:00",
+   "summary": "Italian offshore engineering and construction giant Saipem has landed a contract worth around $3bn in Sub-Saharan Africa from a company jointly controlled by compatriot energy major Eni. The Milan-listed contractor has received a limited notice to proceed covering up to $600m of engineering, procurement, construction and installation work. The balance of the contract, which is …",
    "via": "feed",
    "lane": "freight",
    "planning_terms": false
@@ -1095,51 +951,11 @@
    "planning_terms": false
   },
   {
-   "source": "Splash247",
-   "title": "Houthis demand evacuation of Saudi Red Sea ports",
-   "link": "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
-   "published": "2026-12-30T09:44:25+00:00",
-   "summary": "Yemen’s Houthis have demanded the immediate evacuation of seven Saudi Arabian ports on the Red Sea, warning shipowners to cancel voyages to the kingdom’s western seaboard or risk having their vessels targeted. In a notice circulated to the shipping industry on Wednesday, the Houthi-run Humanitarian Operations Coordination Center (HOCC) warned that the ports would become …",
-   "via": "feed",
-   "lane": "freight",
-   "planning_terms": false
-  },
-  {
-   "source": "Splash247",
-   "title": "Shipping Corp of India locks in five-year boxship charter",
-   "link": "https://splash247.com/shipping-corp-of-india-locks-in-five-year-boxship-charter/",
-   "published": "2026-12-30T09:30:00+00:00",
-   "summary": "State-owned Shipping Corporation of India (SCI) has turned to the charter market to secure containership capacity amid a broader multibillion-dollar fleet expansion drive. The Mumbai-listed owner has fixed a 1,800 teu boxship on a time charter of around five years, with the vessel expected to join its fleet in the second half of 2027. The …",
-   "via": "feed",
-   "lane": "freight",
-   "planning_terms": false
-  },
-  {
    "source": "DC Velocity",
    "title": "Delivery driver ranks No. 1 in Monster’s \"Top Jobs to Watch in 2027\" list",
    "link": "https://www.dcvelocity.com/supply-chain/other-services/training-professional-development-labor-issues/delivery-driver-ranks-no-1-in-monsters-top-jobs-to-watch-in-2027-list",
    "published": "2026-12-28T17:44:36+00:00",
    "summary": "The most in-demand job heading into 2027 is delivery driver, according to the online employment and career-technology company Monster. Other logistics and warehouse jobs that claimed spots in Monster’s top 20 high-growth jobs to watch in 2027 included: Class A commercial driver’s license (CDL) truck driver (No. 5), warehouse associate and worker (No. 7); material handler (No. 15); and forklift…",
-   "via": "feed",
-   "lane": "freight",
-   "planning_terms": false
-  },
-  {
-   "source": "DC Velocity",
-   "title": "Truckload profit margins fell 24% from 2023 to 2025",
-   "link": "https://www.dcvelocity.com/transportation/trucking/truckload-profit-margins-fell-24-from-2023-to-2025",
-   "published": "2026-12-23T16:48:10+00:00",
-   "summary": "Gross profit margins among truckload carriers declined approximately 24% between 2023 and 2025, underscoring the importance of identifying performance gaps and controlling operating costs, according to an analysis from the Truckload Carriers Association (TCA). To help its members address that challenge, TCA has announced a partnership with KSM Transport Advisors (KSMTA) to modernize the…",
-   "via": "feed",
-   "lane": "freight",
-   "planning_terms": false
-  },
-  {
-   "source": "DC Velocity",
-   "title": "Container rates could fall 25% in 2027",
-   "link": "https://www.dcvelocity.com/transportation/ocean/container-rates-could-fall-25-in-2027",
-   "published": "2026-12-23T16:43:18+00:00",
-   "summary": "Container spot rates are expected to fall about 25% in 2027 as capacity grows faster than cargo volumes, but arrival times will remain hard to predict, leading to “a year of lower freight rates but no less uncertainty,” according to a report from Tradlinx. That trend will occur due to new ship deliveries and to the return of Asia-Europe services to the Suez Canal, Seoul, South Korea-based supply…",
    "via": "feed",
    "lane": "freight",
    "planning_terms": false
@@ -1206,50 +1022,50 @@
   },
   {
    "source": "VerkehrsRundschau",
-   "title": "VSL kritisiert Bürokratie und fordert verlässliche Rahmenbedingungen 23.12.2026, 14:06 Uhr",
-   "link": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/vsl-kritisiert-buerokratie-und-fordert-verlaessliche-rahmenbedingungen-3968849",
-   "published": "2026-12-23T14:06:00+00:00",
-   "summary": "Unsichere Zukunftsaussichten, eine angespannte wirtschaftliche Lage sowie langwierige Genehmigungsverfahren würden die Investitionsbereitschaft der Betriebe ausbremsen, kritisiert der VSL. Hinter der Transport- und Logistik liege ein wirtschaftlich forderndes Jahr, so der Verband Spedition und Logistik Baden-Württemberg ( VSL ) in einem Jahresrückblick. „Unsere Unternehmen sind bereit zu investieren, aber Politik und Verwaltung müssen uns einfach mal machen lassen“, sagte VSL-Präsident Micha…",
+   "title": "Trailer, Aufbauten, Ladehilfen",
+   "link": "https://www.verkehrsrundschau.de/nachrichten/trailer-aufbauten-ladehilfen",
+   "published": null,
+   "summary": "VerkehrsRundschau.de ist das Portal für Spedition, Transport und Logistik. Nachrichten, Studien, Dossiers und Branchen-Infos rund um das Thema Verkehr. Mit dem Cargobull Operating System (COS) bündelt Schmitz Cargobull Trailer, Telematik, Datenmanagement und Serviceprozesse auf einer zentralen Plattform. BPW erweitert das Trailerfahrwerk iC Plus um Road Condition Monitoring. Die Software erfasst die tatsächliche Beanspruchung des Fahrwerks ohne zusätzliche Sensoren. Speziell für den…",
    "via": "page links, article read",
    "lane": "freight",
    "planning_terms": false
   },
   {
    "source": "VerkehrsRundschau",
-   "title": "Polen begrüßt Änderungen bei deutschen Grenzkontrollen 23.12.2026, 13:21 Uhr",
-   "link": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/polen-begruesst-aenderungen-bei-deutschen-grenzkontrollen-3968833",
-   "published": "2026-12-23T13:21:00+00:00",
-   "summary": "Deutschland will stationäre Grenzkontrollen reduzieren und stattdessen mehr mobile Fahndungen durchführen, in Polen wird dies begrüßt. Polen hat die von der Bundesregierung angekündigte flexiblere Handhabung von Grenzkontrollen begrüßt. „Wir freuen uns, dass solche Änderungen auf deutscher Seite eingeführt werden“, sagte Polens Innenminister Marcin Kierwinski der Nachrichtenagentur „PAP“. Das Bundesinnenministerium hatte am Dienstag, 22. Dezember, angekündigt, dass es ab dem 1. Januar an…",
+   "title": "Logistik: Gesundheitsschutz",
+   "link": "https://www.verkehrsrundschau.de/vr-wissen/logistik-gesundheitsschutz",
+   "published": null,
+   "summary": "Gesundheitsschutz spielt in der Logistik eine zentrale Rolle. In der Logistikbranche spielt der Gesundheitsschutz eine zentrale Rolle. Effiziente Maßnahmen zur Arbeitssicherheit und Gesundheitsvorsorge sind unerlässlich, um das Wohlbefinden der Mitarbeiter zu gewährleisten und Arbeitsunfälle zu minimieren. Auch fünf Jahre nach der Pandemie bedeuten Videokonferenzen für viele Menschen Stress, wie eine Umfrage von Logitech zeigt. Gesetzliche Krankenkassen haben eine große Bandbreite an…",
    "via": "page links, article read",
    "lane": "freight",
    "planning_terms": false
   },
   {
    "source": "VerkehrsRundschau",
-   "title": "Höhere Netzentgelte und Nachteile beim bidirektionalen Laden 23.12.2026, 12:41 Uhr",
-   "link": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/hoehere-netzentgelte-und-nachteile-beim-bidirektionalen-laden-3968828",
-   "published": "2026-12-23T12:41:00+00:00",
-   "summary": "Die Bundesnetzagentur hat ihre Festlegung zur Reform der Allgemeinen Netzentgeltsystematik Strom erlassen, der VDA sieht eine verpasste Chance. Als „enttäuschend“ hat VDA -Präsidentin Hildegard Müller die am Mittwoch, 23. Dezember, von der Bundesnetzagentur erlassene Festlegung zur Reform der Allgemeinen Netzentgeltsystematik Strom (AgNes) bezeichnet. Darin fänden sich gegenüber der im August konsultierten Fassung „sehr nachteilige Änderungen für die Industrie und besonders für den…",
+   "title": "Recht im Straßengüterverkehr",
+   "link": "https://www.verkehrsrundschau.de/vr-wissen/recht-im-strassengueterverkehr",
+   "published": null,
+   "summary": "„Recht im Straßengüterverkehr“ informiert praxisnah über aktuelle Urteile, gesetzliche Regelungen und rechtliche Entwicklungen rund um Transportrecht, Fahrpersonalrecht, Lenk- und Ruhezeiten sowie Ladungssicherung. Die Rubrik bietet Unternehmern und Disponenten rechtliche Orientierung für den sicheren und regelkonformen Gütertransport auf der Straße. Verstöße im Straßengüterverkehr ziehen regelmäßig rechtliche Konsequenzen nach sich – doch nicht immer ist klar, ob Fahrer oder Unternehmer…",
    "via": "page links, article read",
    "lane": "freight",
    "planning_terms": false
   },
   {
    "source": "VerkehrsRundschau",
-   "title": "Schieneninfrastruktur: Resilienz braucht eine gesonderte Finanzierung 23.12.2026, 11:34 Uhr",
-   "link": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/schieneninfrastruktur-resilienz-braucht-eine-gesonderte-finanzierung-3968788",
-   "published": "2026-12-23T11:34:00+00:00",
-   "summary": "Der Bund hat die Ostbahn in das neue Militäreisenbahngrundnetz aufgenommen, der VDV nimmt das zum Anlass, um die grundlegende Finanzierung solcher Resilienzstrecken einzufordern. Das Bundesverteidigungsministerium hat die Strecke von Berlin über Küstrin-Kietz nach Kostrzyn in Polen als Resilienzstrecke in das neue Militäreisenbahngrundnetz übernommen. Die Ostbahn ist eine Ausweich- und Umleitungsstrecke für die ausgelastete Strecke Berlin – Frankfurt (Oder) nach Rzepin in Polen. Das…",
+   "title": "Ausbilderwissen Logistikbranche",
+   "link": "https://www.verkehrsrundschau.de/vr-wissen/ausbilderwissen-logistikbranche",
+   "published": null,
+   "summary": "In dieser Rubrik finden Ausbilder praxisnahe Tipps, Impulse und Strategien rund um die Ausbildung in der Transport- und Logistikbranche. Ob Onboarding, Azubi-Bindung oder Fachkräftesicherung – hier erhalten Sie kompakte Unterstützung für den Ausbildungsalltag und nachhaltige Nachwuchsförderung. Weil sowohl vielen Logistik-Azubis als auch Mitarbeitenden in Logistikunternehmen das Systemverständnis im Kombinierten Verkehr fehlt, hat die SGKV die Intermodal Academy aufgebaut. So soll das Wissen…",
    "via": "page links, article read",
    "lane": "freight",
    "planning_terms": false
   },
   {
    "source": "VerkehrsRundschau",
-   "title": "ECOOLTEC-Gründer und Transportkälte-Pionier Peter Großkopf verstorben 23.12.2026, 10:32 Uhr",
-   "link": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/ecooltec-gruender-und-transportkaelte-pionier-peter-grosskopf-verstorben-3968765",
-   "published": "2026-12-23T10:32:00+00:00",
-   "summary": "Der Gründer der beiden Transportkälteanlagenhersteller Frigoblock und Ecooltec, Peter Großkopf, ist im Alter von 81 Jahren verstorben. „Der Unternehmer und Ingenieur hat die Entwicklung der Transportkälte über Jahrzehnte maßgeblich geprägt“, schreibt Ecooltec in seinem Nachruf. Zu seinen Verdiensten zählt demnach unter anderem die Mitwirkung an der ATP-Richtlinie und die Zulassung von isolierten Aufbauten mit einer Außenbreite von 2,6 Meter. Peter Großkopf ist nach Angaben von Ecooltec am 8.…",
+   "title": "#Bundesverband Schwertransporte und Kranarbeit",
+   "link": "https://www.verkehrsrundschau.de/tag/bundesverband-schwertransporte-und-kranarbeit-3494320",
+   "published": null,
+   "summary": "Mit 57 Jahren verstarb der geschäftsführende Vorstand des Schwertransportverbands BSK und ehemalige Hauptgeschäftsführer des Möbellogistikverbands AMÖ. Eine hochspezialisierte Schwerlastlogistik ist für ein Industrieland wie Deutschland unverzichtbar, wurde bei der Jahreshauptversammlung des BSK deutlich. Die Schwergutlogistik steht unter Druck: Marode Infrastruktur, langsame Genehmigungen und fehlende Digitalisierung bremsen Großraum- und Schwertransporte aus. Der BSK fordert klare Regeln und…",
    "via": "page links, article read",
    "lane": "freight",
    "planning_terms": false
@@ -1316,6 +1132,16 @@
   },
   {
    "source": "MT Logistikk",
+   "title": "Her åpnes ny døgnhvileplass fra 1. januar",
+   "link": "https://www.mtlogistikk.no/dognhvileplasser-statens-vegvesen-verdal/her-apnes-ny-dognhvileplass-fra-1-januar/1387524",
+   "published": "2026-12-31T10:05:00+00:00",
+   "summary": "DØGNHVILE OG LADING: Døgnhvileplassen i Verdal åpner ved nyttår. Tungbillading skal etter planen komme våren eller sommeren 2027. Fra 1. januar flyttes det offentlige døgnhviletilbudet langs E6 fra Gråmyra i Levanger til Verdalsøra. Den nye plassen har 15 oppstillingsplasser, dusjer og snørampe. Tungbillading er planlagt til våren eller sommeren. Den nye døgnhvileplassen ligger ved Verdal Storbilvask i Jupitervegen 12, like sør for Verdal sentrum. Transporteiendom AS skal drive plassen etter å…",
+   "via": "page links, article read",
+   "lane": "freight",
+   "planning_terms": false
+  },
+  {
+   "source": "MT Logistikk",
    "title": "19 år med politisk velvilje – og mindre gods på bane",
    "link": "https://www.mtlogistikk.no/jernbanefrakt-nho-logistikk-og-transport-ole-andreas-hagen/19-ar-med-politisk-velvilje-og-mindre-gods-pa-bane/1379987",
    "published": "2026-12-31T06:42:00+00:00",
@@ -1353,57 +1179,47 @@
    "via": "page links, article read",
    "lane": "freight",
    "planning_terms": false
-  },
-  {
-   "source": "MT Logistikk",
-   "title": "– Takk for jobben dere gjør",
-   "link": "https://www.mtlogistikk.no/broyting-lastebil-nlf/takk-for-jobben-dere-gjor/1386786",
-   "published": "2026-12-25T07:50:00+00:00",
-   "summary": "Faren kjørte brøytebil i julen. Nå sender Knut Gravråk en varm hilsen til alle sjåfører på jobb gjennom høytiden. PÅ JOBB I JULEN: Akkurat nå sitter noen i brøytebilen ute på veien, mens vi andre koser oss med familie og venner. Faren til NLF-sjef Knut Gravråk var en av dem, og stolen hans sto ofte tom under julemiddagen. Nå takker Gravråk alle som holder hjulene igang gjennom høytiden. – Det har vært et utrolig hektisk år, både for lastebilnæringa og for oss i NLF. Og jeg tror det er lenge…",
-   "via": "page links, article read",
-   "lane": "freight",
-   "planning_terms": false
   }
  ],
  "rhine_gauges": [
   {
    "gauge": "MAXAU",
    "km": 362.327,
-   "level_cm": 405.0,
+   "level_cm": 419.0,
    "trend": null,
-   "measured_at": "2026-12-31T10:45:00+01:00",
+   "measured_at": "2027-01-01T04:00:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "KAUB",
    "km": 546.23,
-   "level_cm": 159.0,
+   "level_cm": 163.0,
    "trend": null,
-   "measured_at": "2026-12-31T10:45:00+01:00",
+   "measured_at": "2027-01-01T04:00:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "KÖLN",
    "km": 688.0,
-   "level_cm": 262.0,
+   "level_cm": 281.0,
    "trend": null,
-   "measured_at": "2026-12-31T10:45:00+01:00",
+   "measured_at": "2027-01-01T04:00:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "DUISBURG-RUHRORT",
    "km": 780.8,
-   "level_cm": 383.0,
+   "level_cm": 393.0,
    "trend": null,
-   "measured_at": "2026-12-31T10:45:00+01:00",
+   "measured_at": "2027-01-01T04:00:00+01:00",
    "unit": "cm"
   },
   {
    "gauge": "EMMERICH",
    "km": 851.9,
-   "level_cm": 221.0,
+   "level_cm": 234.0,
    "trend": null,
-   "measured_at": "2026-12-31T10:45:00+01:00",
+   "measured_at": "2027-01-01T04:00:00+01:00",
    "unit": "cm"
   }
  ]
