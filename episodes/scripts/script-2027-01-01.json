@@ -1,0 +1,239 @@
+{
+  "show": "The Planning Desk",
+  "format": "daily",
+  "episode_title": "Order Smoothing: What Your Supplier Can't See",
+  "week": "2026-W53",
+  "run_date": "2027-01-01",
+  "brief_file": "news-brief-daily-2027-01-01.md",
+  "target_runtime_sec": 219,
+  "word_count": 658,
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "M": {
+      "name": "Erik"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "cold_open",
+      "type": "speech",
+      "items": [
+        "2027-01-01-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Smooth your orders to calm your own stock, and your supplier sees less of what your customers actually buy."
+        },
+        {
+          "speaker": "M",
+          "text": "A new preprint says that can be the right design, if you plan for it. This is The Planning Desk."
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "type": "speech",
+      "items": [
+        "2027-01-01-01",
+        "2027-01-01-02",
+        "2027-01-01-03"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Happy New Year, it's Friday the first of January, and I'm Anna."
+        },
+        {
+          "speaker": "M",
+          "text": "And I'm Erik."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents gather the news, and our voices are synthetic."
+        },
+        {
+          "speaker": "M",
+          "text": "On a quiet first desk, order timing and your supplier's forecast, ten predictions for the year, and a U S copper tariff that starts today."
+        }
+      ]
+    },
+    {
+      "id": "top_story",
+      "type": "speech",
+      "items": [
+        "2027-01-01-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Our top story is a research preprint on arXiv, posted on the thirtieth of December and not yet peer-reviewed. It looks at when a retailer reacts to a change in demand, and what that timing does further up the chain."
+        },
+        {
+          "speaker": "M",
+          "text": "The authors track three things at once, the swings in the retailer's own inventory, how well the supplier can forecast, and how much it's worth to share demand data."
+        },
+        {
+          "speaker": "F",
+          "text": "For standard demand patterns they describe two levers. The first is selective smoothing, choosing how strongly a swing in demand is passed on into orders."
+        },
+        {
+          "speaker": "M",
+          "text": "The second is a timing adjustment. According to the authors, it can improve how deliveries line up without hurting the forecast the supplier makes from orders alone. So the retailer chooses two things, how much of a demand swing to pass on, and when."
+        },
+        {
+          "speaker": "F",
+          "text": "Then comes the finding that runs against habit. When orders hide part of the real demand, that can be the best outcome of a well-designed replenishment rule, the authors argue, rather than a flaw to fix."
+        },
+        {
+          "speaker": "M",
+          "text": "They also argue that tuning the parameters of conventional smoothing rules, on its own, can't get down to the cost lower bounds in their analysis."
+        },
+        {
+          "speaker": "F",
+          "text": "For planners the point is simple. If you smooth orders to calm your own stock, your supplier sees less of your real demand, and that shows up in how well it can forecast."
+        },
+        {
+          "speaker": "M",
+          "text": "So the ordering rule and the data-sharing deal belong in one project, not two. If you dampen your orders, decide in the same meeting what demand data your supplier gets instead. It's a preprint, so treat it as an early result."
+        }
+      ]
+    },
+    {
+      "id": "briefing",
+      "type": "speech",
+      "items": [
+        "2027-01-01-02",
+        "2027-01-01-03",
+        "2027-01-01-F1"
+      ],
+      "lines": [
+        {
+          "speaker": "M",
+          "text": "On the A I and tech desk, the advisory firm A R C has published ten predictions for supply chain management in twenty twenty-seven, on its Logistics Viewpoints site. A R C frames them as testable."
+        },
+        {
+          "speaker": "F",
+          "text": "They cover decision authority, the economics of operations, enterprise knowledge, resilience, and how the basis of competition in technology is changing. The summary we have doesn't list the ten, and gives no figures."
+        },
+        {
+          "speaker": "M",
+          "text": "Testable is the useful part. Pick the two that touch your planning process, write down what would prove them wrong, and put a review date on them for December."
+        },
+        {
+          "speaker": "F",
+          "text": "In trade, a U S tariff of fifteen percent on imported refined copper starts today, under a proclamation signed on Wednesday, Supply Chain Dive reports. It rises to thirty percent in twenty twenty-eight, and the White House says the aim is to cut reliance on imported copper."
+        },
+        {
+          "speaker": "M",
+          "text": "In a separate proclamation on Thursday, the president said tariffs on passenger vehicles and auto parts from Canada will rise to thirty-five percent."
+        },
+        {
+          "speaker": "F",
+          "text": "A tariff that doubles on a known date is a planning input, and nobody gets to call it a surprise. If you sell copper-heavy products into the U S, cables, motors or heat exchangers, price the twenty twenty-eight step into this year's sourcing and contract talks."
+        },
+        {
+          "speaker": "M",
+          "text": "On the freight desk, the Rhine at Kaub stands at a hundred and sixty-three centimetres and rising, about double what full channel depth needs, and the gauges from Maxau down to Emmerich are all higher too."
+        }
+      ]
+    },
+    {
+      "id": "sign_off",
+      "type": "speech",
+      "items": [
+        "2027-01-01-01"
+      ],
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "That's the desk for Friday, and the first one of twenty twenty-seven. Thanks for starting the year with us."
+        },
+        {
+          "speaker": "M",
+          "text": "Tomorrow it's the book of the week, and the full week in review is out on Sunday."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "US Copper Tariff: 15% Now, 30% in 2028",
+    "lines": [
+      {
+        "speaker": "F",
+        "text": "The U S now taxes imported refined copper at fifteen percent."
+      },
+      {
+        "speaker": "M",
+        "text": "The tariff applies from the first of January, under a proclamation signed on Wednesday, Supply Chain Dive reports."
+      },
+      {
+        "speaker": "F",
+        "text": "And it doubles to thirty percent in twenty twenty-eight. The White House says the aim is to cut reliance on imported copper."
+      },
+      {
+        "speaker": "M",
+        "text": "In a separate move, U S tariffs on passenger vehicles and auto parts from Canada rise to thirty-five percent."
+      },
+      {
+        "speaker": "F",
+        "text": "For planners, a tariff that doubles on a known date is a planning input. If you sell cables, motors or heat exchangers into the U S, price the twenty twenty-eight step into this year's sourcing and contract talks."
+      },
+      {
+        "speaker": "M",
+        "text": "More every weekday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "US copper tariff: imported refined copper now carries a 15% US tariff from 1 January 2027, rising to 30% in 2028, Supply Chain Dive reports. If you sell copper-heavy products such as cables, motors or heat exchangers into the US, price the 2028 step into this year's sourcing and contract talks. Full episode: The Planning Desk, every weekday on Apple Podcasts and Spotify. AI-generated: AI agents gather the news and the voices are synthetic.",
+    "hashtags": [
+      "supplychain",
+      "procurement",
+      "tariffs",
+      "copper"
+    ]
+  },
+  "linkedin": {
+    "page_post": "Smooth your orders to calm your own stock, and your supplier sees less of your real demand.\n\nA new arXiv preprint, not yet peer-reviewed, studies how the timing of a retailer's replenishment shapes its inventory swings, the supplier's forecast accuracy and the value of sharing demand data. The authors argue that losing demand information in orders can be the best result of a well-designed rule.\n\nSo design the ordering rule and the data-sharing deal together. If you dampen orders, agree in the same project what demand data your supplier gets instead.\n\nAlso on today's desk:\nARC Advisory sets out ten testable predictions for supply chain management in 2027.\nA 15% US tariff on refined copper starts today and doubles to 30% in 2028, Supply Chain Dive reports.\n\nWhen your team last changed an ordering rule, did anyone tell the supplier what it would hide?\n\nListen: The Planning Desk, every weekday on Apple Podcasts and Spotify.\n\n#supplychain #demandplanning #inventory",
+    "tags": [
+      "ARC Advisory",
+      "Supply Chain Dive"
+    ]
+  },
+  "show_notes": {
+    "summary": "Order smoothing and supplier forecasts: an arXiv preprint finds that hiding demand in orders can be the best replenishment design. Also: ARC Advisory's ten predictions for 2027, a 15% US copper tariff from 1 January rising to 30% in 2028, higher Canadian car tariffs, and the Rhine at Kaub.",
+    "sources": [
+      {
+        "title": "arXiv preprint 2612.49223: replenishment timing, supplier forecast accuracy and the value of demand information",
+        "url": "https://arxiv.org/abs/2612.49223v1"
+      },
+      {
+        "title": "Logistics Viewpoints: Ten predictions for supply chain management in 2027",
+        "url": "https://logisticsviewpoints.com/2026/12/31/ten-predictions-for-supply-chain-management-in-2027/"
+      },
+      {
+        "title": "Supply Chain Dive: US to install 15% tariff on refined copper starting Jan. 1",
+        "url": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/"
+      },
+      {
+        "title": "Supply Chain Dive: Trump hikes tariffs on cars, auto parts from Canada",
+        "url": "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/"
+      },
+      {
+        "title": "Pegelonline: Rhine gauges",
+        "url": "https://www.pegelonline.wsv.de/"
+      }
+    ]
+  }
+}

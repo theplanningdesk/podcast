@@ -1,0 +1,128 @@
+{
+  "stem": "2027-01-01",
+  "format": "daily",
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "stat",
+      "props": {
+        "kicker": "US copper tariff",
+        "value": 15,
+        "label": "% US tariff on refined copper",
+        "source": "Supply Chain Dive"
+      }
+    },
+    {
+      "line": 1,
+      "template": "headline",
+      "props": {
+        "kicker": "From 1 January 2027",
+        "title": "Imported refined copper now taxed",
+        "detail": "Proclamation signed Wednesday 30 December"
+      }
+    },
+    {
+      "line": 1,
+      "at": "Supply Chain Dive reports",
+      "template": "route",
+      "props": {
+        "kicker": "Into the US",
+        "title": "Applies to copper imports",
+        "points": [
+          {
+            "name": "United States",
+            "lat": 39.0,
+            "lon": -98.0,
+            "alert": true
+          }
+        ],
+        "pad": 12
+      }
+    },
+    {
+      "line": 2,
+      "template": "bars",
+      "props": {
+        "title": "US tariff on refined copper, %",
+        "items": [
+          {
+            "label": "From Jan 2027",
+            "value": 15
+          },
+          {
+            "label": "In 2028",
+            "value": 30,
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "at": "The White House says",
+      "template": "headline",
+      "props": {
+        "kicker": "White House",
+        "title": "Aim: cut reliance on imported copper"
+      }
+    },
+    {
+      "line": 3,
+      "template": "stat",
+      "props": {
+        "kicker": "Canada cars and auto parts",
+        "value": 35,
+        "label": "% US tariff, new level",
+        "source": "Supply Chain Dive"
+      }
+    },
+    {
+      "line": 4,
+      "template": "takeaway",
+      "props": {
+        "kicker": "For planners",
+        "text": "A tariff that doubles on a known date is a planning input"
+      }
+    },
+    {
+      "line": 4,
+      "at": "cables, motors or heat exchangers",
+      "template": "list",
+      "props": {
+        "title": "Copper-heavy products",
+        "items": [
+          {
+            "label": "Cables",
+            "say": "cables"
+          },
+          {
+            "label": "Motors",
+            "say": "motors"
+          },
+          {
+            "label": "Heat exchangers",
+            "say": "heat exchangers"
+          }
+        ]
+      }
+    },
+    {
+      "line": 4,
+      "at": "price the twenty twenty-eight step",
+      "template": "headline",
+      "props": {
+        "kicker": "Do it now",
+        "title": "Price the 2028 step into this year's talks",
+        "detail": "Sourcing and contract negotiations"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "Supply chain news every weekday"
+      }
+    }
+  ]
+}
