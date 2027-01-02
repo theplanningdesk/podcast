@@ -1,0 +1,451 @@
+{
+  "show": "The Planning Desk",
+  "format": "saturday",
+  "episode_title": "Demand Forecasting Best Practices by Vandeput",
+  "week": "2026-W53",
+  "run_date": "2027-01-02",
+  "target_runtime_sec": 479,
+  "word_count": 1408,
+  "book": {
+    "key": "dfbp",
+    "title": "Demand Forecasting Best Practices",
+    "author": "Nicolas Vandeput",
+    "year": 2023,
+    "edition": "1st edition, Manning, April 2023"
+  },
+  "hosts": {
+    "F": {
+      "name": "Anna"
+    },
+    "N": {
+      "name": "Narrator"
+    }
+  },
+  "segments": [
+    {
+      "id": "intro_music",
+      "type": "music",
+      "duration_sec": 5
+    },
+    {
+      "id": "book_intro",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "It's Saturday, the second of January. I'm Anna, and this is the book of the week on The Planning Desk."
+        },
+        {
+          "speaker": "F",
+          "text": "Quick note, this show is made with A I. A I agents research the book, and the voices are synthetic."
+        },
+        {
+          "speaker": "F",
+          "text": "Today it's Demand Forecasting Best Practices by Nicolas Vandeput, a practical handbook for demand planners from two thousand twenty-three. Here's our narrator."
+        }
+      ]
+    },
+    {
+      "id": "book_open",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Most forecasting teams work hard on the number and never check the process behind it."
+        },
+        {
+          "speaker": "N",
+          "text": "Vandeput's core test is simple. Every step that touches the forecast has to make it better, or it goes."
+        }
+      ]
+    },
+    {
+      "id": "book_context",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "This is a field guide, written for demand planners, supply chain leaders and the data scientists who work with them."
+        },
+        {
+          "speaker": "N",
+          "text": "Nicolas Vandeput is a supply chain data scientist. He founded SupChains, a firm that builds forecasting and inventory models, and he teaches at CentraleSupélec and Mines Paris."
+        },
+        {
+          "speaker": "N",
+          "text": "Manning published the book in April two thousand twenty-three. It follows his earlier books on forecasting with data science and on inventory optimization."
+        },
+        {
+          "speaker": "N",
+          "text": "The book is built around his own five step framework. First the objective, which means what you need to forecast."
+        },
+        {
+          "speaker": "N",
+          "text": "Then come the data, the metrics, the baseline model, and finally the review process, which covers who checks the baseline and how."
+        },
+        {
+          "speaker": "N",
+          "text": "That order matters, because models come fourth, after you know what you're forecasting and how you'll judge it."
+        },
+        {
+          "speaker": "N",
+          "text": "It's short, about two hundred and sixteen pages across seventeen chapters, and light on maths. A planner can read it in a few evenings."
+        },
+        {
+          "speaker": "N",
+          "text": "Stephan Kolassa reviewed it for Foresight, the practitioner journal of the International Institute of Forecasters, and said it belongs on the shelf of every demand forecaster and planner."
+        }
+      ]
+    },
+    {
+      "id": "big_ideas",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "The first big idea is that sales history is not demand history."
+        },
+        {
+          "speaker": "N",
+          "text": "Vandeput defines demand as what the customer first asked for, meaning the product, the quantity and the date. Sales are what you managed to ship, capped by the stock you had."
+        },
+        {
+          "speaker": "N",
+          "text": "As long as you never run short, the two match and sales data is fine. The trouble starts in a stockout."
+        },
+        {
+          "speaker": "N",
+          "text": "Take a planning example. A product sells out in week three and sells nothing for two weeks."
+        },
+        {
+          "speaker": "N",
+          "text": "The history now says demand dropped, and the model learns to order less, which sets up the next stockout."
+        },
+        {
+          "speaker": "N",
+          "text": "The book's answer is to capture demand at the source. Record orders, including the ones you couldn't serve, and adjust history for shortages, substitutes and cannibalisation."
+        },
+        {
+          "speaker": "N",
+          "text": "For planners, this is the cheapest accuracy gain there is. Fix the history before you touch the model."
+        },
+        {
+          "speaker": "N",
+          "text": "The second idea is that the way you score a forecast changes the forecast people make."
+        },
+        {
+          "speaker": "N",
+          "text": "Pick a different error metric and a different forecast wins. Some metrics reward biased forecasts, and others give too much weight to a few big misses."
+        },
+        {
+          "speaker": "N",
+          "text": "The book treats bias and accuracy as two separate numbers. Bias tells you whether you're high or low on average, and accuracy tells you how far off you are."
+        },
+        {
+          "speaker": "N",
+          "text": "A well known example comes from forecasting research rather than the book. Stephan Kolassa and Roland Martin used a fair dice roll as demand."
+        },
+        {
+          "speaker": "N",
+          "text": "The average roll is three and a half, yet the forecast with the lowest mean absolute percentage error, or MAPE, is two."
+        },
+        {
+          "speaker": "N",
+          "text": "So a team judged on MAPE learns to forecast low, and the warehouse pays for it in shortages."
+        },
+        {
+          "speaker": "N",
+          "text": "Other metrics pull in other directions. Absolute errors steer a model toward the median of demand, and squared errors steer it toward the mean."
+        },
+        {
+          "speaker": "N",
+          "text": "On slow movers with many zeros, those are very different numbers."
+        },
+        {
+          "speaker": "N",
+          "text": "For planners, the lesson is to choose the metric on purpose, and always report bias next to it."
+        },
+        {
+          "speaker": "N",
+          "text": "The third idea carries the book. It's called forecast value added, or F V A."
+        },
+        {
+          "speaker": "N",
+          "text": "Michael Gilliland has written about the method for years, and Vandeput builds his process on it. You measure the forecast after every step, and compare it with the step before."
+        },
+        {
+          "speaker": "N",
+          "text": "The starting point is a naive forecast, such as last period's demand repeated. It costs nothing, so every step after it has to beat it."
+        },
+        {
+          "speaker": "N",
+          "text": "Gilliland has published a real case from Newell Rubbermaid. The statistical forecast beat the naive one by about five points, then management overrides gave two of those points back."
+        },
+        {
+          "speaker": "N",
+          "text": "Vandeput is blunt about the consensus meeting too. He warns it can become a stage for personal agendas and influence, rather than honest forecasting."
+        },
+        {
+          "speaker": "N",
+          "text": "In Vandeput's words, forecast value added \"doesn't require massive investment.\" You need the forecasts saved at each step, and a spreadsheet."
+        },
+        {
+          "speaker": "N",
+          "text": "For planners, F V A turns an argument about who adds value into a table anyone can read. Run it over many months, and split it by product group."
+        },
+        {
+          "speaker": "N",
+          "text": "The fourth idea is about people. Vandeput says human judgment is worth using when you know something the model doesn't."
+        },
+        {
+          "speaker": "N",
+          "text": "A confirmed tender, a customer closing a site, or a promotion missing from the data all qualify. A feeling that next month looks a bit stronger does not."
+        },
+        {
+          "speaker": "N",
+          "text": "The research backs him up. Robert Fildes, Paul Goodwin and colleagues studied more than sixty thousand forecasts at four supply chain companies, published in two thousand nine."
+        },
+        {
+          "speaker": "N",
+          "text": "Large adjustments tended to improve accuracy, while small ones often made it worse. Upward adjustments were much less likely to help than downward ones, which points to optimism."
+        },
+        {
+          "speaker": "N",
+          "text": "Vandeput's rule is to track every override by person and by team. He calls that tracking the cornerstone of any process that uses judgment, because it creates ownership."
+        },
+        {
+          "speaker": "N",
+          "text": "He also limits what gets reviewed. The book uses A B C and X Y Z segmentation, by value and by volatility, so planners spend their time where review pays."
+        },
+        {
+          "speaker": "N",
+          "text": "For planners, fewer, larger and documented overrides beat constant small nudges."
+        }
+      ]
+    },
+    {
+      "id": "for_planners",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Why read it now? Planning teams are offered more A I than ever, and few can say whether their current process beats a naive forecast."
+        },
+        {
+          "speaker": "N",
+          "text": "This book gives them the test. A new model or planning agent gets the same treatment as a human override, and it stays only if it adds value."
+        },
+        {
+          "speaker": "N",
+          "text": "The test is cheap to run. A naive benchmark and a log of overrides are enough to start, and most teams already hold the data."
+        },
+        {
+          "speaker": "N",
+          "text": "On models, the book covers statistical methods, machine learning and forecasting competitions. It's positive about machine learning that learns from demand drivers, but the verdict is the same, a model stays only if it beats the baseline."
+        },
+        {
+          "speaker": "N",
+          "text": "The book came out in two thousand twenty-three, before A I agents reached planning tools, so it says nothing about them. Its method applies to them anyway."
+        },
+        {
+          "speaker": "N",
+          "text": "Its strength is the process. The chapters on metrics, value added and judgment are clear, practical and easy to act on."
+        },
+        {
+          "speaker": "N",
+          "text": "Where it's thin is depth. At about two hundred pages, the model chapters are overviews, and you won't learn to build a machine learning pipeline from them."
+        },
+        {
+          "speaker": "N",
+          "text": "We found no serious published criticism. The reviews from forecasting practitioners are warm, though Gilliland's praise isn't neutral, since the book builds on his work."
+        }
+      ]
+    },
+    {
+      "id": "reading_guide",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Who should read it? Demand planners, sales and operations planning leads, and anyone who runs or funds a forecasting team."
+        },
+        {
+          "speaker": "N",
+          "text": "Data scientists new to supply chain will get the business context they often miss."
+        },
+        {
+          "speaker": "N",
+          "text": "Give it three or four evenings. Start with the five step framework in chapter one, then read part two on metrics and part three on forecast value added."
+        },
+        {
+          "speaker": "N",
+          "text": "Chapter sixteen on judgmental forecasting is the one to hand to your sales team."
+        },
+        {
+          "speaker": "N",
+          "text": "If you're short on time, skim the model chapters in part four, since they're overviews."
+        },
+        {
+          "speaker": "N",
+          "text": "There's one edition, from Manning, in print, as an e-book and as an audiobook."
+        }
+      ]
+    },
+    {
+      "id": "shelf",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "N",
+          "text": "Also on the shelf, three books that pair with this one."
+        },
+        {
+          "speaker": "N",
+          "text": "The Business Forecasting Deal by Michael Gilliland, from two thousand ten. It presents F V A analysis as a way to find waste in the forecasting process, and it's blunt about bad habits."
+        },
+        {
+          "speaker": "N",
+          "text": "Intermittent Demand Forecasting by John Boylan and Aris Syntetos, from two thousand twenty-one. It's the deep treatment of items that sell only now and then, exactly where metric choice bites hardest."
+        },
+        {
+          "speaker": "N",
+          "text": "And Vandeput's own Inventory Optimization, from two thousand twenty. It picks up where the forecast ends, turning demand uncertainty into safety stock and service levels, with simulations in Python."
+        }
+      ]
+    },
+    {
+      "id": "book_sign_off",
+      "type": "speech",
+      "lines": [
+        {
+          "speaker": "F",
+          "text": "Next Saturday, it's Strategic Sourcing and Category Management by Magnus Carlsson."
+        },
+        {
+          "speaker": "F",
+          "text": "News is back Monday morning, and the week in review is out tomorrow. I'm Anna, thanks for listening."
+        }
+      ]
+    },
+    {
+      "id": "outro_music",
+      "type": "music",
+      "duration_sec": 5
+    }
+  ],
+  "short": {
+    "title": "Demand Forecasting Best Practices: Test Every Forecast Step",
+    "lines": [
+      {
+        "speaker": "N",
+        "text": "Small manual edits to a forecast often make it less accurate."
+      },
+      {
+        "speaker": "N",
+        "text": "In Demand Forecasting Best Practices, Nicolas Vandeput gives planners one test. Every step that touches the forecast, from the model to the consensus meeting, has to beat the step before it."
+      },
+      {
+        "speaker": "N",
+        "text": "Start from a naive forecast, last period repeated. If your process can't beat that, it adds cost and no accuracy."
+      },
+      {
+        "speaker": "N",
+        "text": "Research on more than sixty thousand forecasts found that large, informed adjustments helped, while small nudges often hurt."
+      },
+      {
+        "speaker": "N",
+        "text": "Read it if you run demand planning, or pay for it. It's short, practical and light on maths."
+      },
+      {
+        "speaker": "F",
+        "text": "A book every Saturday on The Planning Desk podcast."
+      }
+    ],
+    "caption": "Book of the week: Demand Forecasting Best Practices by Nicolas Vandeput (2023). It gives demand planners one clear test: every step that touches the forecast has to beat a naive benchmark, or it goes. It's short, practical and backed by research on when human overrides help and when they hurt. Full episode: The Planning Desk, every Saturday on Apple Podcasts and Spotify. AI-generated: AI agents research the book and the voices are synthetic.",
+    "hashtags": [
+      "books",
+      "supplychain",
+      "demandplanning",
+      "forecasting"
+    ]
+  },
+  "linkedin": {
+    "page_post": "Small manual tweaks to a demand forecast often make it less accurate, and most teams never measure it.\n\nBook of the week: Demand Forecasting Best Practices by Nicolas Vandeput, 2023.\n\nSales history isn't demand history. When you stock out, sales drop and the model learns to order less. Fix the history before you touch the model.\n\nThe metric shapes the forecast. Judge a team on MAPE and it learns to forecast low. Report bias next to accuracy, and pick the metric on purpose.\n\nForecast value added is the core. Measure every step against the one before, starting from a naive forecast. A step that doesn't beat it is cost.\n\nFor demand planners, S&OP leads and anyone who funds a forecasting team.\n\nWhich step in your forecasting process has never been tested against a naive forecast?\n\nListen: The Planning Desk, a book every Saturday on Apple Podcasts and Spotify.\n\n#demandplanning #supplychain #forecasting",
+    "tags": [
+      "Nicolas Vandeput"
+    ]
+  },
+  "show_notes": {
+    "summary": "Demand Forecasting Best Practices by Nicolas Vandeput is a short, practical guide to running demand planning. Its core idea is forecast value added: measure every step of the forecasting process against a naive forecast and drop the steps that don't improve it. It suits demand planners, S&OP leads and anyone who funds a forecasting team.",
+    "sources": [
+      {
+        "title": "Manning: Demand Forecasting Best Practices",
+        "url": "https://www.manning.com/books/demand-forecasting-best-practices"
+      },
+      {
+        "title": "O'Reilly: Demand Forecasting Best Practices, table of contents",
+        "url": "https://oreilly.com/library/view/demand-forecasting-best/9781633438095"
+      },
+      {
+        "title": "Manning liveBook: Chapter 1, Demand forecasting excellence",
+        "url": "https://livebook.manning.com/book/demand-forecasting-best-practices"
+      },
+      {
+        "title": "Manning liveBook: Chapter 3, Capturing unconstrained demand",
+        "url": "https://livebook.manning.com/book/demand-forecasting-best-practices/chapter-3"
+      },
+      {
+        "title": "Manning liveBook: Chapter 8, Forecasting metrics",
+        "url": "https://livebook.manning.com/book/demand-forecasting-best-practices/chapter-8"
+      },
+      {
+        "title": "Manning liveBook: Chapter 12, Forecast value added",
+        "url": "https://livebook.manning.com/book/demand-forecasting-best-practices/chapter-12"
+      },
+      {
+        "title": "Manning liveBook: Chapter 15, Machine learning",
+        "url": "https://livebook.manning.com/book/demand-forecasting-best-practices/chapter-15"
+      },
+      {
+        "title": "Manning liveBook: Chapter 16, Judgmental forecasting",
+        "url": "https://livebook.manning.com/book/demand-forecasting-best-practices/chapter-16"
+      },
+      {
+        "title": "IDEAS/RePEc: Kolassa, review of Demand Forecasting Best Practices, Foresight 70",
+        "url": "https://ideas.repec.org/a/for/ijafaa/y2023i70p43-44.html"
+      },
+      {
+        "title": "SAS Business Forecasting blog: Tumbling dice (Kolassa and Martin on MAPE)",
+        "url": "https://blogs.sas.com/content/forecasting/2011/11/11/tumbling-dice/"
+      },
+      {
+        "title": "Hewamalage, Ackermann and Bergmeir: Forecast Evaluation for Data Scientists",
+        "url": "https://ar5iv.labs.arxiv.org/html/2203.10716"
+      },
+      {
+        "title": "Gilliland: FVA, A Reality Check, Foresight 29",
+        "url": "https://forecasters.org/wp-content/uploads/FVA_A-Reality-Check_Foresight29.pdf"
+      },
+      {
+        "title": "IDEAS/RePEc: Fildes, Goodwin, Lawrence and Nikolopoulos (2009), International Journal of Forecasting",
+        "url": "https://ideas.repec.org/a/eee/intfor/v25y2009i1p3-23.html"
+      },
+      {
+        "title": "Wiley: The Business Forecasting Deal",
+        "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470574437,descCd-description.html"
+      },
+      {
+        "title": "Wiley: Intermittent Demand Forecasting",
+        "url": "https://books.wiley.com/titles/9781119976080"
+      },
+      {
+        "title": "O'Reilly: Inventory Optimization, De Gruyter",
+        "url": "https://www.oreilly.com/library/view/inventory-optimization/9783110673999/"
+      },
+      {
+        "title": "Kogan Page: Strategic Sourcing and Category Management",
+        "url": "https://www.koganpage.com/product/strategic-sourcing-and-category-management-9780749473976"
+      }
+    ]
+  }
+}

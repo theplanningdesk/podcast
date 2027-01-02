@@ -1,0 +1,643 @@
+{
+  "stem": "2027-01-02",
+  "cues": [
+    {
+      "line": 0,
+      "kicker": "Book of the week",
+      "headline": "Demand Forecasting Best Practices, by Nicolas Vandeput",
+      "sub": "A practical handbook for demand planners, Manning, 2023",
+      "source": "Manning"
+    },
+    {
+      "line": 1,
+      "kicker": "Made with AI",
+      "headline": "AI agents research the book. The voices are synthetic."
+    },
+    {
+      "line": 3,
+      "kicker": "The big idea",
+      "headline": "Check the process behind the number"
+    },
+    {
+      "line": 4,
+      "kicker": "The test",
+      "headline": "Every step must make the forecast better, or it goes"
+    },
+    {
+      "line": 5,
+      "kicker": "What kind of book",
+      "headline": "A field guide for demand planning teams",
+      "sub": "For planners, supply chain leaders and data scientists"
+    },
+    {
+      "line": 6,
+      "kicker": "The author",
+      "headline": "Nicolas Vandeput, supply chain data scientist",
+      "sub": "Founder of SupChains, teaches at CentraleSupélec and Mines Paris",
+      "source": "Manning"
+    },
+    {
+      "line": 8,
+      "kicker": "The framework",
+      "headline": "Five steps to forecasting excellence",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "kicker": "Vandeput's framework",
+          "title": "Five steps, in this order",
+          "steps": [
+            {
+              "label": "Objective",
+              "detail": "what to forecast",
+              "say": "objective"
+            },
+            {
+              "label": "Data",
+              "say": "the data"
+            },
+            {
+              "label": "Metrics",
+              "say": "the metrics"
+            },
+            {
+              "label": "Baseline model",
+              "say": "the baseline model"
+            },
+            {
+              "label": "Review process",
+              "detail": "who reviews, and how",
+              "say": "review process"
+            }
+          ]
+        }
+      },
+      "source": "Manning"
+    },
+    {
+      "line": 10,
+      "keep": true,
+      "kicker": "The order matters",
+      "headline": "Models come fourth, after objective, data and metrics"
+    },
+    {
+      "line": 11,
+      "kicker": "How demanding",
+      "headline": "Short, practical and light on maths",
+      "kpis": [
+        {
+          "value": 216,
+          "label": "pages"
+        },
+        {
+          "value": 17,
+          "label": "chapters"
+        }
+      ],
+      "source": "Manning; O'Reilly"
+    },
+    {
+      "line": 12,
+      "kicker": "Reception",
+      "headline": "Foresight review: a book for every forecaster's shelf",
+      "sub": "Stephan Kolassa, Foresight issue 70, 2023",
+      "source": "Foresight / IIF"
+    },
+    {
+      "line": 13,
+      "kicker": "Idea 1 · Demand, not sales",
+      "headline": "Sales history is not demand history",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "kicker": "Two different things",
+          "title": "Demand versus sales",
+          "steps": [
+            {
+              "label": "Demand",
+              "detail": "what the customer asked for",
+              "say": "demand as what the customer"
+            },
+            {
+              "label": "Stock on hand",
+              "detail": "the cap",
+              "say": "capped by the stock"
+            },
+            {
+              "label": "Sales",
+              "detail": "what you shipped",
+              "say": "Sales are"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 15,
+      "keep": true,
+      "kicker": "Idea 1 · Stockouts",
+      "headline": "Sales match demand only while you never run short"
+    },
+    {
+      "line": 17,
+      "keep": true,
+      "kicker": "Planning example",
+      "headline": "A stockout teaches the model to order less"
+    },
+    {
+      "line": 18,
+      "kicker": "Idea 1 · The fix",
+      "headline": "Capture demand at the source",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Rebuilding true demand",
+          "items": [
+            {
+              "label": "Record all orders",
+              "say": "Record orders"
+            },
+            {
+              "label": "Log unserved orders",
+              "say": "couldn't serve"
+            },
+            {
+              "label": "Adjust for shortages",
+              "say": "shortages"
+            },
+            {
+              "label": "Substitutes and cannibalisation",
+              "say": "substitutes"
+            }
+          ]
+        }
+      },
+      "source": "Vandeput, chapter 3"
+    },
+    {
+      "line": 19,
+      "keep": true,
+      "kicker": "For planners",
+      "headline": "Fix the history before you touch the model"
+    },
+    {
+      "line": 20,
+      "kicker": "Idea 2 · Metrics",
+      "headline": "How you score a forecast changes the forecast"
+    },
+    {
+      "line": 22,
+      "kicker": "Idea 2 · Two numbers",
+      "headline": "Track bias and accuracy separately",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Two separate questions",
+          "items": [
+            {
+              "label": "Bias",
+              "detail": "high or low on average?",
+              "say": "Bias tells you"
+            },
+            {
+              "label": "Accuracy",
+              "detail": "how far off?",
+              "say": "accuracy tells you"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 23,
+      "kicker": "Foresight, 2011",
+      "headline": "Kolassa and Martin's dice test",
+      "sub": "Demand is one roll of a fair six-sided die",
+      "source": "Kolassa and Martin, Foresight"
+    },
+    {
+      "line": 24,
+      "kicker": "The dice test",
+      "headline": "MAPE picks a forecast far below the average",
+      "visual": {
+        "template": "columns",
+        "props": {
+          "title": "Forecast for one dice roll",
+          "decimals": 1,
+          "items": [
+            {
+              "label": "Average roll",
+              "value": 3.5
+            },
+            {
+              "label": "Best forecast by MAPE",
+              "value": 2,
+              "highlight": true
+            }
+          ]
+        }
+      },
+      "source": "Kolassa and Martin, Foresight"
+    },
+    {
+      "line": 25,
+      "keep": true,
+      "kicker": "The consequence",
+      "headline": "Judge a team on MAPE and it learns to forecast low"
+    },
+    {
+      "line": 26,
+      "kicker": "Idea 2 · Pull of the metric",
+      "headline": "Absolute errors aim at the median, squared errors at the mean",
+      "source": "Hewamalage, Ackermann and Bergmeir"
+    },
+    {
+      "line": 28,
+      "kicker": "For planners",
+      "headline": "Choose the metric on purpose, and report bias next to it"
+    },
+    {
+      "line": 29,
+      "kicker": "Idea 3 · Forecast value added",
+      "headline": "Measure what every step adds",
+      "visual": {
+        "template": "flow",
+        "props": {
+          "kicker": "Forecast value added",
+          "title": "Each step against the one before",
+          "steps": [
+            {
+              "label": "Naive forecast",
+              "detail": "last period repeated",
+              "say": "naive forecast"
+            },
+            {
+              "label": "Statistical model",
+              "say": "statistical forecast"
+            },
+            {
+              "label": "Overrides",
+              "say": "overrides"
+            },
+            {
+              "label": "Consensus meeting",
+              "say": "consensus meeting"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 31,
+      "keep": true,
+      "kicker": "The benchmark",
+      "headline": "The naive forecast costs nothing, so everything must beat it"
+    },
+    {
+      "line": 32,
+      "kicker": "Newell Rubbermaid",
+      "headline": "The model added value, the overrides took some back",
+      "kpis": [
+        {
+          "value": 5,
+          "prefix": "+",
+          "suffix": " pts",
+          "label": "statistical vs naive"
+        },
+        {
+          "value": 2,
+          "prefix": "-",
+          "suffix": " pts",
+          "label": "management overrides",
+          "accent": true
+        }
+      ],
+      "source": "Gilliland, Foresight 2013"
+    },
+    {
+      "line": 33,
+      "kicker": "The consensus meeting",
+      "headline": "A stage for agendas, or honest forecasting?",
+      "source": "Vandeput, chapter 12"
+    },
+    {
+      "line": 35,
+      "kicker": "For planners",
+      "headline": "Turn the argument into a table anyone can read"
+    },
+    {
+      "line": 36,
+      "kicker": "Idea 4 · Judgment",
+      "headline": "Override only when you know something the model doesn't",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Good reasons to override",
+          "items": [
+            {
+              "label": "A confirmed tender",
+              "say": "confirmed tender"
+            },
+            {
+              "label": "A customer closing a site",
+              "say": "closing a site"
+            },
+            {
+              "label": "A promotion missing from the data",
+              "say": "promotion missing"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 38,
+      "kicker": "Fildes and Goodwin, 2009",
+      "headline": "What happens when planners adjust forecasts",
+      "kpis": [
+        {
+          "value": 60000,
+          "prefix": "over ",
+          "label": "forecasts studied"
+        },
+        {
+          "value": 4,
+          "label": "supply chain companies"
+        }
+      ],
+      "source": "International Journal of Forecasting"
+    },
+    {
+      "line": 39,
+      "kicker": "The findings",
+      "headline": "Big adjustments helped, small nudges often hurt",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Adjustments, by kind",
+          "items": [
+            {
+              "label": "Large",
+              "detail": "tended to improve accuracy",
+              "say": "Large adjustments"
+            },
+            {
+              "label": "Small",
+              "detail": "often made it worse",
+              "say": "small ones"
+            },
+            {
+              "label": "Upward",
+              "detail": "less likely to help",
+              "say": "Upward adjustments"
+            }
+          ]
+        }
+      },
+      "source": "International Journal of Forecasting"
+    },
+    {
+      "line": 40,
+      "kicker": "Idea 4 · Accountability",
+      "headline": "Track every override by person and by team"
+    },
+    {
+      "line": 41,
+      "kicker": "What to review",
+      "headline": "ABC XYZ segmentation decides where review pays",
+      "source": "Vandeput, chapter 13"
+    },
+    {
+      "line": 42,
+      "kicker": "For planners",
+      "headline": "Fewer, larger, documented overrides"
+    },
+    {
+      "line": 43,
+      "kicker": "Why it matters now",
+      "headline": "Does your process beat a naive forecast?"
+    },
+    {
+      "line": 46,
+      "kicker": "Machine learning",
+      "headline": "Welcome, if it beats the baseline"
+    },
+    {
+      "line": 47,
+      "kicker": "Where it has dated",
+      "headline": "Written before AI agents reached planning tools"
+    },
+    {
+      "line": 48,
+      "kicker": "Still holds",
+      "headline": "Metrics, value added and judgment"
+    },
+    {
+      "line": 49,
+      "kicker": "Where it's thin",
+      "headline": "The model chapters are overviews"
+    },
+    {
+      "line": 50,
+      "kicker": "Critics",
+      "headline": "Warm reviews, from a friendly school",
+      "sub": "Gilliland endorsed it, and the book builds on his work",
+      "source": "Manning; Foresight"
+    },
+    {
+      "line": 51,
+      "kicker": "Who should read it",
+      "headline": "Demand planners, S&OP leads, and whoever funds the team",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "How to read it",
+          "items": [
+            {
+              "label": "Chapter 1",
+              "detail": "the five step framework",
+              "say": "chapter one"
+            },
+            {
+              "label": "Part 2",
+              "detail": "metrics",
+              "say": "part two"
+            },
+            {
+              "label": "Part 3",
+              "detail": "forecast value added",
+              "say": "part three"
+            },
+            {
+              "label": "Chapter 16",
+              "detail": "hand it to sales",
+              "say": "Chapter sixteen"
+            },
+            {
+              "label": "Skim part 4",
+              "detail": "model overviews",
+              "say": "part four"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 56,
+      "keep": true,
+      "kicker": "Which edition",
+      "headline": "One edition, Manning 2023",
+      "sub": "Print, e-book and audiobook"
+    },
+    {
+      "line": 57,
+      "kicker": "Also on the shelf",
+      "headline": "Three books that pair well",
+      "visual": {
+        "template": "list",
+        "props": {
+          "title": "Also on the shelf",
+          "items": [
+            {
+              "label": "The Business Forecasting Deal",
+              "detail": "Michael Gilliland, 2010",
+              "say": "The Business Forecasting Deal"
+            },
+            {
+              "label": "Intermittent Demand Forecasting",
+              "detail": "John Boylan and Aris Syntetos, 2021",
+              "say": "Intermittent Demand Forecasting"
+            },
+            {
+              "label": "Inventory Optimization",
+              "detail": "Nicolas Vandeput, 2020",
+              "say": "Inventory Optimization"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "line": 59,
+      "keep": true,
+      "kicker": "Also on the shelf",
+      "headline": "For slow movers: Boylan and Syntetos"
+    },
+    {
+      "line": 60,
+      "keep": true,
+      "kicker": "Also on the shelf",
+      "headline": "From forecast to safety stock: Inventory Optimization"
+    },
+    {
+      "line": 61,
+      "kicker": "Next Saturday",
+      "headline": "Strategic Sourcing and Category Management, by Magnus Carlsson"
+    },
+    {
+      "line": 62,
+      "kicker": "The Planning Desk",
+      "headline": "News Monday morning, the week in review tomorrow"
+    }
+  ],
+  "short_cues": [
+    {
+      "line": 0,
+      "template": "headline",
+      "props": {
+        "kicker": "Book of the week",
+        "title": "Small forecast edits often make it worse",
+        "detail": "Demand Forecasting Best Practices, Nicolas Vandeput"
+      }
+    },
+    {
+      "line": 1,
+      "template": "headline",
+      "props": {
+        "kicker": "The test",
+        "title": "Every step must beat the one before",
+        "detail": "From the model to the consensus meeting"
+      }
+    },
+    {
+      "line": 1,
+      "at": "Every step",
+      "template": "list",
+      "props": {
+        "title": "Steps to test",
+        "items": [
+          "Statistical model",
+          "Planner edits",
+          "Sales input",
+          "Consensus meeting"
+        ]
+      }
+    },
+    {
+      "line": 2,
+      "template": "takeaway",
+      "props": {
+        "kicker": "The benchmark",
+        "text": "A naive forecast: last period repeated"
+      }
+    },
+    {
+      "line": 2,
+      "at": "can't beat that",
+      "template": "takeaway",
+      "props": {
+        "kicker": "If you can't beat it",
+        "text": "Your process adds cost, not accuracy"
+      }
+    },
+    {
+      "line": 3,
+      "template": "stat",
+      "props": {
+        "kicker": "Fildes and Goodwin, 2009",
+        "value": 60000,
+        "prefix": "over ",
+        "label": "forecasts studied",
+        "source": "International Journal of Forecasting"
+      }
+    },
+    {
+      "line": 3,
+      "at": "large, informed",
+      "template": "list",
+      "props": {
+        "title": "Adjustments",
+        "items": [
+          "Large: helped",
+          "Small: often hurt"
+        ]
+      }
+    },
+    {
+      "line": 4,
+      "template": "headline",
+      "props": {
+        "kicker": "Who should read it",
+        "title": "Demand planning leads",
+        "detail": "and whoever pays for forecasting"
+      }
+    },
+    {
+      "line": 4,
+      "at": "short, practical",
+      "template": "takeaway",
+      "props": {
+        "kicker": "The book",
+        "text": "Short, practical, light on maths"
+      }
+    },
+    {
+      "line": 5,
+      "template": "headline",
+      "props": {
+        "kicker": "The Planning Desk",
+        "title": "A book every Saturday",
+        "detail": "Apple Podcasts and Spotify"
+      }
+    }
+  ]
+}
