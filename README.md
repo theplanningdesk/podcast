@@ -1,6 +1,6 @@
 # The Planning Desk: engagement scorecard
 
-Updated 2027-01-01. Numbers refresh every morning; the full data is in the CSV files on this branch.
+Updated 2027-01-02. Numbers refresh every morning; the full data is in the CSV files on this branch.
 
 OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 
@@ -9,7 +9,7 @@ OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 | Channel | Metric | Now |
 |---|---|---|
 | instagram | followers | 5 |
-| instagram | posts | 66 |
+| instagram | posts | 67 |
 | newsletter | last email | Stellantis plant halts, AI agent checks and rare earth risk |
 | newsletter | last email clicks | 0 |
 | newsletter | last email deliveries | 2 |
@@ -18,11 +18,11 @@ OP3 stats page: https://op3.dev/show/4504fdaae99542b7bd32128124a381e5
 | newsletter | last email recipients | 2 |
 | newsletter | last email unsubscriptions | 0 |
 | newsletter | subscribers | 2 |
-| podcast | github mp3 fetches all episodes | 3008 |
-| podcast | op3 downloads all episodes | 124 |
+| podcast | github mp3 fetches all episodes | 3058 |
+| podcast | op3 downloads all episodes | 89 |
 | youtube | subscribers | 8 |
-| youtube | total views | 1372 |
-| youtube | videos | 86 |
+| youtube | total views | 1394 |
+| youtube | videos | 88 |
 | spotify (typed in 2026-12-27) | plays | 0 |
 | apple (typed in 2026-12-27) | followers | 12 |
 | linkedin (typed in 2026-12-27) | followers | 13 |
@@ -34,16 +34,17 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 
 | Date | Format | Episode | Podcast 7d | Raw | YouTube | Short | IG |
 |---|---|---|---|---|---|---|---|
-| 2027-01-01 | daily | Order Smoothing: What Your Supplier Can't See |  | 13 |  | 3 | 2 |
-| 2026-12-31 | daily | Spare Parts Forecasting: When a Median Beats the Models |  | 20 |  | 9 | 8 |
-| 2026-12-30 | daily | Assa Abloy: Pruning HID Back to Its Core |  | 29 |  | 8 | 5 |
-| 2026-12-29 | daily | Network Design: Ahlsell Puts Norway in One Hub |  | 31 |  | 4 | 1 |
-| 2026-12-28 | daily | Volvo EX60: Orders Outrun the Ramp-Up |  | 27 |  | 49 | 50 |
-| 2026-12-27 | weekly | Supply Chain News, Week 52: Stellantis Halts, AI Agents, Rare Earths |  | 83 | 14 |  |  |
-| 2026-12-26 | saturday | The Travels of a T-Shirt by Rivoli: Book Summary |  | 124 | 6 | 3 | 35 |
-| 2026-12-25 | daily | Network Design: When the Solver Times Out |  | 39 |  | 10 | 11 |
-| 2026-12-24 | daily | Production Scheduling: AI Agents Beat the Benchmarks |  | 37 |  | 2 | 12 |
-| 2026-12-23 | daily | Production Planning: Stellantis Halts Rennes | 48 | 103 |  | 9 | 11 |
+| 2027-01-02 | saturday | Demand Forecasting Best Practices by Vandeput: Book Summary |  | 16 | 0 | 1 | 1 |
+| 2027-01-01 | daily | Order Smoothing: What Your Supplier Can't See |  | 19 |  | 7 | 3 |
+| 2026-12-31 | daily | Spare Parts Forecasting: When a Median Beats the Models |  | 24 |  | 11 | 9 |
+| 2026-12-30 | daily | Assa Abloy: Pruning HID Back to Its Core |  | 31 |  | 12 | 5 |
+| 2026-12-29 | daily | Network Design: Ahlsell Puts Norway in One Hub |  | 32 |  | 4 | 1 |
+| 2026-12-28 | daily | Volvo EX60: Orders Outrun the Ramp-Up |  | 28 |  | 51 | 50 |
+| 2026-12-27 | weekly | Supply Chain News, Week 52: Stellantis Halts, AI Agents, Rare Earths |  | 89 | 14 |  |  |
+| 2026-12-26 | saturday | The Travels of a T-Shirt by Rivoli: Book Summary |  | 125 | 6 | 3 | 35 |
+| 2026-12-25 | daily | Network Design: When the Solver Times Out |  | 40 |  | 10 | 11 |
+| 2026-12-24 | daily | Production Scheduling: AI Agents Beat the Benchmarks | 6 | 37 |  | 2 | 12 |
+| 2026-12-23 | daily | Production Planning: Stellantis Halts Rennes | 48 | 108 |  | 9 | 11 |
 | 2026-12-22 | daily | AI Demand Forecasting: Chipotle Cooks to Need |  | 33 |  | 1 | 8 |
 | 2026-12-21 | daily | Supplier Risk: One Earthquake Hits CSG's Year |  | 35 |  | 8 | 18 |
 | 2026-12-20 | weekly | Supply Chain News, Week 51: Volvo Geely Deal, Auto Inventory, US Chip Fabs | 10 | 45 | 7 |  |  |
@@ -51,9 +52,9 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 | 2026-12-18 | daily | Chip Supply: TSMC's Texas Fab Moves to Orders |  | 39 |  | 25 | 3 |
 | 2026-12-17 | daily | Volkswagen Plants: Strikes Possible From January |  | 43 |  | 0 | 69 |
 | 2026-12-16 | daily | Volvo Ghent Plant: Geely Talks Confirmed |  | 38 |  | 6 | 6 |
-| 2026-12-15 | daily | Production Ramp-Up: Volvo's EX60 Line Keeps Stopping |  | 47 |  | 61 | 155 |
+| 2026-12-15 | daily | Production Ramp-Up: Volvo's EX60 Line Keeps Stopping |  | 47 |  | 62 | 155 |
 | 2026-12-14 | daily | Battery Supply Chain: Talga's Luleå Plant in Doubt |  | 48 |  | 8 |  |
-| 2026-12-13 | weekly | Supply Chain News, Week 50: Mercedes Plants, Cyberattacks, Retail Destocking | 56 | 209 | 10 |  |  |
+| 2026-12-13 | weekly | Supply Chain News, Week 50: Mercedes Plants, Cyberattacks, Retail Destocking | 56 | 214 | 10 |  |  |
 | 2026-12-12 | saturday | Thinking, Fast and Slow by Kahneman: Book Summary |  | 56 | 1 | 6 | 23 |
 | 2026-12-11 | daily | Distribution Networks: PepsiCo Shelves the Merger |  | 50 |  | 10 | 5 |
 | 2026-12-10 | daily | Fossil-Free Steel: SSAB Luleå Timeline Under Review |  | 44 |  | 14 | 18 |
@@ -61,17 +62,17 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 | 2026-12-08 | daily | Manufacturing Footprint: Mercedes Keeps All German Plants |  | 44 |  | 10 | 16 |
 | 2026-12-07 | daily | Network Design: J&J Snack Foods Fights Freight Costs |  | 51 |  | 8 | 11 |
 | 2026-12-06 | weekly | Supply Chain News, Week 49: Ford Cologne, Defence Capacity, AI Agents |  | 47 | 5 |  |  |
-| 2026-12-05 | saturday | The Resilient Enterprise by Sheffi: Book Summary |  | 48 | 10 | 7 | 8 |
+| 2026-12-05 | saturday | The Resilient Enterprise by Sheffi: Book Summary |  | 48 | 12 | 7 | 8 |
 | 2026-12-04 | daily | Manufacturing Footprint: Volvo's New Mexico Truck Plant |  | 43 |  | 16 | 15 |
 | 2026-12-03 | daily | Network Design: La-Z-Boy Folds 15 Sites Into 3 |  | 43 |  | 7 | 7 |
 | 2026-12-02 | daily | Ford Cologne: Car Assembly Ends After 100 Years |  | 43 |  | 2 | 23 |
 | 2026-12-01 | daily | Defence Supply Chain: Rheinmetall Builds F-35 Parts |  | 35 |  | 17 | 109 |
 | 2026-11-30 | daily | German Auto Suppliers: Business Slips to 1.6 |  | 40 |  | 2 |  |
 | 2026-11-29 | weekly | Supply Chain News, Week 48: Section 301 Tariffs, AI Agents, Defence Capacity |  | 47 | 13 |  |  |
-| 2026-11-28 | saturday | S&OP: The How-To Handbook by Wallace and Stahl: Book Summary |  | 47 | 8 | 11 | 9 |
+| 2026-11-28 | saturday | S&OP: The How-To Handbook by Wallace and Stahl: Book Summary |  | 49 | 8 | 11 | 9 |
 | 2026-11-27 | daily | Defence Supply Chain: Rheinmetall Breaks Ground in Kassel |  | 44 |  | 9 | 17 |
 | 2026-11-26 | daily | Capacity Planning: ams OSRAM Reserves Fab for Samsung |  | 41 |  | 1 | 32 |
-| 2026-11-25 | daily | Critical Raw Materials: German Industry Pools Buying |  | 46 |  | 10 | 1 |
+| 2026-11-25 | daily | Critical Raw Materials: German Industry Pools Buying |  | 46 |  | 11 | 1 |
 | 2026-11-24 | daily | Black Week Sweden: 34 Billion Kronor Tests Forecasts |  | 43 |  | 6 | 89 |
 | 2026-11-23 | daily | Swedish Sawmills: Closures Spread, More Expected |  | 44 |  | 18 | 20 |
 | 2026-11-22 | weekly | Supply Chain News, Week 47: Plant Closures, IG Metall Strikes, AI Capacity |  | 49 | 19 |  |  |
@@ -108,12 +109,12 @@ Podcast = OP3 downloads in the first 7 days (bots removed); raw = GitHub MP3 fet
 
 1. Supply Chain News, Week 50: Mercedes Plants, Cyberattacks, Retail Destocking (weekly, Sun): 56
 2. Production Planning: Stellantis Halts Rennes (daily, Wed): 48
-3. Supply Chain News, Week 52: Stellantis Halts, AI Agents, Rare Earths (weekly, Sun): 31
+3. Supply Chain News, Week 52: Stellantis Halts, AI Agents, Rare Earths (weekly, Sun): 40
 
 ## Source status
 
 - buttondown: ok
-- carried: ok: 141 numbers kept from the previous run where today's lookup came back empty
+- carried: ok: 145 numbers kept from the previous run where today's lookup came back empty
 - github: ok
 - instagram: ok
 - op3: ok
