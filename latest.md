@@ -1,11 +1,13 @@
-# Source digest, fetched 2027-01-01 10:11 UTC
-74 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
+# Source digest, fetched 2027-01-02 09:33 UTC
+73 of 75 sources read. Items from the last 8 days. Items from page links were opened to read their date and opening text; 'no date' means the article page didn't show one.
 
-Items per lane: planning 70, freight 38, management 4, companies 5
+Items per lane: planning 68, freight 38, management 4, companies 5
 
 # Planning, network design, AI and tech sources (items matching planning terms first)
 
 ## SupplyChainBrain
+- 2027-01-01 10:52 | IMO to Weigh Proposal to Cut Arctic Black Carbon Emissions | https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614503/imo-to-weigh-proposal-to-cut-arctic-black-carbon-emissions
+  The proposal would require ships operating in designated Arctic waters to switch from heavier, more polluting fuels to cleaner...
 - 2026-12-30 19:26 | FMC Opens Probe into Truck Fees at Los Angeles, Long Beach Ports | https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614498/fmc-opens-probe-into-truck-fees-at-los-angeles-long-beach-ports
   The two ports introduced a mandatory appointment system in 2018 to address congestion, which the FMC alleges has been less effective...
 - 2026-12-30 17:52 | Kia, Hyundai Reach $80M Settlement Over Engine Fire Defect | https://www.supplychainbrain.com/industries/automotive/article/16614494/kia-hyundai-reach-80m-settlement-over-engine-fire-defect
@@ -44,8 +46,6 @@ Items per lane: planning 70, freight 38, management 4, companies 5
   The announcement comes at a delicate moment for the world's two largest economies.
 - 2026-12-28 08:27 | The Hidden Cost of Technology Investments | https://www.supplychainbrain.com/blogs/think-tank/article/16581112/the-hidden-cost-of-technology-investments
   A company can succeed in every major technology investment it undertakes and still fail to allocate its resources effectively...
-- 2026-12-25 08:49 | Gina Hinojosa Responds to Deadly Warehouse Collapse in South Texas | https://www.supplychainbrain.com/warehousing/article/16583014/gina-hinojosa-responds-to-deadly-warehouse-collapse-in-south-texas
-  The cause of the collapse remains unknown, but the Governor-Elect said local authorities are investigating.
 
 ## SCMR
 - 2026-12-31 13:23 | Fixing the disconnect in production planning | https://www.scmr.com/article/fixing-the-disconnect-in-production-planning-open [planning terms]
@@ -62,10 +62,6 @@ Items per lane: planning 70, freight 38, management 4, companies 5
   November trade and inventory figures lead a briefing on parcel competition, tariff deadlines, freight budgets and the cost of AI.
 - 2026-12-29 13:45 | Your supply chain is connected. So why is it still out of sync? | https://www.scmr.com/article/supply-chain-integration-coordination-execution
   Connecting warehouse, transportation and yard management systems can improve visibility, but supply chain leaders must also coordinate decisions, establish shared priorities and ensure operational changes are reflected across the organization.
-- 2026-12-24 13:48 | First Shift: U.S.–China truce extended as freight risks shift | https://www.scmr.com/article/first-shift-u.s.china-truce-extended-as-freight-risks-shift
-  A six-month trade extension leads a briefing on parcel recovery, Asian air and ocean capacity, port ownership, industrial restructuring and planning data.
-- 2026-12-24 13:25 | Human-aware automation: The future of vehicle intelligence depends on understanding people | https://www.scmr.com/article/human-aware-automation-the-future-of-vehicle-intelligence-depends-on-understanding-people-open
-  Driving automation is advancing rapidly, yet the biggest challenges ahead have less to do with sensing the road and more to do with understanding the human behind the wheel. Human-aware automation will become one of the defining features for an elevated driving experience and safe mobility.
 
 ## Supply Chain Dive
 - 2027-01-01 00:43 | US to install 15% tariff on refined copper starting Jan. 1 | https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/
@@ -80,6 +76,8 @@ Items per lane: planning 70, freight 38, management 4, companies 5
   Industry 4.0 made the factory run much better. It did much less for the decisions that determine what parts the factory has to...
 - 2026-12-25 17:30 | Building Resilient Supply Chains: Why Warehousing Matters More Than Sourcing | https://www.sdcexec.com/transportation/3pl-4pl/article/22977810/rjw-logistics-group-supplier-diversification-needs-smart-warehousing-strategy [planning terms]
   True supply chain diversification must extend beyond procurement to encompass how inventory is positioned, managed and delivered...
+- 2027-01-01 17:30 | 5 Ways to Improve Supplier Carbon Data Collection | https://www.sdcexec.com/sustainability/carbon-footprint/article/22977759/novisto-carbon-5-ways-to-improve-supplier-carbon-data-collection
+  Companies need to be transparent about the data’s limits, focus improvements where they will have the greatest impact and use...
 - 2026-12-30 17:30 | Why AI Amplifies Industry 4.0 Data Problems | https://www.sdcexec.com/software-technology/emerging-technologies/article/22979117/mca-connect-solutions-industry-40-data-problem-why-ai-raises-stakes
   Plants have spent a decade connecting machines, adding sensors, and buying point solutions, and every one of those added data...
 - 2026-12-29 17:30 | Building Your Emissions Estimate Before 2027 Compliance Deadlines | https://www.sdcexec.com/sustainability/clean-energy/article/22979112/ventagium-data-consulting-2027-supply-chain-emissions-start-your-baseline-now
@@ -90,8 +88,6 @@ Items per lane: planning 70, freight 38, management 4, companies 5
   As 2027 approaches, manufacturers may need to look beyond recorded expiration dates, monitor developments that may affect their...
 - 2026-12-26 17:30 | Industry 4.0 Supply Chain: Beyond Cost to Resilience | https://www.sdcexec.com/software-technology/emerging-technologies/article/22979183/protolabs-digital-transformation-reshapes-modern-supply-chain-strategy
   By combining industrial history with the predictive power of Industry 4.0, the industry can move beyond simply reacting to supply...
-- 2026-12-24 17:30 | Building Psychological Safety: Technology's Role in Workplace Risk Management | https://www.sdcexec.com/safety-security/risk-compliance/article/22977650/origami-risk-modern-safety-technology-builds-trust-fast
-  For safety leaders, influencing decisions is increasingly requiring more time and actionable information, not just data.
 
 ## Manufacturing Dive
 (failed: no article links after filtering)
@@ -100,6 +96,8 @@ Items per lane: planning 70, freight 38, management 4, companies 5
 (nothing in the window)
 
 ## Logistics Viewpoints
+- 2027-01-01 13:00 | Where Supply Chain Executives Should Invest Their Next Technology Dollar | https://logisticsviewpoints.com/2027/01/01/supply-chain-technology-investment-priorities-2027/
+  Technology investment should target the operational constraints that limit enterprise economics, not the applications that generate the most enthusiasm. The post Where Supply Chain Executives Should Invest Their Next Technology Dollar appeared first on Logistics Viewpoints .
 - 2026-12-31 13:00 | Ten Predictions for Supply Chain Management in 2027 | https://logisticsviewpoints.com/2026/12/31/ten-predictions-for-supply-chain-management-in-2027/
   Ten testable predictions for 2027 examine decision authority, operational economics, enterprise knowledge, resilience and the changing basis of technology competition. The post Ten Predictions for Supply Chain Management in 2027 appeared first on Logistics Viewpoints .
 - 2026-12-30 13:00 | The Questions Every Supply Chain Executive Should Be Asking in 2027 | https://logisticsviewpoints.com/2026/12/30/the-questions-every-supply-chain-executive-should-be-asking-in-2027/
@@ -116,14 +114,12 @@ Items per lane: planning 70, freight 38, management 4, companies 5
   From uneven trade growth to governed AI, ten structural developments reveal why supply chain competitiveness depends on the ability to change. The post The Ten Developments That Reshaped Supply Chain Management in 2026 appeared first on Logistics Viewpoints .
 - 2026-12-25 13:00 | The Human Side of the Intelligent Supply Chain: What Technology Cannot Replace | https://logisticsviewpoints.com/2026/12/25/the-human-side-of-the-intelligent-supply-chain-what-technology-cannot-replace/
   The next generation of supply chain intelligence will depend on preserving human expertise, defining decision authority and measuring the quality of operational judgment. The post The Human Side of the Intelligent Supply Chain: What Technology Cannot Replace appeared first on Logistics Viewpoints .
-- 2026-12-24 18:00 | Why Supply Chain Transformation Fails Between the Boardroom and the Loading Dock | https://logisticsviewpoints.com/2026/12/24/why-supply-chain-transformation-fails-between-the-boardroom-and-the-loading-dock/
-  The missing component in many supply chain transformations is the operating mechanism that translates enterprise strategy into decisions, work instructions and measurable outcomes at the facility level. The post Why Supply Chain Transformation Fails Between the Boardroom and the Loading Dock appeared first on Logistics Viewpoints .
-- 2026-12-24 13:00 | From Agent-to-Agent Communication to Human-to-Human Trust | https://logisticsviewpoints.com/2026/12/24/from-agent-to-agent-communication-to-human-to-human-trust/
-  The emerging agentic enterprise requires more than technical interoperability. It requires an architecture of commercial authority, institutional trust, and accountable execution. The post From Agent-to-Agent Communication to Human-to-Human Trust appeared first on Logistics Viewpoints .
 
 ## SCM.dk
 - 2026-12-30 07:00 | Syv tendenser, der kan præge indkøb og forsyningskæder i 2027 | https://www.scm.dk/syv-tendenser-der-kan-praege-indkob-og-forsyningskaeder-i-2027 [planning terms]
   Forsyningssikkerhed, leverandørafhængighed, omkostningsstyring og kunstig intelligens bliver centrale fokusområder for indkøbsafdelingerne i 2027, vurderer konsulenthuset Proxima.
+- 2026-12-31 07:00 | To ud af tre mangler fuld afklaring af IoT-leverandøransvaret | https://www.scm.dk/to-ud-af-tre-mangler-fuld-afklaring-af-iot-leverandoransvaret
+  En international undersøgelse blandt 508 personer i produktionssektoren viser, at to ud af tre mangler at afklare sikkerhedsansvaret hos alle deres IoT-leverandører.
 - 2026-12-30 17:28 | Containerraterne slutter 2026 på årets højeste niveau | https://www.scm.dk/containerraterne-slutter-2026-pa-arets-hojeste-niveau
   Både fragtraterne og charterraterne på containermarkedet slutter 2026 på årets højeste niveau. Stærk efterspørgsel og rekordstore kødannelser i verdens havne er med til at holde raterne oppe, viser den seneste markedsanalyse fra Linerlytica.
 - 2026-12-30 17:28 | Maersk topper på rettidighed for ottende måned i træk | https://www.scm.dk/maersk-topper-pa-rettidighed-for-ottende-maned-i-traek
@@ -211,7 +207,7 @@ Items per lane: planning 70, freight 38, management 4, companies 5
 (nothing in the window)
 
 ## idw-online (DACH research)
-(nothing in the window)
+(failed: https://idw-online.de/de/pressreleasesrss: ConnectTimeout: HTTPSConnectionPool(host='idw-online.de', port=443): Max retries exceeded with url: /de/pressreleasesrss (Caused by ConnectTimeoutError(<HTTP)
 
 ## KLU newsroom
 (nothing in the window)
@@ -443,8 +439,8 @@ Items per lane: planning 70, freight 38, management 4, companies 5
 
 ## Rhine gauges (Pegelonline, live; freight desk)
 Water level in cm; trend 1 rising, 0 steady, -1 falling. Kaub needs about 77 cm for a 1.90 m channel.
-- MAXAU (Rhine km 362.327): 423.0 cm, measured 2027-01-01T11:00:00+01:00
-- KAUB (Rhine km 546.23): 162.0 cm, measured 2027-01-01T11:00:00+01:00
-- KÖLN (Rhine km 688.0): 292.0 cm, measured 2027-01-01T11:00:00+01:00
-- DUISBURG-RUHRORT (Rhine km 780.8): 398.0 cm, measured 2027-01-01T11:00:00+01:00
-- EMMERICH (Rhine km 851.9): 236.0 cm, measured 2027-01-01T11:00:00+01:00
+- MAXAU (Rhine km 362.327): 441.0 cm, measured 2027-01-02T10:30:00+01:00
+- KAUB (Rhine km 546.23): 180.0 cm, measured 2027-01-02T10:30:00+01:00
+- KÖLN (Rhine km 688.0): 342.0 cm, measured 2027-01-02T10:30:00+01:00
+- DUISBURG-RUHRORT (Rhine km 780.8): 454.0 cm, measured 2027-01-02T10:30:00+01:00
+- EMMERICH (Rhine km 851.9): 267.0 cm, measured 2027-01-02T10:30:00+01:00
